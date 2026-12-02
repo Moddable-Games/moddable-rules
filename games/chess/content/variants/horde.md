@@ -6,7 +6,7 @@ board: "8×8"
 players: "2"
 parent: chess
 win: White checkmates or Black destroys horde
-special: White has a full army. Black has 36 pawns. Asymmetric survival.
+special: White has 36 pawns and no King. Black has a full army. Asymmetric survival.
 engine:
   topology:
     type: grid
