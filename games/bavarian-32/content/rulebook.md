@@ -29,6 +29,8 @@ engine:
   surface: felt-green
   pieces:
     set: mfrasca-skat
+    art:
+      card-back: mce-card-backs/german
   components:
     deck:
       type: bavarian-32
