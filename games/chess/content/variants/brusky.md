@@ -6,6 +6,22 @@ players: "2"
 parent: chess
 win: Checkmate
 special: "Horizontal 84-hex board. 10 pawns per side. Unmoved pawns may also capture straight forward. Blockage rule applies. Invented Yakov Brusky."
+approximations:
+  - feature: "Castling"
+    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
+    says: "Castling is permitted; the King slides two cells when castling short, three when castling long."
+    engine: "No castling."
+    because: "Castling reads a back rank off the topology, and the hex topology does not name one; the King's distance is also fixed at two (engine#215)."
+  - feature: "Unmoved pawn captures straight forward"
+    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
+    says: "Only a pawn on its initial cell may capture straight forward."
+    engine: "Pawns capture diagonally forward only."
+    because: "Capture directions are per side, not per pawn state (engine#215)."
+  - feature: "Pawn blockage"
+    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
+    says: "A pawn blocked by an enemy piece in one of its forward directions is blocked in both."
+    engine: "Not modelled."
+    because: "Pawns here have one forward direction; how many Brusky's have needs checking against the source (engine#215)."
 engine:
   topology:
     type: hex
@@ -31,8 +47,9 @@ engine:
   plugins:
     chess:
       castling: false
-      enPassant: false
-      doubleStep: false
+      # "A pawn on its starting rank may make an initial double step. En passant applies."
+      enPassant: true
+      doubleStep: true
       hexPawnConfig:
         forwardDir:
           0: [0,-1]

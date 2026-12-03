@@ -31,12 +31,19 @@ engine:
   plugins:
     chess:
       castling: false
-      enPassant: false
-      doubleStep: false
+      # "The f-file pawn (center pawn) may not make an initial double step.
+      # All other pawns may make an initial double step from their starting
+      # position. En passant applies."
+      enPassant: true
+      doubleStep: true
       hexPawnConfig:
         forwardDir:
           0: [0,-1]
           1: [0,1]
+        # Every starting pawn but the f-file's (0,1 and 0,-1).
+        startCells:
+          0: ["-3,4", "-2,3", "-1,2", "1,1", "2,1", "3,1"]
+          1: ["-3,-1", "-2,-1", "-1,-1", "1,-2", "2,-3", "3,-4"]
         captureDirections:
           0: [[1,-2],[-1,-1]]
           1: [[-1,2],[1,1]]

@@ -6,6 +6,12 @@ players: "2"
 parent: chess
 win: Checkmate
 special: "Chess on a 91-cell hexagonal board. Pieces slide along hex edges and vertices. Three bishops per side (one per cell colour)."
+approximations:
+  - feature: "Stalemate scoring"
+    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
+    says: "Stalemate is not a draw: the player delivering it scores 3/4 and the stalemated player 1/4."
+    engine: "Stalemate ends the game as a draw."
+    because: "Results are win, loss or draw; there is no fractional score."
 engine:
   topology:
     type: hex
@@ -50,8 +56,11 @@ engine:
         pawn:
           movement: pawn
       castling: false
-      enPassant: false
-      doubleStep: false
+      # Wikipedia (Hexagonal chess): a pawn on its starting cell, or on the
+      # starting cell of any other pawn of its colour, may advance two cells,
+      # and may be taken en passant.
+      enPassant: true
+      doubleStep: true
       hexPawnConfig:
         forwardDir:
           0: [0,-1]
@@ -102,13 +111,13 @@ A regular hexagon composed of 91 hexagonal cells arranged in concentric rings. C
 
 **Knight** — leaps to any cell exactly 2 orthogonal steps and 1 turn away. From a centre cell, a knight threatens 12 cells (compared to 8 on a square board). Offsets in axial coordinates: (2,-1), (1,-2), (-1,-1), (-2,1), (-1,2), (1,1) and their reflections.
 
-**Pawn** — advances toward the opponent's edge of the board. Can move one hex forward (toward far edge) or capture one hex diagonally-forward. No double-step and no en passant in Glinski's original rules. Promotion occurs when a pawn reaches any cell on the far edge of the board.
+**Pawn** — advances toward the opponent's edge of the board. Can move one hex forward (toward far edge) or capture one hex diagonally-forward. A pawn on its starting cell, or on the starting cell of any other pawn of its colour, may advance two cells instead, and a pawn that does may be captured en passant. Promotion occurs when a pawn reaches any cell on the far edge of the board.
 
 ### Rules
 
-- Standard chess rules apply for check, checkmate, and stalemate
+- Standard chess rules apply for check and checkmate
 - No castling (king starts centrally, no rook-corner relationship)
-- No en passant (no double pawn step)
+- En passant applies after a two-cell pawn advance
 - Pawns promote on the far edge (the opposite rim of the hexagon from their starting position)
 - Three bishops per side — one for each hex cell colour
 - Stalemate scores 3/4 point for the player delivering it, 1/4 for the stalemated player

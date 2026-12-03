@@ -6,6 +6,17 @@ players: "2"
 parent: chess
 win: Checkmate
 special: "Smaller 70-hex board with 9 files. Castling permitted. Variable pawn initial step by file. Invented by Isaak Shafran, 1939."
+approximations:
+  - feature: "Castling"
+    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
+    says: "Castling is permitted either way; castling long the King moves next to the Rook and the Rook jumps over it, castling short the King moves one cell less."
+    engine: "No castling."
+    because: "Castling reads a back rank off the topology, and the hex topology does not name one; the King's distance is also fixed at two (engine#215)."
+  - feature: "Pawn initial step by file"
+    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
+    says: "The d-, e- and f-pawns may advance three cells initially, the b-, c-, g- and h-pawns two, the a- and i-pawns one; a multi-step advance may be taken en passant."
+    engine: "Every pawn advances one cell; no en passant."
+    because: "The initial step is one distance for every pawn (engine#215)."
 engine:
   topology:
     type: hex

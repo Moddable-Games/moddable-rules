@@ -6,6 +6,12 @@ players: "2"
 parent: chess
 win: Checkmate
 special: "Horizontally-oriented rhombus board of 81 hexes. Pawns start on rank 3. Castling permitted. Invented Helge E. de Vasa."
+approximations:
+  - feature: "Castling"
+    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
+    says: "Castling is permitted; the King slides two cells when castling short, three when castling long."
+    engine: "No castling."
+    because: "Castling reads a back rank off the topology, and the hex topology does not name one; the King's distance is also fixed at two (engine#215)."
 engine:
   topology:
     type: hex
@@ -31,8 +37,9 @@ engine:
   plugins:
     chess:
       castling: false
-      enPassant: false
-      doubleStep: false
+      # Wikipedia (Hexagonal chess): a first move "two cells forward"; its example game plays "1...f7-f5 2.g5xf6 e.p."
+      enPassant: true
+      doubleStep: true
       hexPawnConfig:
         forwardDir:
           0: [0,-1]
