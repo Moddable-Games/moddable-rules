@@ -6,17 +6,17 @@ players: "2"
 parent: chess
 win: Checkmate
 special: "Horizontal 84-hex board. 10 pawns per side. Unmoved pawns may also capture straight forward. Blockage rule applies. Invented Yakov Brusky."
-approximations:
-  - feature: "Unmoved pawn captures straight forward"
-    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
-    says: "Only a pawn on its initial cell may capture straight forward."
-    engine: "Pawns capture diagonally forward only."
-    because: "Capture directions are per side, not per pawn state (engine#215)."
+disputed:
   - feature: "Pawn blockage"
-    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
-    says: "A pawn blocked by an enemy piece in one of its forward directions is blocked in both."
-    engine: "Not modelled."
-    because: "Pawns here have one forward direction; how many Brusky's have needs checking against the source (engine#215)."
+    readings:
+      - source: "Wikipedia, Hexagonal chess (Brusky); the Chess Variant Pages' Brusky rules, checked against the Yefimov-Brusky game in Pritchard's Encyclopedia"
+        says: "an enemy blocking one forward cell blocks both"
+        describes: "If an enemy man blocks a pawn from moving in one of its two forward move directions, that pawn is automatically blocked from moving in the other direction as well."
+      - source: "Greenchess and Jocly implementations (greenchess.net/rules.php?v=brusky)"
+        says: "each forward direction is blocked on its own"
+        describes: "pawns can move forward left or forward right to an adjacent field"
+    engine: "an enemy blocking one forward cell blocks both"
+    because: "The rule is stated in words by Wikipedia and by the Chess Variant Pages, which confirmed it from a recorded game; the two implementations only omit it."
 engine:
   topology:
     type: hex
@@ -48,16 +48,39 @@ engine:
         - ["-7,7", "-6,7", "-5,7", "-4,7", "-3,7", "-2,7", "-1,7", "0,7", "1,7"]
         - ["-4,0", "-3,0", "-2,0", "-1,0", "0,0", "1,0", "2,0", "3,0", "4,0"]
       castlingKingSteps: { king: 2, queen: 3 }
-      # "A pawn on its starting rank may make an initial double step. En passant applies."
+      # "A pawn on its initial cell may make an initial double step, two cells in the same direction. Pawns promote on the far edge of the board. En passant applies."
       enPassant: true
       doubleStep: true
+      # The board's hexes point up, so a pawn has two forward cells. Wikipedia:
+      # "A pawn moves forward to an adjacent cell, or (as its first-move
+      # option), two cells forward in the same direction"; greenchess: "forward
+      # left or forward right". Captures go diagonally forward along a Bishop
+      # line, to a cell of the pawn's own colour: "A pawn captures diagonally
+      # forward ... only a pawn on its initial cell may capture straight
+      # forward; once a pawn has moved, it may capture only to the sides"
+      # (Wikipedia); "plus one same-color cell forward if first move" (Jocly).
+      # Promotion "on the opposite edge of the board" (greenchess): the far row.
       hexPawnConfig:
         forwardDir:
           0: [0,-1]
           1: [0,1]
+        moveDirections:
+          0: [[0,-1],[1,-1]]
+          1: [[0,1],[-1,1]]
         captureDirections:
-          0: [[1,-1],[-1,0]]
-          1: [[-1,1],[1,0]]
+          0: [[2,-1],[-1,-1]]
+          1: [[-2,1],[1,1]]
+        initialCaptureDirections:
+          0: [[1,-2]]
+          1: [[-1,2]]
+        enemyBlocksAllForward: true
+        # Initial cells: each side's pawn row, so a pawn elsewhere has moved.
+        startCells:
+          0: ["-7,6", "-6,6", "-5,6", "-4,6", "-3,6", "-2,6", "-1,6", "0,6", "1,6", "2,6"]
+          1: ["-5,1", "-4,1", "-3,1", "-2,1", "-1,1", "0,1", "1,1", "2,1", "3,1", "4,1"]
+        promotionCells:
+          0: ["-4,0", "-3,0", "-2,0", "-1,0", "0,0", "1,0", "2,0", "3,0", "4,0"]
+          1: ["-7,7", "-6,7", "-5,7", "-4,7", "-3,7", "-2,7", "-1,7", "0,7", "1,7"]
 playable: true
 ---
 
@@ -93,13 +116,13 @@ Castling is permitted. The King slides two cells toward the Rook (short) or thre
 
 ### Pawns
 
-Pawns move one cell straight forward. They capture one cell diagonally forward.
+The board's cells point up, so a pawn has two forward cells: forward left and forward right. It moves to either. It captures diagonally forward along a Bishop line, to the nearest cell of its own colour on either side.
 
-An unmoved pawn has a third option: it may capture one cell **straight forward** (the direction of its non-capturing move). This gives unmoved pawns three distinct capture directions.
+A pawn still on its initial cell has a third option: it may capture **straight forward**, to the same-colour cell directly ahead (between its two forward cells). Once it has moved it may capture only to the sides.
 
-**Blockage rule:** a pawn blocked by an enemy piece in one of its forward directions is considered blocked in both forward directions. The blocked pawn cannot move straight forward even if the other forward path is clear.
+**Blockage rule:** a pawn blocked by an enemy piece in one of its forward directions is considered blocked in both forward directions. The blocked pawn cannot move forward at all, even if its other forward cell is clear. A friendly piece blocks only the cell it stands on.
 
-A pawn on its starting rank may make an initial double step. En passant applies. Draws score 1/2 to each player.
+A pawn on its initial cell may make an initial double step, two cells in the same direction. Pawns promote on the far edge of the board. En passant applies. Draws score 1/2 to each player.
 
 ### Rules
 

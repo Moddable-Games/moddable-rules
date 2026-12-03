@@ -6,17 +6,6 @@ players: "2"
 parent: chess
 win: Checkmate
 special: "Smaller 70-hex board with 9 files. Castling permitted. Variable pawn initial step by file. Invented by Isaak Shafran, 1939."
-approximations:
-  - feature: "Castling"
-    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
-    says: "Castling is permitted either way; castling long the King moves next to the Rook and the Rook jumps over it, castling short the King moves one cell less."
-    engine: "No castling."
-    because: "Castling reads a back rank off the topology, and the hex topology does not name one; the King's distance is also fixed at two (engine#215)."
-  - feature: "En passant after a three-cell advance"
-    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
-    says: "Multi-step moves may be captured en passant."
-    engine: "A two-cell advance is taken en passant on the cell it crossed; a three-cell advance is not taken en passant."
-    because: "A three-cell advance crosses two cells, and the source does not say on which it may be taken (engine#215)."
 engine:
   topology:
     type: hex
@@ -40,7 +29,18 @@ engine:
   setup: "-1,-2:p,-1,-3:q,-1,4:P,-1,5:Q,-2,-1:p,-2,-2:b,-2,4:P,-2,5:B,-3,-1:n,-3,0:p,-3,4:P,-3,5:N,-4,0:r,-4,1:p,-4,4:P,-4,5:R,0,-3:p,0,-4:k,0,4:P,0,5:K,1,-3:p,1,-4:b,1,3:P,1,4:B,2,-3:p,2,-4:b,2,2:P,2,3:B,3,-3:p,3,-4:n,3,1:P,3,2:N,4,-3:p,4,-4:r,4,0:P,4,1:R"
   plugins:
     chess:
-      castling: false
+      # Castling short or long, with either Rook. Greenchess: "When castling
+      # short the king moves two fields and the rook moves three, when castling
+      # long it is the other way around." Wikipedia: castling long "the king
+      # moves next to the rook and the rook jumps over it"; short "the king
+      # moves one cell less distance". The King stands where the two back
+      # edges meet, three cells from each Rook. Each seat's back rank, files a
+      # to i.
+      castling: true
+      castlingRank:
+        - ["-4,5", "-3,5", "-2,5", "-1,5", "0,5", "1,4", "2,3", "3,2", "4,1"]
+        - ["-4,0", "-3,-1", "-2,-2", "-1,-3", "0,-4", "1,-4", "2,-4", "3,-4", "4,-4"]
+      castlingKingSteps: { king: [2, 3], queen: [2, 3] }
       enPassant: true
       # Wikipedia (Hexagonal chess): "the d-, e-, and f-pawns can make a
       # three-step initial move; the b-, c-, g-, and h-pawns can make a
@@ -111,11 +111,11 @@ Pawns capture diagonally (bishop direction, through shared corners). The initial
 | b, c, g, h | 1 or 2 cells forward |
 | a, i | 1 cell only |
 
-A multi-step advance may be captured en passant (Wikipedia, *Hexagonal chess*). For a three-cell advance the source does not say on which crossed cell.
+A multi-step advance may be captured en passant, on any cell the pawn crossed: a three-cell advance may be taken on either of the two cells it passed over. Wikipedia's worked example (*Hexagonal chess*): after 1...d5 from d8, the pawn "can be captured en passant by either pawn", one of which captures on d7 and the other on d6. Jocly's rules agree that "'En passant' captures apply for 2 or 3 steps first moves".
 
 ### Castling
 
-Castling is permitted on both the Queen-side and King-side. The King moves two cells toward the Rook; the Rook moves to the other side of the King.
+Castling is permitted with either Rook: the Queen's Rook (towards the a-file) or the Bishops' Rook (towards the i-file). Each may be short or long. Castling short, the King moves two cells towards the Rook and the Rook moves three, to the cell the King crossed. Castling long, the King moves three cells, next to the Rook, and the Rook jumps over it, two cells. The usual conditions apply: neither piece has moved, the cells between are empty, and the King is not in check and crosses no attacked cell.
 
 ### Rules
 
