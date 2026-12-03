@@ -7,12 +7,17 @@ parent: chess
 win: "Checkmate, stalemate the opponent, or bare the opponent's King"
 special: "Played on a circular board of 4 concentric rings and 16 files (64 squares). Uses Shatranj piece movements: Bishops leap two diagonal squares, Queens move one diagonal square. Stalemate is a win. Baring the opponent's King wins unless the opponent can bare back immediately."
 playable: true
-approximations:
-  - feature: "Pawns advance around the rings"
-    source: "variant prose (starting position and Pawn rules)"
-    says: "Each side's pawns stand on the files either side of its pieces and advance around the rings away from them, one group each way."
-    engine: "Pawns cannot move: the engine sends them across the rings, into their own pawns."
-    because: "A pawn's direction is one per side, and on a wrapped board where each pawn started cannot be read back from the position (engine#216)."
+disputed:
+  - feature: "Two friendly pawns blocking each other"
+    readings:
+      - source: "Wikipedia, Circular chess (historical rules)"
+        says: "the opponent may remove both"
+        describes: "the opponent may remove both pieces, which does not use the opponent's turn"
+      - source: "Khalfine and Troyan, Computer analysis of the two versions of Byzantine chess (arXiv:math/0701598)"
+        says: "both are lost at once"
+        describes: "the player would immediately loose both pawns, without counting a move"
+    engine: "both are lost at once"
+    because: "Both sources remove the pair without a move being spent; they differ on whether the opponent may decline. The engine has no free action outside a move to offer that choice, so it follows the later reading, and an opponent who would rather keep the blockade (it can shut the owner's pieces in) loses that option."
 engine:
   topology:
     type: grid
@@ -26,7 +31,15 @@ engine:
   render:
     mode: annular
     rotation: 180
-  setup: "KP4pqkp4PQ/BP4pbbp4PB/NP4pnnp4PN/RP4prrp4PR"
+  setup: "KP4oqkp4OQ/BP4obbp4OB/NP4onnp4ON/RP4orrp4OR"
+  vocabulary:
+    pawn_down:
+      symbols:
+        0: O
+        1: o
+  pieces:
+    # pawn_down is drawn as a pawn.
+    fenMap: { O: wP, o: bP }
   # Capturing every piece but the King wins, unless the bared side can bare
   # the other King on its very next move, which draws.
   bareKing: win
@@ -37,7 +50,26 @@ engine:
   stalemateMeaning: loss
   plugins:
     chess:
+      # "two pawns of a player going in different directions may meet on
+      # opposing squares, thus blocking each other ... the player would
+      # immediately loose both pawns, without counting a move" (Khalfine and
+      # Troyan).
+      facingPairsRemoved: { pawn: [0, 1], pawn_down: [0, -1] }
       pieces:
+      # Each side's pawns run round the ring in two groups, one each way, and
+      # never turn: "Pawns can move clockwise and counterclockwise" (Khalfine
+      # and Troyan, Computer analysis of the two versions of Byzantine chess).
+      # A pawn's direction is its type, so a written position keeps it: P/p
+      # advance towards later files, O/o (pawn_down) towards earlier ones. One
+      # step forward along the ring; a capture one step diagonally forward.
+      pawn:
+        divergent:
+          move: { type: leaper, offsets: [[0, 1]] }
+          capture: { type: leaper, offsets: [[-1, 1], [1, 1]] }
+      pawn_down:
+        divergent:
+          move: { type: leaper, offsets: [[0, -1]] }
+          capture: { type: leaper, offsets: [[-1, -1], [1, -1]] }
         queen:
           type: leaper
           offsets: [[-1,-1],[-1,1],[1,-1],[1,1]]
@@ -107,7 +139,9 @@ Pieces move as in Shatranj, not FIDE chess:
 
 ### Special Pawn Rule
 
-On a circular board, the two sets of pawns march in opposite directions. If two friendly pawns moving in opposite directions end up on mutually opposing squares such that both are blocked, the **opponent** may remove both of those pawns as a single action (this does not count as a move and requires no capture).
+On a circular board, the two sets of pawns march in opposite directions. Each pawn keeps the direction it started with: the group on files b and g advances towards later files, the group on files o and j towards earlier ones. A pawn moves one square forward along its ring and captures one square diagonally forward; there is no double step, no en passant and no promotion.
+
+If two friendly pawns moving in opposite directions end up on mutually opposing squares, so that each blocks the other, both are removed at once. This costs no move. Sources word it differently: Wikipedia says the opponent "may remove both pieces, which does not use the opponent's turn"; Khalfine and Troyan say the player "would immediately loose both pawns, without counting a move". Removal is played as automatic.
 
 ## Rules
 
@@ -117,4 +151,4 @@ On a circular board, the two sets of pawns march in opposite directions. If two 
 
 **Bare King (bareing)**: a player who captures all of the opponent's non-King pieces wins. However, if the opponent can bare the other King on their very next move, the game is drawn instead.
 
-*Source: chessvariants.com/historic.dir/byzantine.html*
+*Sources: chessvariants.com/historic.dir/byzantine.html; Wikipedia, Circular chess (historical rules); A. Khalfine and E. Troyan, "Computer analysis of the two versions of Byzantine chess", arXiv:math/0701598.*

@@ -20,10 +20,43 @@ engine:
   render:
     mode: annular
     rotation: 270
-  setup: "2PKQP4pkqp2/2PBBP4pbbp2/2PNNP4pnnp2/2PRRP4prrp2"
+  setup: "2OKQP4okqp2/2OBBP4obbp2/2ONNP4onnp2/2ORRP4orrp2"
+  vocabulary:
+    pawn_down:
+      symbols:
+        0: O
+        1: o
+  pieces:
+    # pawn_down is drawn as a pawn.
+    fenMap: { O: wP, o: bP }
   notation: ring-position
   castling: false
   enPassant: false
+  # "the same as in Byzantine Chess": no double step, and the pawns run round
+  # the ring as Byzantine's do.
+  doubleStep: false
+  plugins:
+    chess:
+      # "two pawns of a player going in different directions may meet on
+      # opposing squares, thus blocking each other ... the player would
+      # immediately loose both pawns, without counting a move" (Khalfine and
+      # Troyan).
+      facingPairsRemoved: { pawn: [0, 1], pawn_down: [0, -1] }
+      pieces:
+      # Each side's pawns run round the ring in two groups, one each way, and
+      # never turn: "Pawns can move clockwise and counterclockwise" (Khalfine
+      # and Troyan, Computer analysis of the two versions of Byzantine chess).
+      # A pawn's direction is its type, so a written position keeps it: P/p
+      # advance towards later files, O/o (pawn_down) towards earlier ones. One
+      # step forward along the ring; a capture one step diagonally forward.
+      pawn:
+        divergent:
+          move: { type: leaper, offsets: [[0, 1]] }
+          capture: { type: leaper, offsets: [[-1, 1], [1, 1]] }
+      pawn_down:
+        divergent:
+          move: { type: leaper, offsets: [[0, -1]] }
+          capture: { type: leaper, offsets: [[-1, -1], [1, -1]] }
 playable: true
 ---
 
@@ -66,7 +99,7 @@ Piece movement follows Byzantine Chess (Shatranj-era rules), per the source's di
 | Bishop | Fil | Leaps exactly 2 diagonally |
 | Rook | Rukh | Slides orthogonally |
 | Knight | Faras | Leaps as in modern chess |
-| Pawn | Baidak | Moves 1 step radially toward opponent |
+| Pawn | Baidak | Moves 1 step along the ring toward opponent |
 
 In standard Byzantine Chess, pieces travel around the rings continuously: ring position 16 connects to position 1 on the same ring.
 
@@ -94,7 +127,7 @@ This means there are truly no edges on the board — every ring is adjacent to t
 
 ### Pawns
 
-Pawns (Baidak) move radially "toward the opponent," one step at a time. In the toroidal version, the radial wrap means a Pawn advancing past ring 4 would emerge from ring 1 rather than being blocked — though given the contiguous starting blocks above, in practice most pawns will contact enemy pieces well before reaching that wrap.
+Pawns (Baidak) move "toward the opponent," one step at a time, along the ring: the armies face each other round the circle, not across it. As in Byzantine Chess, each side's pawns form two groups (files c and f for White, k and n for Black), each group advancing away from its own pieces towards the enemy, and never turning. A pawn captures one step diagonally forward, which may cross the radial wrap. There is no double step and no promotion. Two friendly pawns that meet head on are removed together, as in Byzantine Chess.
 
 ### Win Condition
 

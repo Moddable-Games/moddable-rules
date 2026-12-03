@@ -7,12 +7,17 @@ parent: chess
 win: "Checkmate (snaffling permitted)"
 special: "Played on a circular board of 64 squares arranged in 4 concentric rings of 16 files. No castling, no en passant. Pawns promote after travelling 6 squares. Null moves (moving a piece all the way around a ring back to its start) are illegal."
 playable: true
-approximations:
-  - feature: "Pawns advance around the rings"
-    source: "variant prose (starting position and Pawn rules)"
-    says: "A Pawn advances one square per move around the circumference toward the opponent's side, and promotes on the 6th square from its starting position."
-    engine: "Pawns cannot move: the engine sends them across the rings, into their own pawns."
-    because: "A pawn's direction is one per side, and on a wrapped board where each pawn started cannot be read back from the position (engine#216)."
+disputed:
+  - feature: "A pawn's first move"
+    readings:
+      - source: "Jocly, circular-rules (unpkg.com/jocly@0.9.13/dist/browser/games/chessbase/circular-rules.html)"
+        says: "double step"
+        describes: "Pawns have double step start possibility."
+      - source: "This variant's prose (Circular Chess Society rules as transcribed)"
+        says: "single step"
+        describes: "Pawns have no double-step move and there is no en passant."
+    engine: "single step"
+    because: "Wikipedia and Mats Winther's page on Reynolds' rules describe no double step either; only Jocly grants one, and with no en passant a double step would be uncapturable in passing."
 engine:
   topology:
     type: grid
@@ -24,9 +29,47 @@ engine:
   # the last row the inner (engine#27).
   render:
     mode: annular
-  setup: "rp4PRRP4pr/np4PNNP4pn/bp4PBBP4pb/qp4PKQP4pk"
+  setup: "rp4ORRP4or/np4ONNP4on/bp4OBBP4ob/qp4OKQP4ok"
+  vocabulary:
+    pawn_down:
+      symbols:
+        0: O
+        1: o
+  pieces:
+    # pawn_down is drawn as a pawn.
+    fenMap: { O: wP, o: bP }
   castling: false
   enPassant: false
+  plugins:
+    chess:
+      # "A pawn is promoted after moving six squares from its initial position"
+      # (Wikipedia); "on the opponent start line (6 cells ahead from pawn start
+      # position)" (Jocly). Six files on from each group's start, per seat.
+      regions:
+        upEnd: { cols: [[15, 15], [7, 7]] }
+        downEnd: { cols: [[0, 0], [8, 8]] }
+      promotion:
+        - piece: pawn
+          in: upEnd
+          to: [queen, rook, bishop, knight]
+        - piece: pawn_down
+          in: downEnd
+          to: [queen, rook, bishop, knight]
+      pieces:
+      # Each side's pawns run round the ring in two groups, one each way, and
+      # never turn: "The pawns that start on opposite sides of the board move in
+      # opposite directions" (Mats Winther, Dave Reynolds' circular chess).
+      # A pawn's direction is its type, so a written position keeps it: P/p
+      # advance towards later files, O/o (pawn_down) towards earlier ones. One
+      # step forward along the ring; a capture one step diagonally forward.
+      pawn:
+        divergent:
+          move: { type: leaper, offsets: [[0, 1]] }
+          capture: { type: leaper, offsets: [[-1, 1], [1, 1]] }
+      pawn_down:
+        divergent:
+          move: { type: leaper, offsets: [[0, -1]] }
+          capture: { type: leaper, offsets: [[-1, -1], [1, -1]] }
 ---
 
 # Circular Chess
