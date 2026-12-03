@@ -101,6 +101,13 @@ engine:
       royalType: king
       # "Capture all opponent royal pieces" (King and Crown Prince).
       alsoRoyal: [prince]
+      # Repetition, the Japanese Chu Shogi Association's rule (Wikipedia, Chu,
+      # Dai and Tenjiku shogi; the Chess Variant Pages): the fourth occurrence
+      # of a position. A side giving check with every move must deviate; else
+      # a side that attacked a piece with any move since the last occurrence,
+      # when the other did not, must deviate; must deviate is a loss for the
+      # side that repeats anyway. Neither attacking draws.
+      repetition: { count: 4, perpetualCheck: loss, attacker: loss, bothAttacked: loss, result: draw }
       # "They may only jump over other pieces of lower rank, whether
       # friend or foe. None may jump a king or prince." 1 is highest;
       # anything unlisted is beneath all of them and may be jumped.

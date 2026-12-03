@@ -15,7 +15,6 @@ verified:
     - "https://en.wikipedia.org/w/index.php?title=Dai_shogi&action=raw (raw wikitext, 2026-09-01, source of the piece table)"
   unverified:
     - "Whether the knight gets a second chance to promote on reaching the far rank."
-    - "The finer JCSA repetition deviation rules, which the source marks as presumed rather than attested."
 engine:
   topology:
     type: grid
@@ -70,6 +69,13 @@ engine:
     shogi:
       # "Extinction royalty: player loses only when their last royal is captured."
       alsoRoyal: [prince]
+      # Repetition, the Japanese Chu Shogi Association's rule (Wikipedia, Chu,
+      # Dai and Tenjiku shogi; the Chess Variant Pages): the fourth occurrence
+      # of a position. A side giving check with every move must deviate; else
+      # a side that attacked a piece with any move since the last occurrence,
+      # when the other did not, must deviate; must deviate is a loss for the
+      # side that repeats anyway. Neither attacking draws.
+      repetition: { count: 4, perpetualCheck: loss, attacker: loss, bothAttacked: loss, result: draw }
       drops: false
       promotionZone: 5
       promotionMap:

@@ -12,6 +12,27 @@ approximations:
     source: "Wikipedia gives two rules restricting the capture of a Lion: a Lion may not capture a non-adjacent enemy Lion when it could then be recaptured, unless it takes something substantial alongside it; and a non-Lion may not capture a Lion when a Lion was captured by a non-Lion on another square in the immediately preceding move."
     engine: "Lions may be captured under the ordinary rules. All three of the Lion's own powers - the jump, the two-step double capture, and igui and jitto - are played."
     blocker: "Both rules ask whether a capture could be answered, which needs recapture analysis one ply beyond legality, and the second needs the previous move retained as game state. Neither exists yet."
+disputed:
+  - feature: "Which attacks make a side the attacker in a repetition"
+    readings:
+      - source: "The Chess Variant Pages, Chu Shogi (JCSA rule as reported); a chess.com forum account of the JCSA rule"
+        says: "any move that attacks a piece"
+        describes: "in case one side attacked pieces (no matter how futile) with any of his moves since the previous occurrence, and the other doesn't, the attacker must change his move or lose"
+      - source: "This variant's prose, before 2026-12-03"
+        says: "every move attacks"
+        describes: "If only one side is attacking with all moves since the prior occurrence, the attacker must vary."
+    engine: "any move that attacks a piece"
+    because: "Two accounts of the JCSA rule say any move, and Wikipedia's 'if one side attacks pieces during the cycle and the other does not' reads the same way; the prose's 'all moves' has no source behind it."
+  - feature: "A repetition in which both sides attacked"
+    readings:
+      - source: "The Chess Variant Pages, Chu Shogi; this variant's prose"
+        says: "the side that repeats loses"
+        describes: "In all other cases ... the side playing the move that brought it on the board will lose due to an illegal move."
+      - source: "Wikipedia, Chu shogi (Repetition)"
+        says: "draw"
+        describes: "If none of these are applicable, repetition is a draw."
+    engine: "the side that repeats loses"
+    because: "Two of the three accounts; and all three agree a repetition in which neither side attacked is not a loss."
 engine:
   topology:
     type: grid
@@ -88,6 +109,13 @@ engine:
       # The Drunk Elephant "Promotes to Prince (a second King)"; the win is
       # "Capture all opponent royal pieces (King and any Prince)".
       alsoRoyal: [promoted_elephant]
+      # Repetition, the Japanese Chu Shogi Association's rule (Wikipedia, Chu,
+      # Dai and Tenjiku shogi; the Chess Variant Pages): the fourth occurrence
+      # of a position. A side giving check with every move must deviate; else
+      # a side that attacked a piece with any move since the last occurrence,
+      # when the other did not, must deviate; must deviate is a loss for the
+      # side that repeats anyway. Neither attacking draws.
+      repetition: { count: 4, perpetualCheck: loss, attacker: loss, bothAttacked: loss, result: draw }
       drops: false
       promotionZone: 4
       pieceMoves:
@@ -350,12 +378,12 @@ To prevent quick Lion trades, two rules apply:
 
 Repeating a position (same side to move) is forbidden. Per the Japanese Chu Shogi Association:
 - Perpetual check: the checking side must vary.
-- If only one side is attacking with all moves since the prior occurrence, the attacker must vary.
+- If only one side attacked a piece with any of its moves since the prior occurrence, the attacker must vary.
 - If both sides are only passing, the side that began passing must vary.
 - If neither side attacks anything, a draw may be claimed.
 - Otherwise, the side whose move caused the repetition loses.
 
-(Rules trigger on the 4th repetition, as in modern Shogi.)
+(Rules trigger on the 4th repetition, as in modern Shogi. A side that must vary and repeats anyway loses. Sources: Wikipedia, *Chu shogi*; the Chess Variant Pages, *Chu Shogi*.)
 
 ## Baring Rule
 

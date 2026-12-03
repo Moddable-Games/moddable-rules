@@ -323,6 +323,13 @@ engine:
       # "If the opponent has both a King and a Crown Prince (promoted Drunk
       # Elephant), both must be captured."
       alsoRoyal: [prince]
+      # Repetition, the Japanese Chu Shogi Association's rule (Wikipedia, Chu,
+      # Dai and Tenjiku shogi; the Chess Variant Pages): the fourth occurrence
+      # of a position. A side giving check with every move must deviate; else
+      # a side that attacked a piece with any move since the last occurrence,
+      # when the other did not, must deviate; must deviate is a loss for the
+      # side that repeats anyway. Neither attacking draws.
+      repetition: { count: 4, perpetualCheck: loss, attacker: loss, bothAttacked: loss, result: draw }
       promotionMap:
         king: emperor
         deva: teaching_king

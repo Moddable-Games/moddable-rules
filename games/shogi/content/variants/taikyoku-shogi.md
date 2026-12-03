@@ -18,11 +18,6 @@ verified:
   unverified:
     - "The complete rules. The game was rediscovered after centuries of obscurity and Wikipedia warns it is difficult to say exactly what all the rules were."
 approximations:
-  - feature: "Crown Prince royalty"
-    source: "variant prose (Royals)"
-    says: "Crown Prince (promotes to King) - royal once promoted. Win: capture both the opponent's King and Crown Prince (or their only royal if the Crown Prince has not promoted)."
-    engine: "The King alone is royal."
-    because: "The prose is unclear whether the Crown Prince is royal before it promotes; engine#218."
   - feature: "Promotion"
     source: "There are no promotion zones. The vast majority of pieces cannot promote; those that can must promote at the end of their first capturing move."
     engine: "No promotion: promotionZone is 0, so every piece keeps the movement it starts with."
@@ -264,6 +259,11 @@ engine:
       drops: false
       promotionZone: 0
       royalType: king
+      # "The objective of the game is to capture the opponent's king(s) and
+      # crown prince(s). When the last of these is captured, the game ends"
+      # (Wikipedia, Taikyoku shogi); its range-capture rule names "a royal
+      # (king or crown prince)". The Crown Prince starts beside the King.
+      alsoRoyal: [crown_prince]
       # "so long as they don't contain a royal (king or crown prince)"
       pieceRanks:
         king: 1
@@ -502,9 +502,9 @@ Taikyoku Shogi (太局将棋, *Ultimate Chess*) is the largest chess variant eve
 ### Royals
 
 - **King** (does not promote) — royal
-- **Crown Prince** (promotes to King) — royal once promoted
+- **Crown Prince** (promotes to King) — royal from the start
 
-Win: capture both the opponent's King and Crown Prince (or their only royal if the Crown Prince has not promoted).
+Win: capture all of the opponent's royals, its King and Crown Prince. "When the last of these is captured, the game ends" (Wikipedia, *Taikyoku shogi*).
 
 ---
 
