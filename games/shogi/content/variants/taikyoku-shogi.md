@@ -18,6 +18,11 @@ verified:
   unverified:
     - "The complete rules. The game was rediscovered after centuries of obscurity and Wikipedia warns it is difficult to say exactly what all the rules were."
 approximations:
+  - feature: "Crown Prince royalty"
+    source: "variant prose (Royals)"
+    says: "Crown Prince (promotes to King) - royal once promoted. Win: capture both the opponent's King and Crown Prince (or their only royal if the Crown Prince has not promoted)."
+    engine: "The King alone is royal."
+    because: "The prose is unclear whether the Crown Prince is royal before it promotes; engine#218."
   - feature: "Promotion"
     source: "There are no promotion zones. The vast majority of pieces cannot promote; those that can must promote at the end of their first capturing move."
     engine: "No promotion: promotionZone is 0, so every piece keeps the movement it starts with."

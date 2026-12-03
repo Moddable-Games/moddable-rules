@@ -30,6 +30,10 @@ engine:
   plugins:
     shogi:
       promotionZone: 1
+      # Sennichite: "The same position (including pieces in hand) occurs four
+      # times with the same player to move. The game is a draw. If the
+      # repetition is caused by perpetual check, the checking side loses."
+      repetition: { count: 4, result: draw, perpetualCheck: loss }
 ---
 
 ## Minishogi

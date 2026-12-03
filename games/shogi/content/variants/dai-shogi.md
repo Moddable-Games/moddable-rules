@@ -68,6 +68,8 @@ engine:
     go_between: { symbols: { "0": GB, "1": gb } }
   plugins:
     shogi:
+      # "Extinction royalty: player loses only when their last royal is captured."
+      alsoRoyal: [prince]
       drops: false
       promotionZone: 5
       promotionMap:

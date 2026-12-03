@@ -320,6 +320,9 @@ engine:
       drops: false
       promotionZone: 0
       royalType: king
+      # "If the opponent has both a King and a Crown Prince (promoted Drunk
+      # Elephant), both must be captured."
+      alsoRoyal: [prince]
       promotionMap:
         king: emperor
         deva: teaching_king

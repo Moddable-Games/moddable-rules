@@ -68,6 +68,10 @@ engine:
       promotionZone: 3
       royalType: crane_king
       winCondition: capture
+      # Sennichite: "The same position (including pieces in hand) occurs four
+      # times with the same player to move. The game is a draw. If the
+      # repetition is caused by perpetual check, the checking side loses."
+      repetition: { count: 4, result: draw, perpetualCheck: loss }
       promotionMap:
         sparrow_pawn: golden_bird
         running_rabbit: treacherous_fox

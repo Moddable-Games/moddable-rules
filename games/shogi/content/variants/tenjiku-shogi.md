@@ -99,6 +99,8 @@ engine:
       drops: false
       promotionZone: 5
       royalType: king
+      # "Capture all opponent royal pieces" (King and Crown Prince).
+      alsoRoyal: [prince]
       # "They may only jump over other pieces of lower rank, whether
       # friend or foe. None may jump a king or prince." 1 is highest;
       # anything unlisted is beneath all of them and may be jumped.

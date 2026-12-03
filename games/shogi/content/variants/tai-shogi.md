@@ -146,6 +146,9 @@ engine:
       drops: false
       promotionZone: 0
       royalType: emperor
+      # "While a player holds more than one royal there is no check obligation;
+      # royals are simply capturable."
+      alsoRoyal: [prince]
       pieceMoves:
         angry_boar: { betza: "W" }
         blind_bear: { betza: "FbR" }

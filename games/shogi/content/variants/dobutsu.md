@@ -8,17 +8,6 @@ order: 20
 win: Capture the enemy Lion, or move your Lion to the opponent's back rank without it being in immediate danger
 special: "Animal-themed introductory Shogi on a 3×4 board, designed for young children. Invented by professional Shogi player Madoka Kitao. All pieces show their moves printed on the piece face. A solved game."
 playable: true
-approximations:
-  - feature: "Campmate (the Lion's try)"
-    source: "variant prose (Win Conditions)"
-    says: "Move your own Lion to the opponent's last rank without it being on a square the opponent can immediately capture it on. This wins the game."
-    engine: "Reaching the last rank does not win."
-    because: "The shogi plugin has no goal-region win (engine#218)."
-  - feature: "Repetition draw"
-    source: "variant prose (Win Conditions)"
-    says: "Threefold repetition of the same position (same pieces in hand, same player to move) is a draw."
-    engine: "Repetition is not detected."
-    because: "The shogi plugin keeps no position history (engine#218)."
 engine:
   topology:
     type: grid
@@ -71,6 +60,12 @@ engine:
     shogi:
       promotionZone: 1
       royalType: lion
+      # "Move your own Lion to the opponent's last rank without it being on a
+      # square the opponent can immediately capture it on. This wins the game."
+      campmate: true
+      # "Threefold repetition of the same position (same pieces in hand, same
+      # player to move) is a draw."
+      repetition: { count: 3, result: draw }
       pieceMoves:
         lion:
           type: rider

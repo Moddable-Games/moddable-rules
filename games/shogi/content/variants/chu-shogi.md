@@ -85,6 +85,9 @@ engine:
     elephant: { symbols: { "0": E, "1": e } }
   plugins:
     shogi:
+      # The Drunk Elephant "Promotes to Prince (a second King)"; the win is
+      # "Capture all opponent royal pieces (King and any Prince)".
+      alsoRoyal: [promoted_elephant]
       drops: false
       promotionZone: 4
       pieceMoves:
