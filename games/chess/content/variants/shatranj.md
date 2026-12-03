@@ -23,7 +23,8 @@ engine:
       castling: false
       enPassant: false
       doubleStep: false
-      stalemateMeaning: "win"
+      # "the player who delivered the stalemate wins": the stalemated side loses.
+      stalemateMeaning: loss
       promotionChoices:
         - "ferz"
       pieces:

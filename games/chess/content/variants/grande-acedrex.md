@@ -45,7 +45,8 @@ engine:
       castling: false
       enPassant: false
       doubleStep: false
-      stalemateMeaning: "win"
+      # "A player who stalemates the opponent wins": the stalemated side loses.
+      stalemateMeaning: loss
       pieces:
         # Jumps exactly three squares orthogonally.
         lion:
