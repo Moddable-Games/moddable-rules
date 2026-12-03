@@ -15,9 +15,15 @@ engine:
   players: [white, black]
   render:
     cellSize: 30
-  setup: "rnbckqdbNR/pppppppppp/10/10/10/10/10/10/PPPPPPPPPP/RNBDQKCBNR"
+  # "White (rank 1): Rook a1 · Knight b1 · Bishop c1 · Centurion d1 · King e1 ·
+  # Queen f1 · Decurion g1 · Bishop h1 · Knight i1 · Rook j1", Black the same.
+  setup: "rnbckqdbnr/pppppppppp/10/10/10/10/10/10/PPPPPPPPPP/RNBCKQDBNR"
   # "Pawns reaching the last rank always promote to Queen."
   promotionChoices: [queen]
+  # "Pawns may make a double first step, except when ... the pawn could be
+  # captured en passant by the standard rules, and the double step would
+  # block a check on the King."
+  noDoubleStepPastPawnInCheck: true
   plugins:
     chess:
       vocabulary:

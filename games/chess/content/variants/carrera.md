@@ -18,6 +18,10 @@ engine:
   setup: "rAnbqkbnCr/pppppppppp/10/10/10/10/PPPPPPPPPP/RANBQKBNCR"
   castling: false
   enPassant: false
+  # "a double move is forbidden if it would simultaneously block a check
+  # against the player's own King AND would land on a square where an enemy
+  # Pawn in an adjacent file could capture it" - en passant, had it existed.
+  noDoubleStepPastPawnInCheck: true
   promotionChoices: [queen, rook, bishop, knight, centaur, champion]
   vocabulary:
     centaur:

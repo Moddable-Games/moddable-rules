@@ -19,6 +19,21 @@ engine:
     zones:
       voids: [[0,0],[0,1],[0,2],[0,3],[0,7],[0,8],[0,9],[0,10],[1,0],[1,1],[1,2],[1,8],[1,9],[1,10],[2,0],[2,1],[2,9],[2,10],[3,0],[3,10],[6,0],[6,10],[7,0],[7,1],[7,9],[7,10],[8,0],[8,1],[8,2],[8,8],[8,9],[8,10],[9,0],[9,1],[9,2],[9,3],[9,7],[9,8],[9,9],[9,10]]
   setup: "4kbq4/3rnbnr3/2ppppppp2/11/11/11/11/2PPPPPPP2/3RNBNR3/4KBQ4"
+  plugins:
+    chess:
+      # "Rank 10 (e10, f10, g10), d9, or h9 ... Pawn promotes to any piece";
+      # "c8 or i8 ... Pawn may only promote to a minor piece (Knight or
+      # Bishop)". Cells as [row, col], White's then Black's.
+      promotionRegion:
+        cells:
+          - [[0, 4], [0, 5], [0, 6], [1, 3], [1, 7], [2, 2], [2, 8]]
+          - [[9, 4], [9, 5], [9, 6], [8, 3], [8, 7], [7, 2], [7, 8]]
+      promotionChoicesIn:
+        - in:
+            cells:
+              - [[2, 2], [2, 8]]
+              - [[7, 2], [7, 8]]
+          choices: [bishop, knight]
 ---
 
 ## Balbo’s Chess
