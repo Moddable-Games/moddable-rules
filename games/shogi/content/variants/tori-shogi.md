@@ -8,6 +8,12 @@ order: 40
 win: Checkmate the Phoenix
 special: "Bird Shogi, invented 1799. 7×7 board, bird-themed pieces, drop rules. Only two pieces promote. Repetition caused by your own moves is a loss. One of the oldest Shogi variants with the drop rule."
 playable: true
+approximations:
+  - feature: "Repetition"
+    source: "variant prose (Win Conditions)"
+    says: "If the same position occurs three times with the same player to move and the same pieces in hand, the player who caused the repetition loses."
+    engine: "Repetition is not detected."
+    because: "The shogi plugin keeps no position history (engine#218)."
 engine:
   topology:
     type: grid

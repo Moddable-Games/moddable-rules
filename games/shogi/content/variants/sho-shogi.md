@@ -8,6 +8,12 @@ order: 10
 win: Checkmate, or capture both royal pieces if Crown Prince promoted
 special: "16th-century predecessor to modern Shogi. Adds the Drunken Elephant, which promotes to the Crown Prince — a second royal piece. No drop rule."
 playable: true
+approximations:
+  - feature: "Crown Prince as a second royal piece"
+    source: "variant prose (Win Conditions)"
+    says: "A side that has promoted its Drunken Elephant to Crown Prince requires both the King and Crown Prince to be neutralised before that side loses."
+    engine: "The Elephant promotes to a piece that moves as a King but is not royal; the King alone decides the game."
+    because: "The shogi plugin has one royal type per side (engine#218)."
 engine:
   topology:
     type: grid

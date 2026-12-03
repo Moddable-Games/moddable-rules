@@ -31,6 +31,10 @@ engine:
     shogi:
       promotionZone: 3
       drops: false
+      # "A player wins by capturing all of the opponent's pieces except the King.
+      # However, a bare King may secure a draw by also baring the opponent's King
+      # on the immediately following move."
+      bareKing: win
 ---
 
 # Heian Shogi
