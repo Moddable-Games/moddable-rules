@@ -19,12 +19,14 @@ engine:
     mancala:
       # Toguz korgool: seeds are never sown into either kazan. The last seed
       # making an even count in an enemy pit takes that pit.
-      #
-      # Not modelled: the tuzduk, the pit a player marks as their own inside the
-      # opponent's row. It changes where seeds accumulate for the rest of the
-      # game and needs per-player board state this plugin does not carry yet.
+      # The tuzduk: the last seed making exactly 3 in an enemy pit (not its
+      # ninth) marks it as the sower's for the rest of the game, one per player.
       sowIntoOwnStore: false
       captureRule: evenInEnemy
+      tuzduk: true
+      # Wikipedia (Toguz korgool): "The first stone must be dropped into the
+      # hole which was just emptied"; a lone stone goes to the next hole.
+      sowFromOrigin: true
   setup: "9,9,9,9,9,9,9,9,9;0;9,9,9,9,9,9,9,9,9;0"
 ---
 
@@ -47,13 +49,13 @@ The national game of Kyrgyzstan, played across Central Asia from Kyrgyzstan to K
 
 ### Rules
 
-**Sowing:** Pick up all seeds from any of your nine pits. Sow one seed per pit, moving right along your row, then continuing into the opponent's row. Do not sow into either kazan.
+**Sowing:** Pick up all seeds from any of your nine pits. Sow one seed per pit, moving right along your row, then continuing into the opponent's row. The first seed goes back into the pit just emptied; if that pit held a single seed, it goes into the next pit. Do not sow into either kazan.
 
 **Capture (scoring):** If the last seed you sow lands in an opponent's pit that now contains an even number of seeds, capture all seeds from that pit into your own kazan.
 
-**Tuzduk:** If the last seed lands in an opponent's pit that now contains exactly 3 seeds (i.e. you sowed the 3rd seed), and the pit is not the rightmost pit (pit 9 of their row), and neither player already has a tuzduk from that side, that pit becomes your tuzduk. Mark it. All seeds that subsequently land in your tuzduk go directly into your kazan for the rest of the game. The opponent cannot capture from their own tuzduk pit.
+**Tuzduk:** If the last seed lands in an opponent's pit that now contains exactly 3 seeds (i.e. you sowed the 3rd seed), and the pit is not the rightmost pit (pit 9 of their row), and it is not the pit with the same number as the opponent's tuzduk, that pit becomes your tuzduk. Mark it. All seeds that subsequently land in your tuzduk go directly into your kazan for the rest of the game. The opponent cannot capture from their own tuzduk pit.
 
-**Tuzduk restrictions:** Each player may have at most one tuzduk at a time. A tuzduk cannot be established in the rightmost pit (pit 9) of the opponent's row.
+**Tuzduk restrictions:** Each player may make only one tuzduk in a game. A tuzduk cannot be established in the rightmost pit (pit 9) of the opponent's row.
 
 **Sowing into kazan:** If a sow would include the kazan on a pass, skip it and continue on the other side.
 
@@ -68,3 +70,5 @@ The player with 82 or more seeds in their kazan wins. If both finish on exactly 
 ### Attribution
 
 Toguz Korgool. Traditional game, Kyrgyzstan and Central Asia. Public domain. Source: Wikipedia (CC-BY-SA); World Intellectual Board Games Federation rules.
+
+Rules checked against en.wikipedia.org/wiki/Toguz_korgool (2026-12-03).
