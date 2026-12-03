@@ -14,6 +14,8 @@ engine:
     cols: 6
   players: [white, black]
   setup: "rnqknr/pppppp/6/6/PPPPPP/RNQKNR"
+  # "Pawns promote on the far rank to Queen, Rook, or Knight."
+  promotionChoices: [queen, rook, knight]
   castling: false
   enPassant: false
   doubleStep: false

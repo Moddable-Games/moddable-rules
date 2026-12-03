@@ -14,6 +14,8 @@ engine:
     cols: 8
   players: [white, black]
   setup: "4k3/pppppppp/8/8/8/8/PPPPPPPP/4K3"
+  # The first pawn to reach the far rank wins there; it does not become anything.
+  promotionChoices: []
   castling: false
 ---
 

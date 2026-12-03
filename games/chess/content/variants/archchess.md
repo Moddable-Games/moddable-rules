@@ -16,6 +16,8 @@ engine:
   render:
     cellSize: 30
   setup: "rnbckqdbNR/pppppppppp/10/10/10/10/10/10/PPPPPPPPPP/RNBDQKCBNR"
+  # "Pawns reaching the last rank always promote to Queen."
+  promotionChoices: [queen]
   plugins:
     chess:
       vocabulary:

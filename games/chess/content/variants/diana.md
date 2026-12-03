@@ -14,6 +14,8 @@ engine:
     cols: 6
   players: [white, black]
   setup: "rbbkbr/pppppp/6/6/PPPPPP/RBBKBR"
+  # "Pawns promote on the far rank to Rook or Bishop only."
+  promotionChoices: [rook, bishop]
   castling: false
   enPassant: false
 ---

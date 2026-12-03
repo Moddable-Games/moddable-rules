@@ -7,6 +7,12 @@ players: "2"
 parent: chess
 win: Checkmate or stalemate; reaching the opponent's citadel is a draw
 special: "Historical Shatranj variant (Shatranj al-Husun, 'Chess of the Fortresses'). 10×10 board plus four corner citadel squares. A King entering the opponent's citadel and surviving one move achieves a draw. Stalemate is a win. War Machines move as Bishops. No bare King rule."
+approximations:
+  - feature: "The citadel draw"
+    source: "variant prose (Gollon, after Murray and Pritchard)"
+    says: "If the King enters the opponent's citadel and cannot be captured on the very next move, the game is a draw."
+    engine: "Not detected; play continues."
+    because: "Needs a draw condition tied to a region and the following move, which the plugin does not have."
 engine:
   topology:
     type: grid
@@ -19,6 +25,8 @@ engine:
     zones:
       voids: [[0,1],[0,2],[0,3],[0,4],[0,5],[0,6],[0,7],[0,8],[0,9],[0,10],[1,0],[1,11],[2,0],[2,11],[3,0],[3,11],[4,0],[4,11],[5,0],[5,11],[6,0],[6,11],[7,0],[7,11],[8,0],[8,11],[9,0],[9,11],[10,0],[10,11],[11,1],[11,2],[11,3],[11,4],[11,5],[11,6],[11,7],[11,8],[11,9],[11,10]]
   setup: "12/1rndwkfwdnr1/1pppppppppp1/12/12/12/12/12/12/1PPPPPPPPPP1/1RNDWKFWDNR1/12"
+  # "Stalemate is a win for the stalemating player."
+  stalemateMeaning: loss
   vocabulary:
     warMachine:
       symbols:

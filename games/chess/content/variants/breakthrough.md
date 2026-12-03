@@ -14,6 +14,20 @@ engine:
     cols: 7
   players: [white, black]
   setup: "ppppppp/ppppppp/7/7/7/PPPPPPP/PPPPPPP"
+  plugins:
+    chess:
+      # No kings, so nothing is ever in check, and a side with no move loses.
+      noCheck: true
+      stalemateMeaning: loss
+      castling: false
+      enPassant: false
+      doubleStep: false
+      # A pawn on the far rank has won; it does not become anything.
+      promotionChoices: []
+      # "Pawns may also MOVE (not just capture) one square diagonally forward."
+      pawnMoveDirections:
+        0: [[-1,0],[-1,-1],[-1,1]]
+        1: [[1,0],[1,-1],[1,1]]
 ---
 
 ## Breakthrough
