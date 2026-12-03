@@ -8,6 +8,12 @@ parent: asalto
 win: "Officers: capture enough Soldiers that the remaining force cannot surround both Officers. Soldiers: immobilize both Officers."
 special: "Asymmetric siege game. Officers jump to capture (like draughts); Soldiers advance forward or sideways without jumping. Soldiers win by immobilizing; Officers win by reducing the Soldier force below the critical threshold."
 published: true
+approximations:
+  - feature: "Huffing"
+    source: "en.wikipedia.org/wiki/Asalto"
+    says: "If the officers' player fails to capture a rebel piece when possible, the rebel player can point out the missed capture and remove the officer that failed to make it. If both officers are huffed, the rebel player wins."
+    engine: "Capturing is optional and no officer is huffed."
+    because: "Whether the huff uses the rebel's turn is not stated; engine#219."
 engine:
   topology:
     type: graph
@@ -19,6 +25,8 @@ engine:
       fortressCols: [2,3,4]
       diagonals: true
   players: [officers, soldiers]
+  # Wikipedia (Asalto): the rebel player takes the first turn.
+  firstPlayer: soldiers
   setup: "n4:w,n6:w,n7:b,n8:b,n12:b,n13:b,n14:b,n15:b,n16:b,n17:b,n18:b,n19:b,n20:b,n21:b,n22:b,n23:b,n24:b,n25:b,n26:b,n27:b,n28:b,n29:b,n30:b,n31:b,n32:b,n33:b"
   plugins:
     asalto:
@@ -50,6 +58,10 @@ Total positions: approximately 33 (varies slightly by edition).
 - **2 Officers (White):** Start inside the fortress.
 - **24 Soldiers (Black/Red):** Start on the plain, filling all or most plain positions.
 
+### Turns
+
+The Soldiers move first (Wikipedia, *Asalto*). Players then alternate, moving one piece per turn.
+
 ### Movement
 
 **Officers:**
@@ -65,11 +77,11 @@ Total positions: approximately 33 (varies slightly by edition).
 
 ### Win Conditions
 
-**Officers win** when they have captured enough Soldiers that the remaining Soldiers cannot simultaneously surround and immobilize both Officers. In practice, this is when fewer than ~16 Soldiers remain (the exact number depends on board position).
+**Officers win** once fewer than nine Soldiers remain: with eight, the fortress can no longer be filled (Wikipedia, *Asalto*, which notes the threshold is a convention).
 
 **Soldiers win** when both Officers are simultaneously immobilized — neither Officer has any legal move (every adjacent position is occupied by a Soldier, and no jump is available).
 
-**Soldiers also win** by occupying every point of the fortress (Wikipedia, *Asalto*). The Officers therefore win once fewer Soldiers remain than the fortress has points.
+**Soldiers also win** by occupying all nine points of the fortress (Wikipedia, *Asalto*).
 
 ### Strategy
 
