@@ -8,6 +8,12 @@ parent: morris
 order: 6
 win: Reduce opponent to 2 cows or block all their moves
 special: South African national game. Cows instead of men. Special rules for the three-cow endgame.
+approximations:
+  - feature: "Draws"
+    source: "variant prose (Draws); en.wikipedia.org/wiki/Morabaraba"
+    says: "The game is a draw when a position repeats five times. Wikipedia: if either player has only three cows and neither shoots a cow within ten moves, the game is drawn."
+    engine: "Neither draw is played; the game ends only on a win."
+    because: "The sources differ on the rule and the ten-move count is ambiguous; engine#219."
 engine:
   topology:
     type: graph

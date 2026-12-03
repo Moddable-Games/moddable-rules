@@ -8,6 +8,17 @@ parent: mancala
 order: 4
 win: Have more seeds in your house than the opponent at game end
 special: "Sow into your own house but skip the opponent's house. Dead pits must be bought back."
+approximations:
+  - feature: "Simultaneous opening"
+    source: "variant prose (Simultaneous start)"
+    says: "Both players start sowing simultaneously ... until one player's hand meets the other's"
+    engine: "Players alternate from the first turn."
+    because: "The engine is turn-based; engine#219."
+  - feature: "Dead pits and rounds"
+    source: "variant prose (Dead Pits)"
+    says: "Empty pits on your side that you have triggered become dead pits ... At the start of your next round, you may buy back a dead pit"
+    engine: "One round, with no dead pits."
+    because: "Needs state carried between rounds; engine#219."
 engine:
   topology:
     type: pit

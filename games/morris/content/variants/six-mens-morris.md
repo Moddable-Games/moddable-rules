@@ -22,6 +22,9 @@ engine:
     morris:
       # Two rings and no spoke mills, so eight mills rather than sixteen.
       piecesPerPlayer: 6
+      # Wikipedia (Nine men's morris, Six men's morris section): "Flying is not
+      # permitted."
+      flying: false
 ---
 
 ## Six Men's Morris
@@ -49,7 +52,7 @@ Players alternate placing one piece per turn onto any empty intersection until e
 
 ### Phase 2 — Movement
 
-Players alternate moving one piece per turn to an adjacent empty intersection (along a connecting line on the board). Diagonal movement is not allowed.
+Players alternate moving one piece per turn to an adjacent empty intersection (along a connecting line on the board). Diagonal movement is not allowed. There is no flying: a player reduced to three pieces still moves to adjacent points only.
 
 **Mill formation during movement:** Completing a mill during a move triggers removal of one opponent piece (same rules as placement phase). A mill can be broken and reformed on subsequent turns to trigger repeated removals.
 

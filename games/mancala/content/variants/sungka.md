@@ -8,6 +8,12 @@ parent: mancala
 order: 8
 win: Have more seeds in your head at game end
 special: "Simultaneous start; sow only into your own head, never the opponent's."
+approximations:
+  - feature: "Simultaneous opening"
+    source: "variant prose (Simultaneous start)"
+    says: "Both players simultaneously pick up all seeds from any one of their seven pits and begin sowing"
+    engine: "Players alternate from the first turn."
+    because: "The engine is turn-based; engine#219."
 engine:
   topology:
     type: pit
