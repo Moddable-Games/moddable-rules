@@ -7,11 +7,6 @@ parent: chess
 win: Checkmate
 special: "Horizontal 84-hex board. 10 pawns per side. Unmoved pawns may also capture straight forward. Blockage rule applies. Invented Yakov Brusky."
 approximations:
-  - feature: "Castling"
-    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
-    says: "Castling is permitted; the King slides two cells when castling short, three when castling long."
-    engine: "No castling."
-    because: "Castling reads a back rank off the topology, and the hex topology does not name one; the King's distance is also fixed at two (engine#215)."
   - feature: "Unmoved pawn captures straight forward"
     source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
     says: "Only a pawn on its initial cell may capture straight forward."
@@ -46,7 +41,13 @@ engine:
   setup: "-1,0:q,-1,1:p,-1,6:P,-1,7:B,-2,0:b,-2,1:p,-2,6:P,-2,7:B,-3,0:n,-3,1:p,-3,6:P,-3,7:K,-4,0:r,-4,1:p,-4,6:P,-4,7:Q,-5,1:p,-5,6:P,-5,7:B,-6,6:P,-6,7:N,-7,6:P,-7,7:R,0,0:k,0,1:p,0,6:P,0,7:N,1,0:b,1,1:p,1,6:P,1,7:R,2,0:b,2,1:p,2,6:P,3,0:n,3,1:p,4,0:r,4,1:p"
   plugins:
     chess:
-      castling: false
+      # Wikipedia (Hexagonal chess): the King "slides two cells when castling
+      # short; three cells when castling long". Each seat's back rank, listed
+      # with its kingside Rook last.
+      castlingRank:
+        - ["-7,7", "-6,7", "-5,7", "-4,7", "-3,7", "-2,7", "-1,7", "0,7", "1,7"]
+        - ["-4,0", "-3,0", "-2,0", "-1,0", "0,0", "1,0", "2,0", "3,0", "4,0"]
+      castlingKingSteps: { king: 2, queen: 3 }
       # "A pawn on its starting rank may make an initial double step. En passant applies."
       enPassant: true
       doubleStep: true

@@ -6,12 +6,6 @@ players: "2"
 parent: chess
 win: Checkmate
 special: "Horizontally-oriented rhombus board of 81 hexes. Pawns start on rank 3. Castling permitted. Invented Helge E. de Vasa."
-approximations:
-  - feature: "Castling"
-    source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
-    says: "Castling is permitted; the King slides two cells when castling short, three when castling long."
-    engine: "No castling."
-    because: "Castling reads a back rank off the topology, and the hex topology does not name one; the King's distance is also fixed at two (engine#215)."
 engine:
   topology:
     type: hex
@@ -36,7 +30,13 @@ engine:
   setup: "0,0:r,0,2:p,0,6:P,0,8:R,1,0:n,1,2:p,1,6:P,1,8:N,2,0:b,2,2:p,2,6:P,2,8:B,3,0:k,3,2:p,3,6:P,3,8:Q,4,0:b,4,2:p,4,6:P,4,8:B,5,0:q,5,2:p,5,6:P,5,8:K,6,0:b,6,2:p,6,6:P,6,8:B,7,0:n,7,2:p,7,6:P,7,8:N,8,0:r,8,2:p,8,6:P,8,8:R"
   plugins:
     chess:
-      castling: false
+      # Wikipedia (Hexagonal chess): the King "slides two cells when castling
+      # short; three cells when castling long". Each seat's back rank, listed
+      # with its kingside Rook last.
+      castlingRank:
+        - ["0,8", "1,8", "2,8", "3,8", "4,8", "5,8", "6,8", "7,8", "8,8"]
+        - ["8,0", "7,0", "6,0", "5,0", "4,0", "3,0", "2,0", "1,0", "0,0"]
+      castlingKingSteps: { king: 2, queen: 3 }
       # Wikipedia (Hexagonal chess): a first move "two cells forward"; its example game plays "1...f7-f5 2.g5xf6 e.p."
       enPassant: true
       doubleStep: true

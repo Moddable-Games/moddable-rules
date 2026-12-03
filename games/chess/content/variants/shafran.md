@@ -12,11 +12,11 @@ approximations:
     says: "Castling is permitted either way; castling long the King moves next to the Rook and the Rook jumps over it, castling short the King moves one cell less."
     engine: "No castling."
     because: "Castling reads a back rank off the topology, and the hex topology does not name one; the King's distance is also fixed at two (engine#215)."
-  - feature: "Pawn initial step by file"
+  - feature: "En passant after a three-cell advance"
     source: "https://en.wikipedia.org/wiki/Hexagonal_chess"
-    says: "The d-, e- and f-pawns may advance three cells initially, the b-, c-, g- and h-pawns two, the a- and i-pawns one; a multi-step advance may be taken en passant."
-    engine: "Every pawn advances one cell; no en passant."
-    because: "The initial step is one distance for every pawn (engine#215)."
+    says: "Multi-step moves may be captured en passant."
+    engine: "A two-cell advance is taken en passant on the cell it crossed; a three-cell advance is not taken en passant."
+    because: "A three-cell advance crosses two cells, and the source does not say on which it may be taken (engine#215)."
 engine:
   topology:
     type: hex
@@ -41,8 +41,30 @@ engine:
   plugins:
     chess:
       castling: false
-      enPassant: false
-      doubleStep: false
+      enPassant: true
+      # Wikipedia (Hexagonal chess): "the d-, e-, and f-pawns can make a
+      # three-step initial move; the b-, c-, g-, and h-pawns can make a
+      # double-step initially; and the a- and i-pawns can advance only one
+      # step." Each start cell, files a to i, White then Black.
+      initialSteps:
+        "-4,4": 1
+        "-3,4": 2
+        "-2,4": 2
+        "-1,4": 3
+        "0,4": 3
+        "1,3": 3
+        "2,2": 2
+        "3,1": 2
+        "4,0": 1
+        "-4,1": 1
+        "-3,0": 2
+        "-2,-1": 2
+        "-1,-2": 3
+        "0,-3": 3
+        "1,-3": 3
+        "2,-3": 2
+        "3,-3": 2
+        "4,-3": 1
       hexPawnConfig:
         forwardDir:
           0: [0,-1]
@@ -88,6 +110,8 @@ Pawns capture diagonally (bishop direction, through shared corners). The initial
 | d, e, f | 1, 2, or 3 cells forward |
 | b, c, g, h | 1 or 2 cells forward |
 | a, i | 1 cell only |
+
+A multi-step advance may be captured en passant (Wikipedia, *Hexagonal chess*). For a three-cell advance the source does not say on which crossed cell.
 
 ### Castling
 
