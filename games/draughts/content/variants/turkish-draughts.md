@@ -24,6 +24,11 @@ engine:
       forcedCapture: true
       maximalCapture: true
       flyingKings: true
+      # "During a multi-capture sequence, a King cannot turn 180 degrees
+      # between two consecutive captures."
+      kingNoReverse: true
+      # "A King versus a single man results in a draw."
+      kingVersusManDraws: true
 ---
 
 ## Turkish Draughts
