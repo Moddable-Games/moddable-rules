@@ -7,13 +7,61 @@ players: "2"
 parent: chess
 win: "Checkmate"
 special: "Ethiopian Shatranj variant with a unique mobilization phase: before the first capture, both players move simultaneously without turns. Shatranj-style pieces (Fil leaps diagonally 2, Ferz moves 1 diagonal). No castling, no en passant."
+approximations:
+  - feature: "The mobilisation phase"
+    source: "https://en.wikipedia.org/wiki/Senterej"
+    says: "Both sides start at the same time without taking turns, each moving as often as they like and retracting moves at will; turns begin at the first capture."
+    engine: "Players alternate from the first move."
+    because: "Simultaneous, retractable play needs real-time sessions (engine#177)."
+  - feature: "Bare king"
+    source: "https://en.wikipedia.org/wiki/Senterej"
+    says: "A king with no pieces except pawns cannot be mated; the game is drawn."
+    engine: "Not detected; play continues and a mate stands."
+    because: "The plugin has no draw by insufficient support."
+  - feature: "Mate with a lone supporting piece"
+    source: "https://en.wikipedia.org/wiki/Senterej"
+    says: "A king with only one supporting piece (pawns excluded) can only be mated before that piece has moved seven times, or else the game is drawn."
+    engine: "Not counted; such a mate stands whenever it comes."
+    because: "Needs a per-piece move count the plugin does not keep."
 engine:
   topology:
     type: grid
     rows: 8
     cols: 8
   players: [white, black]
-  setup: "rnbkqbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # Wikipedia: each king to the right of its ferz, from its owner's side.
+  setup: "rnekfenr/pppppppp/8/8/8/8/PPPPPPPP/RNEFKENR"
+  plugins:
+    chess:
+      castling: false
+      enPassant: false
+      doubleStep: false
+      promotionChoices:
+        - "ferz"
+      pieces:
+        ferz:
+          type: "leaper"
+          offsets:
+            - [-1,-1]
+            - [-1,1]
+            - [1,-1]
+            - [1,1]
+        alfil:
+          type: "leaper"
+          offsets:
+            - [-2,-2]
+            - [-2,2]
+            - [2,-2]
+            - [2,2]
+      vocabulary:
+        ferz:
+          symbols:
+            "0": "F"
+            "1": "f"
+        alfil:
+          symbols:
+            "0": "E"
+            "1": "e"
 ---
 
 # Senterej
@@ -31,8 +79,8 @@ Senterej is the traditional chess of Ethiopia and Eritrea, descended directly fr
 Each King stands just to the right of the centerline from its player's point of view; the Ferz stands to the King's left.
 
 ```
-FEN: rnbkqbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w - - 0 1
-(Piece legend: Q/q = Ferz, B/b = Fil, N/n = Feresenya)
+FEN: rnekfenr/pppppppp/8/8/8/8/PPPPPPPP/RNEFKENR w - - 0 1
+(Piece legend: F/f = Ferz, E/e = Fil, N/n = Feresenya)
 ```
 
 **White (rank 1):** Rook(a1), Feresenya(b1), Fil(c1), Ferz(d1), King(e1), Fil(f1), Feresenya(g1), Rook(h1)
