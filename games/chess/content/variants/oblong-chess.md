@@ -15,14 +15,38 @@ engine:
   players: [white, black]
   render:
     cellSize: 34
-  setup: "rnbk/pppp/4/4/4/4/4/4/4/4/4/4/4/4/PPPP/KBNR"
+  # Setup #1 of the seven on the Chess Variant Pages (historic.dir/oblong.html,
+  # read from the page 2026-12-03): "Knight (b2,c2; b15,c15) Elephant (a1,d1;
+  # a16,d16) Rook (a3,d3; a14,d14) General (b1; b16) King (c1; c16)", and two
+  # rows of four pawns each side, on ranks 5 and 7 and on 10 and 12.
+  setup: "efke/1nn1/r2r/4/pppp/4/pppp/4/4/PPPP/4/PPPP/4/R2R/1NN1/EFKE"
   # Capturing every piece but the King wins, unless the bared side can bare
   # the other King on its very next move, which draws.
   bareKing: win
-  castling: false
-  enPassant: false
-  noCheck: true
-  stalemateMeaning: loss
+  plugins:
+    chess:
+      # "The pieces move in the same way as in Shatranj ... Pawns ... do not
+      # have a double first move. The general moves one square diagonally. The
+      # elephant moves two squares diagonally, and may jump an intervening
+      # piece." "The player that mates the opponent wins"; "A player that
+      # stalemates his opponent also wins".
+      castling: false
+      enPassant: false
+      doubleStep: false
+      stalemateMeaning: loss
+      promotionChoices: [ferz]
+      pieces:
+        ferz:
+          type: leaper
+          offsets: [[-1, -1], [-1, 1], [1, -1], [1, 1]]
+        alfil:
+          type: leaper
+          offsets: [[-2, -2], [-2, 2], [2, -2], [2, 2]]
+      vocabulary:
+        ferz:
+          symbols: { "0": "F", "1": "f" }
+        alfil:
+          symbols: { "0": "E", "1": "e" }
 ---
 
 ## Oblong Chess
@@ -46,27 +70,28 @@ Each player commands the same forces as in Shatranj:
 | Elephant | Fil | Leaps exactly 2 squares diagonally (may jump) | 2 |
 | Knight | Asp/Faras | Leaps as in modern chess | 2 |
 | Rook | Rukh | Slides any distance orthogonally | 2 |
-| Pawn | Baidak | Moves 1 square forward; no double first move; promotes | 8 |
+| Pawn | Baidak | Moves 1 square forward; no double first move; promotes | 8 (two rows of 4) |
 
 *Note: The General (Firzan) and Elephant (Fil) differ significantly from their modern Queen and Bishop equivalents: the Firzan moves only 1 diagonal square, and the Fil leaps exactly 2 diagonal squares.*
 
 ### Starting Position (First Setup)
 
-The source documents 7 different opening setups for White. The primary setup:
+The source documents seven opening setups. The first, which the engine plays:
 
-| Rank 1 | a1 | b1 | c1 | d1 |
+| Rank | a | b | c | d |
 |---|---|---|---|---|
-| Pieces | Elephant | General | King | Elephant |
+| 16 | Elephant | General | King | Elephant |
+| 15 | | Knight | Knight | |
+| 14 | Rook | | | Rook |
+| 12 | Pawn | Pawn | Pawn | Pawn |
+| 10 | Pawn | Pawn | Pawn | Pawn |
+| 7 | Pawn | Pawn | Pawn | Pawn |
+| 5 | Pawn | Pawn | Pawn | Pawn |
+| 3 | Rook | | | Rook |
+| 2 | | Knight | Knight | |
+| 1 | Elephant | General | King | Elephant |
 
-| Rank 2 | a2 | b2 | c2 | d2 |
-|---|---|---|---|---|
-| Pieces | Rook | Knight | Knight | Rook |
-
-Ranks 3–10: empty.
-
-Black starts on ranks 15–16 (mirror).
-
-*Pawns occupy ranks 3 and 14 (adjacent to the piece ranks), one per file.*
+White holds ranks 1 to 7 and Black ranks 10 to 16; every other rank starts empty. Each side has the full Shatranj force: King, General, two Elephants, two Knights, two Rooks and eight Pawns, in two rows of four. In this setup the Elephant on a1 may jump to c3.
 
 ### Movement Rules
 
