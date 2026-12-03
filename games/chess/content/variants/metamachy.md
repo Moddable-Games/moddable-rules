@@ -7,6 +7,22 @@ players: "2"
 parent: chess
 win: "Checkmate"
 special: "12×12 board with 12 piece types. Variable starting position: King, Queen, Lion, Eagle may be placed in any arrangement on their four squares; Black decides, White mirrors. Cannon slides/Xiangqi-captures; Camel leaps (1,3); Eagle bends diagonal then slides orthogonal; Lion leaps anywhere within 2 King steps."
+approximations:
+  - feature: "Prince double push and promotion"
+    source: "variant prose (Cazaux, Metamachy rules)"
+    says: "The Prince has a non-capturing double push from any rank, may be taken en passant after it, and promotes to Queen, Lion or Eagle on the last rank."
+    engine: "The Prince steps one square as a non-royal King and does not promote."
+    because: "Pawn moves, en passant and promotion belong to the pawn type alone."
+  - feature: "King's initial leap"
+    source: "variant prose (Cazaux, Metamachy rules)"
+    says: "On its very first move the King may instead make a non-capturing leap of exactly two squares in any direction, including a Knight's leap."
+    engine: "The King steps one square."
+    because: "No first-move-only move for a piece other than the pawn."
+  - feature: "Variable starting position"
+    source: "variant prose (Cazaux, Metamachy rules)"
+    says: "Black arranges King, Queen, Lion and Eagle on its four central squares; White mirrors it."
+    engine: "One fixed arrangement."
+    because: "No pre-game placement step for a chosen arrangement."
 engine:
   topology:
     type: grid
@@ -18,6 +34,10 @@ engine:
   setup: "cm3qk3mc/ernbslasbnre/pppppppppppp/12/12/12/12/12/12/PPPPPPPPPPPP/ERNBSLASBNRE/CM3QK3MC"
   # The prose: no castling.
   castling: false
+  # "the double push is available from any rank"; en passant after any of them.
+  torpedo: true
+  # "Pawns promote on the opponent's last rank to Queen, Lion, or Eagle only."
+  promotionChoices: [queen, lion, eagle]
   vocabulary:
     cannon:
       symbols:
