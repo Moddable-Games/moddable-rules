@@ -16,6 +16,9 @@ engine:
   render:
     cellSize: 26
   setup: "rlugckfcgulr/12/12/pppppppppppp/12/12/12/12/PPPPPPPPPPPP/12/12/RLUGCKFCGULR"
+  # Capturing every piece but the King wins, unless the bared side can bare
+  # the other King on its very next move, which draws.
+  bareKing: win
   vocabulary:
     lion:
       symbols:

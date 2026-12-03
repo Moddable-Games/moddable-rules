@@ -16,6 +16,9 @@ engine:
   render:
     cellSize: 34
   setup: "rnbk/pppp/4/4/4/4/4/4/4/4/4/4/4/4/PPPP/KBNR"
+  # Capturing every piece but the King wins, unless the bared side can bare
+  # the other King on its very next move, which draws.
+  bareKing: win
   castling: false
   enPassant: false
   noCheck: true

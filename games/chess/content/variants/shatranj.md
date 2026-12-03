@@ -14,6 +14,9 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnekfenr/pppppppp/8/8/8/8/PPPPPPPP/RNEKFENR"
+  # Capturing every piece but the King wins, unless the bared side can bare
+  # the other King on its very next move, which draws.
+  bareKing: win
   plugins:
     chess:
       setup: "rnekfenr/pppppppp/8/8/8/8/PPPPPPPP/RNEKFENR"

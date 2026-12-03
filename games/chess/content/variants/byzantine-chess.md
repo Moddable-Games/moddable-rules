@@ -21,6 +21,9 @@ engine:
     mode: annular
     rotation: 180
   setup: "KP4pqkp4PQ/BP4pbbp4PB/NP4pnnp4PN/RP4prrp4PR"
+  # Capturing every piece but the King wins, unless the bared side can bare
+  # the other King on its very next move, which draws.
+  bareKing: win
   castling: false
   enPassant: false
   doubleStep: false
