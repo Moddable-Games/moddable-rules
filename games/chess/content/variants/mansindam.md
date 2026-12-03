@@ -16,6 +16,8 @@ engine:
   render:
     cellSize: 38
   setup: "rnbakqcnm/9/ppppppppp/9/9/9/PPPPPPPPP/9/MNCQKABNR"
+  # The prose: no castling.
+  castling: false
   vocabulary:
     angel:
       symbols:

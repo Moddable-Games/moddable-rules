@@ -16,6 +16,11 @@ engine:
   render:
     cellSize: 36
   setup: "rjnbkqbnjr/pppppppppp/10/10/10/10/PPPPPPPPPP/RJNBKQBNJR"
+  # Short castling (toward a1): King e1 to b1, three squares. Long castling
+  # (toward j1): King e1 to i1, four squares. The Rook lands beside the King.
+  castlingKingSteps:
+    king: 4
+    queen: 3
   promotionChoices: [queen, rook, bishop, knight, janus]
   vocabulary:
     janus:

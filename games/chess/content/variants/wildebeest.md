@@ -17,6 +17,8 @@ engine:
   render:
     cellSize: 30
   setup: "rncwqkwcnr1/ppppppppppp/11/11/11/11/11/11/PPPPPPPPPPP/RNCWQKWCNR1"
+  # The prose: no castling.
+  castling: false
   promotionChoices: [queen, rook, knight, camel, wildebeest]
   vocabulary:
     camel:

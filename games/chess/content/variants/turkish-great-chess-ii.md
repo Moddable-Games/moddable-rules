@@ -16,6 +16,8 @@ engine:
   render:
     cellSize: 30
   setup: "rnbpqkpbnr/pppppppppp/10/10/10/10/10/10/PPPPPPPPPP/RNBPQKPBNR"
+  # The prose: no castling.
+  castling: false
 ---
 
 ## Turkish Great Chess II — Atranj / Qatranj

@@ -16,6 +16,9 @@ engine:
   render:
     cellSize: 36
   setup: "rnbgqkebnr/pppppppppp/10/10/10/10/PPPPPPPPPP/RNBGQKEBNR"
+  # "The King moves three squares toward the Rook; the Rook then jumps over
+  # the King to land on the square immediately adjacent to the King."
+  castlingKingSteps: 3
   promotionChoices: [queen, rook, bishop, knight, guard, equerry]
   vocabulary:
     guard:

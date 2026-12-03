@@ -16,6 +16,8 @@ engine:
   render:
     cellSize: 26
   setup: "cm3qk3mc/ernbslasbnre/pppppppppppp/12/12/12/12/12/12/PPPPPPPPPPPP/ERNBSLASBNRE/CM3QK3MC"
+  # The prose: no castling.
+  castling: false
   vocabulary:
     cannon:
       symbols:

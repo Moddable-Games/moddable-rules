@@ -16,6 +16,8 @@ engine:
   render:
     cellSize: 36
   setup: "rnabqkbcnr/pppppppppp/10/10/10/10/PPPPPPPPPP/RNABQKBCNR"
+  # "Castling moves the King three squares toward the Rook."
+  castlingKingSteps: 3
   promotionChoices: [queen, rook, bishop, knight, archbishop, chancellor]
   vocabulary:
     archbishop:

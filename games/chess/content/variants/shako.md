@@ -16,6 +16,8 @@ engine:
   render:
     cellSize: 34
   setup: "rcebqkbecr/pppppppppp/10/10/10/10/10/10/PPPPPPPPPP/RCEBQKBECR"
+  # Kingside castling: King f1 to h1, two squares toward the Rook.
+  castlingKingSteps: 2
   vocabulary:
     cannon:
       symbols:

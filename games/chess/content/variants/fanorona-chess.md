@@ -16,6 +16,8 @@ engine:
   render:
     cellSize: 36
   setup: "ppppppppp/ppppppppp/pppp1PPPP/PPPPPPPPP/PPPPPPPPP"
+  # The prose: no castling.
+  castling: false
 ---
 
 ## Fanorona Chess
