@@ -13,7 +13,9 @@ engine:
     rows: 8
     cols: 8
   players: [white, black]
-  setup: "lwgkkgwl/hhhhhhhh/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # PyChess (pychess.org/variants/spartan) and Fairy-Stockfish's
+  # spartan_variant(): "lgkcckwl/hhhhhhhh/8/8/8/8/PPPPPPPP/RNBQKBNR w KQ".
+  setup: "lgkcckwl/hhhhhhhh/8/8/8/8/PPPPPPPP/RNBQKBNR"
   notation: algebraic
   vocabulary:
     lieutenant:
@@ -28,44 +30,73 @@ engine:
       symbols:
         0: G
         1: g
+    captain:
+      symbols:
+        0: C
+        1: c
     hoplite:
       symbols:
         0: H
         1: h
+  # "There is no en passant" (PyChess); Fairy-Stockfish sets both sides'
+  # en passant regions empty.
+  enPassant: false
   plugins:
     chess:
+      regions:
+        # The Hoplites' own rank, where the two-square first move is allowed,
+        # and the far rank, where they promote. Black's rows only.
+        hopliteStart: { rows: [[1, 1], [1, 1]] }
+        hopliteEnd: { rows: [[0, 0], [7, 7]] }
+      # "upon reaching the 8th rank, a hoplite can promote to any Spartan
+      # piece. For the Spartans, this also includes the king, but only if there
+      # is only one remaining king in play" (PyChess); promotionLimit king 2
+      # (Fairy-Stockfish).
+      promotion:
+        - piece: hoplite
+          in: hopliteEnd
+          to: [general, warlord, lieutenant, captain, king]
+          limit: { king: 2 }
+      # Black's pieces, written as Black sees them: forward is down the board.
       pieces:
+        # "moves (but cannot capture) one step diagonally forwards and captures
+        # forwards ... can move one OR two squares diagonally on its first move
+        # ... it can hop over intervening pieces" (PyChess); fmFfcWimA
+        # (Fairy-Stockfish).
+        hoplite:
+          type: positional
+          cases:
+            - in: hopliteStart
+              move:
+                divergent:
+                  move: { type: leaper, offsets: [[1, -1], [1, 1], [2, -2], [2, 2]] }
+                  capture: { type: leaper, offsets: [[1, 0]] }
+            - move:
+                divergent:
+                  move: { type: leaper, offsets: [[1, -1], [1, 1]] }
+                  capture: { type: leaper, offsets: [[1, 0]] }
+        # "moves one or two squares in any direction diagonally" and "can move
+        # (but not capture) one square sideways"; FAsmW.
         lieutenant:
-          type: compose
-          parts:
-            - type: rider
-              dirs: orthogonal
-            - type: leaper
-              offsets: knight
-        warlord:
-          type: compose
-          parts:
-            - type: leaper
-              offsets: knight
-            - type: rider
-              dirs: all
-              maxSteps: 1
+          divergent:
+            move: { type: leaper, offsets: [[-1, -1], [-1, 1], [1, -1], [1, 1], [-2, -2], [-2, 2], [2, -2], [2, 2], [0, -1], [0, 1]] }
+            capture: { type: leaper, offsets: [[-1, -1], [-1, 1], [1, -1], [1, 1], [-2, -2], [-2, 2], [2, -2], [2, 2]] }
+        # "moves one or two squares in any direction orthogonally"; WD.
+        captain:
+          type: leaper
+          offsets: [[-1, 0], [1, 0], [0, -1], [0, 1], [-2, 0], [2, 0], [0, -2], [0, 2]]
+        # "moves as a rook combined with a king"; DRAGON (Rook and Ferz).
         general:
           type: compose
           parts:
-            - type: rider
-              dirs: diagonal
-            - type: rider
-              dirs: all
-              maxSteps: 1
-        hoplite:
-          divergent:
-            move:
-              type: leaper
-              offsets: [[1,0],[0,-1],[0,1]]
-            capture:
-              type: leaper
-              offsets: [[1,-1],[1,1]]
+            - { type: rider, dirs: orthogonal }
+            - { type: leaper, offsets: [[-1, -1], [-1, 1], [1, -1], [1, 1]] }
+        # "moves as a bishop combined with a knight"; ARCHBISHOP.
+        warlord:
+          type: compose
+          parts:
+            - { type: rider, dirs: diagonal }
+            - { type: leaper, offsets: knight }
 published: true
 ---
 
@@ -86,11 +117,11 @@ Designed by Steven Streetman (2010). Spartan Chess is asymmetric: White commands
 | Piece | Count | Movement |
 |---|---|---|
 | King | 2 | 1 square in any direction |
-| Warlord | 1 | Jumps as a Knight or steps 1 square in any direction (Knight + King compound) |
-| General | 2 | Slides diagonally as a Bishop, or steps 1 square in any direction (Bishop + King compound) |
-| Lieutenant | 2 | Slides orthogonally as a Rook, OR jumps as a Knight (not both in one move) |
-| Captain | 2 | Moves 1 or 2 squares orthogonally in any direction (does not slide beyond 2) |
-| Hoplite | 8 | Moves 1 square straight forward; captures 1 square diagonally forward; OR moves 1 square sideways (not both in one move). Promotes on rank 8. |
+| General | 1 | Slides orthogonally as a Rook, or steps 1 square diagonally (Rook + King) |
+| Warlord | 1 | Slides diagonally as a Bishop, or jumps as a Knight (Bishop + Knight) |
+| Lieutenant | 2 | Moves 1 or 2 squares diagonally, jumping over a piece on the first; may also move (not capture) 1 square sideways |
+| Captain | 2 | Moves 1 or 2 squares orthogonally, jumping over a piece on the first |
+| Hoplite | 8 | Moves (not captures) 1 square diagonally forward; captures 1 square straight forward. On its first move it may instead move 2 squares diagonally forward, jumping over a piece between |
 
 ### Starting Positions
 
@@ -102,48 +133,36 @@ Designed by Steven Streetman (2010). Spartan Chess is asymmetric: White commands
 
 **Black (Spartan):**
 ```
-8 Lt Wr Gn Kg Kg Gn Wr Lt
+8 Lt Gn Kg Cp Cp Kg Wr Lt
 7 Ho Ho Ho Ho Ho Ho Ho Ho
 ```
-Rank 8 from a to h: Lieutenant, Warlord, General, King, King, General, Warlord, Lieutenant.
-Rank 7: 8 Hoplites.
+Rank 8 from a to h: Lieutenant, General, King, Captain, Captain, King, Warlord, Lieutenant.
+Rank 7: 8 Hoplites. The Persians always move first.
 
 ### Check Rules — The Dual-King Mechanic
 
-The Spartan check system differs completely from standard chess:
+The Spartan check system differs from standard chess:
 
-- **Both Spartan Kings must be simultaneously in check** before Black is considered to be in check. A single Spartan King under attack does not constitute check.
-- Black must not end a move with both Kings simultaneously attacked.
-- If only one Spartan King is attacked, Black may ignore it and make any legal move (including moves that keep that one King under attack).
-- If both Spartan Kings are simultaneously attacked, Black is in check and must resolve it on the next move.
+- **Both Spartan Kings must be attacked at once** ("duple check") before Black is in check. A single Spartan King under attack is not check, and that King may be captured.
+- Black may not make a move that leaves both Kings attacked.
+- Once one Spartan King has been captured, the other is under the standard check rules.
 
-**Checkmate:** Black is checkmated when both Kings are simultaneously in check and no legal move resolves it. Black loses.
+### Winning
 
-**Win by capture:** If the Persian player captures one Spartan King, Black is reduced to one King, and standard single-King check rules then apply to the remaining King.
-
-### Persian Win Condition
-
-White wins by:
-1. Checkmating Black (both Kings simultaneously in check with no legal escape), OR
-2. Capturing one Spartan King (after which the remaining King is under standard check rules and must be checkmated).
-
-### Spartan Win Condition
-
-Black wins by checkmating the single Persian King under standard chess rules.
+White wins by capturing one Spartan King and checkmating the other, or by a duple check from which neither King can be removed. Black wins by checkmating the Persian King.
 
 ### Stalemate
 
-- Persian stalemate (White has no legal move): White loses.
-- Spartan stalemate (Black has no legal move but not in check): Draw.
+As in orthodox chess: a stalemate is a draw, for either side.
 
-### Hoplite Promotion
+### Promotion
 
-A Hoplite reaching rank 8 promotes to any Spartan piece (Warlord, General, Lieutenant, or Captain) — not to a King.
+A Persian Pawn reaching rank 8 promotes as in orthodox chess. A Hoplite reaching rank 1 promotes to any Spartan piece: General, Warlord, Lieutenant, Captain, or a King, but a King only while Black has a single King left.
 
 ### Castling and En Passant
 
-White may castle under standard FIDE conditions. Black has no castling privilege. En passant applies to Hoplites in the same way as standard Pawns (a Hoplite that moved two squares forward may be captured en passant on the following move — noting that Hoplites have no double first-move step in standard Spartan Chess, so en passant opportunities are rare).
+White may castle under standard FIDE conditions. Black cannot castle. There is no en passant, for either side.
 
-### Attribution
+### Sources
 
-Designed by Steven Streetman. Published 2010. Official rules at spartanchess.com. Public domain rule set.
+PyChess, *Spartan* (pychess.org/variants/spartan); Fairy-Stockfish, `spartan_variant()` in src/variant.cpp, which cites chessvariants.com/rules/spartan-chess. Both agree on the setup and every piece. Designed by Steven Streetman, 2010.
