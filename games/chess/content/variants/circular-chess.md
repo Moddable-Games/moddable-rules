@@ -7,6 +7,12 @@ parent: chess
 win: "Checkmate (snaffling permitted)"
 special: "Played on a circular board of 64 squares arranged in 4 concentric rings of 16 files. No castling, no en passant. Pawns promote after travelling 6 squares. Null moves (moving a piece all the way around a ring back to its start) are illegal."
 playable: true
+approximations:
+  - feature: "Pawns advance around the rings"
+    source: "variant prose (starting position and Pawn rules)"
+    says: "A Pawn advances one square per move around the circumference toward the opponent's side, and promotes on the 6th square from its starting position."
+    engine: "Pawns cannot move: the engine sends them across the rings, into their own pawns."
+    because: "A pawn's direction is one per side, and on a wrapped board where each pawn started cannot be read back from the position (engine#216)."
 engine:
   topology:
     type: grid

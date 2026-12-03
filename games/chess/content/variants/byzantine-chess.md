@@ -7,6 +7,12 @@ parent: chess
 win: "Checkmate, stalemate the opponent, or bare the opponent's King"
 special: "Played on a circular board of 4 concentric rings and 16 files (64 squares). Uses Shatranj piece movements: Bishops leap two diagonal squares, Queens move one diagonal square. Stalemate is a win. Baring the opponent's King wins unless the opponent can bare back immediately."
 playable: true
+approximations:
+  - feature: "Pawns advance around the rings"
+    source: "variant prose (starting position and Pawn rules)"
+    says: "Each side's pawns stand on the files either side of its pieces and advance around the rings away from them, one group each way."
+    engine: "Pawns cannot move: the engine sends them across the rings, into their own pawns."
+    because: "A pawn's direction is one per side, and on a wrapped board where each pawn started cannot be read back from the position (engine#216)."
 engine:
   topology:
     type: grid
@@ -27,7 +33,8 @@ engine:
   castling: false
   enPassant: false
   doubleStep: false
-  stalemateMeaning: win
+  # "A player who stalemates the opponent wins the game": the stalemated side loses.
+  stalemateMeaning: loss
   plugins:
     chess:
       pieces:
