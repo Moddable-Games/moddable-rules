@@ -15,6 +15,11 @@ engine:
     cols: 10
   players: [white, black]
   setup: "2b1b1b1b1/3b1b1b1b/w3b1b1b1/1w3b1b1b/w1w3b1b1/1w1w3b1b/w1w1w3b1/1w1w1w3b/w1w1w1w3/1w1w1w1w2"
+  plugins:
+    draughts:
+      # "A 19th-century variant of International Draughts": men capture in any
+      # diagonal direction, the majority rule, flying kings, the same movement.
+      extends: "international"
 ---
 
 ## Diagonal Draughts

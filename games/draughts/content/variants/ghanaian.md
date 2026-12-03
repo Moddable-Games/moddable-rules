@@ -8,6 +8,16 @@ parent: draughts
 order: 19
 win: Capture or block all opponent pieces
 special: Men do not capture backwards. No majority rule. A player reduced to one piece loses.
+disputed:
+  - feature: "Men capturing backwards"
+    readings:
+      - source: "dammee.com and draftstechniques.com, as this file transcribes them (Attribution)"
+        says: "Men can only capture forwards; backward capture is not permitted for men."
+      - source: "en.wikipedia.org/wiki/Checkers, national variants table, Ghanaian draughts row (fetched 2026-12-03)"
+        says: "has backwards capture"
+        describes: "Listed under 'Flying kings; men can capture backwards'. The row also says overlooking a king's capture opportunity forfeits the king, which cannot arise here because the engine makes every capture compulsory."
+    engine: "Men can only capture forwards; backward capture is not permitted for men."
+    because: "The file's own sources give forward-only capture and Wikipedia's row cites none of its own. Recorded so a builder can take the other reading by declaring manCapture: all."
 engine:
   topology:
     type: grid
@@ -18,6 +28,8 @@ engine:
   plugins:
     draughts:
       extends: "international"
+      # "No majority rule: the player may freely choose which to take."
+      maximalCapture: false
       manCapture: "forward"
       captureBackward: false
       loseOnSinglePiece: true

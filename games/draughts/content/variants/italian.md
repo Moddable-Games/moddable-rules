@@ -22,7 +22,11 @@ engine:
       manCapture: "forward"
       manMove: "forward"
       forcedCapture: true
+      # Wikipedia (Italian draughts): the most pieces first; if tied, a king
+      # must make the capture; then the most kings; then the earliest king.
       maximalCapture: true
+      majorityPrefersKing: true
+      captureTiebreaks: [mostKings, earliestKing]
       menCannotCaptureKings: true
       flyingKings: false
 ---
@@ -47,16 +51,16 @@ Italy's national draughts variant with unique restrictions that protect kings an
 - **Men capture:** Men capture diagonally forward only by jumping. Men CANNOT capture backwards. Men CANNOT capture kings (only kings can capture kings).
 - **Mandatory capture:** Captures are compulsory.
 - **Capture priority (strict):** When multiple capture sequences are available, the player must follow this hierarchy:
-  1. A king must capture rather than a man (if both have captures available).
-  2. Choose the sequence capturing the most pieces.
-  3. If tied, choose the sequence capturing the most kings.
-  4. If still tied, choose the sequence where a king is doing the capturing (over a man).
+  1. Choose the sequence capturing the most pieces.
+  2. If tied, the capture must be made with a king rather than a man.
+  3. If still tied, choose the sequence capturing the most kings.
+  4. If still tied, choose the sequence that captures a king first.
 - **Immediate removal:** Captured pieces are removed from the board immediately.
 
 ### King Promotion
 
-- **Flying kings:** Kings move any number of unoccupied squares diagonally in any direction.
-- **King capture:** Kings capture by jumping over a single opponent piece at any distance along a diagonal, landing on any open square beyond.
+- **Kings:** Kings move one square diagonally in any direction; they do not fly.
+- **King capture:** Kings capture by jumping diagonally, forwards or backwards, over an adjacent opponent piece to the vacant square beyond.
 - **Promotion rule:** A man reaching the back row is promoted. If it reaches the back row during a multi-jump, the sequence ends and it is promoted (no continued capture as king).
 
 ### Winning
