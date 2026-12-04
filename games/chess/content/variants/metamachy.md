@@ -8,21 +8,11 @@ parent: chess
 win: "Checkmate"
 special: "12×12 board with 12 piece types. Variable starting position: King, Queen, Lion, Eagle may be placed in any arrangement on their four squares; Black decides, White mirrors. Cannon slides/Xiangqi-captures; Camel leaps (1,3); Eagle bends diagonal then slides orthogonal; Lion leaps anywhere within 2 King steps."
 approximations:
-  - feature: "Prince double push and promotion"
-    source: "variant prose (Cazaux, Metamachy rules)"
-    says: "The Prince has a non-capturing double push from any rank, may be taken en passant after it, and promotes to Queen, Lion or Eagle on the last rank."
-    engine: "The Prince steps one square as a non-royal King and does not promote."
-    because: "Pawn moves, en passant and promotion belong to the pawn type alone."
-  - feature: "King's initial leap"
-    source: "variant prose (Cazaux, Metamachy rules)"
-    says: "On its very first move the King may instead make a non-capturing leap of exactly two squares in any direction, including a Knight's leap."
-    engine: "The King steps one square."
-    because: "No first-move-only move for a piece other than the pawn."
-  - feature: "Variable starting position"
-    source: "variant prose (Cazaux, Metamachy rules)"
-    says: "Black arranges King, Queen, Lion and Eagle on its four central squares; White mirrors it."
-    engine: "One fixed arrangement."
-    because: "No pre-game placement step for a chosen arrangement."
+  - feature: "Black's choice of setup"
+    source: "chessvariants.com/rules/metamachy, from a capture of the page 2026-12-04"
+    says: "Black determines how King, Queen, Lion and Eagle are put on the squares f12, g12, f11 and g11 before the first move. White then has to put his pieces so that the position is mirror symmetric."
+    engine: "Every game starts from the arrangement shown: Queen f, King g on the back rank; Lion f, Eagle g in front."
+    because: "There is no way yet for Black to pick an arrangement before White's first move."
 engine:
   topology:
     type: grid
@@ -65,6 +55,39 @@ engine:
         1: a
   plugins:
     chess:
+      # "can be captured en passant on the square that this passes through ...
+      # Princes can never capture en passant, even though they can be captured
+      # this way by Pawns."
+      enPassantAlso: [prince]
+      # "Pawns and Princes must promote upon reaching the final rank, to Queen,
+      # Lion or Eagle."
+      regions:
+        lastRank: { rows: [[0, 0], [11, 11]] }
+      promotion:
+        - { piece: prince, in: lastRank, to: [queen, lion, eagle] }
+      # "In addition to its usual move the King has an initial non-capturing
+      # leap of two squares in all directions, the hippogonal ones ... it is
+      # not allowed to move out of check ... it cannot do so if the King could
+      # not have been legally moved to the square it jumps over".
+      kingFirstLeap:
+        offsets:
+          - [-2, 0]
+          - [2, 0]
+          - [0, -2]
+          - [0, 2]
+          - [-2, -2]
+          - [-2, 2]
+          - [2, -2]
+          - [2, 2]
+          - [-2, -1]
+          - [-2, 1]
+          - [2, -1]
+          - [2, 1]
+          - [-1, -2]
+          - [-1, 2]
+          - [1, -2]
+          - [1, 2]
+        over: legal
       pieces:
         cannon:
           divergent:
@@ -97,10 +120,19 @@ engine:
             - type: rider
               dirs: diagonal
               maxSteps: 1
+        # "The Prince in Metamachy is a Pawn-like piece: like the Pawn it has a
+        # non-capturing double push anywhere on the board ... Otherwise it
+        # moves like a King."
         prince:
-          type: rider
-          dirs: all
-          maxSteps: 1
+          directional: true
+          divergent:
+            move:
+              type: compose
+              parts:
+                - { type: rider, dirs: all, maxSteps: 1 }
+                # Two squares straight ahead, over an empty square.
+                - { type: leaper, offsets: [[-2, 0]], lame: half }
+            capture: { type: rider, dirs: all, maxSteps: 1 }
         eagle:
           type: bent
           first: diagonal
@@ -109,7 +141,7 @@ engine:
 
 # Metamachy
 
-Metamachy is a large chess variant designed by Jean-Louis Cazaux in 2012. It is played on a 12×12 board (files a–l, ranks 1–12) and features 12 piece types drawn from across the history of chess variants. One of Metamachy's most distinctive features is its **variable starting position**: the four most powerful pieces (King, Queen, Lion, and Eagle) may be arranged in any of twelve possible orders on their four starting squares. Black chooses first; White mirrors the arrangement.
+Metamachy is a large chess variant designed by Jean-Louis Cazaux in 2012. It is played on a 12×12 board (files a–l, ranks 1–12) and features 12 piece types drawn from across the history of chess variants. One of Metamachy's most distinctive features is its **variable starting position**: the four most powerful pieces (King, Queen, Lion, and Eagle) may be arranged in any order on their four starting squares: twelve essentially different positions, plus their twelve mirror images. Black chooses; White mirrors the arrangement.
 
 ## The Board
 
@@ -133,7 +165,7 @@ Standard 12×12 grid, files a–l, ranks 1–12. White occupies ranks 1–3 at t
 
 The four squares **f1, g1** (rank 1) and **f2, g2** (rank 2) hold the King, Queen, Lion, and Eagle in any combination. Black decides the arrangement; White places the same four pieces mirrored symmetrically.
 
-For example, one legal setup: Queen(f1), King(g1), Lion(f2), Eagle(g2). Any of the 12 arrangements of these four pieces across these four squares is legal, provided each side mirrors the other.
+For example, one legal setup: Queen(f1), King(g1), Lion(f2), Eagle(g2). Any of the 24 arrangements of these four pieces across these four squares is legal (twelve, up to reflection), provided each side mirrors the other.
 
 ### Black's setup
 
@@ -146,11 +178,11 @@ Black's pieces are the mirror image of White's across the centre of the board (s
 
 ### Pawn
 
-Moves as a standard chess Pawn, **except** the double push is available from any rank (not just the initial rank). Pawns capture en passant in the usual way after any double push. Pawns promote on the opponent's last rank to **Queen, Lion, or Eagle only** (not Rook, Bishop, or Knight).
+Moves as a standard chess Pawn, **except** the double push is available from any rank (not just the initial rank). Pawns capture en passant in the usual way after any double push. Pawns must promote on the opponent's last rank, to **Queen, Lion, or Eagle only** (not Rook, Bishop, or Knight).
 
 ### Prince
 
-Moves as a **King** (one step in any direction), but is not royal — losing the Prince does not end the game. The Prince also has a **non-capturing double push available from any rank**, exactly like the Pawn's extended double push. A Prince that has just made a double push may be captured en passant on the passed square. The Prince promotes to **Queen, Lion, or Eagle** on the opponent's last rank.
+Moves as a **King** (one step in any direction), but is not royal — losing the Prince does not end the game. The Prince also has a **non-capturing double push available from any rank**, exactly like the Pawn's extended double push. A Prince that has just made a double push may be captured en passant on the passed square, by a Pawn: Princes never capture en passant themselves. The Prince must promote to **Queen, Lion, or Eagle** on the opponent's last rank.
 
 ### Knight
 
@@ -190,15 +222,15 @@ Combines Rook and Bishop: slides any number of squares orthogonally or diagonall
 
 ### King
 
-Moves one step in any direction (orthogonal or diagonal), as in standard chess. **On its very first move**, the King may instead make a single **non-capturing leap of exactly two squares** in any direction — including hippogonal (Knight-like) directions. After using this leap or after making any ordinary move, the special leap is no longer available. There is **no castling** in Metamachy.
+Moves one step in any direction (orthogonal or diagonal), as in standard chess. **On its very first move**, the King may instead make a single **non-capturing leap of exactly two squares** in any direction — including hippogonal (Knight-like) directions. It may not leap out of check. It may jump over any piece, but not over a square it could not legally have stepped to had that square been empty; a Knight-like leap passes both the orthogonally and the diagonally adjacent square on the way, and is barred only when both are attacked. After using this leap or after making any ordinary move, the special leap is no longer available. There is **no castling** in Metamachy.
 
 ## Special Rules
 
 - **No castling.** The King has an initial 2-square leap instead.
-- **En passant** applies after any Pawn or Prince double push.
+- **En passant** applies after any Pawn or Prince double push, and only a Pawn may take en passant.
 - **Stalemate is a draw.**
 - **Variable starting position:** Black decides the arrangement of King, Queen, Lion, Eagle on their four squares; White mirrors it. The setup is agreed before play begins.
 
 ## Attribution
 
-Metamachy was designed by Jean-Louis Cazaux (France, 2012). Rules sourced from The Chess Variant Pages at chessvariants.com/rules/metamachy.
+Metamachy was designed by Jean-Louis Cazaux (France, 2012). Rules sourced from The Chess Variant Pages at chessvariants.com/rules/metamachy (H. G. Muller and Jean-Louis Cazaux), checked from a capture of the page 2026-12-04.
