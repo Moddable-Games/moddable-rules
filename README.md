@@ -222,6 +222,22 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 ## Changelog
 
+#### 2026-12-04
+- Chaturaji is rebuilt from Raghunandana and al-Biruni via Murray (1913): the die names the piece, Kings are taken, and the Sinhasana and Chaturaji win. Where the sources leave a rule open, the reading played is recorded
+- Tamerlane is rebuilt from Murray's great chess (pp. 344–5): allotted Pawns, the Pawns' Pawn, the King's change of place and the citadels. Its files are Murray's a–k, with the citadels at x9 and y2, and its three disagreeing arrangements are recorded
+- Hostage Chess, Vierschach and Metamachy play their own rules: prisons and rescues, teams and side en passant, the Prince's push and the King's first leap
+- Chak, Chennis and Mansindam are rebuilt from PyChess and Fairy-Stockfish; Fanorona Chess, Anti-King II and Hole Chess from their chessvariants pages; Flip Chess plays and Atranj follows Murray
+- Morabaraba draws by repetition and by quiet moves, Asalto's rebels may huff, and Congkak plays in rounds with burnt holes
+- Every board diagram and PDF is rebuilt from current frontmatter, so the freshness checks pass again
+
+#### 2026-12-03
+- Every playable variant's frontmatter was read against its own rules text and now declares what that text states: castling distances, hex double steps and en passant, bare-King rules, stalemate outcomes, promotion squares and choices
+- Draughts (Italian, Ghanaian, Diagonal, Turkish), shogi (repetition, campmate, a royal Crown Prince, the JCSA repetition rule in the large variants), Go 13x13 komi, Toguz Korgool, Six Men's Morris, Nackgammon and Asalto are corrected where they disagreed with their sources
+- Spartan, Oblong, Shatar and Byzantine are rebuilt from their sources; ring pawns run round the board in two groups; Shafran, Brusky and De Vasa castle as described
+
+#### 2026-12-02
+- Skat and Schafkopf name a German card back; Horde's summary gives White the 36 pawns, as its setup does
+
 #### 2026-09-27
 - All eight Backgammon variants are playable. Fevga, Plakoto and Nardi contradicted their own setups on which way each side travels and are corrected; Nardi states its head and six-block rules
 - Cribbage for three and for four players have pages of their own, linked from the hub and from their boards. A component game directory may now hold several games, and every build step reads them from one list

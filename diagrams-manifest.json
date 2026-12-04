@@ -7,7 +7,7 @@
     "topology": "hex",
     "svg": "games/agon/diagrams/svg/standard-board.svg",
     "rulesUrl": "agon/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -19,7 +19,7 @@
     "topology": "graph",
     "svg": "games/asalto/diagrams/svg/royal-garrison-board.svg",
     "rulesUrl": "asalto/variants/royal-garrison/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -31,7 +31,7 @@
     "topology": "graph",
     "svg": "games/asalto/diagrams/svg/standard-board.svg",
     "rulesUrl": "asalto/variants/standard/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -189,7 +189,7 @@
     "topology": "grid",
     "svg": "games/chaupar/diagrams/svg/standard-board.svg",
     "rulesUrl": "chaupar/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "4"
   },
@@ -837,7 +837,7 @@
     "topology": "grid",
     "svg": "games/chess/diagrams/svg/flip-chess-board.svg",
     "rulesUrl": "chess/variants/flip-chess/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -2048,7 +2048,7 @@
     "topology": "grid",
     "svg": "games/dou-shou-qi/diagrams/svg/standard-board.svg",
     "rulesUrl": "dou-shou-qi/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -2415,7 +2415,7 @@
     "topology": "grid",
     "svg": "games/fanorona/diagrams/svg/standard-board.svg",
     "rulesUrl": "fanorona/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -2715,7 +2715,7 @@
     "topology": "grid",
     "svg": "games/halma/diagrams/svg/standard-2p-board.svg",
     "rulesUrl": "halma/variants/standard-2p/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -2727,7 +2727,7 @@
     "topology": "grid",
     "svg": "games/halma/diagrams/svg/standard-4p-board.svg",
     "rulesUrl": "halma/variants/standard-4p/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "4"
   },
@@ -3262,7 +3262,7 @@
     "topology": "graph",
     "svg": "games/nyout/diagrams/svg/standard-board.svg",
     "rulesUrl": "nyout/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -3274,7 +3274,7 @@
     "topology": "grid",
     "svg": "games/pachisi/diagrams/svg/seven-shell-board.svg",
     "rulesUrl": "pachisi/variants/seven-shell/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2–4"
   },
@@ -3286,7 +3286,7 @@
     "topology": "grid",
     "svg": "games/pachisi/diagrams/svg/standard-board.svg",
     "rulesUrl": "pachisi/variants/standard/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "4"
   },
@@ -3298,7 +3298,7 @@
     "topology": "grid",
     "svg": "games/pachisi/diagrams/svg/two-player-board.svg",
     "rulesUrl": "pachisi/variants/two-player/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -3357,7 +3357,7 @@
     "topology": "grid",
     "svg": "games/royal-ur/diagrams/svg/standard-board.svg",
     "rulesUrl": "royal-ur/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -3369,7 +3369,7 @@
     "topology": "grid",
     "svg": "games/senet/diagrams/svg/standard-board.svg",
     "rulesUrl": "senet/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -4025,7 +4025,7 @@
     "topology": "graph",
     "svg": "games/stern-halma/diagrams/svg/standard-2p-board.svg",
     "rulesUrl": "stern-halma/variants/standard-2p/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -4037,7 +4037,7 @@
     "topology": "graph",
     "svg": "games/stern-halma/diagrams/svg/standard-3p-board.svg",
     "rulesUrl": "stern-halma/variants/standard-3p/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "3"
   },
@@ -4049,7 +4049,7 @@
     "topology": "graph",
     "svg": "games/stern-halma/diagrams/svg/standard-4p-board.svg",
     "rulesUrl": "stern-halma/variants/standard-4p/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "4"
   },
@@ -4061,7 +4061,7 @@
     "topology": "graph",
     "svg": "games/stern-halma/diagrams/svg/standard-6p-board.svg",
     "rulesUrl": "stern-halma/variants/standard-6p/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "6"
   },
@@ -4073,7 +4073,7 @@
     "topology": "graph",
     "svg": "games/stern-halma/diagrams/svg/super-chinese-checkers-board.svg",
     "rulesUrl": "stern-halma/variants/super-chinese-checkers/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2–6"
   },
@@ -4085,7 +4085,7 @@
     "topology": "grid",
     "svg": "games/surakarta/diagrams/svg/standard-board.svg",
     "rulesUrl": "surakarta/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered",
     "players": "2"
   },
@@ -4097,7 +4097,7 @@
     "topology": "grid",
     "svg": "games/tafl/diagrams/svg/brandubh-board.svg",
     "rulesUrl": "tafl/variants/brandubh/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered"
   },
   {
@@ -4108,7 +4108,7 @@
     "topology": "grid",
     "svg": "games/tafl/diagrams/svg/hnefatafl-board.svg",
     "rulesUrl": "tafl/variants/hnefatafl/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered"
   },
   {
@@ -4119,7 +4119,7 @@
     "topology": "grid",
     "svg": "games/tafl/diagrams/svg/standard-board.svg",
     "rulesUrl": "tafl/variants/standard/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered"
   },
   {
@@ -4130,7 +4130,7 @@
     "topology": "grid",
     "svg": "games/tafl/diagrams/svg/tawlbwrdd-board.svg",
     "rulesUrl": "tafl/variants/tawlbwrdd/index.html",
-    "playable": false,
+    "playable": true,
     "status": "rendered"
   },
   {
