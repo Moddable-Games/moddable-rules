@@ -8,12 +8,6 @@ parent: morris
 order: 6
 win: Reduce opponent to 2 cows or block all their moves
 special: South African national game. Cows instead of men. Special rules for the three-cow endgame.
-approximations:
-  - feature: "Draws"
-    source: "variant prose (Draws); en.wikipedia.org/wiki/Morabaraba"
-    says: "The game is a draw when a position repeats five times. Wikipedia: if either player has only three cows and neither shoots a cow within ten moves, the game is drawn."
-    engine: "Neither draw is played; the game ends only on a win."
-    because: "The sources differ on the rule and the ten-move count is ambiguous; engine#219."
 engine:
   topology:
     type: graph
@@ -28,6 +22,12 @@ engine:
       # Twelve cows a side on the diagonal board, and the three-cow endgame
       # is the flying rule.
       piecesPerPlayer: 12
+      # Both draws hold (engine#219, decided 2026-12-04). The prose: "The game
+      # is a draw when a position repeats five times." Wikipedia (Morabaraba):
+      # "If either player has only three cows and neither player shoots a cow
+      # within ten moves, the game is drawn"; ten moves by each player.
+      repetitionDraw: 5
+      quietDraw: { pieces: 3, moves: 10 }
   setup: ""
 ---
 
@@ -68,7 +68,11 @@ A player wins when the opponent is reduced to 2 cows (cannot form a mill) or can
 
 ### Draws
 
-The game is a draw when a position repeats five times (more lenient than international chess draw rules), or when both players agree.
+The game is drawn:
+
+- when a position repeats five times;
+- when either player is down to three cows and neither player shoots a cow within ten moves each (Wikipedia, Morabaraba);
+- when both players agree.
 
 ### Attribution
 

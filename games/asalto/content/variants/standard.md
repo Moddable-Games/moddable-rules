@@ -8,12 +8,6 @@ parent: asalto
 win: "Officers: capture enough Soldiers that the remaining force cannot surround both Officers. Soldiers: immobilize both Officers."
 special: "Asymmetric siege game. Officers jump to capture (like draughts); Soldiers advance forward or sideways without jumping. Soldiers win by immobilizing; Officers win by reducing the Soldier force below the critical threshold."
 published: true
-approximations:
-  - feature: "Huffing"
-    source: "en.wikipedia.org/wiki/Asalto"
-    says: "If the officers' player fails to capture a rebel piece when possible, the rebel player can point out the missed capture and remove the officer that failed to make it. If both officers are huffed, the rebel player wins."
-    engine: "Capturing is optional and no officer is huffed."
-    because: "Whether the huff uses the rebel's turn is not stated; engine#219."
 engine:
   topology:
     type: graph
@@ -73,6 +67,10 @@ The Soldiers move first (Wikipedia, *Asalto*). Players then alternate, moving on
 **Soldiers:**
 - Move 1 step along a line **forward or sideways only** (toward the fortress, or horizontally). Soldiers may NOT move backward (away from the fortress).
 - Soldiers do NOT jump. They cannot capture.
+
+### Huffing
+
+If the Officers could have captured and did not, the Soldiers may point out the missed capture at the start of their next turn and remove the Officer that failed to make it. The huff costs the Soldiers nothing: they then move as usual. If both Officers are huffed, the Soldiers win (Wikipedia, Asalto).
 - Soldiers may enter the fortress.
 
 ### Win Conditions

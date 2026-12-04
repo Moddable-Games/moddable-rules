@@ -51,7 +51,11 @@ engine:
     asalto:
       vocabulary: { piece: { symbols: { 0: w, 1: b } } }
       seats:
-        - { steps: all, hops: capture }
+        # Wikipedia (Asalto): "If the officers' player fails to capture a rebel
+        # piece when possible, the rebel player can point out the missed capture
+        # and remove the officer that failed to make it. If both officers are
+        # huffed, the rebel player wins" (an Officerless side has no move).
+        - { steps: all, hops: capture, huffable: true }
         - { steps: { rows: [-1, 0] }, hops: none }
       noMovesLoses: true
 disputed:
@@ -71,11 +75,9 @@ approximations:
     says: "Officers win when they have captured enough Soldiers that the remaining Soldiers cannot simultaneously surround and immobilize both Officers. In practice, this is when fewer than ~16 Soldiers remain (the exact number depends on board position)."
     engine: "The Officers win when fewer Soldiers remain than there are fortress points, so the Soldiers can no longer fill it."
     because: "The rulebook gives no exact number. Wikipedia says the Officers win by capturing enough rebels to make the rebels' goals impossible; filling the fortress is the goal that has an exact count."
-  - feature: "Huffing"
-    source: "https://en.wikipedia.org/wiki/Asalto"
-    says: "Rebels ... cannot capture directly but may do so through huffing."
-    engine: "Not played: an Officer who passes up a capture is not removed."
-    because: "Neither this rulebook nor Wikipedia says how huffing works."
+  - feature: "When a huff is taken"
+    source: "https://en.wikipedia.org/wiki/Asalto: \"If the officers' player fails to capture a rebel piece when possible, the rebel player can point out the missed capture and remove the officer that failed to make it.\" It does not say whether the huff uses the rebels' turn."
+    engine: "The huff is free: the rebels may remove the Officer at the start of their next turn and then move as usual, as a huff works in draughts (decided 2026-12-04, engine#219). Every Officer that could have captured may be huffed."
 ---
 
 # Asalto
