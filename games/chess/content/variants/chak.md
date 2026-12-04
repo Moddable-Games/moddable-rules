@@ -5,17 +5,8 @@ slug: chak
 board: "9×9"
 players: "2"
 parent: chess
-win: Checkmate or Temple Capture
-special: "Mesoamerican-themed chess on a 9×9 board. Win by mating the Ajaw or landing your promoted Ajaw on the opponent's temple square. Pieces promote when crossing the river. Designed by Couch Tomato, 2021."
-approximations:
-  - feature: "The river"
-    source: "A river runs between ranks 5 and 6, dividing the board in two. Pieces gain power by crossing it: the Ajaw, Shaman, Vulture, Serpent and Jaguar all promote on the crossing."
-    engine: "Not drawn, and not modelled. The board is an ordinary 9x9 and nothing promotes on crossing."
-    blocker: "This river is a line between two ranks rather than a rank of its own, and a grid in tile mode can only colour whole cells. Only the intersection layout can draw a divider, and Chak is played inside the squares."
-  - feature: "The temple squares"
-    source: "Each player's temple is the centre square of their back rank, e1 and e9. Landing a promoted Ajaw on the opponent's temple and holding it for a full round wins the game."
-    engine: "Not drawn, and not a win condition."
-    blocker: "Depends on the promotion the river drives, which is not modelled."
+win: "Checkmate, stalemate, or the Divine King on the enemy altar"
+special: "Maya-themed chess on a 9×9 board. The King and Pawns promote on reaching the river, the middle rank, and may not go back behind it. The Divine King wins by reaching the enemy altar. Designed by Couch Tomato, 2021."
 engine:
   topology:
     type: grid
@@ -24,113 +15,167 @@ engine:
   players: [white, black]
   render:
     cellSize: 38
-  setup: "sjvdadvjs/9/1ppppppp1/9/9/9/1PPPPPPP1/9/SJVDADVJS"
+    zones:
+      cells:
+        # The river is rank 5; pychess draws it, and each side's altar (e2,
+        # e8). Two river types keep the board's checkering.
+        - type: river-light
+          at: [[4,0],[4,2],[4,4],[4,6],[4,8]]
+        - type: river-dark
+          at: [[4,1],[4,3],[4,5],[4,7]]
+        - type: altar
+          at: [[1,4],[7,4]]
+  surface:
+    colors:
+      river-light: "#7ab4dd"
+      river-light-stroke: "#5590b8"
+      river-dark: "#4a90c8"
+      river-dark-stroke: "#2a6a9a"
+      altar: "#c8a050"
+      altar-stroke: "#9a7a30"
+  # pychess-variants variants.ini [chak], identical in Fairy-Stockfish's
+  # variants.ini (both checked 2026-12-04): startFen.
+  setup: "rvsqkjsvr/4o4/p1p1p1p1p/9/9/9/P1P1P1P1P/4O4/RVSJKQSVR"
+  # The Serpent is "identical to the Chess Rook" and the Vulture "identical to
+  # the Chess Knight", so they are those types here, under their own letters.
   vocabulary:
-    serpent:
-      symbols:
-        0: S
-        1: s
-    jaguar:
-      symbols:
-        0: J
-        1: j
-    vulture:
-      symbols:
-        0: V
-        1: v
-    shaman:
-      symbols:
-        0: D
-        1: d
-    ajaw:
-      symbols:
-        0: A
-        1: a
+    knight: { symbols: { 0: V, 1: v } }
+    shaman: { symbols: { 0: S, 1: s } }
+    quetzal: { symbols: { 0: Q, 1: q } }
+    jaguar: { symbols: { 0: J, 1: j } }
+    offering: { symbols: { 0: O, 1: o } }
+    warrior: { symbols: { 0: W, 1: w } }
+    divineKing: { symbols: { 0: D, 1: d } }
+  pieces:
+    set: mce-fairy-complete
+    # Each drawn as what it moves like: the Jaguar is a King and a Knight.
+    fenMap:
+      V: wN
+      v: bN
+      J: wW
+      j: bW
+      S: wShaman
+      s: bShaman
+      W: wWarrior
+      w: bWarrior
+      Q: wQuetzal
+      q: bQuetzal
+      O: wOffering
+      o: bOffering
+      D: wDivineKing
+      d: bDivineKing
   plugins:
     chess:
+      castling: false
+      doubleStep: false
+      enPassant: false
+      # extinctionPieceTypes = kd, extinctionPseudoRoyal = true: the King, and
+      # the Divine King it becomes, are what the game is lost by.
+      alsoRoyal: [divineKing]
+      # stalemateValue = loss: "A player with no legal moves loses".
+      stalemateMeaning: loss
+      # nMoveRule = 50: "A draw can be claimed if no capture has been made in
+      # the last 50 moves."
+      quietLimit: { plies: 100, resets: capture }
+      regions:
+        # promotionRegionWhite = *5 *6 *7 *8 *9, and Black's *5 to *1: the river
+        # (rank 5) and everything beyond it. The same ranks are the
+        # mobilityRegion of the Warrior and the Divine King.
+        beyondRiver: { rows: [[0, 4], [4, 8]] }
+        # flagRegionWhite = e8, flagRegionBlack = e2: the enemy altar.
+        enemyAltar: { cells: [[[1, 4]], [[7, 4]]] }
+      # flagPiece = d: the Divine King on the enemy altar wins. It is royal, so
+      # it cannot arrive there in check.
+      goal: { piece: divineKing, in: enemyAltar }
+      # promotedPieceType = p:w k:d, mandatoryPiecePromotion = true.
+      promotion:
+        - piece: pawn
+          in: beyondRiver
+          to: [warrior]
+        - piece: king
+          in: beyondRiver
+          to: [divineKing]
       pieces:
-        serpent:
-          type: rider
-          dirs: orthogonal
-        jaguar:
-          type: compose
-          parts:
-            - type: rider
-              dirs: orthogonal
-            - type: rider
-              dirs: diagonal
-              maxSteps: 1
-        vulture:
-          type: rider
-          dirs: diagonal
-        shaman:
-          type: rider
-          dirs: all
-          maxSteps: 1
-        ajaw:
-          type: rider
-          dirs: all
-          maxSteps: 1
+        # centaur: "a leaping movement going two spaces in one direction and
+        # then one perpendicular ... or moving one step ... in any direction".
+        jaguar: { betza: KN }
+        # s:FvW - "one space diagonally or one space orthogonally forward or
+        # backwards".
+        shaman: { betza: FvW }
+        # w:FvW, confined to its mobilityRegion.
+        warrior: { betza: FvW, confine: beyondRiver }
+        # q:pQ - "it can move any number of squares in any direction ...
+        # However, it needs to hop over an intervening piece first to do so."
+        quetzal: { type: hopper, dirs: all, moveSlide: true }
+        # d:mQ2cQ2 - "moves up to two squares in any direction", and may not
+        # go back behind the river.
+        divineKing: { type: rider, dirs: all, maxSteps: 2, confine: beyondRiver }
+        # immobile: "The Offering does not move or capture".
+        offering: { type: leaper, offsets: [] }
+        # p:fsmWfceF - "one square forward or one square sideways without
+        # capturing. To capture, it attacks one of the two forward diagonal
+        # squares."
+        pawn:
+          directional: true
+          divergent:
+            move: { type: leaper, offsets: [[-1, 0], [0, -1], [0, 1]] }
+            capture: { type: leaper, offsets: [[-1, -1], [-1, 1]] }
 ---
 
 ## Chak
 
 {{svg:chak-board.svg "Chak — starting position"}}
 
-Designed by Couch Tomato, 2021. Chak is played on a 9×9 board with a Mesoamerican theme inspired by the Maya. The river divides the board at rank 5; pieces gain power by crossing it. Victory is achieved by either mating the opponent’s Ajaw or landing your own promoted Ajaw on the opponent’s sacred temple square and holding it for one full round.
+Designed by Couch Tomato, 2021, as an answer to what chess would have looked like had the Maya played it. It is played on a 9×9 board along a river. Its two wins are named for Maya words of war: checkmate (*Ch'ak*, decapitation) and altar mate (*Chuc-ah*, capture).
 
-### Board Layout
+### Board
 
-The board is 9×9 (files a–i, ranks 1–9). The river runs between ranks 5 and 6, dividing the board into two halves. Each player’s temple is the center square of their back rank: e1 (White’s temple) and e9 (Black’s temple).
+The board is 9×9, files a–i and ranks 1–9. White moves first. There are three special regions:
+
+- **River:** the middle rank, rank 5. The King and Pawns promote on moving into it, and a promoted piece may never go back behind it: it is committed to the river and the enemy half for the rest of the game.
+- **Temple:** the 3×3 region round each King's starting square (d1–f3 for White, d7–f9 for Black). It has no rule of its own.
+- **Altar:** the centre of the temple, e2 for White and e8 for Black. Each side's Offering starts there.
 
 ### Pieces
 
-| Piece | Count | Movement | Promotion |
-|---|---|---|---|
-| **Ajaw** (Royal) | 1 | 1 step in any direction (King-move). | Becomes Warrior Ajaw on crossing the river. |
-| **Warrior Ajaw** | — | Promoted form: 1 step any direction OR 1 step diagonally (same as Ajaw, but also wins by temple). | Already promoted. |
-| **Shaman** | 2 | 1 step diagonally, OR 1 step straight forward. After crossing the river: promotes to Shaman+, adding the ability to also move 1 step straight backward. | Shaman+ |
-| **Vulture** | 2 | Slides any number of squares diagonally (Bishop). After crossing the river: promotes to Vulture+, also adding 1-step orthogonal moves. | Vulture+ |
-| **Serpent** | 2 | Slides any number of squares orthogonally (Rook). After crossing the river: promotes to Serpent+, also adding 1-step diagonal moves. | Serpent+ |
-| **Jaguar** | 2 | Slides orthogonally any distance OR moves 1 step diagonally. After crossing the river: promotes to Jaguar+, adding unlimited diagonal slides. | Jaguar+ |
-| **Pawn** | 7 | 1 square forward; captures 1 square diagonally forward. No double first move. Promotes on reaching the last rank to any non-royal piece. | Choice of piece |
+| Piece | Letter | Movement |
+|---|---|---|
+| **King** (*Ajaw*) | K | One square in any direction. Promotes to the Divine King on reaching the river. |
+| **Divine King** | D | Up to two squares in any direction, and may pass over attacked squares. May not go back behind the river. Royal, like the King. |
+| **Jaguar** | J | A Knight's leap, or one square in any direction. |
+| **Quetzal** | Q | Any distance in any of the eight directions, but only after hopping over one piece on the way, to move or to capture (a Janggi Cannon that also moves diagonally, and may hop a Quetzal). |
+| **Serpent** | R | As the Rook. |
+| **Vulture** | V | As the Knight. |
+| **Shaman** | S | One square diagonally, or one square straight forward or back. |
+| **Pawn** | P | One square forward or sideways, without capturing. Captures one square diagonally forward. Promotes to a Warrior on reaching the river. |
+| **Warrior** | W | As the Shaman, and may not go back behind the river. |
+| **Offering** | O | Never moves and never captures. It stays on its altar until captured. |
 
-### The River
-
-The river is the boundary between ranks 5 and 6. When a piece crosses the river (moves from rank 5 to rank 6, or rank 6 to rank 5 for Black), it immediately promotes to its “+” form. Promotion is automatic and permanent — crossing the river never allows a choice. Captured promoted pieces revert to their base form.
-
-The Ajaw becomes the Warrior Ajaw upon crossing the river.
-
-### Temple Victory
-
-A player’s Warrior Ajaw (promoted Ajaw) may land on the opponent’s temple square (e9 for White, e1 for Black) to trigger a temple victory, subject to these conditions:
-
-1. The Warrior Ajaw must land on the temple square.
-2. The opponent must then take their turn.
-3. If, after the opponent’s turn, the Warrior Ajaw is still on the temple square (i.e., the opponent could not or did not capture it), the player with the Warrior Ajaw on the temple wins.
-
-If the opponent captures the Warrior Ajaw on the temple square, no temple victory occurs and play continues.
-
-### Checkmate Victory
-
-A player also wins by checkmating the opponent’s Ajaw (whether base or Warrior form). The Ajaw is in check when attacked; the owner must resolve it. Checkmate (check with no legal escape) wins immediately.
-
-### Stalemate
-
-If a player has no legal move but is not in check, the game is a draw.
+Promotion is compulsory.
 
 ### Starting Position
 
-White (ranks 1–2):
 ```
-2 Pa Pa Pa Pa Pa Pa Pa Pa Pa
-1 Se Vu Sh Aj Sh Vu Se
+9  r v s q k j s v r
+8  . . . . o . . . .
+7  p . p . p . p . p
+6  . . . . . . . . .
+5  . . . . . . . . .     ← river
+4  . . . . . . . . .
+3  P . P . P . P . P
+2  . . . . O . . . .
+1  R V S J K Q S V R
+   a b c d e f g h i
 ```
-Rank 1 from a to i: Serpent(a), Jaguar(b), Vulture(c), Shaman(d), Ajaw(e), Shaman(f), Vulture(g), Jaguar(h), Serpent(i).
-Rank 2: 7 Pawns on b2–h2; a2 and i2 are empty.
 
-Black mirrors on ranks 8–9.
+### Winning
+
+- **Checkmate:** the King, or the Divine King, is in check and cannot escape.
+- **Stalemate:** a player with no legal move loses.
+- **Altar mate:** a Divine King that moves onto the opponent's altar, not into check, wins.
+
+The game is drawn when the same position occurs three times, or when either player claims it after 50 moves with no capture.
 
 ### Attribution
 
-Designed by Couch Tomato, 2021. Rules published at pychess.org/variants/chak and chessvariants.com/rules/chak. Public domain rule set.
+Designed by Couch Tomato, 2021. Rules from pychess.org/variants/chak and the variant's definition in pychess-variants' and Fairy-Stockfish's variants.ini (identical), checked 2026-12-04.

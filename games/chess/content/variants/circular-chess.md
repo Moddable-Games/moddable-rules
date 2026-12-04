@@ -38,6 +38,7 @@ engine:
   pieces:
     # pawn_down is drawn as a pawn.
     fenMap: { O: wP, o: bP }
+    drawnAs: { pawn_down: pawn }
   castling: false
   enPassant: false
   plugins:

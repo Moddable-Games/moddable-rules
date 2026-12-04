@@ -40,6 +40,7 @@ engine:
   pieces:
     # pawn_down is drawn as a pawn.
     fenMap: { O: wP, o: bP }
+    drawnAs: { pawn_down: pawn }
   # Capturing every piece but the King wins, unless the bared side can bare
   # the other King on its very next move, which draws.
   bareKing: win
