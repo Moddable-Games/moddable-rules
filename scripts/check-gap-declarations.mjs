@@ -196,7 +196,6 @@ for (const family of families) {
 // lowers the number for good. Anything that is not that class fails outright.
 const BACKLOG = new Set([
   'chess/crazy-38s',
-  'chess/flip-chess',
   'econopoly/standard',
   'landlords-game/1906-commercial',
   'landlords-game/monarch-of-the-world',

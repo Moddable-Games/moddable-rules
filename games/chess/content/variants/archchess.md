@@ -7,6 +7,10 @@ players: "2"
 parent: chess
 win: Checkmate (stalemate is a draw)
 special: "10×10 chess variant by Dr. Francesco Piacenza (Turin, 1683). Adds two new pieces per side: the Centurion (Dabbaba + Alfil + Knight compound; can jump) and the Decurion (one square diagonally). Pawns always promote to Queen. Unusual flexible castling rules including a King’s Leap option."
+approximations:
+  - feature: "The King's leap after both Rooks have moved"
+    source: "chessvariants.com/historic.dir/arch.html: \"When castling or making a kings leap ... the king may not have moved earlier in the game\"; the Rooks' moves do not matter to the leap."
+    engine: "Whether the King has moved is read from its castling rights, the only trace of it a written position (FEN) keeps. Once both of a side's Rooks have moved, that side's unmoved King can no longer leap."
 engine:
   topology:
     type: grid
@@ -26,6 +30,15 @@ engine:
   noDoubleStepPastPawnInCheck: true
   plugins:
     chess:
+      # "The most likely castling rule to be used is the following: the rook
+      # moves one or more squares towards the original position of the king;
+      # the king moves one or more squares towards the original position of the
+      # rook. Instead, the king could make a jump of two squares straight
+      # forward or horizontally: this move is called `the king's leap'."
+      # (chessvariants.com/historic.dir/arch.html, after Gollon's notes on
+      # Piacenza, 1683; read from a capture of the page 2026-12-04.)
+      castlingFree: true
+      kingLeap: [[-2, 0], [0, -2], [0, 2]]
       vocabulary:
         centurion:
           symbols:
@@ -88,7 +101,7 @@ Pawns reaching the last rank **always promote to Queen**. No other promotion cho
 
 Castling in Archchess is flexible: the Rook moves one or more squares toward the King’s original square, and the King moves one or more squares toward the Rook’s original square. As an alternative to castling, the King may make a **King’s Leap**: a jump of two squares straight forward or horizontally.
 
-Conditions for either option: the King must not have moved previously; the castling Rook must not have moved; no square the King crosses is attacked by an opponent’s piece; the King does not land in check. Whether being in check prevents castling or the King’s Leap is not specified in the source.
+Conditions for either option: the King must not have moved previously; the castling Rook must not have moved; no square the King crosses is attacked by an opponent’s piece; the King does not land in check. Whether being in check prevents castling or the King’s Leap is not specified in the source, which adds that "it is not unlikely that this is not forbidden"; the engine allows both out of check. The source presents this as "the most likely castling rule to be used": Gollon's notes, the only account of the rule, do not settle it. As the engine reads it, King and Rook both land strictly between their starting squares, on different squares, and every square between them must be empty; the King's leap may jump a piece on the square it passes and may capture on landing.
 
 ### En Passant Exception
 
