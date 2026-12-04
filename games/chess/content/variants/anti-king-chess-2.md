@@ -14,8 +14,17 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/3A4/8/8/3a4/PPPPPPPP/RNBQKBNR"
+  pieces:
+    # "the upside-down Kings in the graphic"
+    fenMap: { A: wAntiKing, a: bAntiKing }
   plugins:
     chess:
+      # "The Anti-King is a King that is in check whenever it is not attacked
+      # by opposing pieces. ... may not capture opposing pieces, only friendly
+      # ones. ... they may not be captured, only mated. ... Kings do not attack
+      # Anti-Kings." chessvariants.com/diffobjective.dir/anti-king-chess.html,
+      # checked from a capture of the page 2026-12-04.
+      antiRoyal: [antiking]
       vocabulary:
         antiking:
           symbols:

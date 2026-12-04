@@ -6,18 +6,77 @@ board: "5×9 double Alquerque"
 players: "2"
 parent: chess
 win: Checkmate
-special: "Chess variant on the double Alquerque board used in Fanorona (the traditional Malagasy game of Madagascar). Captures are by approach and withdrawal, not replacement: moving toward an enemy piece captures it; moving away from an enemy piece also captures it. If a capture is available, it must be made. Stalemate is a loss. No castling; no en passant; Pawn promotes only to previously captured pieces. Created by Peter Aronson, 2004."
+special: "Chess on the 5×9 Alquerque board of Fanorona, with Fanorona's capture: by approach and withdrawal, never by replacement, taking only the first piece in the line. A piece that moves so that it could capture must capture. Stalemate is a loss; no castling, double step or en passant; a Pawn promotes only to a piece its side has lost. Created by Peter Aronson, 2004."
 engine:
+  surface:
+    colors:
+      cell-light: "#d9b483"
+      stroke: "rgba(0,0,0,0.35)"
+  # "The board is 5x9 with only every other square (a1, a3, a5, b2, b4, etc.)
+  # having diagonal connectivity." Peter Aronson,
+  # chessvariants.com/other.dir/fanorona-chess.html, from a capture of the page
+  # 2026-12-04.
   topology:
     type: grid
-    rows: 5
-    cols: 9
+    rows: 9
+    cols: 5
+    layout: intersections
+    diagonals: alternating
   players: [white, black]
   render:
-    cellSize: 36
-  setup: "ppppppppp/ppppppppp/pppp1PPPP/PPPPPPPPP/PPPPPPPPP"
-  # The prose: no castling.
-  castling: false
+    cellSize: 48
+    pieceScale: 0.78
+    boardStyle: alquerque
+    ops:
+      - op: rect
+        fill: cell-light
+        scope: board
+        rx: 4
+      - op: grid-lines
+        grouped: false
+        order: hv
+        color: stroke
+        width: 2
+      - op: diagonals
+        pattern: alternating
+        color: stroke
+        width: 1.5
+      - op: markers
+        allCells: true
+        radius: 3
+        fill: stroke
+        hits:
+          radiusFactor: 0.4
+          idStyle: algebraic
+  # "Yellow pieces occupy the first row, and are ordered: Knight, Rook, King,
+  # Rook, Knight. On the second row ... empty space, Bishop, Queen, Bishop,
+  # then an empty space again. Yellow Pawns occupy all of the third row. Red
+  # pieces occupy the ninth and eighth rows in the same order ... and Red pawns
+  # occupy the seventh row."
+  setup: "nrkrn/1bqb1/ppppp/5/5/5/PPPPP/1BQB1/NRKRN"
+  plugins:
+    chess:
+      # "Capturing is by withdrawal and by approach instead of FIDE Chess'
+      # usual method of capture by replacement."
+      captureBy: [approach, withdrawal]
+      # "there is no castling, but Kings may make a noncapturing Knight's move
+      # as their first move if they are not in check at the time."
+      castling: false
+      kingFirstLeap: [[-2, -1], [-2, 1], [-1, -2], [-1, 2], [1, -2], [1, 2], [2, -1], [2, 1]]
+      # "The Pawn moves one step forward or (when possible) diagonally forward.
+      # There is no additional double-step for their first move, and thus no
+      # en-passant capture."
+      pawnMoveDirections:
+        0: [[-1, 0], [-1, -1], [-1, 1]]
+        1: [[1, 0], [1, -1], [1, 1]]
+      doubleStep: false
+      enPassant: false
+      # "If a Pawn reaches the far rank, it promotes, changing into any piece
+      # previously lost by that player. If there are no pieces to promote to,
+      # the Pawn may not enter the back rank." Promoting uses the lost piece up.
+      promotionChoices: lost
+      # "stalemate is a loss for the stalemated player rather than a draw."
+      stalemateMeaning: loss
 ---
 
 ## Fanorona Chess
@@ -68,7 +127,7 @@ This is the core mechanic. **Replacement capture does not exist** — pieces can
 - **No castling**
 - **No en passant**
 - **No double Pawn first step**
-- **Pawn promotion:** upon reaching the far rank, the Pawn promotes to any piece previously captured by the opponent. If no such pieces exist, the Pawn cannot enter the last rank
+- **Pawn promotion:** upon reaching the far rank, the Pawn promotes to any piece previously lost by that player, which it then replaces: a lost Knight can be brought back once. If no such pieces exist, the Pawn cannot enter the last rank
 - **Stalemate:** a stalemated player **loses** (not a draw)
 - Win: Checkmate the opponent's King
 
@@ -76,7 +135,7 @@ This is the core mechanic. **Replacement capture does not exist** — pieces can
 
 A larger variant by Peter Aronson using a 9×9 quadruple Alquerque board. Adds the **Chancellor** (moves as Rook or Knight) and allows initial double Pawn steps (non-capturing only).
 
-Setup: Rook, Knight, Bishop, Queen, King, Chancellor, Bishop, Knight, Rook on rank 1; Pawns on rank 2.
+Setup: Rook, Knight, Bishop, Queen, King, Chancellor, Bishop, Knight, Rook on rank 1; Pawns on rank 2. Red mirrors this on ranks 9 and 8, except that its Queen and Chancellor are switched.
 
 ### Attribution
 

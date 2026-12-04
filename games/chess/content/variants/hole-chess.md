@@ -19,7 +19,35 @@ engine:
     cellSize: 36
     zones:
       voids: [[0,0],[0,1],[0,2],[0,4],[0,5],[0,6],[1,0],[1,1],[1,5],[1,6],[2,0],[2,6],[3,3],[6,3],[7,0],[7,6],[8,0],[8,1],[8,5],[8,6],[9,0],[9,1],[9,2],[9,4],[9,5],[9,6]]
-  setup: "3k3/2rqb2/1ppppp1/7/7/7/7/1PPPPP1/2RQB2/3K3"
+  # "The Rooks start on c2 for Yellow and on e9 for Red ... The Queens start on
+  # d2 for Yellow and on d9 for Red ... PS-Bishops start on e2 for Yellow and on
+  # c9 for Red." chessvariants.com/44.dir/hole-chess.html, from a capture of
+  # the page 2026-12-04; the sample game's 4...Bb8 moves the c9 PS-Bishop.
+  setup: "3k3/2bqr2/1ppppp1/7/7/7/7/1PPPPP1/2RQB2/3K3"
+  # The PS-Bishop "moves like a King or a Bishop": drawn as the Bishop marked
+  # with the orthogonal steps it adds.
+  pieces:
+    fenMap: { B: wArcher, b: bArcher }
+    drawnAs: { psBishop: archer }
+  plugins:
+    chess:
+      vocabulary:
+        psBishop: { symbols: { 0: B, 1: b } }
+      pieces:
+        psBishop: { betza: BW }
+      castling: false
+      # "unlike western chess, Kings can be captured. Therefore, there is no
+      # stalemate ... A King can move next to the enemy King. However, the
+      # enemy King would then capture it and end the game."
+      noCheck: true
+      loseWithout: [king, king]
+      # "If a pawn reaches the opponent's third rank it must promote to a
+      # Queen, Rook, or PS-Bishop." Rank 8 for Yellow, rank 3 for Red.
+      promotionRow: [2, 7]
+      promotionChoices: [queen, rook, psBishop]
+      # The Two-Action Rule: each line a piece moves along is its line of fire.
+      pull:
+        lines: { queen: all, rook: orthogonal, psBishop: diagonal }
 ---
 
 ## Hole Chess
@@ -73,7 +101,7 @@ A piece may also remain stationary and use only Action 2 (no movement on that tu
 
 ### Pawns
 
-Pawns move and capture as in standard chess. On their first move they may advance two squares — except the central pawns (d3/d8) which cannot advance at all (holes block them). En passant applies.
+Pawns move and capture as in standard chess. On their first move they may advance two squares — except the central pawns (d3/d8) which cannot advance at all (holes block them), and can move only by capturing diagonally. A Pawn cannot advance two squares over a hole, as it would fall through; nothing passes over a hole. En passant applies.
 
 Promotion: if a Pawn reaches the opponent's third rank (the furthest reachable rank), it must promote to a Queen, Rook, or PS-Bishop.
 
