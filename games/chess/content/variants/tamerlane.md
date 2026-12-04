@@ -65,6 +65,9 @@ engine:
     type: grid
     rows: 10
     cols: 13
+    # Murray's files a-k between the citadel columns: Black's citadel is x9,
+    # White's y2. Murray names neither; the letters are this board's own.
+    files: xabcdefghijky
     voids: [[0,0],[2,0],[3,0],[4,0],[5,0],[6,0],[7,0],[8,0],[9,0],[0,12],[1,12],[2,12],[3,12],[4,12],[5,12],[6,12],[7,12],[9,12]]
   players: [white, black]
   render:
@@ -81,7 +84,7 @@ engine:
   pieces:
     # Each Pawn "made to resemble" its piece; drawn here as a Pawn, named on
     # hover. The Prince and the adventitious King have glyphs of their own.
-    fenMap: { PP: wP, DP: wP, JP: wP, EP: wP, FP: wP, KP: wP, WP: wP, ZP: wP, TP: wP, NP: wP, RP: wP, pp: bP, dp: bP, jp: bP, ep: bP, fp: bP, kp: bP, wp: bP, zp: bP, tp: bP, np: bP, rp: bP, S: wPrince, s: bPrince, A: wDivineKing, a: bDivineKing }
+    fenMap: { PP: wP, DP: wP, JP: wP, EP: wP, FP: wP, KP: wP, WP: wP, ZP: wP, TP: wP, NP: wP, RP: wP, pp: bP, dp: bP, jp: bP, ep: bP, fp: bP, kp: bP, wp: bP, zp: bP, tp: bP, np: bP, rp: bP, S: wPrince, s: bPrince, A: wDivineKing, a: bDivineKing, T: wTaliah, t: bTaliah }
     drawnAs:
       pawn_pawns: pawn
       pawn_dabbaba: pawn
@@ -221,7 +224,7 @@ This page plays the game as Murray gives it, with RAS's first arrangement of the
 
 "A board of 11 x 10 squares which had two additional citadels, one at the right-hand extremity of the 2nd row of 11 squares, the other at the left-hand extremity of the 9th row." Murray names the files a–k and the ranks 1–10. White's citadel adjoins k2 and Black's adjoins a9, so each player's citadel stands at his own right hand.
 
-The board here letters every column, the citadels' included, so the square names the engine shows run one file later than Murray's: his a–k are b–l, Black's citadel is a9 and White's is m2. This page quotes Murray's names throughout.
+The board's files are Murray's a–k. He gives the two citadels no names, so this board calls Black's citadel x9 and White's y2.
 
 </div>
 
