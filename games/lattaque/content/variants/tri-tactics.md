@@ -7,6 +7,20 @@ parent: lattaque
 win: "Occupy the opponent's H.Q. with a Land Infantry piece, OR occupy the opponent's Lake (Naval Base) with a Ship"
 special: "Combined-arms hidden-rank game by H.P. Gibson & Sons. 56 pieces per player across three services: Land (Infantry + Artillery), Naval (Ships + Flying Boats + Submarine), and Air Force, plus 8 Searchlights. All three services operate on a single board with land, sea, river, lake, and H.Q. terrain. Pieces caught out of their element are immediately forfeit when attacked. The Searchlight may move any number of squares in a straight line to attack. Combat outcomes between all 18 piece types are resolved via a published Value Table."
 published: true
+playable: true
+approximations:
+  - feature: "The board's land, sea, river, H.Q. and Lake squares"
+    source: "This page: \"The exact per-square terrain map requires measurement from the physical board ... The coastline is the primary uncertainty; all other rules are exact.\""
+    engine: "The squares are the board as drawn on this page: its sea, the two four-square rivers drawn from the sea to each Lake, and each H.Q. Where the drawing and the table of key squares differ, the drawing is played."
+  - feature: "Setting up"
+    source: "Each player places their 56 pieces face-down on their nearest 5 rows, excluding H.Q. and Lake squares. Exactly 2 squares per player will be left empty."
+    engine: "Each side's 56 pieces are dealt into those squares at random, except that ships are dealt onto sea or river squares and land pieces onto land; the player swaps any two, or moves one to an empty square, as often as they like before declaring themselves ready."
+  - feature: "Who moves first"
+    source: "First move settled by lot; no advantage to moving first."
+    engine: "Blue sets up first and moves first."
+  - feature: "What a table symbol means away from the coast or river"
+    source: "The Value Table key: & is a coastline special, * depends on element, # and + apply only on a River space or with the Coastline between."
+    engine: "Elsewhere each of them means nothing happens. For *, a square is sea or land by its own element, a river square counting as land under anything but a ship."
 engine:
   topology:
     type: grid
@@ -70,6 +84,138 @@ engine:
       hq: "#c8a832"
       hq-stroke: "#9a8020"
   players: [blue, red]
+  pieces:
+    set: mce-tri-tactics
+    fenMap:
+      "BN": wBattalion
+      "bn": bBattalion
+      "BG": wBrigade
+      "bg": bBrigade
+      "DV": wDivision
+      "dv": bDivision
+      "AC": wArmyCorps
+      "ac": bArmyCorps
+      "AR": wArmy
+      "ar": bArmy
+      "AA": wAaGun
+      "aa": bAaGun
+      "FA": wFieldArtillery
+      "fa": bFieldArtillery
+      "HA": wHeavyArtillery
+      "ha": bHeavyArtillery
+      "RC": wRecon
+      "rc": bRecon
+      "BO": wBomber
+      "bo": bBomber
+      "TS": wTwoSeatFighter
+      "ts": bTwoSeatFighter
+      "FB": wFlyingBoat
+      "fb": bFlyingBoat
+      "SM": wSubmarine
+      "sm": bSubmarine
+      "DS": wDestroyer
+      "ds": bDestroyer
+      "CR": wCruiser
+      "cr": bCruiser
+      "BS": wBattleship
+      "bs": bBattleship
+      "CV": wAircraftCarrier
+      "cv": bAircraftCarrier
+      "SL": wSearchlight
+      "sl": bSearchlight
+      "HH": wHidden
+      "hh": bHidden
+  plugins:
+    lattaque:
+      # Row 0 is Red's back row. Lists of two are Blue's, then Red's.
+      attack: arrival
+      army: { battalion: 5, brigade: 4, division: 3, army-corps: 2, army: 1, aa-gun: 4, field-artillery: 3, heavy-artillery: 2, recon: 4, bomber: 3, two-seat-fighter: 2, flying-boat: 4, submarine: 1, destroyer: 4, cruiser: 3, battleship: 2, aircraft-carrier: 1, searchlight: 8 }
+      groups:
+        infantry: [battalion, brigade, division, army-corps, army]
+        artillery: [aa-gun, field-artillery, heavy-artillery]
+        land: [infantry, artillery]
+        ships: [destroyer, cruiser, battleship, aircraft-carrier, submarine]
+        naval: [ships, flying-boat]
+        air: [recon, bomber, two-seat-fighter]
+      # "The Searchlight ... can move multiple squares in a single direction (but only when attacking)."
+      slideToAttack: [searchlight]
+      regions:
+        hq: [[[11,5]], [[0,5]]]
+        lake: [[[10,8]], [[1,8]]]
+      # "The HQ and Lake must not be occupied but a piece may be moved over these squares in consecutive turns or else be forfeit."
+      entry:
+        hq: { own: transit, enemy: transit }
+        lake: { own: transit, enemy: transit }
+      goal:
+        occupy:
+          - { region: hq, types: [infantry] }
+          - { region: lake, types: [ships], via: river }
+      terrain:
+        sea: [[3, 0], [3, 1], [3, 2], [3, 3], [3, 4], [3, 5], [4, 0], [4, 1], [4, 2], [4, 3], [4, 4], [4, 5], [4, 6], [4, 7], [5, 0], [5, 1], [5, 2], [5, 3], [5, 4], [5, 5], [5, 6], [5, 7], [6, 0], [6, 1], [6, 2], [6, 3], [6, 4], [6, 5], [6, 6], [6, 7], [7, 0], [7, 1], [7, 2], [7, 3], [7, 4], [7, 5], [7, 6], [7, 7], [8, 0], [8, 1], [8, 2], [8, 3], [8, 4], [8, 5]]
+        river: [[9,5],[9,6],[9,7],[9,8],[2,5],[2,6],[2,7],[2,8]]
+        elements: { land: [land], sea: [naval] }
+        # Flying Boats, the Air Force and Searchlights are never out of their element.
+        exempt: [flying-boat, air, searchlight]
+        riverCombat: { ships: ships, land: land, except: heavy-artillery }
+        coastCombat:
+          ships: ships
+          land: land
+          except:
+            - { attacker: heavy-artillery, defender: ships, result: attacker }
+            - { attacker: ships, defender: aa-gun, result: attacker }
+      # The Value Table: rows attack, columns defend.
+      table:
+        columns: [battalion, brigade, division, army-corps, army, aa-gun, field-artillery, heavy-artillery, recon, bomber, two-seat-fighter, flying-boat, submarine, destroyer, cruiser, battleship, aircraft-carrier, searchlight]
+        key:
+          ".": neither
+          X: both
+          "&": { coast: [bomber, flying-boat] }
+          "*": { sea: [flying-boat], land: [air] }
+          "#": neither
+          "+": neither
+        rows:
+          battalion: ["X", brigade, division, army-corps, army, battalion, field-artillery, ".", ".", bomber, ".", "&", ".", ".", ".", ".", ".", battalion]
+          brigade: [brigade, "X", division, army-corps, army, ".", field-artillery, heavy-artillery, ".", "&", two-seat-fighter, "&", ".", ".", ".", ".", ".", "."]
+          division: [division, division, "X", army-corps, army, ".", "X", heavy-artillery, ".", bomber, ".", "&", ".", ".", ".", ".", ".", "."]
+          army-corps: [army-corps, army-corps, army-corps, "X", army, army-corps, ".", heavy-artillery, ".", "&", ".", "&", ".", ".", ".", ".", ".", "."]
+          army: [army, army, army, army, "X", ".", army, heavy-artillery, ".", "&", ".", "&", ".", ".", ".", ".", ".", "."]
+          aa-gun: [battalion, ".", ".", ".", ".", ".", field-artillery, ".", aa-gun, aa-gun, aa-gun, aa-gun, "+", "+", "+", "+", "+", "."]
+          field-artillery: [field-artillery, field-artillery, "X", army-corps, army, field-artillery, "X", heavy-artillery, ".", "&", two-seat-fighter, "&", ".", ".", ".", ".", ".", "."]
+          heavy-artillery: [heavy-artillery, heavy-artillery, heavy-artillery, heavy-artillery, heavy-artillery, ".", heavy-artillery, "X", ".", bomber, ".", ".", "#", "#", "#", "#", "#", "."]
+          recon: [".", ".", ".", ".", ".", aa-gun, ".", ".", "X", bomber, two-seat-fighter, "*", ".", ".", ".", ".", ".", recon]
+          bomber: [bomber, "&", bomber, "&", "&", aa-gun, "&", bomber, bomber, "X", two-seat-fighter, "*", ".", ".", ".", ".", ".", "."]
+          two-seat-fighter: [".", two-seat-fighter, ".", ".", ".", aa-gun, two-seat-fighter, ".", two-seat-fighter, two-seat-fighter, "X", "*", ".", ".", ".", ".", ".", "."]
+          flying-boat: ["&", "&", "&", "&", "&", aa-gun, "&", ".", "*", "*", "*", "X", flying-boat, destroyer, ".", ".", ".", flying-boat]
+          submarine: [".", ".", ".", ".", ".", "+", ".", "#", ".", ".", ".", flying-boat, ".", submarine, submarine, submarine, submarine, "."]
+          destroyer: [".", ".", ".", ".", ".", "+", ".", "#", ".", ".", ".", destroyer, submarine, "X", cruiser, battleship, aircraft-carrier, "."]
+          cruiser: [".", ".", ".", ".", ".", "+", ".", "#", ".", ".", ".", ".", submarine, cruiser, "X", battleship, aircraft-carrier, "."]
+          battleship: [".", ".", ".", ".", ".", "+", ".", "#", ".", ".", ".", ".", submarine, battleship, battleship, "X", aircraft-carrier, "."]
+          aircraft-carrier: [".", ".", ".", ".", ".", "+", ".", "#", ".", ".", ".", ".", submarine, aircraft-carrier, aircraft-carrier, aircraft-carrier, "X", "."]
+          searchlight: [battalion, ".", ".", ".", ".", ".", ".", ".", recon, ".", ".", flying-boat, ".", ".", ".", ".", ".", "."]
+      deploy:
+        rows: [[7,8,9,10,11],[0,1,2,3,4]]
+        exclude: [hq, lake]
+      values: { battalion: 1, brigade: 2, division: 3, army-corps: 4, army: 5, aa-gun: 3, field-artillery: 3, heavy-artillery: 5, recon: 1, bomber: 3, two-seat-fighter: 3, flying-boat: 3, submarine: 4, destroyer: 2, cruiser: 3, battleship: 4, aircraft-carrier: 5, searchlight: 2 }
+      vocabulary:
+        battalion: { symbols: { 0: "BN", 1: "bn" } }
+        brigade: { symbols: { 0: "BG", 1: "bg" } }
+        division: { symbols: { 0: "DV", 1: "dv" } }
+        army-corps: { symbols: { 0: "AC", 1: "ac" } }
+        army: { symbols: { 0: "AR", 1: "ar" } }
+        aa-gun: { symbols: { 0: "AA", 1: "aa" } }
+        field-artillery: { symbols: { 0: "FA", 1: "fa" } }
+        heavy-artillery: { symbols: { 0: "HA", 1: "ha" } }
+        recon: { symbols: { 0: "RC", 1: "rc" } }
+        bomber: { symbols: { 0: "BO", 1: "bo" } }
+        two-seat-fighter: { symbols: { 0: "TS", 1: "ts" } }
+        flying-boat: { symbols: { 0: "FB", 1: "fb" } }
+        submarine: { symbols: { 0: "SM", 1: "sm" } }
+        destroyer: { symbols: { 0: "DS", 1: "ds" } }
+        cruiser: { symbols: { 0: "CR", 1: "cr" } }
+        battleship: { symbols: { 0: "BS", 1: "bs" } }
+        aircraft-carrier: { symbols: { 0: "CV", 1: "cv" } }
+        searchlight: { symbols: { 0: "SL", 1: "sl" } }
+        hidden: { symbols: { 0: "HH", 1: "hh" } }
 ---
 
 ## Tri-Tactics

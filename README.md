@@ -224,7 +224,11 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 #### 2026-12-05
 - L'Attaque Standard is playable: its army, ranks, combat exceptions, lakes and deployment rows are declared for the engine, and where this page and Wikipedia differ (when an attack is made, a Scout attacking a Scout) both readings are recorded with the one played
-- The Landlord's Game Single Tax page is corrected against the source: the 1906 end applies and the wealthiest player wins, and what stops it playing is the lost CHANCE pack and the unnamed Natural Opportunity spaces
+- Dover Patrol, Aviation and Tri-Tactics are playable. Dover Patrol and Aviation are checked against the transcriptions of their original booklets held by the V&A Museum of Childhood, which correct this site in two places (the Flying Boat moves one square and flies two only over a wall or a mine; Troop Carriers move diagonally as well as straight), and both readings are recorded. Tri-Tactics plays its Value Table as printed
+- Dover Patrol's board draws its Harbour Walls, open at the board's edge
+- The Landlord's Game Single Tax page is corrected against the source: the 1906 end applies and the wealthiest player wins
+- The 1906 Landlord's Game red CHANCE pack (13 cards), its ten Luxuries and the four Natural Opportunity spaces of Single Tax (wages and rent for each) are transcribed from a modern print-and-play replica and recorded as such. 1906 Commercial, Monarch of the World and Single Tax now wait only on engine work
+- A PDF keeps a sentence that introduces a table or list on the same page as it
 
 #### 2026-12-04
 - Chaturaji is rebuilt from Raghunandana and al-Biruni via Murray (1913): the die names the piece, Kings are taken, and the Sinhasana and Chaturaji win. Where the sources leave a rule open, the reading played is recorded

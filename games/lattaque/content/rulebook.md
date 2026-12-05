@@ -45,11 +45,6 @@ engine:
   # Hidden ranks that meet in combat: the combat plugin plays them from the
   # declarations in each variant.
   plugin: combat
-unsupported:
-  _family: "The combat plugin plays hidden ranks meeting in combat (Standard). What each variant below adds is what it still needs."
-  aviation: "Aviation additionally has ten unnumbered auxiliaries and a two-stage reveal - a Searchlight exposes a hidden piece before an anti-aircraft gun may engage it - so revelation is a move type of its own, not a consequence of contact."
-  dover-patrol: "Dover Patrol additionally is capture-the-flag rather than elimination: a separate Flag piece must be seized and carried back to the player's own base, which needs a carried-piece state and a positional win condition."
-  tri-tactics: "Tri-Tactics additionally runs three services on one board with terrain that restricts which service may enter which cell, so movement legality depends on a terrain map as well as the piece."
 ---
 
 # L'Attaque

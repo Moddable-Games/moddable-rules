@@ -7,6 +7,45 @@ parent: lattaque
 win: "Get both Flags — your own and the opponent's — onto your own Base"
 special: "Naval CTF (Capture the Flag) game by H.P. Gibson & Sons. 40 pieces per player plus a separate Flag clip. The Flag starts on the Base inside the walled Harbour; seizing the enemy Flag and conveying it to your own Base wins. The Flying Boat uniquely crosses the Harbour Wall and moves 2 squares; Mine Layers are movable floating mines; Submarines sink all ships except Mine Layers and Motor Torpedo Boats."
 published: true
+playable: true
+disputed:
+  - feature: "How the Flying Boat moves"
+    readings:
+      - source: "This page's Movement section"
+        says: "always two squares in a straight line"
+      - source: "V&A Museum of Childhood, \"Dover Patrol or Naval Tactics\" (O26364): transcription of the rules booklet"
+        says: "one square, or two when it flies over"
+        describes: "It may also fly over a Mine if desired, and makes the move as in Draughts when one piece takes another. To do this it moves two squares really, instead of the usual one."
+    engine: "one square, or two when it flies over"
+    because: "The booklet calls two squares a privilege it is 'not advisable to use ... until necessary, as it gives away the position of the Flying Boat', which only makes sense if one square is its usual move."
+  - feature: "Where each Base lies"
+    readings:
+      - source: "This page's Harbour table"
+        says: "at the Harbour's inner corner (C3 and F10)"
+      - source: "BoardGameGeek, Dover Patrol (boardgame 2606), and the board drawn on this page"
+        says: "on the board's edge"
+        describes: "A Base is shown on two of the opposite edges of the board. The area round each base is protected by a harbour wall."
+    engine: "on the board's edge"
+    because: "The drawn board and BoardGameGeek agree; the table gives no source for the corner squares."
+approximations:
+  - feature: "The gap in the Harbour Wall"
+    source: "V&A Museum of Childhood, \"Dover Patrol or Naval Tactics\" (O26364): transcription of the rules booklet: the Harbour is 'partly surrounded by a wall', and 'once the enemy gets on the extreme edge and can move down into the Harbour, irreparable damage may be done'."
+    engine: "The wall runs along the Harbour's two open faces and leaves one square open at the board's edge, the way in that hint describes; no source gives the gap's width. Pieces do not attack across the wall."
+  - feature: "Setting up"
+    source: "V&A Museum of Childhood, \"Dover Patrol or Naval Tactics\" (O26364): transcription of the rules booklet: pieces are 'arranged at the discretion of the Admiral on his nearest 5 rows, the odd piece ... going on any division of the 6th row'."
+    engine: "Each side's 40 pieces are dealt into those squares at random; the player swaps any two, or moves one to an empty square in the same rows, as often as they like before declaring themselves ready."
+  - feature: "Who moves first"
+    source: "V&A Museum of Childhood, \"Dover Patrol or Naval Tactics\" (O26364): transcription of the rules booklet: the first move 'is usually settled by lot'."
+    engine: "Blue sets up first and moves first."
+  - feature: "A Flag carrier that loses its own attack"
+    source: "V&A Museum of Childhood, \"Dover Patrol or Naval Tactics\" (O26364): transcription of the rules booklet: 'When an attack is successful, the flag is transferred to the vessel making it'."
+    engine: "When the carrier is the attacker and loses, the Flag passes to the piece that beat it, as it does the other way round."
+  - feature: "A Destroyer beside a Mine Layer"
+    source: "V&A Museum of Childhood, \"Dover Patrol or Naval Tactics\" (O26364): transcription of the rules booklet: Mine Layers 'can be sunk only by a destroyer (4) ... any other piece attacking them or (with the exception of another Mine Layer) getting into the attacking position next to them is blown up'."
+    engine: "A Destroyer moving beside a Mine Layer is not blown up, so that it can attack it."
+  - feature: "The Flag on the board"
+    source: "V&A Museum of Childhood, \"Dover Patrol or Naval Tactics\" (O26364): transcription of the rules booklet: the captured Flag is clipped to the carrying piece, so 'its whereabouts are known to all'."
+    engine: "Where each Flag is - home, carried, or adrift on a square - is shown in each side's status line rather than drawn on the piece."
 engine:
   topology:
     type: grid
@@ -14,6 +53,16 @@ engine:
     cols: 8
   render:
     cellSize: 34
+    overlays:
+      # The Harbour Walls, along square edges, open at the board's edge.
+      - type: wall
+        corners: [[9,1],[9,3],[12,3]]
+        stroke: "#2b2b2b"
+        width: 5
+      - type: wall
+        corners: [[3,7],[3,5],[0,5]]
+        stroke: "#2b2b2b"
+        width: 5
     zones:
       fill: sea
       cells:
@@ -53,6 +102,108 @@ engine:
       base: "#c8a832"
       base-stroke: "#9a8020"
   players: [blue, red]
+  pieces:
+    set: mce-dover-patrol
+    fenMap:
+      "FS": wFlagship
+      "fs": bFlagship
+      "VF": wViceFlagship
+      "vf": bViceFlagship
+      "BQ": wBattleSquadron
+      "bq": bBattleSquadron
+      "BS": wBattleship
+      "bs": bBattleship
+      "BC": wBattleCruiser
+      "bc": bBattleCruiser
+      "LC": wLightCruiser
+      "lc": bLightCruiser
+      "DS": wDestroyer
+      "ds": bDestroyer
+      "AC": wAuxiliaryCruiser
+      "ac": bAuxiliaryCruiser
+      "MT": wMotorTorpedoBoat
+      "mt": bMotorTorpedoBoat
+      "PV": wPatrolVessel
+      "pv": bPatrolVessel
+      "ML": wMineLayer
+      "ml": bMineLayer
+      "MS": wMineSweeper
+      "ms": bMineSweeper
+      "SM": wSubmarine
+      "sm": bSubmarine
+      "FB": wFlyingBoat
+      "fb": bFlyingBoat
+      "MI": wMine
+      "mi": bMine
+      "HH": wHidden
+      "hh": bHidden
+  plugins:
+    lattaque:
+      # Row 0 is Red's back row. Lists of two are Blue's, then Red's.
+      attack: arrival
+      army: { flagship: 1, vice-flagship: 1, battle-squadron: 1, battleship: 2, battle-cruiser: 3, light-cruiser: 4, destroyer: 4, auxiliary-cruiser: 4, motor-torpedo-boat: 5, patrol-vessel: 5, mine-layer: 1, mine-sweeper: 2, submarine: 3, flying-boat: 1, mine: 3 }
+      ranks: { flagship: 10, vice-flagship: 9, battle-squadron: 8, battleship: 7, battle-cruiser: 6, light-cruiser: 5, destroyer: 4, auxiliary-cruiser: 3, motor-torpedo-boat: 2, patrol-vessel: 1 }
+      movement: { mine: none, flying-boat: hop }
+      # "It may also fly over a Mine if desired"; it is "the only piece to which the Harbour Wall does not act as a barrier".
+      hopOver: [mine]
+      noAttack: [mine-layer]
+      proximity:
+        # "Any piece, except a Mine Sweeper, Mine Layer or Flying Boat, when moved into the attacking position next to an enemy mine is immediately blown up"
+        - { type: mine, spares: [mine-sweeper, mine-layer, flying-boat] }
+        - { type: mine-layer, spares: [mine-layer, mine-sweeper, submarine, flying-boat, destroyer] }
+      combat:
+        # "Flying Boat Flying Boat, nothing happens"
+        - { attacker: flying-boat, defender: flying-boat, result: neither }
+        # "can be brought down only by a Motor Torpedo Boat (2) or a Destroyer (4) ... When attacked by, or attacking, any other piece ... including the mines - nothing happens"
+        - { attacker: flying-boat, defender: [motor-torpedo-boat, destroyer], result: defender }
+        - { attacker: [motor-torpedo-boat, destroyer], defender: flying-boat, result: attacker }
+        - { attacker: flying-boat, result: neither }
+        - { defender: flying-boat, result: neither }
+        # Mine Layers "can be sunk only by a destroyer (4) ... if attacked by a Mine Sweeper, Submarine or Flying Boat, nothing happens, but any other piece attacking them ... is blown up"
+        - { attacker: destroyer, defender: mine-layer, result: attacker }
+        - { attacker: [mine-sweeper, submarine], defender: mine-layer, result: neither }
+        - { defender: mine-layer, result: defender }
+        # "If a Mine Sweeper ... declares the attack on a mine, the latter is destroyed"
+        - { attacker: mine-sweeper, defender: mine, result: attacker }
+        - { defender: mine, result: defender }
+        # "Submarine attacks Submarine ... nothing happens"; "Submarines sink all ships with the exception of Mine Layers ... and Motor Torpedo Boats (2) which sink them"
+        - { attacker: submarine, defender: submarine, result: neither }
+        - { attacker: motor-torpedo-boat, defender: submarine, result: attacker }
+        - { attacker: submarine, defender: motor-torpedo-boat, result: defender }
+        - { attacker: submarine, result: attacker }
+        - { defender: submarine, result: defender }
+        # Mine Sweepers: "If attacked by a Mine Layer, Flying Boat, or another Mine Sweeper, nothing takes place, but any other piece sinks them"
+        - { attacker: mine-sweeper, defender: mine-sweeper, result: neither }
+        - { defender: mine-sweeper, result: attacker }
+        - { attacker: mine-sweeper, result: defender }
+      walls: [[[9, 1], [9, 3], [12, 3]], [[3, 7], [3, 5], [0, 5]]]
+      flags:
+        base: [[11,2],[0,5]]
+        side: [[6,7,8,9,10,11],[0,1,2,3,4,5]]
+        # "If when carrying a flag the vessel is blown up by a mine ... [it] can be recovered only by a Mine Sweeper"
+        recover: [mine-sweeper]
+      deploy:
+        rows: [[7,8,9,10,11],[0,1,2,3,4]]
+        # "the odd piece (dispossessed of a space by the Flag) going on any division of the 6th row"
+        spare: { rows: [[6],[5]], count: 1 }
+      values: { mine: 4, mine-layer: 5, mine-sweeper: 4, submarine: 7, flying-boat: 6 }
+      vocabulary:
+        flagship: { symbols: { 0: "FS", 1: "fs" } }
+        vice-flagship: { symbols: { 0: "VF", 1: "vf" } }
+        battle-squadron: { symbols: { 0: "BQ", 1: "bq" } }
+        battleship: { symbols: { 0: "BS", 1: "bs" } }
+        battle-cruiser: { symbols: { 0: "BC", 1: "bc" } }
+        light-cruiser: { symbols: { 0: "LC", 1: "lc" } }
+        destroyer: { symbols: { 0: "DS", 1: "ds" } }
+        auxiliary-cruiser: { symbols: { 0: "AC", 1: "ac" } }
+        motor-torpedo-boat: { symbols: { 0: "MT", 1: "mt" } }
+        patrol-vessel: { symbols: { 0: "PV", 1: "pv" } }
+        mine-layer: { symbols: { 0: "ML", 1: "ml" } }
+        mine-sweeper: { symbols: { 0: "MS", 1: "ms" } }
+        submarine: { symbols: { 0: "SM", 1: "sm" } }
+        flying-boat: { symbols: { 0: "FB", 1: "fb" } }
+        mine: { symbols: { 0: "MI", 1: "mi" } }
+        hidden: { symbols: { 0: "HH", 1: "hh" } }
 ---
 
 ## Dover Patrol
@@ -212,4 +363,4 @@ The rulebook includes four shorter variants:
 
 ### Attribution
 
-The “Dover Patrol” or Naval Tactics. Published by H.P. Gibson & Sons Ltd., London. Part of the Gibson hidden-rank warfare series alongside L’Attaque, Aviation, and Tri-Tactics. Public domain rule set. Source: original H.P. Gibson & Sons rulebook (scanned from physical copy).
+The “Dover Patrol” or Naval Tactics. Published by H.P. Gibson & Sons Ltd., London. Part of the Gibson hidden-rank warfare series alongside L’Attaque, Aviation, and Tri-Tactics. Public domain rule set. Source: original H.P. Gibson & Sons rulebook (scanned from physical copy). The engine's rules were checked on 2026-12-05 against the transcription of the original rules booklet in the V&A Museum of Childhood's record for "Dover Patrol or Naval Tactics" (collections.vam.ac.uk/item/O26364/, read through api.vam.ac.uk/v2/museumobject/O26364); where it differs from this page, the readings are recorded under disputed and approximations.

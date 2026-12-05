@@ -146,7 +146,16 @@ export function buildPaginateScript(pageHMm, padMm) {
   // A short paragraph that is nothing but bold or italic text is a label for
   // what follows it, as a heading is: Pathfinder's "Tools and Skill Kits" sat
   // at a page foot with its table overleaf.
-  function isLabel(el) {
+  function isLabel(el, next) {
+    // So is a short sentence ending in a colon, directly before the table or
+    // list it introduces: the Landlord's Game "Land rent table" line sat at a
+    // page foot with its table overleaf.
+    if (el.tagName === 'P' && next) {
+      const text = el.textContent.trim();
+      const introduces = next.tagName === 'TABLE' || /^(UL|OL)$/.test(next.tagName) ||
+        (next.tagName === 'DIV' && next.querySelector && next.querySelector(':scope > table'));
+      if (introduces && text.endsWith(':') && text.length <= 200) return true;
+    }
     if (el.tagName !== 'P' || el.children.length !== 1) return false;
     const only = el.children[0];
     if (!/^(STRONG|EM|B|I)$/.test(only.tagName)) return false;
@@ -173,14 +182,16 @@ export function buildPaginateScript(pageHMm, padMm) {
       // Subheading: keep with next two siblings
       let grp = [el];
       if (i + 1 < children.length) grp.push(children[i + 1]);
+      // A label is left for the group it heads, with what it introduces.
       if (i + 2 < children.length && !isAnyHeading(children[i + 2])
           && !isMajorSectionStart(children[i + 2])
+          && !(i + 3 < children.length && isLabel(children[i + 2], children[i + 3]))
           && fitsWith(grp, children[i + 2])) {
         grp.push(children[i + 2]);
       }
       groups.push({ els: grp, newPage: false });
       i += grp.length;
-    } else if (isLabel(el) && i + 1 < children.length && fitsWith([el], children[i + 1])) {
+    } else if (i + 1 < children.length && isLabel(el, children[i + 1]) && fitsWith([el], children[i + 1])) {
       // A label paragraph stays with what it names
       groups.push({ els: [el, children[i + 1]], newPage: false });
       i += 2;

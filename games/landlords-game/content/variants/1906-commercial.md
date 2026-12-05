@@ -7,7 +7,7 @@ parent: landlords-game
 order: 2
 win: Most wealth at end of game — every Title Deed card and every house counts 100
 special: The first published edition. Adds houses, Chance cards, auctions, Speculation space, railroad monopoly pricing, and section rent doubling.
-unsupported: "Everything but one component is known and could be modelled: $50 franchises at $5 a visit, $75 luxuries counting 100, the $50 jail fine or a double, five wage collections ending the game. The two CHANCE spaces draw from a red pack whose card texts are lost as far as searched (2026-09-27): the published 1906 rules (landlordsgame.info/games/lg-1906/lg-1906_egc-rules.html, Rule 11) say only that the card is followed and returned, the edition's page there carries no card list, and Wikipedia (after Ketcham 2012) records only that the cards bore quotes attributed to Jefferson, Ruskin and Carnegie. It stays unsupported unless an original pack or a transcription of one turns up; a substitute written for play would have to be documented here as invented, not sourced."
+unsupported: "Every component is now known: the red CHANCE pack is transcribed below from a modern replica (see Attribution). What remains is engine work: auctions with first refusal, $50 franchises at $5 a visit with the Municipal Cinch, railroad monopoly fares, houses with the rent table, tax escalation and section doubling, Speculation, $75 luxuries counting 100, the $50 jail fine or a double, and the end after five wage collections. The landlords-game plugin plays the 1904 patent only (moddable-engine#186)."
 engine:
   topology:
     type: track
@@ -79,6 +79,30 @@ Published by the Economic Game Company of New York in 1906, this edition introdu
 
 **Poor House:** A player with no money and no mortgageable property goes here. Throws to move out on the next turn.
 
+### Chance cards
+
+The red pack, as transcribed from a modern replica (see Attribution). Every card is returned to the pack after it is followed. The MISCELLANEOUS pile is the bank.
+
+| Card | Instruction |
+|---|---|
+| $75. Dividends from the Gigantic Steal Combine. | Take $75 from Miscellaneous Pile. |
+| Caught robbing a hen-roost. | Go to Jail! |
+| $50. Your Aunt Jerusha died last month and left you $50. | Take $50 from Miscellaneous Pile. |
+| Caught robbing the public. Sentenced to the Senate. | Put your checker on Wall Street (space free). |
+| They're on to you! Fly for your life! | You have another throw and a move backward. |
+| A little yellow dog. Bow wow! Pay your taxes on him, $5. | Put $5 into Public Treasury. |
+| $25. Rebate on freight rates. Now will you vote right? | Take $25 from Miscellaneous Pile. |
+| $5. Birthday gift from Uncle John. | Take $5 from Miscellaneous Pile. |
+| A kiss. | You have another throw and a move forward. |
+| A baby! Well! Well! | (No instruction.) |
+| $10. Check for $10 with love from Uncle Andrew. This would buy you a nice library. | Take $10 from Miscellaneous Pile. |
+| A drink! Pay your taxes on your whiskey, $5. | Put $5 into Public Treasury. |
+| $100. Salary as Deputy 7th Assistant Doorkeeper of the High Roller Life Insurance Company. | Take $100 from Miscellaneous Pile. |
+
+Each card also carries a quotation (Jefferson, Ruskin, Carnegie, Burns, Henry George, John Z. White and unattributed lines), which changes nothing in play.
+
+**Luxuries** in the same replica, each "Keep this card. It counts 100 at end of game.": A Set of Diamonds, A Winter in the South, A Summer at the Seashore, A Pair of Fast Horses, An Automobile, A Gown from Paris, A Motor Yacht, A Castle on the Hudson, A Trip Abroad, An Airship.
+
 ### Houses
 
 Players may erect up to 3 houses per lot. House rent of $10 per house is paid by any player stopping on that lot, in addition to land rent.
@@ -111,4 +135,4 @@ Scoring: every Title Deed card counts 100; every house counts 100; add cash on h
 
 ### Attribution
 
-1906 Commercial Edition. Rules from the Economic Game Company edition, New York, 1906. Designed by Elizabeth J. Magie. Public domain. Source: landlordsgame.info/rules/lg-1906_rulebook.html (transcription via hoelzl/L3 public repository).
+1906 Commercial Edition. Rules from the Economic Game Company edition, New York, 1906. Designed by Elizabeth J. Magie. Public domain. Source: landlordsgame.info/rules/lg-1906_rulebook.html (transcription via hoelzl/L3 public repository). The Chance and Luxury cards are transcribed (text extracted from the PDF, not retyped) from Tessaria, "The Landlord's Game 1906 Print + Play" (Canva PDF, 31 pages), which describes itself as "a very close replica, but not exact", recreated from the Steam version of the game, itself based on the replica made by yourPlay, LLC (landlords-game.com); its board is "a copy of SG Pottery's with some minor fixes". They are a modern reconstruction, not an original pack: no original card list has been found (searched 2026-09-27).

@@ -7,7 +7,7 @@ parent: landlords-game
 order: 3
 win: "The game ends when one player has received wages five times; the most in cash, cards and houses wins"
 special: "Magie's intended lesson: play mid-game by vote. Land rents fund public acquisition of utilities, railroads, and colleges. Wages rise progressively."
-unsupported: "Single Tax keeps the 1906 rules beneath it, and two of their components are missing. The two CHANCE spaces draw from a red pack whose card texts are lost as far as searched (see 1906 Commercial). Rule 8 sends a player who cannot afford a move to a NATURAL OPPORTUNITY space, which the rules place only as the board's inner corners, and the 1906 board data names no such spaces. The public purchase sequence, Free Colleges, wages and Education cards are all stated, and are tracked for the engine on moddable-engine#186."
+unsupported: "Single Tax keeps the 1906 rules beneath it. Its two missing components are now transcribed from a modern replica: the red CHANCE pack (on 1906 Commercial) and the four Natural Opportunity spaces with their wages and rents (Rule 8 below). It waits on the 1906 engine work (see 1906 Commercial) and on the public purchase sequence, Free Colleges, rising wages and Education cards, all tracked on moddable-engine#186."
 engine:
   topology:
     type: track
@@ -76,10 +76,19 @@ Single Tax mode may be entered at any point during a 1906 Commercial Edition gam
 
 **Rule 8:** The Poor House is eliminated. A player who cannot afford to make a move places their checker on any Natural Opportunity space (inner corners of the board); they collect wages from that space on their next turn, pay rent to the Public Treasury, and then move out normally.
 
+The four Natural Opportunity spaces, as the replica board draws them (see Attribution):
+
+| Space | Inner corner beside | Wages | Rent |
+|---|---|---|---|
+| Timberland ("Margin of Cultivation, No Man's Land") | Mother Earth and Wall Street | $40 | 0 |
+| Farmlands (Graball & Holdup Improvement Co.) | Jail | $60 | $25 |
+| Coal Mines (Wylie Bear, Special Agent, No Trespassing) | Poor House and Central Park | $80 | $50 |
+| Oil Fields (John D. Squeezum, General Manager) | Lord Blueblood's Estate | $100 | $75 |
+
 ### Winning
 
 The Single Tax rules give no end of their own, so the 1906 rule stands: "The game ends when one player has received his wages five times," and "the player who has the most in cash, cards and houses at the end of the game is the winner." Title Deeds are of no value under Single Tax, so the cards that count are Professor cards and luxuries. Magie's point is made by the play rather than by the result: as the Public Treasury fills, the franchises and railroads become free, the colleges are built and wages rise for everyone.
 
 ### Attribution
 
-Single Tax. Rules from the Economic Game Company edition, New York, 1906. Designed by Elizabeth J. Magie. Public domain. Sources: landlordsgame.info/rules/lg-1906_rulebook.html (transcription via hoelzl/L3 public repository); Wikipedia: The Landlord's Game (CC-BY-SA). The rules were re-read against landlordsgame.info/games/lg-1906/lg-1906_egc-rules.html ("THE SINGLE TAX", Rules 1–8) on 2026-12-05: the order of the railroads, the end of the game and the Education cards follow that page.
+Single Tax. Rules from the Economic Game Company edition, New York, 1906. Designed by Elizabeth J. Magie. Public domain. Sources: landlordsgame.info/rules/lg-1906_rulebook.html (transcription via hoelzl/L3 public repository); Wikipedia: The Landlord's Game (CC-BY-SA). The rules were re-read against landlordsgame.info/games/lg-1906/lg-1906_egc-rules.html ("THE SINGLE TAX", Rules 1–8) on 2026-12-05: the order of the railroads, the end of the game and the Education cards follow that page. The Natural Opportunity spaces are read, at 200 dpi, from the board in Tessaria's "The Landlord's Game 1906 Print + Play" (Canva PDF, 31 pages), whose board is "a copy of SG Pottery's with some minor fixes" and which calls itself "a very close replica, but not exact"; the 1906 rules name the spaces only as "(inner corners)".
