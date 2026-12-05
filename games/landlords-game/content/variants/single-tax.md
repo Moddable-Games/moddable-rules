@@ -5,9 +5,9 @@ board: Circular 40-space track
 players: "2–4"
 parent: landlords-game
 order: 3
-win: Collective — all players win when public ownership is complete and wages are maximised
+win: "The game ends when one player has received wages five times; the most in cash, cards and houses wins"
 special: "Magie's intended lesson: play mid-game by vote. Land rents fund public acquisition of utilities, railroads, and colleges. Wages rise progressively."
-unsupported: "Fully described, and blocked on engine capability rather than content (moddable-engine#186): all players win together, which no win condition models, and the Public Treasury buys out the utilities and railroads in a fixed sequence as its fund fills, then raises wages, which needs a treasury that acts on its own."
+unsupported: "Single Tax keeps the 1906 rules beneath it, and two of their components are missing. The two CHANCE spaces draw from a red pack whose card texts are lost as far as searched (see 1906 Commercial). Rule 8 sends a player who cannot afford a move to a NATURAL OPPORTUNITY space, which the rules place only as the board's inner corners, and the 1906 board data names no such spaces. The public purchase sequence, Free Colleges, wages and Education cards are all stated, and are tracked for the engine on moddable-engine#186."
 engine:
   topology:
     type: track
@@ -63,23 +63,23 @@ Single Tax mode may be entered at any point during a 1906 Commercial Edition gam
 
 **Rule 5:** D.F. Hogg's Game Preserves and Lord Blueblood's Estate are reserved as sites for Free Colleges. The Jail penalty for landing on these spaces remains in effect until the Free Colleges are built.
 
-**Rule 6 — Public acquisition sequence**, triggered by each $50 increment added to the Public Treasury:
+**Rule 6 — Public acquisition sequence.** The Public Treasury's cash from land rents and fines buys, at each $50:
 
 1. First $50: buy out Soakum Lighting System — that space becomes free to all players.
 2. Next $50: buy out Slambang Trolley — free.
-3. Subsequent $50 increments: each railroad in sequence — free.
+3. Each further $50: the next railroad, P.D.Q. R.R. first, then Gee Whiz R.R., "and so on around the board until all the railroads are free."
 4. Then: Free College built on Lord Blueblood's Estate (Jail penalty annulled for that space).
 5. Then: Free College built on D.F. Hogg's Game Preserves (Jail penalty annulled for that space).
-6. Then: wages raised to $110 at MOTHER EARTH. Each subsequent $50 in the Public Treasury raises wages a further $10.
+6. Then: "WAGES ARE RAISED TO $110." Wages rise a further $10 for every further $50 in the Public Treasury, "until the end of the game."
 
-**Rule 7:** After the first Free College is built, players stopping there may draw Education cards. Four Education cards may be exchanged for one Professor card, which counts 100 at the end of the game.
+**Rule 7:** After the first Free College is built, a player stopping there "takes a blue card marked Education and when he gets four of these cards he exchanges them for a card marked Professor". The Professor card "counts him 100 at the end of the game." The rules give the Education card no other text or effect.
 
 **Rule 8:** The Poor House is eliminated. A player who cannot afford to make a move places their checker on any Natural Opportunity space (inner corners of the board); they collect wages from that space on their next turn, pay rent to the Public Treasury, and then move out normally.
 
 ### Winning
 
-The Single Tax mode has no individual winner. The game demonstrates Henry George's single-tax principle through play: as the Public Treasury accumulates and acquires utilities, railroads, and colleges, necessities become free, wages rise, and the burden of taxation shifts from labour and consumption to land alone. The collective end state — all utilities and railroads publicly owned, wages at their maximum, colleges built — is the win condition for all players.
+The Single Tax rules give no end of their own, so the 1906 rule stands: "The game ends when one player has received his wages five times," and "the player who has the most in cash, cards and houses at the end of the game is the winner." Title Deeds are of no value under Single Tax, so the cards that count are Professor cards and luxuries. Magie's point is made by the play rather than by the result: as the Public Treasury fills, the franchises and railroads become free, the colleges are built and wages rise for everyone.
 
 ### Attribution
 
-Single Tax. Rules from the Economic Game Company edition, New York, 1906. Designed by Elizabeth J. Magie. Public domain. Sources: landlordsgame.info/rules/lg-1906_rulebook.html (transcription via hoelzl/L3 public repository); Wikipedia: The Landlord's Game (CC-BY-SA).
+Single Tax. Rules from the Economic Game Company edition, New York, 1906. Designed by Elizabeth J. Magie. Public domain. Sources: landlordsgame.info/rules/lg-1906_rulebook.html (transcription via hoelzl/L3 public repository); Wikipedia: The Landlord's Game (CC-BY-SA). The rules were re-read against landlordsgame.info/games/lg-1906/lg-1906_egc-rules.html ("THE SINGLE TAX", Rules 1–8) on 2026-12-05: the order of the railroads, the end of the game and the Education cards follow that page.
