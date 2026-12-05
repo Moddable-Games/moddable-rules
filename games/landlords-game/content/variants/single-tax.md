@@ -7,7 +7,26 @@ parent: landlords-game
 order: 3
 win: "The game ends when one player has received wages five times; the most in cash, cards and houses wins"
 special: "Magie's intended lesson: play mid-game by vote. Land rents fund public acquisition of utilities, railroads, and colleges. Wages rise progressively."
-unsupported: "Single Tax keeps the 1906 rules beneath it. Its two missing components are now transcribed from a modern replica: the red CHANCE pack (on 1906 Commercial) and the four Natural Opportunity spaces with their wages and rents (Rule 8 below). It waits on the 1906 engine work (see 1906 Commercial) and on the public purchase sequence, Free Colleges, rising wages and Education cards, all tracked on moddable-engine#186."
+playable: true
+approximations:
+  - feature: "Voting the Single Tax in"
+    source: "landlordsgame.info, \"Landlord's Game - Electric Game Company Rules\" (lg-1906_egc-rules.html), \"THE SINGLE TAX\": 'they may at any time during the game put the single tax into operation by a vote of at least two of the players.'"
+    engine: "The game starts under the 1906 rules. On his turn, before throwing, a player may vote for the Single Tax; it is in operation once two players have voted."
+  - feature: "The last two railroads"
+    source: "landlordsgame.info, \"Landlord's Game - Electric Game Company Rules\" (lg-1906_egc-rules.html), \"THE SINGLE TAX\": Rule 6 (b), 'SLAMBANG TROLLEY; then P.D.Q.R.R.; then GEE WIZZ R. R., and so on around the board until all the railroads are free.'"
+    engine: "P.D.Q. R.R. then Gee Whiz R.R. runs backward round the board, so the public goes on that way: Shooting Star R.R., then Royal Rusher R.R."
+  - feature: "What counts towards the public purchases"
+    source: "landlordsgame.info, \"Landlord's Game - Electric Game Company Rules\" (lg-1906_egc-rules.html), \"THE SINGLE TAX\": Rule 6 (a), 'When the cash in the PUBLIC TREASURY from land rents and fines amounts to $50'; Rule 4, 'The bid money (or rent) is paid into the PUBLIC TREASURY.'"
+    engine: "Land rents, fines, Natural Opportunity rents and bids for the right to build count; other money paid into the Treasury (a card's sale price, a Chance card's tax) does not."
+  - feature: "Building"
+    source: "landlordsgame.info, \"Landlord's Game - Electric Game Company Rules\" (lg-1906_egc-rules.html), \"THE SINGLE TAX\": Rule 4, a player 'may erect a house on any unimproved lot he chooses ... provided no other player bids against him for the privilege of building there.'"
+    engine: "One house to a lot, on a lot with none. A player landing on an unimproved lot may build there at once. A player building elsewhere names the lot before his throw; the others may bid for the privilege from $5, and the builder may build at the highest bid, or the highest bidder builds. Building on one's own lots under Rule 14 is not offered once the Single Tax is in operation."
+  - feature: "Natural Opportunity spaces"
+    source: "landlordsgame.info, \"Landlord's Game - Electric Game Company Rules\" (lg-1906_egc-rules.html), \"THE SINGLE TAX\": Rule 8, 'he puts his checker upon any NATURAL OPPORTUNITY space (inner corners) he may choose, back of the space to which his throw would bring him.'"
+    engine: "Any of the four may be chosen. Moving out, the player counts from the board corner the space stands beside. The wages collected there do not count towards the five that end the game."
+  - feature: "What counts at the end"
+    source: "landlordsgame.info, \"Landlord's Game - Electric Game Company Rules\" (lg-1906_egc-rules.html), \"THE SINGLE TAX\": 'with the exception that the Title Deeds are of no value'; Rule 7, the Professor card 'counts him 100 at the end of the game.'"
+    engine: "Once the Single Tax is in operation Title Deeds count nothing; charters, the Broker's License, luxuries, Professor cards and houses count 100 each."
 engine:
   topology:
     type: track
@@ -17,26 +36,46 @@ engine:
   surface:
     base: parchment
     colors:
-      board: "#f0e4c8"
-      border: "#5a4a30"
-      inner-bg: "#f0e4c8"
-      space-stroke: "#5a4a30"
-      corner-stroke: "#5a4a30"
-      text: "#3a2a15"
-      title-text: "#3a2a15"
-      lot: "#f0e4c8"
-      necessity: "#f0e4c8"
-      railroad: "#f0e4c8"
-      franchise: "#f0e4c8"
-      luxury: "#f0e4c8"
-      legacy: "#f0e4c8"
-      go-to-jail: "#e8d8b8"
-      corner: "#e8d8b8"
-  render:
-    overflow: visible
+      board: "#f5edd5"
+      border: "#6b2020"
+      inner-bg: "#f8f4e8"
+      space-stroke: "#3a3020"
+      corner-stroke: "#3a3020"
+      text: "#2a2015"
+      title-text: "#2a2015"
+      lot: "#6a9a50"
+      necessity: "#7aaac0"
+      railroad: "#d4889a"
+      franchise: "#d4c060"
+      chance: "#cc3030"
+      luxury: "#d4889a"
+      special: "#7aaac0"
+      go-to-jail: "#d4883a"
+      corner: "#d4c898"
+      broker: "#d4c060"
   content:
     source: landlords-game-boards.json
-    board: 1904-patent
+    board: 1906-egc
+  plugins:
+    landlords-game:
+      extends: 1906-commercial
+      singleTax:
+        # "they may at any time during the game put the single tax into operation by a vote of at least two of the players."
+        vote: 2
+        # Rule 6: each $50 in the PUBLIC TREASURY buys, in turn, "SOAKUM LIGHTING SYSTEM", "SLAMBANG TROLLEY; then P.D.Q.R.R.; then GEE WIZZ R. R., and so on around the board until all the railroads are free"; then a Free College on LORD BLUEBLOOD'S ESTATE, then one on HOGG'S GAME PRESERVES; then "WAGES ARE RAISED TO $110 ... raising wages $10 for every $50".
+        fund: 50
+        purchases: [13, 27, 35, 25, 15, 5]
+        colleges: [30, 4]
+        wagesFrom: 110
+        wageStep: 10
+        # Rule 7: "when he gets four of these cards he exchanges them for a card marked Professor"
+        education: 4
+        # Rule 8, the four inner corners, read from the replica board (see Attribution). corner: the board corner each stands beside, which a player counts his move out from.
+        naturalOpportunities:
+          - { name: Timberland, corner: 40, wages: 40, rent: 0 }
+          - { name: Farmlands, corner: 10, wages: 60, rent: 25 }
+          - { name: Coal Mines, corner: 20, wages: 80, rent: 50 }
+          - { name: Oil Fields, corner: 30, wages: 100, rent: 75 }
 ---
 
 ## Single Tax

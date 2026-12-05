@@ -5,9 +5,16 @@ board: Circular 40-space track
 players: "2–6"
 parent: landlords-game
 order: 5
-win: Demonstration only — the landlord inevitably wins
+win: "Played to the 1906 end; the demonstration is that the landlord wins"
 special: "One player gets all land, others get all other advantages and $100 each. The landlord receives no wages. Proves Magie's thesis: the land monopolist is monarch of the world."
-unsupported: "Plays on the 1906 board with the 1906 rules beneath it, whose red CHANCE pack is now transcribed on 1906 Commercial from a modern replica. It waits on the same engine work as 1906 Commercial (moddable-engine#186)."
+playable: true
+approximations:
+  - feature: "Who is the landlord, and how the other advantages are shared"
+    source: "landlordsgame.info, \"Landlord's Game - Electric Game Company Rules\" (lg-1906_egc-rules.html), \"THE MONARCH OF THE WORLD\": 'giving to one player all of the land and giving to the other players all other advantages of the game.'"
+    engine: "The first seat is the landlord and holds all 22 Title Deeds. The other green cards (the six franchises and the Broker's License) are dealt round the other players. There is no buying round at the start."
+  - feature: "The end"
+    source: "landlordsgame.info, \"Landlord's Game - Electric Game Company Rules\" (lg-1906_egc-rules.html), \"THE MONARCH OF THE WORLD\": 'let the game proceed under the rules with the exception that the landlord gets no wages.'"
+    engine: "The 1906 end stands (see 1906 Commercial): the landlord never draws wages, so the game ends when another player has received his wages five times."
 engine:
   topology:
     type: track
@@ -37,6 +44,11 @@ engine:
   content:
     source: landlords-game-boards.json
     board: 1906-egc
+  plugins:
+    landlords-game:
+      extends: 1906-commercial
+      # "let him do so by giving to one player all of the land and giving to the other players all other advantages of the game. Provide each player with $100 at the start and let the game proceed under the rules with the exception that the landlord gets no wages."
+      monarch: { landlord: 0, cash: 100 }
 ---
 
 ## Monarch of the World
@@ -47,20 +59,20 @@ Monarch of the World is a pedagogical demonstration from the 1906 Economic Game 
 
 ### Setup
 
-- One player takes the role of the Landlord and holds all 22 Title Deed cards from the start of the game.
-- All remaining players take all other advantages — houses, utilities, railroads, and Chance cards — and each begin with $100 in cash.
-- The Landlord receives no wages from MOTHER EARTH and begins with no cash.
+The rules give the whole of it in a paragraph: "If a person wishes to prove this assertion ... let him do so by giving to one player all of the land and giving to the other players all other advantages of the game. Provide each player with $100 at the start and let the game proceed under the rules with the exception that the landlord gets no wages."
+
+- One player, the Landlord, holds all 22 Title Deeds.
+- The other players hold every other card: the franchises, the railroads and the Broker's License.
+- Every player, the Landlord included, starts with $100.
 
 ### Rules
 
-Play proceeds under 1906 Commercial Edition rules with the starting positions above. The Landlord charges rent on every lot space, since they own all lots from the beginning. Other players control all non-land assets — houses, utilities, and railroads — and begin with starting cash.
+Play proceeds under the 1906 Commercial Edition rules, except that the Landlord receives no wages.
 
 ### Winning
 
-The demonstration is designed to reach a predetermined conclusion. Despite holding no wages and no starting cash, the Landlord collects rent every time another player lands on any lot space — which is every lot on the board. The accumulation of rent income outweighs all other advantages over the course of the game, and the Landlord wins. The game typically runs to its conclusion more quickly than a standard game.
-
-The purpose of the demonstration is to make visible, through play, the Georgist argument that land monopoly is the root cause of economic inequality — that the holder of all land is inevitably the Monarch of the World.
+The game ends, as under the 1906 rules, when one player has received his wages five times, and the most in cash, cards and houses wins. The Landlord draws no wages, so it is always another player who brings the end. "By this simple method one can satisfy himself of the truth of the assertion that the land monopolist is monarch of the world. The remedy is the Single Tax."
 
 ### Attribution
 
-Monarch of the World. Rules from the Economic Game Company edition, New York, 1906. Designed by Elizabeth J. Magie. Public domain. Source: landlordsgame.info/rules/lg-1906_rulebook.html (transcription via hoelzl/L3 public repository).
+Monarch of the World. Rules from the Economic Game Company edition, New York, 1906. Designed by Elizabeth J. Magie. Public domain. Source: landlordsgame.info/rules/lg-1906_rulebook.html (transcription via hoelzl/L3 public repository), re-read against landlordsgame.info/games/lg-1906/lg-1906_egc-rules.html on 2026-12-05: every player, the Landlord included, starts with $100.

@@ -229,6 +229,9 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 - How each L'Attaque game ends where its source is silent is recorded: Dover Patrol is drawn once neither side can ever get its own Flag back, Aviation and Tri-Tactics count a side with no move as beaten, and no game has a move limit
 - The Landlord's Game Single Tax page is corrected against the source: the 1906 end applies and the wealthiest player wins
 - The 1906 Landlord's Game red CHANCE pack (13 cards), its ten Luxuries and the four Natural Opportunity spaces of Single Tax (wages and rent for each) are transcribed from a modern print-and-play replica and recorded as such. 1906 Commercial, Monarch of the World and Single Tax now wait only on engine work
+- The Landlord's Game 1906 Commercial, Monarch of the World and Single Tax are playable. Each page records how the engine reads what the 1906 rules leave open (auction order, the Jail corner, the official pass, the Single Tax vote and railroad order) and what it does not offer (bargains, borrowing, prolonging the game)
+- The 1906 rules are re-read against the Economic Game Company text: the game ends when a player has drawn his wages five times, a player who will not buy the Luxury moves backward, houses cost $100, and land rent doubles by section. Monarch of the World gives every player, the Landlord included, $100 and invents no other advantages
+- Single Tax draws the 1906 board it is played on, and Timberland's rent is $0 as the replica prints it
 - A PDF keeps a sentence that introduces a table or list on the same page as it
 
 #### 2026-12-04

@@ -197,10 +197,7 @@ for (const family of families) {
 const BACKLOG = new Set([
   'chess/crazy-38s',
   'econopoly/standard',
-  'landlords-game/1906-commercial',
-  'landlords-game/monarch-of-the-world',
   'landlords-game/prosperity',
-  'landlords-game/single-tax',
 ]);
 const UNDECLARED = /^(\S+): not playable and not in the family's unsupported map/;
 
