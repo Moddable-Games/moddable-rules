@@ -222,6 +222,10 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 ## Changelog
 
+#### 2026-12-05
+- L'Attaque Standard is playable: its army, ranks, combat exceptions, lakes and deployment rows are declared for the engine, and where this page and Wikipedia differ (when an attack is made, a Scout attacking a Scout) both readings are recorded with the one played
+- The Landlord's Game Single Tax page is corrected against the source: the 1906 end applies and the wealthiest player wins, and what stops it playing is the lost CHANCE pack and the unnamed Natural Opportunity spaces
+
 #### 2026-12-04
 - Chaturaji is rebuilt from Raghunandana and al-Biruni via Murray (1913): the die names the piece, Kings are taken, and the Sinhasana and Chaturaji win. Where the sources leave a rule open, the reading played is recorded
 - Tamerlane is rebuilt from Murray's great chess (pp. 344–5): allotted Pawns, the Pawns' Pawn, the King's change of place and the citadels. Its files are Murray's a–k, with the citadels at x9 and y2, and its three disagreeing arrangements are recorded
