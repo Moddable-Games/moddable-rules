@@ -46,6 +46,9 @@ approximations:
   - feature: "The Flag on the board"
     source: "V&A Museum of Childhood, \"Dover Patrol or Naval Tactics\" (O26364): transcription of the rules booklet: the captured Flag is clipped to the carrying piece, so 'its whereabouts are known to all'."
     engine: "Where each Flag is - home, carried, or adrift on a square - is shown in each side's status line rather than drawn on the piece."
+  - feature: "A game neither side can win"
+    source: "V&A Museum of Childhood, \"Dover Patrol or Naval Tactics\" (O26364): transcription of the rules booklet: 'The winning player, however, must have his own flag on his own base, otherwise the game is drawn.' The booklet gives no end for a game neither side can win."
+    engine: "Drawn as soon as neither side can ever get its own Flag back: an enemy ship holds it that nothing left on that side can sink, counting any other enemy ship it could be handed on to, or a mine left it adrift and no Mine Sweeper remains to lift it. The check counts only the pieces left on each side, never where they stand, so it never ends a game either side could still win. A game that is blocked but could still be won is left to the players: there is no move limit, because no source gives one."
 engine:
   topology:
     type: grid

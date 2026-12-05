@@ -21,6 +21,9 @@ approximations:
   - feature: "What a table symbol means away from the coast or river"
     source: "The Value Table key: & is a coastline special, * depends on element, # and + apply only on a River space or with the Coastline between."
     engine: "Elsewhere each of them means nothing happens. For *, a square is sea or land by its own element, a river square counting as land under anything but a ship."
+  - feature: "A side that cannot move"
+    source: "This page's Win Conditions: the first player to occupy the opponent's H.Q. with a Land Infantry piece, or the opponent's Lake with a Ship, wins. It says nothing of a side left with no move."
+    engine: "A side with no move on its turn loses, as in L'Attaque. A game that is blocked but could still be won is left to the players: there is no move limit, because no source gives one."
 engine:
   topology:
     type: grid

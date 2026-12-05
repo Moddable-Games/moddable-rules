@@ -34,6 +34,9 @@ approximations:
   - feature: "A Searchlight that is attacked"
     source: "V&A Museum of Childhood, \"Aviation, The Aerial Tactics Game of Attack and Defence\" (O26367): transcription of the instructions booklet: a Searchlight attacks 'with the object of discovering the identity of the opposing piece ... The latter also applies when a searchlight is attacked'."
     engine: "Both pieces are shown and nothing else happens, unless the attacker is a Scout."
+  - feature: "A side that cannot move"
+    source: "V&A Museum of Childhood, \"Aviation, The Aerial Tactics Game of Attack and Defence\" (O26367): transcription of the instructions booklet: the game is won by landing a Troop Carrier on the enemy Aerodrome, and a side that has lost both Troop Carriers 'cannot win, and at best can only hope to do the same to his opponent and make the game a draw'. The booklet says nothing of a side left with no move."
+    engine: "A side with no move on its turn loses, as in L'Attaque. Both sides without Troop Carriers is a draw. A game that is blocked but could still be won (a gun line no Bomber is left to break) is left to the players: there is no move limit, because no source gives one."
 engine:
   topology:
     type: grid
