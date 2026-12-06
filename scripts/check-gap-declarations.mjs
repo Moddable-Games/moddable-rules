@@ -190,14 +190,13 @@ for (const family of families) {
   }
 }
 
-// Seven variants are unplayable with no reason recorded, and writing a reason
+// Two variants are unplayable with no reason recorded, and writing a reason
 // means finding out why rather than guessing. They are a shrink-only ratchet:
 // the backlog stays visible, cannot grow, and every one that gets a reason
 // lowers the number for good. Anything that is not that class fails outright.
 const BACKLOG = new Set([
   'chess/crazy-38s',
   'econopoly/standard',
-  'landlords-game/prosperity',
 ]);
 const UNDECLARED = /^(\S+): not playable and not in the family's unsupported map/;
 
