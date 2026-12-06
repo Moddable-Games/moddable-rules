@@ -10,8 +10,8 @@ special: "Fog-of-war chess. Each player sees only their own pieces. A referee ma
 approximations:
   - feature: "referee announcements"
     source: "The rulebook's own Rules section, following the standard description: a referee arbitrates on a master board and both players hear every announcement - that a move was illegal, that a capture happened and on which square, the direction of a check (rank, file, small diagonal, large diagonal), and whether a pawn try is available."
-    engine: "Visibility is modelled - each player sees only their own pieces, and the engine refusing an illegal move is the referee's ruling on that move. None of the announcements are made, so neither player learns anything from the opponent's attempts, captures or checks. Deduction, which is the skill the variant is played for, has less to work with."
-    blocker: "A referee is a third participant that is neither seat, and nothing in the engine has that shape. moddable-engine#155 decision 4."
+    engine: "Visibility is modelled - each player sees only their own pieces and tries moves on their own board, and the engine answers a try the master board refuses with \"Illegal move\", which is the referee's ruling on it. The illegal ruling goes only to the player who tried, and none of the other announcements are made, so neither player learns anything from the opponent's attempts, captures or checks. Deduction, which is the skill the variant is played for, has less to work with."
+    blocker: "Not built yet rather than not possible: Phantom Go's referee announces captures from inside its plugin, keeping each announcement in the game state with the seats that hear it, and Kriegspiel's announcements could be made the same way."
 engine:
   topology:
     type: grid
