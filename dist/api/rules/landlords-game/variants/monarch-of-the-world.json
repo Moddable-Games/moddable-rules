@@ -4,9 +4,9 @@
   "title": "Monarch of the World",
   "players": "2–6",
   "board": "Circular 40-space track",
-  "win": "Demonstration only — the landlord inevitably wins",
+  "win": "Played to the 1906 end; the demonstration is that the landlord wins",
   "special": "One player gets all land, others get all other advantages and $100 each. The landlord receives no wages. Proves Magie's thesis: the land monopolist is monarch of the world.",
-  "playable": false,
+  "playable": true,
   "order": 5,
   "designer": null,
   "category": null,
@@ -45,6 +45,15 @@
     "content": {
       "source": "landlords-game-boards.json",
       "board": "1906-egc"
+    },
+    "plugins": {
+      "landlords-game": {
+        "extends": "1906-commercial",
+        "monarch": {
+          "landlord": 0,
+          "cash": 100
+        }
+      }
     }
   },
   "diagram": {

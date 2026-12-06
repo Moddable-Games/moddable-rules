@@ -15,11 +15,11 @@ Designed by Steven Streetman (2010). Spartan Chess is asymmetric: White commands
 | Piece | Count | Movement |
 |---|---|---|
 | King | 2 | 1 square in any direction |
-| Warlord | 1 | Jumps as a Knight or steps 1 square in any direction (Knight + King compound) |
-| General | 2 | Slides diagonally as a Bishop, or steps 1 square in any direction (Bishop + King compound) |
-| Lieutenant | 2 | Slides orthogonally as a Rook, OR jumps as a Knight (not both in one move) |
-| Captain | 2 | Moves 1 or 2 squares orthogonally in any direction (does not slide beyond 2) |
-| Hoplite | 8 | Moves 1 square straight forward; captures 1 square diagonally forward; OR moves 1 square sideways (not both in one move). Promotes on rank 8. |
+| General | 1 | Slides orthogonally as a Rook, or steps 1 square diagonally (Rook + King) |
+| Warlord | 1 | Slides diagonally as a Bishop, or jumps as a Knight (Bishop + Knight) |
+| Lieutenant | 2 | Moves 1 or 2 squares diagonally, jumping over a piece on the first; may also move (not capture) 1 square sideways |
+| Captain | 2 | Moves 1 or 2 squares orthogonally, jumping over a piece on the first |
+| Hoplite | 8 | Moves (not captures) 1 square diagonally forward; captures 1 square straight forward. On its first move it may instead move 2 squares diagonally forward, jumping over a piece between |
 
 ### Starting Positions
 
@@ -31,48 +31,36 @@ Designed by Steven Streetman (2010). Spartan Chess is asymmetric: White commands
 
 **Black (Spartan):**
 ```
-8 Lt Wr Gn Kg Kg Gn Wr Lt
+8 Lt Gn Kg Cp Cp Kg Wr Lt
 7 Ho Ho Ho Ho Ho Ho Ho Ho
 ```
-Rank 8 from a to h: Lieutenant, Warlord, General, King, King, General, Warlord, Lieutenant.
-Rank 7: 8 Hoplites.
+Rank 8 from a to h: Lieutenant, General, King, Captain, Captain, King, Warlord, Lieutenant.
+Rank 7: 8 Hoplites. The Persians always move first.
 
 ### Check Rules — The Dual-King Mechanic
 
-The Spartan check system differs completely from standard chess:
+The Spartan check system differs from standard chess:
 
-- **Both Spartan Kings must be simultaneously in check** before Black is considered to be in check. A single Spartan King under attack does not constitute check.
-- Black must not end a move with both Kings simultaneously attacked.
-- If only one Spartan King is attacked, Black may ignore it and make any legal move (including moves that keep that one King under attack).
-- If both Spartan Kings are simultaneously attacked, Black is in check and must resolve it on the next move.
+- **Both Spartan Kings must be attacked at once** ("duple check") before Black is in check. A single Spartan King under attack is not check, and that King may be captured.
+- Black may not make a move that leaves both Kings attacked.
+- Once one Spartan King has been captured, the other is under the standard check rules.
 
-**Checkmate:** Black is checkmated when both Kings are simultaneously in check and no legal move resolves it. Black loses.
+### Winning
 
-**Win by capture:** If the Persian player captures one Spartan King, Black is reduced to one King, and standard single-King check rules then apply to the remaining King.
-
-### Persian Win Condition
-
-White wins by:
-1. Checkmating Black (both Kings simultaneously in check with no legal escape), OR
-2. Capturing one Spartan King (after which the remaining King is under standard check rules and must be checkmated).
-
-### Spartan Win Condition
-
-Black wins by checkmating the single Persian King under standard chess rules.
+White wins by capturing one Spartan King and checkmating the other, or by a duple check from which neither King can be removed. Black wins by checkmating the Persian King.
 
 ### Stalemate
 
-- Persian stalemate (White has no legal move): White loses.
-- Spartan stalemate (Black has no legal move but not in check): Draw.
+As in orthodox chess: a stalemate is a draw, for either side.
 
-### Hoplite Promotion
+### Promotion
 
-A Hoplite reaching rank 8 promotes to any Spartan piece (Warlord, General, Lieutenant, or Captain) — not to a King.
+A Persian Pawn reaching rank 8 promotes as in orthodox chess. A Hoplite reaching rank 1 promotes to any Spartan piece: General, Warlord, Lieutenant, Captain, or a King, but a King only while Black has a single King left.
 
 ### Castling and En Passant
 
-White may castle under standard FIDE conditions. Black has no castling privilege. En passant applies to Hoplites in the same way as standard Pawns (a Hoplite that moved two squares forward may be captured en passant on the following move — noting that Hoplites have no double first-move step in standard Spartan Chess, so en passant opportunities are rare).
+White may castle under standard FIDE conditions. Black cannot castle. There is no en passant, for either side.
 
-### Attribution
+### Sources
 
-Designed by Steven Streetman. Published 2010. Official rules at spartanchess.com. Public domain rule set.
+PyChess, *Spartan* (pychess.org/variants/spartan); Fairy-Stockfish, `spartan_variant()` in src/variant.cpp, which cites chessvariants.com/rules/spartan-chess. Both agree on the setup and every piece. Designed by Steven Streetman, 2010.

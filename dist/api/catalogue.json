@@ -1,5 +1,5 @@
 {
-  "generated": "2026-09-27",
+  "generated": "2026-12-06",
   "stats": {
     "totalGames": 46,
     "totalVariants": 296,
@@ -215,7 +215,7 @@
           "players": "2",
           "board": "24-point board",
           "win": "Bear off all 15 pieces before your opponent",
-          "special": "2 extra checkers placed on the 23-point create a slower, more complex opening than standard Backgammon."
+          "special": "2 checkers placed on the 23-point, taken from the 6-point and midpoint, create a slower, more complex opening than standard Backgammon."
         },
         {
           "slug": "chouette",
@@ -509,7 +509,7 @@
       "players": "4",
       "duration": "45–120 min",
       "age": "10+",
-      "tagline": "The ancient Indian game of the Mahabharata — three long dice, super-pieces, and split throws",
+      "tagline": "The ancient Indian game of the Mahabharata: three long dice, super-pieces and split throws",
       "type": "classic",
       "status": "live",
       "updated": "2026-06-18",
@@ -819,8 +819,8 @@
           "title": "Chak",
           "players": "2",
           "board": "9×9",
-          "win": "Checkmate or Temple Capture",
-          "special": "Mesoamerican-themed chess on a 9×9 board. Win by mating the Ajaw or landing your promoted Ajaw on the opponent's temple square. Pieces promote when crossing the river. Designed by Couch Tomato, 2021."
+          "win": "Checkmate, stalemate, or the Divine King on the enemy altar",
+          "special": "Maya-themed chess on a 9×9 board. The King and Pawns promote on reaching the river, the middle rank, and may not go back behind it. The Divine King wins by reaching the enemy altar. Designed by Couch Tomato, 2021."
         },
         {
           "slug": "chancellor-chess",
@@ -851,8 +851,8 @@
           "title": "Chennis",
           "players": "2",
           "board": "7×7",
-          "win": "Pawn reaches opponent baseline",
-          "special": "Tennis-themed chess on a 7×7 board. Win by advancing a Pawn to the opponent's back rank. A net across rank 4 prevents most pieces from crossing. Knights may jump the net freely. Designed by Couch Tomato, 2021."
+          "win": "Checkmate, or stalemate the opponent",
+          "special": "Tennis-themed chess on a 7×7 board. Every piece but the King turns into its partner after each move, captured pieces drop back as either face, and each King keeps to its own court and the net. Designed by Couch Tomato, 2021."
         },
         {
           "slug": "chigorin",
@@ -1036,7 +1036,7 @@
           "players": "2",
           "board": "5×9 double Alquerque",
           "win": "Checkmate",
-          "special": "Chess variant on the double Alquerque board used in Fanorona (the traditional Malagasy game of Madagascar). Captures are by approach and withdrawal, not replacement: moving toward an enemy piece captures it; moving away from an enemy piece also captures it. If a capture is available, it must be made. Stalemate is a loss. No castling; no en passant; Pawn promotes only to previously captured pieces. Created by Peter Aronson, 2004."
+          "special": "Chess on the 5×9 Alquerque board of Fanorona, with Fanorona's capture: by approach and withdrawal, never by replacement, taking only the first piece in the line. A piece that moves so that it could capture must capture. Stalemate is a loss; no castling, double step or en passant; a Pawn promotes only to a piece its side has lost. Created by Peter Aronson, 2004."
         },
         {
           "slug": "fischer-random",
@@ -1058,9 +1058,9 @@
           "slug": "flip-chess",
           "title": "Flip Chess",
           "players": "2",
-          "board": "38 squares (unusual shape)",
-          "win": "Bare King loses",
-          "special": "Chess variant on a 38-square board with an unusual shape, created by John William Brown, author of Meta-Chess, as an entry in Hans Bodlaender's 38-challenge (chessvariants.com/38.dir/flip.html, page created 1998-01-05). The mechanic it is named for: a non-King piece may transform into the corresponding piece of the other side at the end of its move. Pawns promote to Princes on the final rank, not Queens. 'Bare king loses' - a player whose King is the only piece remaining loses immediately, whether or not they are in check. A companion Flip Shogi adds drops of captured pieces."
+          "board": "38 squares (7×6 without corners)",
+          "win": "Checkmate; a bare King loses",
+          "special": "Chess variant on a 38-square board (7x6 without its corners), created by John William Brown, author of Meta-Chess, as an entry in Hans Bodlaender's 38-challenge (chessvariants.com/38.dir/flip.html, page created 1998-01-05). Every piece but the King is a two-sided counter: Bishop/Rook, Fers/Knight, Pawn/Berlin Pawn. A piece may flip over at the end of its move, or as a move in itself. Pawns promote to Princes (a non-royal King) on the last rank. A bare King loses. A companion Flip Shogi adds drops of captured pieces."
         },
         {
           "slug": "fog-of-war",
@@ -1075,8 +1075,8 @@
           "title": "Four-Handed Chess (Chaturaji)",
           "players": 4,
           "board": "8×8",
-          "win": "Accumulate the most points from captures; 54 points for capturing all three enemy Kings",
-          "special": "Ancient Indian 4-player dice chess (c. 1030 CE). No checkmate — Kings are captured for points. Dice determine which piece type moves."
+          "win": "Sinhasana (a King on an enemy King's throne) or Chaturaji (keep your King and take the other three)",
+          "special": "Indian four-handed dice chess (al-Biruni c. 1030; Raghunandana c. 1500). No check: Kings are taken like any piece. One long die names the piece to move. Victory by Sinhasana or Chaturaji."
         },
         {
           "slug": "giveaway",
@@ -1164,7 +1164,7 @@
           "players": "2",
           "board": "8×8",
           "win": "White checkmates or Black destroys horde",
-          "special": "White has a full army. Black has 36 pawns. Asymmetric survival."
+          "special": "White has 36 pawns and no King. Black has a full army. Asymmetric survival."
         },
         {
           "slug": "hostage-chess",
@@ -1292,7 +1292,7 @@
           "players": "2",
           "board": "9×9",
           "win": "Checkmate, Campmate, or Stalemate loss",
-          "special": "9×9 board with Shogi-style drops and mandatory promotion in the enemy camp. Compound pieces: Cardinal (B+N), Marshal (R+N), Angel (Q+N). Campmate wins. Stalemate is a loss; no draws possible."
+          "special": "9×9 board with Shogi-style drops and compulsory promotion in the enemy camp, where each piece gains a King's step. Fourteen piece types. Campmate wins, stalemate loses, and no position may occur a third time: there are no draws."
         },
         {
           "slug": "marseillais",
@@ -1691,8 +1691,8 @@
           "title": "Tamerlane Chess",
           "players": "2",
           "board": "11×10 + 2 citadels",
-          "win": "Checkmate (or bare king with citadel draw)",
-          "special": "Medieval 14th-century chess of Timur. 28 pieces per side, 12 piece types, three-stage promoting pawn, citadel draw rule."
+          "win": "Checkmate or stalemate; a King reaching the enemy citadel draws",
+          "special": "Shatranj al-Kabir, the favourite chess of Timur (Murray 1913, pp. 344-5). Each Pawn promotes to its own piece; the Pawns' Pawn promotes three times; the King may once change places with another piece."
         },
         {
           "slug": "tandem-chess",
@@ -1748,7 +1748,7 @@
           "players": "2",
           "board": "10×10",
           "win": "Checkmate",
-          "special": "Historical large chess variant known as Atranj or Qatranj, described by H. J. R. Murray in A History of Chess. Played on a 10×10 board with an expanded piece set including the Prince (moves as Rook, Bishop, or Knight), Kotwal (Bishop or Knight), and Urdabegini (moves one square toward the opposing King). Despite its Turkish classification in Murray's work, the source manuscript is Indian. No castling."
+          "special": "Atranj or Qatranj, a variety of decimal chess from Lala Raja Babu's Moallim ul shatranj, described by H. J. R. Murray in A History of Chess (1913), III (13). Played on a 10×10 board with three extra pieces: the Shahzada (Queen + Knight), the Kotwal (Bishop + Knight), and two Urdabegini, which move one square towards the opposing King. The name Turkish Great Chess is Gollon's; the game is Indian. No castling and no double step."
         },
         {
           "slug": "turkish-great-chess-iii",
@@ -3712,8 +3712,8 @@
           "title": "Congkak",
           "players": "2",
           "board": "2×7 pits + 2 houses",
-          "win": "Have more seeds in your house than the opponent at game end",
-          "special": "Sow into your own house but skip the opponent's house. Dead pits must be bought back."
+          "win": "Play rounds until the opponent cannot fill even one hole",
+          "special": "Sow into your own house but skip the opponent's house. Played in rounds: holes a player cannot refill with seven are burnt."
         },
         {
           "slug": "toguz-korgool",
@@ -5372,7 +5372,7 @@
           "title": "1906 Commercial Edition",
           "players": "2–4",
           "board": "Circular 40-space track",
-          "win": "Most wealth at end of game — every Title Deed card and every house counts 100",
+          "win": "The game ends when one player has received his wages five times; the most in cash, cards and houses wins, every card and every house counting 100",
           "special": "The first published edition. Adds houses, Chance cards, auctions, Speculation space, railroad monopoly pricing, and section rent doubling."
         },
         {
@@ -5380,23 +5380,23 @@
           "title": "Single Tax",
           "players": "2–4",
           "board": "Circular 40-space track",
-          "win": "Collective — all players win when public ownership is complete and wages are maximised",
+          "win": "The game ends when one player has received wages five times; the most in cash, cards and houses wins",
           "special": "Magie's intended lesson: play mid-game by vote. Land rents fund public acquisition of utilities, railroads, and colleges. Wages rise progressively."
         },
         {
           "slug": "prosperity",
           "title": "Prosperity",
-          "players": "2–4",
+          "players": "4",
           "board": "Circular 36-space track (dual-game board)",
-          "win": "Two rulesets in one box. Under Landlord's Game rules, the first player to accumulate $2,000 is the Big Landlord. Under Prosperity rules, all players win together when the player with the LEAST money reaches $7,000, double their starting capital.",
-          "special": "Magie's 1932 patent. Chance cube on doubles, No Trespassing signs, Idle Land speculation, railroad jumps, improvement tags. A complete standalone game, not a variant of 1906."
+          "win": "Under the Landlord's Game Rules the first player to hold $2,000 is the Big Landlord, unless the other three establish Prosperity Rules. Under Prosperity Rules every player wins once the player with the least money has $7,000.",
+          "special": "The Landlord's Game and Prosperity on one board (Adgame Co., 1932): auctions, Improvements, No Trespassing Signs, Idle Land speculation, railroad rides and a wages scale set by the throw; the players may change rules mid-game, after which land rent buys the utilities for the public."
         },
         {
           "slug": "monarch-of-the-world",
           "title": "Monarch of the World",
           "players": "2–6",
           "board": "Circular 40-space track",
-          "win": "Demonstration only — the landlord inevitably wins",
+          "win": "Played to the 1906 end; the demonstration is that the landlord wins",
           "special": "One player gets all land, others get all other advantages and $100 each. The landlord receives no wages. Proves Magie's thesis: the land monopolist is monarch of the world."
         }
       ],

@@ -53,6 +53,28 @@
       }
     },
     "render": {
+      "decorations": [
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              0,
+              3
+            ]
+          },
+          "color": "promotion-zone"
+        },
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              8,
+              11
+            ]
+          },
+          "color": "promotion-zone"
+        }
+      ],
       "cellSize": 28
     },
     "vocabulary": {
@@ -185,6 +207,16 @@
     },
     "plugins": {
       "shogi": {
+        "alsoRoyal": [
+          "promoted_elephant"
+        ],
+        "repetition": {
+          "count": 4,
+          "perpetualCheck": "loss",
+          "attacker": "loss",
+          "bothAttacked": "loss",
+          "result": "draw"
+        },
         "drops": false,
         "promotionZone": 4,
         "pieceMoves": {

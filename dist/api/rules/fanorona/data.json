@@ -17,7 +17,8 @@
       "type": "grid",
       "rows": 5,
       "cols": 9,
-      "layout": "intersections"
+      "layout": "intersections",
+      "diagonals": "alternating"
     },
     "surface": "parchment",
     "render": {
@@ -66,7 +67,27 @@
     "players": [
       "white",
       "black"
-    ]
+    ],
+    "plugin": "draughts",
+    "plugins": {
+      "fanorona": {
+        "directions": "all",
+        "manMove": "all",
+        "manCapture": "all",
+        "promotion": false,
+        "forcedCapture": true,
+        "piecesPerPlayer": 22,
+        "captureMethods": [
+          "approach",
+          "withdrawal"
+        ],
+        "chain": {
+          "optional": true,
+          "revisit": false,
+          "repeatDirection": false
+        }
+      }
+    }
   },
   "variants": [
     {
@@ -77,7 +98,7 @@
       "board": "5×9",
       "win": null,
       "special": null,
-      "playable": false,
+      "playable": true,
       "order": 99,
       "designer": null,
       "category": null,
@@ -139,7 +160,7 @@
         "topology": "grid",
         "svg": "games/fanorona/diagrams/svg/standard-board.svg",
         "rulesUrl": "fanorona/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered",
         "players": "2"
       }
@@ -147,7 +168,7 @@
   },
   "stats": {
     "variantCount": 1,
-    "playable": 0,
+    "playable": 1,
     "withDiagram": 1,
     "topologies": [
       "grid"

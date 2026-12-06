@@ -6,7 +6,7 @@
   "board": null,
   "win": null,
   "special": null,
-  "playable": false,
+  "playable": true,
   "order": 99,
   "designer": null,
   "category": null,
@@ -116,7 +116,59 @@
         }
       ]
     },
-    "setup": "3bbbbb3/5b5/11/b4w4b/b3www3b/bb1wwKww1bb/b3www3b/b4w4b/11/5b5/3bbbbb3"
+    "setup": "3bbbbb3/5b5/11/b4w4b/b3www3b/bb1wwKww1bb/b3www3b/b4w4b/11/5b5/3bbbbb3",
+    "plugins": {
+      "tafl": {
+        "regions": {
+          "throne": {
+            "cells": [
+              [
+                5,
+                5
+              ]
+            ]
+          },
+          "interior": {
+            "rows": [
+              1,
+              9
+            ],
+            "cols": [
+              1,
+              9
+            ]
+          },
+          "edge": {
+            "not": [
+              "interior"
+            ]
+          }
+        },
+        "pieces": {
+          "attacker": {
+            "type": "rider",
+            "dirs": "orthogonal"
+          },
+          "defender": {
+            "type": "rider",
+            "dirs": "orthogonal"
+          },
+          "king": {
+            "type": "rider",
+            "dirs": "orthogonal"
+          }
+        },
+        "custodial": {
+          "dirs": "orthogonal",
+          "displacement": false,
+          "line": 3
+        },
+        "goal": {
+          "piece": "king",
+          "in": "edge"
+        }
+      }
+    }
   },
   "diagram": {
     "svg": "games/tafl/diagrams/svg/tawlbwrdd-board.svg",

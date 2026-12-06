@@ -134,7 +134,7 @@
 <tr>
 <td>Pawn</td>
 <td>Baidak</td>
-<td>Moves 1 step radially toward opponent</td>
+<td>Moves 1 step along the ring toward opponent</td>
 </tr>
 </tbody>
 </table></div>
@@ -154,7 +154,7 @@
 <p><strong>Queen (Fers):</strong> one step diagonally, as in Byzantine Chess — the toroidal wrap does not extend the Fers’s range since it only ever moves one square.</p>
 <p><strong>King:</strong> has up to 8 neighbours in all positions (no corner or edge restrictions).</p>
 <h3 id="pawns">Pawns</h3>
-<p>Pawns (Baidak) move radially “toward the opponent,” one step at a time. In the toroidal version, the radial wrap means a Pawn advancing past ring 4 would emerge from ring 1 rather than being blocked — though given the contiguous starting blocks above, in practice most pawns will contact enemy pieces well before reaching that wrap.</p>
+<p>Pawns (Baidak) move “toward the opponent,” one step at a time, along the ring: the armies face each other round the circle, not across it. As in Byzantine Chess, each side’s pawns form two groups (files c and f for White, k and n for Black), each group advancing away from its own pieces towards the enemy, and never turning. A pawn captures one step diagonally forward, which may cross the radial wrap. There is no double step and no promotion. Two friendly pawns that meet head on are removed together, as in Byzantine Chess.</p>
 <h3 id="win-condition">Win Condition</h3>
 <p>Checkmate the opponent’s Shah (King). Shatranj rules may also apply: stalemate = win; bare King = win (unless opponent can bare King on the next move, in which case it is a draw).</p>
 <h3 id="attribution">Attribution</h3>
@@ -170,12 +170,12 @@
 </nav>
 
 <footer class="doc-footer" role="contentinfo">
-  <span class="ftr-copy">Chess · Published by Moddable Games · v1.4.18</span>
+  <span class="ftr-copy">Chess · Published by Moddable Games · v1.4.21</span>
 </footer>
 
 </div>
 
-<script defer src="../../../../js/toc.js?v=1.4.18"></script>
+<script defer src="../../../../js/toc.js?v=1.4.21"></script>
 <script defer src="../../../../shared/js/surface-toggle.js"></script>
 </body>
 </html>

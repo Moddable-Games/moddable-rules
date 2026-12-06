@@ -23,11 +23,77 @@
     "render": {
       "cellSize": 34
     },
-    "setup": "rnbk/pppp/4/4/4/4/4/4/4/4/4/4/4/4/PPPP/KBNR",
-    "castling": false,
-    "enPassant": false,
-    "noCheck": true,
-    "stalemateMeaning": "loss"
+    "setup": "efke/1nn1/r2r/4/pppp/4/pppp/4/4/PPPP/4/PPPP/4/R2R/1NN1/EFKE",
+    "bareKing": "win",
+    "plugins": {
+      "chess": {
+        "castling": false,
+        "enPassant": false,
+        "doubleStep": false,
+        "stalemateMeaning": "loss",
+        "promotionChoices": [
+          "ferz"
+        ],
+        "pieces": {
+          "ferz": {
+            "type": "leaper",
+            "offsets": [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "alfil": {
+            "type": "leaper",
+            "offsets": [
+              [
+                -2,
+                -2
+              ],
+              [
+                -2,
+                2
+              ],
+              [
+                2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        },
+        "vocabulary": {
+          "ferz": {
+            "symbols": {
+              "0": "F",
+              "1": "f"
+            }
+          },
+          "alfil": {
+            "symbols": {
+              "0": "E",
+              "1": "e"
+            }
+          }
+        }
+      }
+    }
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/oblong-chess-board.svg",

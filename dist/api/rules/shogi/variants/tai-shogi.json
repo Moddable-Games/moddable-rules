@@ -586,6 +586,9 @@
         "drops": false,
         "promotionZone": 0,
         "royalType": "emperor",
+        "alsoRoyal": [
+          "prince"
+        ],
         "pieceMoves": {
           "angry_boar": {
             "betza": "W"
@@ -927,6 +930,7 @@
       }
     },
     "render": {
+      "decorations": [],
       "cellSize": 14
     },
     "pieces": {

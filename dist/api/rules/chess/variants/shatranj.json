@@ -21,13 +21,14 @@
       "black"
     ],
     "setup": "rnekfenr/pppppppp/8/8/8/8/PPPPPPPP/RNEKFENR",
+    "bareKing": "win",
     "plugins": {
       "chess": {
         "setup": "rnekfenr/pppppppp/8/8/8/8/PPPPPPPP/RNEKFENR",
         "castling": false,
         "enPassant": false,
         "doubleStep": false,
-        "stalemateMeaning": "win",
+        "stalemateMeaning": "loss",
         "promotionChoices": [
           "ferz"
         ],

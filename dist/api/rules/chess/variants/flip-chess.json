@@ -3,25 +3,197 @@
   "parent": "chess",
   "title": "Flip Chess",
   "players": "2",
-  "board": "38 squares (unusual shape)",
-  "win": "Bare King loses",
-  "special": "Chess variant on a 38-square board with an unusual shape, created by John William Brown, author of Meta-Chess, as an entry in Hans Bodlaender's 38-challenge (chessvariants.com/38.dir/flip.html, page created 1998-01-05). The mechanic it is named for: a non-King piece may transform into the corresponding piece of the other side at the end of its move. Pawns promote to Princes on the final rank, not Queens. 'Bare king loses' - a player whose King is the only piece remaining loses immediately, whether or not they are in check. A companion Flip Shogi adds drops of captured pieces.",
-  "playable": false,
+  "board": "38 squares (7×6 without corners)",
+  "win": "Checkmate; a bare King loses",
+  "special": "Chess variant on a 38-square board (7x6 without its corners), created by John William Brown, author of Meta-Chess, as an entry in Hans Bodlaender's 38-challenge (chessvariants.com/38.dir/flip.html, page created 1998-01-05). Every piece but the King is a two-sided counter: Bishop/Rook, Fers/Knight, Pawn/Berlin Pawn. A piece may flip over at the end of its move, or as a move in itself. Pawns promote to Princes (a non-royal King) on the last rank. A bare King loses. A companion Flip Shogi adds drops of captured pieces.",
+  "playable": true,
   "order": 99,
   "designer": null,
   "category": null,
   "engine": {
     "topology": {
       "type": "grid",
-      "cells": 38,
-      "missing_squares": true
+      "rows": 6,
+      "cols": 7,
+      "voids": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          6
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          6
+        ]
+      ]
     },
     "players": [
       "white",
       "black"
     ],
-    "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
-    "notation": "algebraic"
+    "render": {
+      "zones": {
+        "voids": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            6
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            5,
+            6
+          ]
+        ]
+      }
+    },
+    "setup": "1bfkfb1/1ppppp1/7/7/1PPPPP1/1BFKFB1",
+    "notation": "algebraic",
+    "vocabulary": {
+      "ferz": {
+        "symbols": {
+          "0": "F",
+          "1": "f"
+        }
+      },
+      "berolina": {
+        "symbols": {
+          "0": "X",
+          "1": "x"
+        }
+      },
+      "prince": {
+        "symbols": {
+          "0": "S",
+          "1": "s"
+        }
+      }
+    },
+    "pieces": {
+      "fenMap": {
+        "X": "wBerolinaPawn",
+        "x": "bBerolinaPawn",
+        "S": "wPrince",
+        "s": "bPrince"
+      }
+    },
+    "bareKing": "win",
+    "castling": false,
+    "plugins": {
+      "chess": {
+        "flip": {
+          "pairs": [
+            [
+              "bishop",
+              "rook"
+            ],
+            [
+              "ferz",
+              "knight"
+            ],
+            [
+              "pawn",
+              "berolina"
+            ]
+          ],
+          "inPlace": true
+        },
+        "regions": {
+          "lastRank": {
+            "rows": [
+              [
+                0,
+                0
+              ],
+              [
+                5,
+                5
+              ]
+            ]
+          }
+        },
+        "promotionChoices": [
+          "prince"
+        ],
+        "promotion": [
+          {
+            "piece": "berolina",
+            "in": "lastRank",
+            "to": [
+              "prince"
+            ]
+          }
+        ],
+        "pieces": {
+          "ferz": {
+            "type": "leaper",
+            "offsets": [
+              [
+                -1,
+                -1
+              ],
+              [
+                -1,
+                1
+              ],
+              [
+                1,
+                -1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "berolina": {
+            "directional": true,
+            "divergent": {
+              "move": {
+                "type": "leaper",
+                "offsets": [
+                  [
+                    -1,
+                    -1
+                  ],
+                  [
+                    -1,
+                    1
+                  ]
+                ]
+              },
+              "capture": {
+                "type": "leaper",
+                "offsets": [
+                  [
+                    -1,
+                    0
+                  ]
+                ]
+              }
+            }
+          },
+          "prince": {
+            "type": "rider",
+            "dirs": "all",
+            "maxSteps": 1
+          }
+        }
+      }
+    }
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/flip-chess-board.svg",

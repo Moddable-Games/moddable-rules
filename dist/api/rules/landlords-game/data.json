@@ -23,6 +23,9 @@
     "render": {
       "trackStyle": "perimeter"
     },
+    "pieces": {
+      "set": "mce-player-tokens"
+    },
     "players": [
       "player1",
       "player2",
@@ -107,9 +110,9 @@
       "title": "1906 Commercial Edition",
       "players": "2–4",
       "board": "Circular 40-space track",
-      "win": "Most wealth at end of game — every Title Deed card and every house counts 100",
+      "win": "The game ends when one player has received his wages five times; the most in cash, cards and houses wins, every card and every house counting 100",
       "special": "The first published edition. Adds houses, Chance cards, auctions, Speculation space, railroad monopoly pricing, and section rent doubling.",
-      "playable": false,
+      "playable": true,
       "order": 2,
       "designer": null,
       "category": null,
@@ -148,6 +151,148 @@
         "content": {
           "source": "landlords-game-boards.json",
           "board": "1906-egc"
+        },
+        "plugins": {
+          "landlords-game": {
+            "rules": 1906,
+            "startingCash": {
+              "2": 600,
+              "3": 500,
+              "4": 400
+            },
+            "deal": 24,
+            "wages": 100,
+            "jail": {
+              "fine": 50,
+              "maxTurns": 3,
+              "countFrom": 10
+            },
+            "taxes": [
+              [
+                0,
+                10
+              ],
+              [
+                10,
+                20
+              ],
+              [
+                25,
+                40
+              ]
+            ],
+            "houses": {
+              "cost": 100,
+              "rent": 10,
+              "max": 3,
+              "sectionDoubling": true
+            },
+            "franchises": {
+              "fee": 5,
+              "cinch": 25
+            },
+            "railroads": {
+              "1": 5,
+              "2": 10,
+              "3": 20,
+              "4": 50
+            },
+            "eitherWay": [
+              22,
+              37
+            ],
+            "officialPass": true,
+            "corners": [
+              10,
+              20,
+              30,
+              40
+            ],
+            "speculation": {
+              "ante": 10,
+              "payouts": {
+                "5": 30,
+                "6": 40,
+                "7": 50,
+                "8": 60,
+                "9": 70,
+                "10": 80,
+                "11": 90,
+                "double": 100
+              },
+              "skin": [
+                3,
+                4
+              ],
+              "brokerShare": 0.1
+            },
+            "luxury": {
+              "cost": 75,
+              "counts": 100
+            },
+            "cardValue": 100,
+            "houseValue": 100,
+            "endAfterWages": 5,
+            "bidSteps": [
+              5,
+              10,
+              25,
+              50
+            ],
+            "chance": [
+              {
+                "text": "$75. Dividends from the Gigantic Steal Combine.",
+                "take": 75
+              },
+              {
+                "text": "Caught robbing a hen-roost. Go to Jail!",
+                "jail": true
+              },
+              {
+                "text": "$50. Your Aunt Jerusha died last month and left you $50.",
+                "take": 50
+              },
+              {
+                "text": "Caught robbing the public. Sentenced to the Senate. Put your checker on Wall Street (space free).",
+                "to": 38
+              },
+              {
+                "text": "They're on to you! Fly for your life! You have another throw and a move backward.",
+                "throw": "back"
+              },
+              {
+                "text": "A little yellow dog. Bow wow! Pay your taxes on him, $5.",
+                "pay": 5
+              },
+              {
+                "text": "$25. Rebate on freight rates. Now will you vote right?",
+                "take": 25
+              },
+              {
+                "text": "$5. Birthday gift from Uncle John.",
+                "take": 5
+              },
+              {
+                "text": "A kiss. You have another throw and a move forward.",
+                "throw": "forward"
+              },
+              {
+                "text": "A baby! Well! Well!"
+              },
+              {
+                "text": "$10. Check for $10 with love from Uncle Andrew. This would buy you a nice library.",
+                "take": 10
+              },
+              {
+                "text": "A drink! Pay your taxes on your whiskey, $5.",
+                "pay": 5
+              },
+              {
+                "text": "$100. Salary as Deputy 7th Assistant Doorkeeper of the High Roller Life Insurance Company.",
+                "take": 100
+              }
+            ]
+          }
         }
       },
       "diagram": {
@@ -167,9 +312,9 @@
       "title": "Single Tax",
       "players": "2–4",
       "board": "Circular 40-space track",
-      "win": "Collective — all players win when public ownership is complete and wages are maximised",
+      "win": "The game ends when one player has received wages five times; the most in cash, cards and houses wins",
       "special": "Magie's intended lesson: play mid-game by vote. Land rents fund public acquisition of utilities, railroads, and colleges. Wages rise progressively.",
-      "playable": false,
+      "playable": true,
       "order": 3,
       "designer": null,
       "category": null,
@@ -186,29 +331,78 @@
         "surface": {
           "base": "parchment",
           "colors": {
-            "board": "#f0e4c8",
-            "border": "#5a4a30",
-            "inner-bg": "#f0e4c8",
-            "space-stroke": "#5a4a30",
-            "corner-stroke": "#5a4a30",
-            "text": "#3a2a15",
-            "title-text": "#3a2a15",
-            "lot": "#f0e4c8",
-            "necessity": "#f0e4c8",
-            "railroad": "#f0e4c8",
-            "franchise": "#f0e4c8",
-            "luxury": "#f0e4c8",
-            "legacy": "#f0e4c8",
-            "go-to-jail": "#e8d8b8",
-            "corner": "#e8d8b8"
+            "board": "#f5edd5",
+            "border": "#6b2020",
+            "inner-bg": "#f8f4e8",
+            "space-stroke": "#3a3020",
+            "corner-stroke": "#3a3020",
+            "text": "#2a2015",
+            "title-text": "#2a2015",
+            "lot": "#6a9a50",
+            "necessity": "#7aaac0",
+            "railroad": "#d4889a",
+            "franchise": "#d4c060",
+            "chance": "#cc3030",
+            "luxury": "#d4889a",
+            "special": "#7aaac0",
+            "go-to-jail": "#d4883a",
+            "corner": "#d4c898",
+            "broker": "#d4c060"
           }
-        },
-        "render": {
-          "overflow": "visible"
         },
         "content": {
           "source": "landlords-game-boards.json",
-          "board": "1904-patent"
+          "board": "1906-egc"
+        },
+        "plugins": {
+          "landlords-game": {
+            "extends": "1906-commercial",
+            "singleTax": {
+              "vote": 2,
+              "fund": 50,
+              "purchases": [
+                13,
+                27,
+                35,
+                25,
+                15,
+                5
+              ],
+              "colleges": [
+                30,
+                4
+              ],
+              "wagesFrom": 110,
+              "wageStep": 10,
+              "education": 4,
+              "naturalOpportunities": [
+                {
+                  "name": "Timberland",
+                  "corner": 40,
+                  "wages": 40,
+                  "rent": 0
+                },
+                {
+                  "name": "Farmlands",
+                  "corner": 10,
+                  "wages": 60,
+                  "rent": 25
+                },
+                {
+                  "name": "Coal Mines",
+                  "corner": 20,
+                  "wages": 80,
+                  "rent": 50
+                },
+                {
+                  "name": "Oil Fields",
+                  "corner": 30,
+                  "wages": 100,
+                  "rent": 75
+                }
+              ]
+            }
+          }
         }
       },
       "diagram": {
@@ -226,11 +420,11 @@
       "slug": "prosperity",
       "parent": "landlords-game",
       "title": "Prosperity",
-      "players": "2–4",
+      "players": "4",
       "board": "Circular 36-space track (dual-game board)",
-      "win": "Two rulesets in one box. Under Landlord's Game rules, the first player to accumulate $2,000 is the Big Landlord. Under Prosperity rules, all players win together when the player with the LEAST money reaches $7,000, double their starting capital.",
-      "special": "Magie's 1932 patent. Chance cube on doubles, No Trespassing signs, Idle Land speculation, railroad jumps, improvement tags. A complete standalone game, not a variant of 1906.",
-      "playable": false,
+      "win": "Under the Landlord's Game Rules the first player to hold $2,000 is the Big Landlord, unless the other three establish Prosperity Rules. Under Prosperity Rules every player wins once the player with the least money has $7,000.",
+      "special": "The Landlord's Game and Prosperity on one board (Adgame Co., 1932): auctions, Improvements, No Trespassing Signs, Idle Land speculation, railroad rides and a wages scale set by the throw; the players may change rules mid-game, after which land rent buys the utilities for the public.",
+      "playable": true,
       "order": 4,
       "designer": null,
       "category": null,
@@ -279,6 +473,114 @@
         "content": {
           "source": "landlords-game-boards.json",
           "board": "1932-prosperity"
+        },
+        "plugins": {
+          "landlords-game": {
+            "rules": 1932,
+            "playerCount": 4,
+            "deal": 7,
+            "startingCash": 350,
+            "money": 8215,
+            "idleLand": {
+              "cards": 8,
+              "buy": 100,
+              "sell": 300,
+              "goldMineSells": 500
+            },
+            "improvements": {
+              "cost": 250,
+              "rent": 100,
+              "doubleAt": 4
+            },
+            "franchises": {
+              "fare": 50,
+              "monopoly": 100
+            },
+            "railroads": {
+              "fare": 100,
+              "monopoly": 200,
+              "ride": 8
+            },
+            "taxOffices": {
+              "7": "personal",
+              "15": "land",
+              "24": "improvements"
+            },
+            "taxes": {
+              "personal": [
+                10,
+                100
+              ],
+              "land": [
+                5,
+                10
+              ],
+              "improvements": [
+                25,
+                25
+              ]
+            },
+            "jail": {
+              "fine": 50,
+              "leaveOn": 6
+            },
+            "hotel": {
+              "charge": 25,
+              "unless": 1000
+            },
+            "wages": {
+              "notExact": 400,
+              "exact": 500,
+              "doubles": {
+                "2": 600,
+                "3": 600,
+                "4": 600,
+                "5": 700,
+                "6": 800
+              }
+            },
+            "bigLandlord": 2000,
+            "bidSteps": [
+              10,
+              25,
+              50,
+              100
+            ],
+            "prosperity": {
+              "vote": 3,
+              "condemn": [
+                [
+                  22,
+                  200
+                ],
+                [
+                  13,
+                  200
+                ],
+                [
+                  32,
+                  200
+                ],
+                [
+                  10,
+                  300
+                ],
+                [
+                  19,
+                  300
+                ],
+                [
+                  28,
+                  300
+                ]
+              ],
+              "localRate": 25,
+              "railroadRate": 50,
+              "idleRent": 5,
+              "franchiseRent": 25,
+              "target": 7000
+            }
+          }
         }
       },
       "diagram": {
@@ -298,9 +600,9 @@
       "title": "Monarch of the World",
       "players": "2–6",
       "board": "Circular 40-space track",
-      "win": "Demonstration only — the landlord inevitably wins",
+      "win": "Played to the 1906 end; the demonstration is that the landlord wins",
       "special": "One player gets all land, others get all other advantages and $100 each. The landlord receives no wages. Proves Magie's thesis: the land monopolist is monarch of the world.",
-      "playable": false,
+      "playable": true,
       "order": 5,
       "designer": null,
       "category": null,
@@ -339,6 +641,15 @@
         "content": {
           "source": "landlords-game-boards.json",
           "board": "1906-egc"
+        },
+        "plugins": {
+          "landlords-game": {
+            "extends": "1906-commercial",
+            "monarch": {
+              "landlord": 0,
+              "cash": 100
+            }
+          }
         }
       },
       "diagram": {
@@ -378,7 +689,7 @@
         "topology": "track",
         "svg": "games/landlords-game/diagrams/svg/1906-commercial-board.svg",
         "rulesUrl": "landlords-game/variants/1906-commercial/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered",
         "players": "2–4"
       },
@@ -390,7 +701,7 @@
         "topology": "track",
         "svg": "games/landlords-game/diagrams/svg/monarch-of-the-world-board.svg",
         "rulesUrl": "landlords-game/variants/monarch-of-the-world/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered",
         "players": "2–6"
       },
@@ -402,9 +713,9 @@
         "topology": "track",
         "svg": "games/landlords-game/diagrams/svg/prosperity-board.svg",
         "rulesUrl": "landlords-game/variants/prosperity/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered",
-        "players": "2–4"
+        "players": "4"
       },
       {
         "family": "landlords-game",
@@ -414,7 +725,7 @@
         "topology": "track",
         "svg": "games/landlords-game/diagrams/svg/single-tax-board.svg",
         "rulesUrl": "landlords-game/variants/single-tax/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered",
         "players": "2–4"
       }
@@ -422,7 +733,7 @@
   },
   "stats": {
     "variantCount": 5,
-    "playable": 1,
+    "playable": 5,
     "withDiagram": 5,
     "topologies": [
       "track"

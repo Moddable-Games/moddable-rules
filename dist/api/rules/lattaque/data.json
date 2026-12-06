@@ -70,7 +70,8 @@
     "players": [
       "blue",
       "red"
-    ]
+    ],
+    "plugin": "combat"
   },
   "variants": [
     {
@@ -81,7 +82,7 @@
       "board": "8×11 (Aerodrome board)",
       "win": "Land a Troop Carrier on the opponent's Aerodrome. Draw if both sides lose all Troop Carriers.",
       "special": "Hidden-information aerial warfare game by H.P. Gibson & Sons. 42 pieces per player: 32 numbered flying units plus 10 unnumbered Auxiliaries (Searchlights, Observation Balloons, Anti-Aircraft Guns). The Searchlight + Gun ranging system is unique: Searchlights reveal hidden pieces and enable AAA Guns to engage at range. Troop Carriers move only diagonally; are driven back (not removed) when attacked by a piece of value 5 or higher; win by reaching the opponent's Aerodrome.",
-      "playable": false,
+      "playable": true,
       "order": 99,
       "designer": null,
       "category": null,
@@ -178,7 +179,406 @@
         "players": [
           "blue",
           "red"
-        ]
+        ],
+        "pieces": {
+          "set": "mce-aviation",
+          "fenMap": {
+            "TQ": "wTsfSquadron",
+            "tq": "bTsfSquadron",
+            "SQ": "wSsfSquadron",
+            "sq": "bSsfSquadron",
+            "BQ": "wBomberSquadron",
+            "bq": "bBomberSquadron",
+            "TF": "wTsfFlight",
+            "tf": "bTsfFlight",
+            "SF": "wSsfFlight",
+            "sf": "bSsfFlight",
+            "AS": "wAirship",
+            "as": "bAirship",
+            "TC": "wTroopCarrier",
+            "tc": "bTroopCarrier",
+            "TW": "wTwoSeater",
+            "tw": "bTwoSeater",
+            "SS": "wSingleSeater",
+            "ss": "bSingleSeater",
+            "BO": "wBomber",
+            "bo": "bBomber",
+            "RC": "wReconnaissance",
+            "rc": "bReconnaissance",
+            "SL": "wSearchlight",
+            "sl": "bSearchlight",
+            "OB": "wBalloon",
+            "ob": "bBalloon",
+            "GA": "wAaGun3",
+            "ga": "bAaGun3",
+            "GB": "wAaGun4",
+            "gb": "bAaGun4",
+            "GC": "wAaGun5",
+            "gc": "bAaGun5",
+            "HH": "wHidden",
+            "hh": "bHidden"
+          }
+        },
+        "plugins": {
+          "lattaque": {
+            "attack": "arrival",
+            "army": {
+              "tsf-squadron": 1,
+              "ssf-squadron": 1,
+              "bomber-squadron": 1,
+              "tsf-flight": 2,
+              "ssf-flight": 2,
+              "airship": 3,
+              "troop-carrier": 2,
+              "two-seater": 3,
+              "single-seater": 3,
+              "bomber": 8,
+              "reconnaissance": 6,
+              "searchlight": 3,
+              "balloon": 3,
+              "aa-gun-3": 2,
+              "aa-gun-4": 1,
+              "aa-gun-5": 1
+            },
+            "ranks": {
+              "tsf-squadron": 10,
+              "ssf-squadron": 9,
+              "bomber-squadron": 8,
+              "tsf-flight": 7,
+              "ssf-flight": 6,
+              "airship": 5,
+              "troop-carrier": 4.5,
+              "two-seater": 4,
+              "single-seater": 3,
+              "bomber": 2,
+              "reconnaissance": 1
+            },
+            "groups": {
+              "guns": [
+                "aa-gun-3",
+                "aa-gun-4",
+                "aa-gun-5"
+              ]
+            },
+            "movement": {
+              "troop-carrier": "king",
+              "balloon": "none"
+            },
+            "noAttack": [
+              "guns"
+            ],
+            "confine": {
+              "guns": "half"
+            },
+            "regions": {
+              "aerodrome": [
+                [
+                  [
+                    10,
+                    3
+                  ],
+                  [
+                    10,
+                    4
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    3
+                  ],
+                  [
+                    0,
+                    4
+                  ]
+                ]
+              ],
+              "half": [
+                {
+                  "rows": [
+                    6,
+                    7,
+                    8,
+                    9,
+                    10
+                  ]
+                },
+                {
+                  "rows": [
+                    0,
+                    1,
+                    2,
+                    3,
+                    4
+                  ]
+                }
+              ]
+            },
+            "entry": {
+              "aerodrome": {
+                "own": "never",
+                "enemy": [
+                  "troop-carrier"
+                ]
+              }
+            },
+            "repel": {
+              "types": [
+                "troop-carrier"
+              ],
+              "to": "aerodrome"
+            },
+            "goal": {
+              "occupy": [
+                {
+                  "region": "aerodrome",
+                  "types": [
+                    "troop-carrier"
+                  ]
+                }
+              ],
+              "drawWithout": [
+                "troop-carrier"
+              ]
+            },
+            "proximity": [
+              {
+                "type": "guns",
+                "spares": [
+                  "bomber",
+                  "guns"
+                ]
+              },
+              {
+                "type": "balloon",
+                "spares": [
+                  "reconnaissance",
+                  "bomber"
+                ],
+                "needsSupport": true
+              }
+            ],
+            "support": {
+              "ranges": {
+                "aa-gun-3": 3,
+                "aa-gun-4": 4,
+                "aa-gun-5": 5
+              },
+              "through": [
+                "searchlight",
+                "balloon"
+              ],
+              "spares": [
+                "bomber"
+              ]
+            },
+            "combat": [
+              {
+                "attacker": "searchlight",
+                "defender": "reconnaissance",
+                "result": "defender"
+              },
+              {
+                "attacker": "reconnaissance",
+                "defender": "searchlight",
+                "result": "attacker"
+              },
+              {
+                "attacker": "searchlight",
+                "defender": [
+                  "searchlight",
+                  "balloon"
+                ],
+                "result": "neither"
+              },
+              {
+                "attacker": "searchlight",
+                "result": "support",
+                "repel": false
+              },
+              {
+                "defender": "searchlight",
+                "result": "neither"
+              },
+              {
+                "attacker": "bomber",
+                "defender": "guns",
+                "result": "attacker"
+              },
+              {
+                "attacker": [
+                  "reconnaissance",
+                  "bomber"
+                ],
+                "defender": "balloon",
+                "result": "attacker"
+              },
+              {
+                "defender": [
+                  "guns",
+                  "balloon"
+                ],
+                "result": "neither"
+              },
+              {
+                "attacker": "airship",
+                "defender": "troop-carrier",
+                "result": "attacker",
+                "defenderIn": "aerodrome",
+                "repel": false
+              },
+              {
+                "attacker": "troop-carrier",
+                "defender": "troop-carrier",
+                "result": "neither"
+              }
+            ],
+            "deploy": {
+              "rows": [
+                [
+                  6,
+                  7,
+                  8,
+                  9,
+                  10
+                ],
+                [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              ],
+              "spare": {
+                "rows": [
+                  [
+                    5
+                  ],
+                  [
+                    5
+                  ]
+                ],
+                "count": 2
+              },
+              "fixed": {
+                "troop-carrier": "aerodrome"
+              }
+            },
+            "values": {
+              "troop-carrier": 14,
+              "searchlight": 4,
+              "balloon": 3,
+              "aa-gun-3": 4,
+              "aa-gun-4": 5,
+              "aa-gun-5": 6
+            },
+            "vocabulary": {
+              "tsf-squadron": {
+                "symbols": {
+                  "0": "TQ",
+                  "1": "tq"
+                }
+              },
+              "ssf-squadron": {
+                "symbols": {
+                  "0": "SQ",
+                  "1": "sq"
+                }
+              },
+              "bomber-squadron": {
+                "symbols": {
+                  "0": "BQ",
+                  "1": "bq"
+                }
+              },
+              "tsf-flight": {
+                "symbols": {
+                  "0": "TF",
+                  "1": "tf"
+                }
+              },
+              "ssf-flight": {
+                "symbols": {
+                  "0": "SF",
+                  "1": "sf"
+                }
+              },
+              "airship": {
+                "symbols": {
+                  "0": "AS",
+                  "1": "as"
+                }
+              },
+              "troop-carrier": {
+                "symbols": {
+                  "0": "TC",
+                  "1": "tc"
+                }
+              },
+              "two-seater": {
+                "symbols": {
+                  "0": "TW",
+                  "1": "tw"
+                }
+              },
+              "single-seater": {
+                "symbols": {
+                  "0": "SS",
+                  "1": "ss"
+                }
+              },
+              "bomber": {
+                "symbols": {
+                  "0": "BO",
+                  "1": "bo"
+                }
+              },
+              "reconnaissance": {
+                "symbols": {
+                  "0": "RC",
+                  "1": "rc"
+                }
+              },
+              "searchlight": {
+                "symbols": {
+                  "0": "SL",
+                  "1": "sl"
+                }
+              },
+              "balloon": {
+                "symbols": {
+                  "0": "OB",
+                  "1": "ob"
+                }
+              },
+              "aa-gun-3": {
+                "symbols": {
+                  "0": "GA",
+                  "1": "ga"
+                }
+              },
+              "aa-gun-4": {
+                "symbols": {
+                  "0": "GB",
+                  "1": "gb"
+                }
+              },
+              "aa-gun-5": {
+                "symbols": {
+                  "0": "GC",
+                  "1": "gc"
+                }
+              },
+              "hidden": {
+                "symbols": {
+                  "0": "HH",
+                  "1": "hh"
+                }
+              }
+            }
+          }
+        }
       },
       "diagram": {
         "svg": "games/lattaque/diagrams/svg/aviation-board.svg",
@@ -199,7 +599,7 @@
       "board": "8×12",
       "win": "Get both Flags — your own and the opponent's — onto your own Base",
       "special": "Naval CTF (Capture the Flag) game by H.P. Gibson & Sons. 40 pieces per player plus a separate Flag clip. The Flag starts on the Base inside the walled Harbour; seizing the enemy Flag and conveying it to your own Base wins. The Flying Boat uniquely crosses the Harbour Wall and moves 2 squares; Mine Layers are movable floating mines; Submarines sink all ships except Mine Layers and Motor Torpedo Boats.",
-      "playable": false,
+      "playable": true,
       "order": 99,
       "designer": null,
       "category": null,
@@ -211,6 +611,46 @@
         },
         "render": {
           "cellSize": 34,
+          "overlays": [
+            {
+              "type": "wall",
+              "corners": [
+                [
+                  9,
+                  1
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  12,
+                  3
+                ]
+              ],
+              "stroke": "#2b2b2b",
+              "width": 5
+            },
+            {
+              "type": "wall",
+              "corners": [
+                [
+                  3,
+                  7
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  0,
+                  5
+                ]
+              ],
+              "stroke": "#2b2b2b",
+              "width": 5
+            }
+          ],
           "zones": {
             "fill": "sea",
             "cells": [
@@ -422,7 +862,398 @@
         "players": [
           "blue",
           "red"
-        ]
+        ],
+        "pieces": {
+          "set": "mce-dover-patrol",
+          "fenMap": {
+            "FS": "wFlagship",
+            "fs": "bFlagship",
+            "VF": "wViceFlagship",
+            "vf": "bViceFlagship",
+            "BQ": "wBattleSquadron",
+            "bq": "bBattleSquadron",
+            "BS": "wBattleship",
+            "bs": "bBattleship",
+            "BC": "wBattleCruiser",
+            "bc": "bBattleCruiser",
+            "LC": "wLightCruiser",
+            "lc": "bLightCruiser",
+            "DS": "wDestroyer",
+            "ds": "bDestroyer",
+            "AC": "wAuxiliaryCruiser",
+            "ac": "bAuxiliaryCruiser",
+            "MT": "wMotorTorpedoBoat",
+            "mt": "bMotorTorpedoBoat",
+            "PV": "wPatrolVessel",
+            "pv": "bPatrolVessel",
+            "ML": "wMineLayer",
+            "ml": "bMineLayer",
+            "MS": "wMineSweeper",
+            "ms": "bMineSweeper",
+            "SM": "wSubmarine",
+            "sm": "bSubmarine",
+            "FB": "wFlyingBoat",
+            "fb": "bFlyingBoat",
+            "MI": "wMine",
+            "mi": "bMine",
+            "HH": "wHidden",
+            "hh": "bHidden"
+          }
+        },
+        "plugins": {
+          "lattaque": {
+            "attack": "arrival",
+            "army": {
+              "flagship": 1,
+              "vice-flagship": 1,
+              "battle-squadron": 1,
+              "battleship": 2,
+              "battle-cruiser": 3,
+              "light-cruiser": 4,
+              "destroyer": 4,
+              "auxiliary-cruiser": 4,
+              "motor-torpedo-boat": 5,
+              "patrol-vessel": 5,
+              "mine-layer": 1,
+              "mine-sweeper": 2,
+              "submarine": 3,
+              "flying-boat": 1,
+              "mine": 3
+            },
+            "ranks": {
+              "flagship": 10,
+              "vice-flagship": 9,
+              "battle-squadron": 8,
+              "battleship": 7,
+              "battle-cruiser": 6,
+              "light-cruiser": 5,
+              "destroyer": 4,
+              "auxiliary-cruiser": 3,
+              "motor-torpedo-boat": 2,
+              "patrol-vessel": 1
+            },
+            "movement": {
+              "mine": "none",
+              "flying-boat": "hop"
+            },
+            "hopOver": [
+              "mine"
+            ],
+            "noAttack": [
+              "mine-layer"
+            ],
+            "proximity": [
+              {
+                "type": "mine",
+                "spares": [
+                  "mine-sweeper",
+                  "mine-layer",
+                  "flying-boat"
+                ]
+              },
+              {
+                "type": "mine-layer",
+                "spares": [
+                  "mine-layer",
+                  "mine-sweeper",
+                  "submarine",
+                  "flying-boat",
+                  "destroyer"
+                ]
+              }
+            ],
+            "combat": [
+              {
+                "attacker": "flying-boat",
+                "defender": "flying-boat",
+                "result": "neither"
+              },
+              {
+                "attacker": "flying-boat",
+                "defender": [
+                  "motor-torpedo-boat",
+                  "destroyer"
+                ],
+                "result": "defender"
+              },
+              {
+                "attacker": [
+                  "motor-torpedo-boat",
+                  "destroyer"
+                ],
+                "defender": "flying-boat",
+                "result": "attacker"
+              },
+              {
+                "attacker": "flying-boat",
+                "result": "neither"
+              },
+              {
+                "defender": "flying-boat",
+                "result": "neither"
+              },
+              {
+                "attacker": "destroyer",
+                "defender": "mine-layer",
+                "result": "attacker"
+              },
+              {
+                "attacker": [
+                  "mine-sweeper",
+                  "submarine"
+                ],
+                "defender": "mine-layer",
+                "result": "neither"
+              },
+              {
+                "defender": "mine-layer",
+                "result": "defender"
+              },
+              {
+                "attacker": "mine-sweeper",
+                "defender": "mine",
+                "result": "attacker"
+              },
+              {
+                "defender": "mine",
+                "result": "defender"
+              },
+              {
+                "attacker": "submarine",
+                "defender": "submarine",
+                "result": "neither"
+              },
+              {
+                "attacker": "motor-torpedo-boat",
+                "defender": "submarine",
+                "result": "attacker"
+              },
+              {
+                "attacker": "submarine",
+                "defender": "motor-torpedo-boat",
+                "result": "defender"
+              },
+              {
+                "attacker": "submarine",
+                "result": "attacker"
+              },
+              {
+                "defender": "submarine",
+                "result": "defender"
+              },
+              {
+                "attacker": "mine-sweeper",
+                "defender": "mine-sweeper",
+                "result": "neither"
+              },
+              {
+                "defender": "mine-sweeper",
+                "result": "attacker"
+              },
+              {
+                "attacker": "mine-sweeper",
+                "result": "defender"
+              }
+            ],
+            "walls": [
+              [
+                [
+                  9,
+                  1
+                ],
+                [
+                  9,
+                  3
+                ],
+                [
+                  12,
+                  3
+                ]
+              ],
+              [
+                [
+                  3,
+                  7
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  0,
+                  5
+                ]
+              ]
+            ],
+            "flags": {
+              "base": [
+                [
+                  11,
+                  2
+                ],
+                [
+                  0,
+                  5
+                ]
+              ],
+              "side": [
+                [
+                  6,
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              ],
+              "recover": [
+                "mine-sweeper"
+              ]
+            },
+            "deploy": {
+              "rows": [
+                [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              ],
+              "spare": {
+                "rows": [
+                  [
+                    6
+                  ],
+                  [
+                    5
+                  ]
+                ],
+                "count": 1
+              }
+            },
+            "values": {
+              "mine": 4,
+              "mine-layer": 5,
+              "mine-sweeper": 4,
+              "submarine": 7,
+              "flying-boat": 6
+            },
+            "vocabulary": {
+              "flagship": {
+                "symbols": {
+                  "0": "FS",
+                  "1": "fs"
+                }
+              },
+              "vice-flagship": {
+                "symbols": {
+                  "0": "VF",
+                  "1": "vf"
+                }
+              },
+              "battle-squadron": {
+                "symbols": {
+                  "0": "BQ",
+                  "1": "bq"
+                }
+              },
+              "battleship": {
+                "symbols": {
+                  "0": "BS",
+                  "1": "bs"
+                }
+              },
+              "battle-cruiser": {
+                "symbols": {
+                  "0": "BC",
+                  "1": "bc"
+                }
+              },
+              "light-cruiser": {
+                "symbols": {
+                  "0": "LC",
+                  "1": "lc"
+                }
+              },
+              "destroyer": {
+                "symbols": {
+                  "0": "DS",
+                  "1": "ds"
+                }
+              },
+              "auxiliary-cruiser": {
+                "symbols": {
+                  "0": "AC",
+                  "1": "ac"
+                }
+              },
+              "motor-torpedo-boat": {
+                "symbols": {
+                  "0": "MT",
+                  "1": "mt"
+                }
+              },
+              "patrol-vessel": {
+                "symbols": {
+                  "0": "PV",
+                  "1": "pv"
+                }
+              },
+              "mine-layer": {
+                "symbols": {
+                  "0": "ML",
+                  "1": "ml"
+                }
+              },
+              "mine-sweeper": {
+                "symbols": {
+                  "0": "MS",
+                  "1": "ms"
+                }
+              },
+              "submarine": {
+                "symbols": {
+                  "0": "SM",
+                  "1": "sm"
+                }
+              },
+              "flying-boat": {
+                "symbols": {
+                  "0": "FB",
+                  "1": "fb"
+                }
+              },
+              "mine": {
+                "symbols": {
+                  "0": "MI",
+                  "1": "mi"
+                }
+              },
+              "hidden": {
+                "symbols": {
+                  "0": "HH",
+                  "1": "hh"
+                }
+              }
+            }
+          }
+        }
       },
       "diagram": {
         "svg": "games/lattaque/diagrams/svg/dover-patrol-board.svg",
@@ -443,7 +1274,7 @@
       "board": "9×10",
       "win": "Capture the opponent's Flag, or leave them with no movable pieces",
       "special": "Hidden-information land warfare game by Hermance Edan (1909). 36 pieces per player on a 9×10 board with three 1×2 lake areas. Higher rank defeats lower; Mines defeat all except Sappers; Spy defeats Commander-in-chief when Spy attacks.",
-      "playable": false,
+      "playable": true,
       "order": 99,
       "designer": null,
       "category": null,
@@ -513,6 +1344,226 @@
               }
             }
           ]
+        },
+        "pieces": {
+          "set": "mce-lattaque",
+          "fenMap": {
+            "C": "wCommander",
+            "c": "bCommander",
+            "B": "wBrigadier",
+            "b": "bBrigadier",
+            "O": "wColonel",
+            "o": "bColonel",
+            "M": "wCommandant",
+            "m": "bCommandant",
+            "A": "wCaptain",
+            "a": "bCaptain",
+            "L": "wLieutenant",
+            "l": "bLieutenant",
+            "G": "wSergeant",
+            "g": "bSergeant",
+            "P": "wSapper",
+            "p": "bSapper",
+            "S": "wScout",
+            "s": "bScout",
+            "Y": "wSpy",
+            "y": "bSpy",
+            "F": "wFlag",
+            "f": "bFlag",
+            "X": "wMine",
+            "x": "bMine",
+            "H": "wHidden",
+            "h": "bHidden"
+          }
+        },
+        "plugins": {
+          "lattaque": {
+            "army": {
+              "commander": 1,
+              "brigadier": 1,
+              "colonel": 2,
+              "commandant": 2,
+              "captain": 4,
+              "lieutenant": 4,
+              "sergeant": 4,
+              "sapper": 4,
+              "scout": 8,
+              "spy": 1,
+              "flag": 1,
+              "mine": 4
+            },
+            "ranks": {
+              "commander": 10,
+              "brigadier": 9,
+              "colonel": 8,
+              "commandant": 7,
+              "captain": 6,
+              "lieutenant": 5,
+              "sergeant": 4,
+              "sapper": 3,
+              "scout": 2,
+              "spy": 1,
+              "flag": 0,
+              "mine": 11
+            },
+            "movement": {
+              "scout": "ride",
+              "flag": "none",
+              "mine": "none"
+            },
+            "rangedAttack": [
+              "scout"
+            ],
+            "combat": [
+              {
+                "attacker": "spy",
+                "defender": "commander",
+                "result": "attacker"
+              },
+              {
+                "attacker": "sapper",
+                "defender": "mine",
+                "result": "attacker"
+              },
+              {
+                "attacker": "scout",
+                "defender": "scout",
+                "result": "neither"
+              }
+            ],
+            "goal": {
+              "capture": [
+                "flag"
+              ]
+            },
+            "impassable": [
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                5,
+                2
+              ],
+              [
+                5,
+                4
+              ],
+              [
+                5,
+                6
+              ]
+            ],
+            "deploy": {
+              "rows": [
+                [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                [
+                  0,
+                  1,
+                  2,
+                  3
+                ]
+              ]
+            },
+            "values": {
+              "spy": 6,
+              "mine": 5,
+              "flag": 0
+            },
+            "vocabulary": {
+              "commander": {
+                "symbols": {
+                  "0": "C",
+                  "1": "c"
+                }
+              },
+              "brigadier": {
+                "symbols": {
+                  "0": "B",
+                  "1": "b"
+                }
+              },
+              "colonel": {
+                "symbols": {
+                  "0": "O",
+                  "1": "o"
+                }
+              },
+              "commandant": {
+                "symbols": {
+                  "0": "M",
+                  "1": "m"
+                }
+              },
+              "captain": {
+                "symbols": {
+                  "0": "A",
+                  "1": "a"
+                }
+              },
+              "lieutenant": {
+                "symbols": {
+                  "0": "L",
+                  "1": "l"
+                }
+              },
+              "sergeant": {
+                "symbols": {
+                  "0": "G",
+                  "1": "g"
+                }
+              },
+              "sapper": {
+                "symbols": {
+                  "0": "P",
+                  "1": "p"
+                }
+              },
+              "scout": {
+                "symbols": {
+                  "0": "S",
+                  "1": "s"
+                }
+              },
+              "spy": {
+                "symbols": {
+                  "0": "Y",
+                  "1": "y"
+                }
+              },
+              "flag": {
+                "symbols": {
+                  "0": "F",
+                  "1": "f"
+                }
+              },
+              "mine": {
+                "symbols": {
+                  "0": "X",
+                  "1": "x"
+                }
+              },
+              "hidden": {
+                "symbols": {
+                  "0": "H",
+                  "1": "h"
+                }
+              }
+            }
+          }
         }
       },
       "diagram": {
@@ -534,7 +1585,7 @@
       "board": "12×12 (combined land/sea terrain)",
       "win": "Occupy the opponent's H.Q. with a Land Infantry piece, OR occupy the opponent's Lake (Naval Base) with a Ship",
       "special": "Combined-arms hidden-rank game by H.P. Gibson & Sons. 56 pieces per player across three services: Land (Infantry + Artillery), Naval (Ships + Flying Boats + Submarine), and Air Force, plus 8 Searchlights. All three services operate on a single board with land, sea, river, lake, and H.Q. terrain. Pieces caught out of their element are immediately forfeit when attacked. The Searchlight may move any number of squares in a straight line to attack. Combat outcomes between all 18 piece types are resolved via a published Value Table.",
-      "playable": false,
+      "playable": true,
       "order": 99,
       "designer": null,
       "category": null,
@@ -1039,7 +2090,979 @@
         "players": [
           "blue",
           "red"
-        ]
+        ],
+        "pieces": {
+          "set": "mce-tri-tactics",
+          "fenMap": {
+            "BN": "wBattalion",
+            "bn": "bBattalion",
+            "BG": "wBrigade",
+            "bg": "bBrigade",
+            "DV": "wDivision",
+            "dv": "bDivision",
+            "AC": "wArmyCorps",
+            "ac": "bArmyCorps",
+            "AR": "wArmy",
+            "ar": "bArmy",
+            "AA": "wAaGun",
+            "aa": "bAaGun",
+            "FA": "wFieldArtillery",
+            "fa": "bFieldArtillery",
+            "HA": "wHeavyArtillery",
+            "ha": "bHeavyArtillery",
+            "RC": "wRecon",
+            "rc": "bRecon",
+            "BO": "wBomber",
+            "bo": "bBomber",
+            "TS": "wTwoSeatFighter",
+            "ts": "bTwoSeatFighter",
+            "FB": "wFlyingBoat",
+            "fb": "bFlyingBoat",
+            "SM": "wSubmarine",
+            "sm": "bSubmarine",
+            "DS": "wDestroyer",
+            "ds": "bDestroyer",
+            "CR": "wCruiser",
+            "cr": "bCruiser",
+            "BS": "wBattleship",
+            "bs": "bBattleship",
+            "CV": "wAircraftCarrier",
+            "cv": "bAircraftCarrier",
+            "SL": "wSearchlight",
+            "sl": "bSearchlight",
+            "HH": "wHidden",
+            "hh": "bHidden"
+          }
+        },
+        "plugins": {
+          "lattaque": {
+            "attack": "arrival",
+            "army": {
+              "battalion": 5,
+              "brigade": 4,
+              "division": 3,
+              "army-corps": 2,
+              "army": 1,
+              "aa-gun": 4,
+              "field-artillery": 3,
+              "heavy-artillery": 2,
+              "recon": 4,
+              "bomber": 3,
+              "two-seat-fighter": 2,
+              "flying-boat": 4,
+              "submarine": 1,
+              "destroyer": 4,
+              "cruiser": 3,
+              "battleship": 2,
+              "aircraft-carrier": 1,
+              "searchlight": 8
+            },
+            "groups": {
+              "infantry": [
+                "battalion",
+                "brigade",
+                "division",
+                "army-corps",
+                "army"
+              ],
+              "artillery": [
+                "aa-gun",
+                "field-artillery",
+                "heavy-artillery"
+              ],
+              "land": [
+                "infantry",
+                "artillery"
+              ],
+              "ships": [
+                "destroyer",
+                "cruiser",
+                "battleship",
+                "aircraft-carrier",
+                "submarine"
+              ],
+              "naval": [
+                "ships",
+                "flying-boat"
+              ],
+              "air": [
+                "recon",
+                "bomber",
+                "two-seat-fighter"
+              ]
+            },
+            "slideToAttack": [
+              "searchlight"
+            ],
+            "regions": {
+              "hq": [
+                [
+                  [
+                    11,
+                    5
+                  ]
+                ],
+                [
+                  [
+                    0,
+                    5
+                  ]
+                ]
+              ],
+              "lake": [
+                [
+                  [
+                    10,
+                    8
+                  ]
+                ],
+                [
+                  [
+                    1,
+                    8
+                  ]
+                ]
+              ]
+            },
+            "entry": {
+              "hq": {
+                "own": "transit",
+                "enemy": "transit"
+              },
+              "lake": {
+                "own": "transit",
+                "enemy": "transit"
+              }
+            },
+            "goal": {
+              "occupy": [
+                {
+                  "region": "hq",
+                  "types": [
+                    "infantry"
+                  ]
+                },
+                {
+                  "region": "lake",
+                  "types": [
+                    "ships"
+                  ],
+                  "via": "river"
+                }
+              ]
+            },
+            "terrain": {
+              "sea": [
+                [
+                  3,
+                  0
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  3,
+                  2
+                ],
+                [
+                  3,
+                  3
+                ],
+                [
+                  3,
+                  4
+                ],
+                [
+                  3,
+                  5
+                ],
+                [
+                  4,
+                  0
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  4,
+                  2
+                ],
+                [
+                  4,
+                  3
+                ],
+                [
+                  4,
+                  4
+                ],
+                [
+                  4,
+                  5
+                ],
+                [
+                  4,
+                  6
+                ],
+                [
+                  4,
+                  7
+                ],
+                [
+                  5,
+                  0
+                ],
+                [
+                  5,
+                  1
+                ],
+                [
+                  5,
+                  2
+                ],
+                [
+                  5,
+                  3
+                ],
+                [
+                  5,
+                  4
+                ],
+                [
+                  5,
+                  5
+                ],
+                [
+                  5,
+                  6
+                ],
+                [
+                  5,
+                  7
+                ],
+                [
+                  6,
+                  0
+                ],
+                [
+                  6,
+                  1
+                ],
+                [
+                  6,
+                  2
+                ],
+                [
+                  6,
+                  3
+                ],
+                [
+                  6,
+                  4
+                ],
+                [
+                  6,
+                  5
+                ],
+                [
+                  6,
+                  6
+                ],
+                [
+                  6,
+                  7
+                ],
+                [
+                  7,
+                  0
+                ],
+                [
+                  7,
+                  1
+                ],
+                [
+                  7,
+                  2
+                ],
+                [
+                  7,
+                  3
+                ],
+                [
+                  7,
+                  4
+                ],
+                [
+                  7,
+                  5
+                ],
+                [
+                  7,
+                  6
+                ],
+                [
+                  7,
+                  7
+                ],
+                [
+                  8,
+                  0
+                ],
+                [
+                  8,
+                  1
+                ],
+                [
+                  8,
+                  2
+                ],
+                [
+                  8,
+                  3
+                ],
+                [
+                  8,
+                  4
+                ],
+                [
+                  8,
+                  5
+                ]
+              ],
+              "river": [
+                [
+                  9,
+                  5
+                ],
+                [
+                  9,
+                  6
+                ],
+                [
+                  9,
+                  7
+                ],
+                [
+                  9,
+                  8
+                ],
+                [
+                  2,
+                  5
+                ],
+                [
+                  2,
+                  6
+                ],
+                [
+                  2,
+                  7
+                ],
+                [
+                  2,
+                  8
+                ]
+              ],
+              "elements": {
+                "land": [
+                  "land"
+                ],
+                "sea": [
+                  "naval"
+                ]
+              },
+              "exempt": [
+                "flying-boat",
+                "air",
+                "searchlight"
+              ],
+              "riverCombat": {
+                "ships": "ships",
+                "land": "land",
+                "except": "heavy-artillery"
+              },
+              "coastCombat": {
+                "ships": "ships",
+                "land": "land",
+                "except": [
+                  {
+                    "attacker": "heavy-artillery",
+                    "defender": "ships",
+                    "result": "attacker"
+                  },
+                  {
+                    "attacker": "ships",
+                    "defender": "aa-gun",
+                    "result": "attacker"
+                  }
+                ]
+              }
+            },
+            "table": {
+              "columns": [
+                "battalion",
+                "brigade",
+                "division",
+                "army-corps",
+                "army",
+                "aa-gun",
+                "field-artillery",
+                "heavy-artillery",
+                "recon",
+                "bomber",
+                "two-seat-fighter",
+                "flying-boat",
+                "submarine",
+                "destroyer",
+                "cruiser",
+                "battleship",
+                "aircraft-carrier",
+                "searchlight"
+              ],
+              "key": {
+                ".": "neither",
+                "X": "both",
+                "&": {
+                  "coast": [
+                    "bomber",
+                    "flying-boat"
+                  ]
+                },
+                "*": {
+                  "sea": [
+                    "flying-boat"
+                  ],
+                  "land": [
+                    "air"
+                  ]
+                },
+                "#": "neither",
+                "+": "neither"
+              },
+              "rows": {
+                "battalion": [
+                  "X",
+                  "brigade",
+                  "division",
+                  "army-corps",
+                  "army",
+                  "battalion",
+                  "field-artillery",
+                  ".",
+                  ".",
+                  "bomber",
+                  ".",
+                  "&",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "battalion"
+                ],
+                "brigade": [
+                  "brigade",
+                  "X",
+                  "division",
+                  "army-corps",
+                  "army",
+                  ".",
+                  "field-artillery",
+                  "heavy-artillery",
+                  ".",
+                  "&",
+                  "two-seat-fighter",
+                  "&",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "."
+                ],
+                "division": [
+                  "division",
+                  "division",
+                  "X",
+                  "army-corps",
+                  "army",
+                  ".",
+                  "X",
+                  "heavy-artillery",
+                  ".",
+                  "bomber",
+                  ".",
+                  "&",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "."
+                ],
+                "army-corps": [
+                  "army-corps",
+                  "army-corps",
+                  "army-corps",
+                  "X",
+                  "army",
+                  "army-corps",
+                  ".",
+                  "heavy-artillery",
+                  ".",
+                  "&",
+                  ".",
+                  "&",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "."
+                ],
+                "army": [
+                  "army",
+                  "army",
+                  "army",
+                  "army",
+                  "X",
+                  ".",
+                  "army",
+                  "heavy-artillery",
+                  ".",
+                  "&",
+                  ".",
+                  "&",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "."
+                ],
+                "aa-gun": [
+                  "battalion",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "field-artillery",
+                  ".",
+                  "aa-gun",
+                  "aa-gun",
+                  "aa-gun",
+                  "aa-gun",
+                  "+",
+                  "+",
+                  "+",
+                  "+",
+                  "+",
+                  "."
+                ],
+                "field-artillery": [
+                  "field-artillery",
+                  "field-artillery",
+                  "X",
+                  "army-corps",
+                  "army",
+                  "field-artillery",
+                  "X",
+                  "heavy-artillery",
+                  ".",
+                  "&",
+                  "two-seat-fighter",
+                  "&",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "."
+                ],
+                "heavy-artillery": [
+                  "heavy-artillery",
+                  "heavy-artillery",
+                  "heavy-artillery",
+                  "heavy-artillery",
+                  "heavy-artillery",
+                  ".",
+                  "heavy-artillery",
+                  "X",
+                  ".",
+                  "bomber",
+                  ".",
+                  ".",
+                  "#",
+                  "#",
+                  "#",
+                  "#",
+                  "#",
+                  "."
+                ],
+                "recon": [
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "aa-gun",
+                  ".",
+                  ".",
+                  "X",
+                  "bomber",
+                  "two-seat-fighter",
+                  "*",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "recon"
+                ],
+                "bomber": [
+                  "bomber",
+                  "&",
+                  "bomber",
+                  "&",
+                  "&",
+                  "aa-gun",
+                  "&",
+                  "bomber",
+                  "bomber",
+                  "X",
+                  "two-seat-fighter",
+                  "*",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "."
+                ],
+                "two-seat-fighter": [
+                  ".",
+                  "two-seat-fighter",
+                  ".",
+                  ".",
+                  ".",
+                  "aa-gun",
+                  "two-seat-fighter",
+                  ".",
+                  "two-seat-fighter",
+                  "two-seat-fighter",
+                  "X",
+                  "*",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "."
+                ],
+                "flying-boat": [
+                  "&",
+                  "&",
+                  "&",
+                  "&",
+                  "&",
+                  "aa-gun",
+                  "&",
+                  ".",
+                  "*",
+                  "*",
+                  "*",
+                  "X",
+                  "flying-boat",
+                  "destroyer",
+                  ".",
+                  ".",
+                  ".",
+                  "flying-boat"
+                ],
+                "submarine": [
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "+",
+                  ".",
+                  "#",
+                  ".",
+                  ".",
+                  ".",
+                  "flying-boat",
+                  ".",
+                  "submarine",
+                  "submarine",
+                  "submarine",
+                  "submarine",
+                  "."
+                ],
+                "destroyer": [
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "+",
+                  ".",
+                  "#",
+                  ".",
+                  ".",
+                  ".",
+                  "destroyer",
+                  "submarine",
+                  "X",
+                  "cruiser",
+                  "battleship",
+                  "aircraft-carrier",
+                  "."
+                ],
+                "cruiser": [
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "+",
+                  ".",
+                  "#",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "submarine",
+                  "cruiser",
+                  "X",
+                  "battleship",
+                  "aircraft-carrier",
+                  "."
+                ],
+                "battleship": [
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "+",
+                  ".",
+                  "#",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "submarine",
+                  "battleship",
+                  "battleship",
+                  "X",
+                  "aircraft-carrier",
+                  "."
+                ],
+                "aircraft-carrier": [
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "+",
+                  ".",
+                  "#",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "submarine",
+                  "aircraft-carrier",
+                  "aircraft-carrier",
+                  "aircraft-carrier",
+                  "X",
+                  "."
+                ],
+                "searchlight": [
+                  "battalion",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "recon",
+                  ".",
+                  ".",
+                  "flying-boat",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  ".",
+                  "."
+                ]
+              }
+            },
+            "deploy": {
+              "rows": [
+                [
+                  7,
+                  8,
+                  9,
+                  10,
+                  11
+                ],
+                [
+                  0,
+                  1,
+                  2,
+                  3,
+                  4
+                ]
+              ],
+              "exclude": [
+                "hq",
+                "lake"
+              ]
+            },
+            "values": {
+              "battalion": 1,
+              "brigade": 2,
+              "division": 3,
+              "army-corps": 4,
+              "army": 5,
+              "aa-gun": 3,
+              "field-artillery": 3,
+              "heavy-artillery": 5,
+              "recon": 1,
+              "bomber": 3,
+              "two-seat-fighter": 3,
+              "flying-boat": 3,
+              "submarine": 4,
+              "destroyer": 2,
+              "cruiser": 3,
+              "battleship": 4,
+              "aircraft-carrier": 5,
+              "searchlight": 2
+            },
+            "vocabulary": {
+              "battalion": {
+                "symbols": {
+                  "0": "BN",
+                  "1": "bn"
+                }
+              },
+              "brigade": {
+                "symbols": {
+                  "0": "BG",
+                  "1": "bg"
+                }
+              },
+              "division": {
+                "symbols": {
+                  "0": "DV",
+                  "1": "dv"
+                }
+              },
+              "army-corps": {
+                "symbols": {
+                  "0": "AC",
+                  "1": "ac"
+                }
+              },
+              "army": {
+                "symbols": {
+                  "0": "AR",
+                  "1": "ar"
+                }
+              },
+              "aa-gun": {
+                "symbols": {
+                  "0": "AA",
+                  "1": "aa"
+                }
+              },
+              "field-artillery": {
+                "symbols": {
+                  "0": "FA",
+                  "1": "fa"
+                }
+              },
+              "heavy-artillery": {
+                "symbols": {
+                  "0": "HA",
+                  "1": "ha"
+                }
+              },
+              "recon": {
+                "symbols": {
+                  "0": "RC",
+                  "1": "rc"
+                }
+              },
+              "bomber": {
+                "symbols": {
+                  "0": "BO",
+                  "1": "bo"
+                }
+              },
+              "two-seat-fighter": {
+                "symbols": {
+                  "0": "TS",
+                  "1": "ts"
+                }
+              },
+              "flying-boat": {
+                "symbols": {
+                  "0": "FB",
+                  "1": "fb"
+                }
+              },
+              "submarine": {
+                "symbols": {
+                  "0": "SM",
+                  "1": "sm"
+                }
+              },
+              "destroyer": {
+                "symbols": {
+                  "0": "DS",
+                  "1": "ds"
+                }
+              },
+              "cruiser": {
+                "symbols": {
+                  "0": "CR",
+                  "1": "cr"
+                }
+              },
+              "battleship": {
+                "symbols": {
+                  "0": "BS",
+                  "1": "bs"
+                }
+              },
+              "aircraft-carrier": {
+                "symbols": {
+                  "0": "CV",
+                  "1": "cv"
+                }
+              },
+              "searchlight": {
+                "symbols": {
+                  "0": "SL",
+                  "1": "sl"
+                }
+              },
+              "hidden": {
+                "symbols": {
+                  "0": "HH",
+                  "1": "hh"
+                }
+              }
+            }
+          }
+        }
       },
       "diagram": {
         "svg": "games/lattaque/diagrams/svg/tri-tactics-board.svg",
@@ -1066,7 +3089,7 @@
         "topology": "grid",
         "svg": "games/lattaque/diagrams/svg/aviation-board.svg",
         "rulesUrl": "lattaque/variants/aviation/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered",
         "players": "2"
       },
@@ -1078,7 +3101,7 @@
         "topology": "grid",
         "svg": "games/lattaque/diagrams/svg/dover-patrol-board.svg",
         "rulesUrl": "lattaque/variants/dover-patrol/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered",
         "players": "2"
       },
@@ -1090,7 +3113,7 @@
         "topology": "grid",
         "svg": "games/lattaque/diagrams/svg/standard-board.svg",
         "rulesUrl": "lattaque/variants/standard/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered",
         "players": "2"
       },
@@ -1102,7 +3125,7 @@
         "topology": "grid",
         "svg": "games/lattaque/diagrams/svg/tri-tactics-board.svg",
         "rulesUrl": "lattaque/variants/tri-tactics/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered",
         "players": "2"
       }
@@ -1110,7 +3133,7 @@
   },
   "stats": {
     "variantCount": 4,
-    "playable": 0,
+    "playable": 4,
     "withDiagram": 4,
     "topologies": [
       "grid"

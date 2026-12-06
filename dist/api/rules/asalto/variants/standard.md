@@ -19,6 +19,10 @@ Total positions: approximately 33 (varies slightly by edition).
 - **2 Officers (White):** Start inside the fortress.
 - **24 Soldiers (Black/Red):** Start on the plain, filling all or most plain positions.
 
+### Turns
+
+The Soldiers move first (Wikipedia, *Asalto*). Players then alternate, moving one piece per turn.
+
 ### Movement
 
 **Officers:**
@@ -30,13 +34,19 @@ Total positions: approximately 33 (varies slightly by edition).
 **Soldiers:**
 - Move 1 step along a line **forward or sideways only** (toward the fortress, or horizontally). Soldiers may NOT move backward (away from the fortress).
 - Soldiers do NOT jump. They cannot capture.
+
+### Huffing
+
+If the Officers could have captured and did not, the Soldiers may point out the missed capture at the start of their next turn and remove the Officer that failed to make it. The huff costs the Soldiers nothing: they then move as usual. If both Officers are huffed, the Soldiers win (Wikipedia, Asalto).
 - Soldiers may enter the fortress.
 
 ### Win Conditions
 
-**Officers win** when they have captured enough Soldiers that the remaining Soldiers cannot simultaneously surround and immobilize both Officers. In practice, this is when fewer than ~16 Soldiers remain (the exact number depends on board position).
+**Officers win** once fewer than nine Soldiers remain: with eight, the fortress can no longer be filled (Wikipedia, *Asalto*, which notes the threshold is a convention).
 
 **Soldiers win** when both Officers are simultaneously immobilized — neither Officer has any legal move (every adjacent position is occupied by a Soldier, and no jump is available).
+
+**Soldiers also win** by occupying all nine points of the fortress (Wikipedia, *Asalto*).
 
 ### Strategy
 

@@ -21,6 +21,11 @@
       "black"
     ],
     "setup": "rnqknr/pppppp/6/6/PPPPPP/RNQKNR",
+    "promotionChoices": [
+      "queen",
+      "rook",
+      "knight"
+    ],
     "castling": false,
     "enPassant": false,
     "doubleStep": false

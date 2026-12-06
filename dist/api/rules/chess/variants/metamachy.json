@@ -24,6 +24,13 @@
       "cellSize": 26
     },
     "setup": "cm3qk3mc/ernbslasbnre/pppppppppppp/12/12/12/12/12/12/PPPPPPPPPPPP/ERNBSLASBNRE/CM3QK3MC",
+    "castling": false,
+    "torpedo": true,
+    "promotionChoices": [
+      "queen",
+      "lion",
+      "eagle"
+    ],
     "vocabulary": {
       "cannon": {
         "symbols": {
@@ -64,6 +71,103 @@
     },
     "plugins": {
       "chess": {
+        "enPassantAlso": [
+          "prince"
+        ],
+        "regions": {
+          "lastRank": {
+            "rows": [
+              [
+                0,
+                0
+              ],
+              [
+                11,
+                11
+              ]
+            ]
+          }
+        },
+        "promotion": [
+          {
+            "piece": "prince",
+            "in": "lastRank",
+            "to": [
+              "queen",
+              "lion",
+              "eagle"
+            ]
+          }
+        ],
+        "kingFirstLeap": {
+          "offsets": [
+            [
+              -2,
+              0
+            ],
+            [
+              2,
+              0
+            ],
+            [
+              0,
+              -2
+            ],
+            [
+              0,
+              2
+            ],
+            [
+              -2,
+              -2
+            ],
+            [
+              -2,
+              2
+            ],
+            [
+              2,
+              -2
+            ],
+            [
+              2,
+              2
+            ],
+            [
+              -2,
+              -1
+            ],
+            [
+              -2,
+              1
+            ],
+            [
+              2,
+              -1
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              -1,
+              -2
+            ],
+            [
+              -1,
+              2
+            ],
+            [
+              1,
+              -2
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "over": "legal"
+        },
         "pieces": {
           "cannon": {
             "divergent": {
@@ -118,9 +222,34 @@
             ]
           },
           "prince": {
-            "type": "rider",
-            "dirs": "all",
-            "maxSteps": 1
+            "directional": true,
+            "divergent": {
+              "move": {
+                "type": "compose",
+                "parts": [
+                  {
+                    "type": "rider",
+                    "dirs": "all",
+                    "maxSteps": 1
+                  },
+                  {
+                    "type": "leaper",
+                    "offsets": [
+                      [
+                        -2,
+                        0
+                      ]
+                    ],
+                    "lame": "half"
+                  }
+                ]
+              },
+              "capture": {
+                "type": "rider",
+                "dirs": "all",
+                "maxSteps": 1
+              }
+            }
           },
           "eagle": {
             "type": "bent",

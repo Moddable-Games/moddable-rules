@@ -46,7 +46,7 @@ This is the core mechanic. **Replacement capture does not exist** — pieces can
 - **No castling**
 - **No en passant**
 - **No double Pawn first step**
-- **Pawn promotion:** upon reaching the far rank, the Pawn promotes to any piece previously captured by the opponent. If no such pieces exist, the Pawn cannot enter the last rank
+- **Pawn promotion:** upon reaching the far rank, the Pawn promotes to any piece previously lost by that player, which it then replaces: a lost Knight can be brought back once. If no such pieces exist, the Pawn cannot enter the last rank
 - **Stalemate:** a stalemated player **loses** (not a draw)
 - Win: Checkmate the opponent's King
 
@@ -54,7 +54,7 @@ This is the core mechanic. **Replacement capture does not exist** — pieces can
 
 A larger variant by Peter Aronson using a 9×9 quadruple Alquerque board. Adds the **Chancellor** (moves as Rook or Knight) and allows initial double Pawn steps (non-capturing only).
 
-Setup: Rook, Knight, Bishop, Queen, King, Chancellor, Bishop, Knight, Rook on rank 1; Pawns on rank 2.
+Setup: Rook, Knight, Bishop, Queen, King, Chancellor, Bishop, Knight, Rook on rank 1; Pawns on rank 2. Red mirrors this on ranks 9 and 8, except that its Queen and Chancellor are switched.
 
 ### Attribution
 

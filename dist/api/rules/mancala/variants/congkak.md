@@ -29,19 +29,21 @@ The traditional Mancala game of the Malay Archipelago, widely played in Malaysia
 
 **Landing in opponent's pit:** If the last seed lands in an opponent's pit, your turn ends.
 
-**Landing in empty own pit with no opposite seeds:** Your turn ends. That pit becomes a dead pit.
+**Landing in empty own pit with no opposite seeds:** Your turn ends (the sowing is *mati*, "dead").
 
-### Dead Pits
+### Rounds and Burnt Holes
 
-Empty pits on your side that you have triggered (last seed landed there, no capture) become dead pits. They cannot be played from on future turns. At the start of your next round, you may buy back a dead pit by paying seeds from your house equal to the number of seeds that were originally in that pit (7).
+A round ends when one player has no seeds left in their holes. The seeds still on the board go to the player whose side they are on, into their house.
 
-### End of Game
+For the next round each player takes seeds from their own house and refills their holes, seven to a hole, starting with the hole beside their house. A hole they cannot fill with a full seven is **burnt**: it stays empty for the whole round, and every sowing passes it by without dropping a seed. Seeds left over stay in the house.
 
-The game ends when one player has no seeds on their side and cannot buy back any dead pits. Count seeds in each house.
+The loser of the round (the player with fewer seeds) starts the next one.
 
 ### Winning
 
-The player with more seeds in their house wins. With 98 seeds total, 50 or more wins.
+The game ends when a player cannot fill even one hole. That player loses.
+
+Sources: Wikipedia, *Southeast Asian mancala* (rounds and burnt holes); Mancala World, *Sungka* ("This continues until a player is unable to fill even one hole"). Mancala World gives each player the house to their left, so "left to right" in Wikipedia's refill starts beside the house.
 
 ### Attribution
 

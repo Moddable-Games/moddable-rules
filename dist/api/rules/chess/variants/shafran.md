@@ -34,9 +34,11 @@ Pawns capture diagonally (bishop direction, through shared corners). The initial
 | b, c, g, h | 1 or 2 cells forward |
 | a, i | 1 cell only |
 
+A multi-step advance may be captured en passant, on any cell the pawn crossed: a three-cell advance may be taken on either of the two cells it passed over. Wikipedia's worked example (*Hexagonal chess*): after 1...d5 from d8, the pawn "can be captured en passant by either pawn", one of which captures on d7 and the other on d6. Jocly's rules agree that "'En passant' captures apply for 2 or 3 steps first moves".
+
 ### Castling
 
-Castling is permitted on both the Queen-side and King-side. The King moves two cells toward the Rook; the Rook moves to the other side of the King.
+Castling is permitted with either Rook: the Queen's Rook (towards the a-file) or the Bishops' Rook (towards the i-file). Each may be short or long. Castling short, the King moves two cells towards the Rook and the Rook moves three, to the cell the King crossed. Castling long, the King moves three cells, next to the Rook, and the Rook jumps over it, two cells. The usual conditions apply: neither piece has moved, the cells between are empty, and the King is not in check and crosses no attacked cell.
 
 ### Rules
 

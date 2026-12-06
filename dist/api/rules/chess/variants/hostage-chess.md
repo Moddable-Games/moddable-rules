@@ -52,12 +52,12 @@ Instead of making a regular move, you may **drop** one piece from your **airfiel
 
 Promotion works differently:
 - A seventh-rank pawn **may only advance** to rank 8 if the **opponent’s prison contains at least one Queen, Rook, Bishop, or Knight**.
-- When it does: the pawn leaves the board and enters **your own prison**. You immediately fill the promotion square with one piece of your choice from the opponent’s prison.
+- When it does: the pawn leaves the board and enters **your opponent’s prison**, taking the place of the piece it becomes. You immediately fill the promotion square with one piece of your choice from that prison. (The page says only that the pawn goes “into the prison”, straight after naming the opponent’s; your own prison holds enemy men, and anything released from it goes to the opponent’s airfield, so this site reads it as the opponent’s.)
 - **If no promotable pieces are in the opponent’s prison**: the pawn is blocked and cannot advance to rank 8. It also cannot capture diagonally forward (since it cannot land there), so a king on a diagonally adjacent rank-8 square is not in check from such a pawn.
 
 ### Castling and En Passant
 
-Both are permitted under normal conditions and apply to dropped pieces as if they were part of the original setup.
+Both are permitted under normal conditions and apply to dropped pieces as if they were part of the original setup: a Rook dropped on its own corner may castle with a King that has never moved, and a pawn dropped on the second rank may advance two squares.
 
 ## Notation
 
@@ -65,4 +65,4 @@ Both are permitted under normal conditions and apply to dropped pieces as if the
 - `(B–N)N*c7`: a Bishop is released from prison, a Knight is rescued, the Knight drops onto c7
 - `(R–P)*c7`: a Rook is released, a Pawn is rescued, the Pawn drops onto c7
 
-*Source: chessvariants.com/difftaking.dir/hostage.html*
+*Source: chessvariants.com/difftaking.dir/hostage.html (John Leslie), checked from a capture of the page 2026-12-04.*

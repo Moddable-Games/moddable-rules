@@ -22,6 +22,28 @@
     ],
     "setup": "rbsgkn/5p/6/6/P5/NKGSBR",
     "render": {
+      "decorations": [
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              0,
+              1
+            ]
+          },
+          "color": "promotion-zone"
+        },
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              4,
+              5
+            ]
+          },
+          "color": "promotion-zone"
+        }
+      ],
       "cellSize": 40
     },
     "plugins": {

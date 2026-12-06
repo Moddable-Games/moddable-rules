@@ -21,7 +21,22 @@
       "black"
     ],
     "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
-    "drops": true
+    "plugins": {
+      "chess": {
+        "drops": true,
+        "capturesTo": "none",
+        "hostage": {
+          "values": {
+            "pawn": 1,
+            "knight": 2,
+            "bishop": 2,
+            "rook": 3,
+            "queen": 4
+          }
+        },
+        "promotionChoices": "hostage"
+      }
+    }
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/hostage-chess-board.svg",

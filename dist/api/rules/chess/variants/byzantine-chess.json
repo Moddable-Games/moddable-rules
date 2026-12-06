@@ -25,14 +25,93 @@
       "mode": "annular",
       "rotation": 180
     },
-    "setup": "KP4pqkp4PQ/BP4pbbp4PB/NP4pnnp4PN/RP4prrp4PR",
+    "setup": "KP4oqkp4OQ/BP4obbp4OB/NP4onnp4ON/RP4orrp4OR",
+    "vocabulary": {
+      "pawn_down": {
+        "symbols": {
+          "0": "O",
+          "1": "o"
+        }
+      }
+    },
+    "pieces": {
+      "fenMap": {
+        "O": "wP",
+        "o": "bP"
+      },
+      "drawnAs": {
+        "pawn_down": "pawn"
+      }
+    },
+    "bareKing": "win",
     "castling": false,
     "enPassant": false,
     "doubleStep": false,
-    "stalemateMeaning": "win",
+    "stalemateMeaning": "loss",
     "plugins": {
       "chess": {
-        "pieces": {
+        "facingPairsRemoved": {
+          "pawn": [
+            0,
+            1
+          ],
+          "pawn_down": [
+            0,
+            -1
+          ]
+        },
+        "pieces": null,
+        "pawn": {
+          "divergent": {
+            "move": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            "capture": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            }
+          }
+        },
+        "pawn_down": {
+          "divergent": {
+            "move": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            "capture": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ]
+              ]
+            }
+          },
           "queen": {
             "type": "leaper",
             "offsets": [

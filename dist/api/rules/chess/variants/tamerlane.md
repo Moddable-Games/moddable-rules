@@ -2,9 +2,9 @@
 
 ## History
 
-Tamerlane Chess (Arabic: Shatranj al-Kabir, or Great Chess) is a medieval chess variant attributed to Timur, ruler of the Timurid Empire, and documented in manuscripts from 14th-century Central Asia. It expands the earlier Shatranj with a larger board, twelve distinct piece types, and two mechanics not found in any earlier known variant: a three-stage super-pawn and a citadel draw.
+Great chess (Arabic *shatranj al-kabir*) is the enlarged shatranj that H. J. R. Murray describes in *A History of Chess* (1913, pp. 344–5). The manuscript RAS gives "a full description of it under the name of *shatranj kamil*, perfect or complete chess", and most manuscripts of Ibn 'Arabshah's life of Timur "give diagrams of it as being the favourite chess of Timur himself". That association gave it the name Tamerlane Chess.
 
-All rules derive from manuscripts predating 1400 and are in the public domain.
+This page plays the game as Murray gives it, with RAS's first arrangement of the pieces. Where the sources differ or say nothing, the reading played is stated.
 
 </div>
 
@@ -12,38 +12,32 @@ All rules derive from manuscripts predating 1400 and are in the public domain.
 
 ## The Board
 
-{{svg:tamerlane-board.svg "Tamerlane Chess — board layout with citadel squares at rank 2 (White) and rank 9 (Black)"}}
+{{svg:tamerlane-board.svg "Tamerlane Chess — RAS (1) arrangement, with White's citadel right of k2 and Black's left of a9"}}
 
-The board is 11 columns (files a–k) by 10 rows (ranks 1–10), giving 110 squares. Each side has one additional citadel square extending from the right of its second rank:
+"A board of 11 x 10 squares which had two additional citadels, one at the right-hand extremity of the 2nd row of 11 squares, the other at the left-hand extremity of the 9th row." Murray names the files a–k and the ranks 1–10. White's citadel adjoins k2 and Black's adjoins a9, so each player's citadel stands at his own right hand.
 
-- White's citadel adjoins column k at rank 2.
-- Black's citadel adjoins column k at rank 9.
-
-The citadels are draw squares. They begin empty and are not starting positions for any piece.
+The board's files are Murray's a–k. He gives the two citadels no names, so this board calls Black's citadel x9 and White's y2.
 
 </div>
 
 <div class="section">
 
-## Equipment
+## Pieces
 
-| Item | Count | Notes |
+| Piece | Symbol | Move |
 |---|---|---|
-| **Board** | 1 | 11×10 grid plus 2 citadel squares |
-| **Shah (King)** | 1 per side | |
-| **Firzan (General)** | 1 per side | |
-| **Wazir (Vizier)** | 1 per side | |
-| **Zurafa (Giraffe)** | 2 per side | |
-| **Tali'a (Scout)** | 2 per side | |
-| **Asb (Horse)** | 2 per side | Moves as a modern knight |
-| **Rukh (Rook)** | 2 per side | |
-| **Pil (Elephant)** | 2 per side | |
-| **Jamal (Camel)** | 2 per side | |
-| **Dabbaba (War Engine)** | 2 per side | |
-| **Baidaq (Pawn)** | 10 per side | Each assigned to a specific promotion piece |
-| **Baidaq al-Bayadiq** | 1 per side | Special pawn with a multi-stage promotion sequence |
+| **Shah (King)** | K | One square in any direction |
+| **Firzan (General)** | F | One square diagonally |
+| **Wazir (Vizier)** | W | "One square in the four rectilineal directions" |
+| **Pil (Elephant)** | E | A leap to the second square diagonally |
+| **Asp (Horse)** | N | The Knight's leap |
+| **Rukh (Rook)** | R | Any distance orthogonally |
+| **Dabbaba (War engine)** | D | "A leap into the 3rd square in the four rectilineal directions" |
+| **Tali'a (Scout)** | T | "Like the modern European Bishop except that they could not move one step only" |
+| **Jamal (Camel)** | J | "A slant leap to the opposite corner of a rectangle 2x4" |
+| **Zurafa (Giraffe)** | Z | "A diagonal move of one square, followed by a straight move of three or more squares". Every square crossed must be empty: "he had no power of leaping" |
 
-28 pieces per side, 56 total.
+Two pieces enter only by promotion: the **Shahzada (Prince)** and the **Shah masnu'a (adventitious King)**, both "with the King's move".
 
 </div>
 
@@ -51,63 +45,17 @@ The citadels are draw squares. They begin empty and are not starting positions f
 
 ## Setup
 
-All pieces are placed in ranks 1–3 (White) and ranks 8–10 (Black). Citadel squares begin empty. Black mirrors White with rotation symmetry.
+RAS (1): "Kf2, Qe2, Wg2, B a1 and k1, J c1 and i1, D e1 and g1, Z d2 and h2, T c2 and i2, Kt b2 and j2, R a2 and k2, PPa3, DPb3, JPc3, BPd3, QPe3, KPf3, WPg3, ZPh3, TPi3, KtPj3; RPk3." (Murray's Q is the Firzan and his B the Pil.)
 
-**Rank 1 (back rank, files a–k):**
-
-| a | b | c | d | e | f | g | h | i | j | k |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Pil | (empty) | Jamal | (empty) | Dabbaba | (empty) | Dabbaba | (empty) | Jamal | (empty) | Pil |
-
-**Rank 2 (files a–k plus citadel):**
-
-| a | b | c | d | e | f | g | h | i | j | k | citadel |
+| Rank | a | b | c | d | e | f | g | h | i | j | k |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| Rukh | Asb | Tali'a | Zurafa | Firzan | Shah | Wazir | Zurafa | Tali'a | Asb | Rukh | (empty) |
+| 1 | Pil | | Jamal | | Dabbaba | | Dabbaba | | Jamal | | Pil |
+| 2 | Rukh | Asp | Tali'a | Zurafa | Firzan | Shah | Wazir | Zurafa | Tali'a | Asp | Rukh |
+| 3 | Pawns' Pawn | Dabbaba's | Jamal's | Pil's | Firzan's | Shah's | Wazir's | Zurafa's | Tali'a's | Asp's | Rukh's |
 
-The Firzan (General) stands to the left of the Shah; the Wazir (Vizier) stands to the right.
+"The opponent's men are arranged precisely similarly from his point of view, e.g. PPk8, DPj8": Black's army is White's turned round, so Black's Firzan stands on g9 and his Wazir on e9.
 
-**Rank 3 (pawn rank, files a–k):**
-
-| a | b | c | d | e | f | g | h | i | j | k |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Baidaq al-Bayadiq | Baidaq of Dabbaba | Baidaq of Jamal | Baidaq of Pil | Baidaq of Firzan | Baidaq of Shah | Baidaq of Wazir | Baidaq of Zurafa | Baidaq of Tali'a | Baidaq of Asb | Baidaq of Rukh |
-
-</div>
-
-<div class="section">
-
-## Piece Movement
-
-### Shah (King)
-Moves one square in any of the eight directions. The Shah cannot move into check. See Special Rules for the Shah exchange.
-
-### Firzan (General)
-Moves exactly one square diagonally. A short-range piece, as in Shatranj.
-
-### Wazir (Vizier)
-Moves exactly one square orthogonally: forward, backward, or sideways.
-
-### Zurafa (Giraffe)
-A compound slider. Moves exactly one square diagonally, then continues in an orthogonal direction aligned with that diagonal step, landing on the fourth or further square of the orthogonal leg. Both legs are obstructable: a piece blocking either the diagonal step or the orthogonal path prevents movement along that ray. The Zurafa cannot jump.
-
-### Tali'a (Scout)
-Slides diagonally, with a minimum of two squares per move. The Tali'a cannot move to an adjacent diagonal square, cannot jump, and has no upper distance limit beyond the board edge.
-
-### Asb (Horse)
-Moves as the modern chess knight: one square in one direction and then one square at right angles, jumping over any piece in the way.
-
-### Rukh (Rook)
-Slides any number of squares orthogonally. Cannot jump.
-
-### Pil (Elephant)
-Jumps exactly two squares diagonally, leaping over any piece on the intervening square. Equivalent to the Alfil of Shatranj.
-
-### Jamal (Camel)
-Jumps in a 3×1 L-shape: one square diagonally and then two squares orthogonally in the same direction. May leap over any intervening piece.
-
-### Dabbaba (War Engine)
-Jumps exactly two squares orthogonally. May leap over the intervening square.
+The manuscripts disagree on the arrangement. RAS (2) moves the King, Firzan and Wazir to the first rank and the Dabbabas to the second. Ibn 'Arabshah's five manuscripts give a third order. These are recorded in the page's `disputed` readings.
 
 </div>
 
@@ -115,49 +63,25 @@ Jumps exactly two squares orthogonally. May leap over the intervening square.
 
 ## Pawns
 
-### Baidaq (standard pawn)
+"Ten of the eleven Pawns were allotted, one to each of the ten types of piece ... All the Pawns moved and captured as in the ordinary game, but their promotion was restricted to the rank with which they were associated by name." A Pawn steps one square forward and takes one square diagonally forward. It has no double step. Each Pawn promotes on the far rank to its own piece. The Shah's Pawn becomes the Shahzada (Prince).
 
-A Baidaq moves one square forward orthogonally and captures one square forward diagonally. There is no two-square first move and no en passant.
+### The Pawns' Pawn
 
-Each Baidaq is assigned to one piece type before the game begins, determined by its starting file (see Setup). When a Baidaq reaches the opposite back rank, it promotes immediately to its assigned piece type; there is no choice of promotion piece.
+The eleventh Pawn is the Pawns' Pawn, which promotes three times.
 
-| Starting file | Promotes to |
-|---|---|
-| a | Baidaq al-Bayadiq (see below) |
-| b | Dabbaba |
-| c | Jamal |
-| d | Pil |
-| e | Firzan |
-| f | Shah (second Shah) |
-| g | Wazir |
-| h | Zurafa |
-| i | Tali'a |
-| j | Asb |
-| k | Rukh |
-
-The Baidaq on file f promotes to a second Shah when it reaches the opposite back rank. This additional Shah moves as the king. The opponent must capture it before checkmate can be delivered against the original Shah.
-
-### Baidaq al-Bayadiq
-
-The Baidaq al-Bayadiq starts on file a and moves as a standard Baidaq, but does not promote immediately upon reaching the opposite back rank. Instead, it remains on that square, immune to capture.
-
-When a situation arises in which two of the opponent's pieces could both theoretically be captured by a pawn, the Baidaq al-Bayadiq is moved to that square. Any piece previously occupying that square, including a friendly piece, is displaced. The capture is then made on the following turn.
-
-After completing this sequence, the Baidaq al-Bayadiq continues advancing. On its second promotion: it becomes a Shah's Baidaq and is returned to its starting square. On its third promotion: it becomes Shah Masnu'a; the original Shah's Baidaq becomes Shahzada. Both Shah Masnu'a and Shahzada move as the Shah.
+1. "On reaching the end of the board he remained there as a 'dummy Pawn', immune from capture, until his owner chose to employ him to 'fork' two of the opponent's pieces, or to attack a piece which had no retreat open, when he could place the Pawns' Pawn in the necessary position to make the capture on the following move, and if this square was occupied by any piece whatever of either colour he could remove it and substitute the Pawn." Placing him is a move. A King is never removed to make room.
+2. "After this the Pawns' Pawn continued to advance normally as a Pawn until he reached the end of the board again. He now became King's Pawn, and was placed upon that Pawn's original square" (f3 for White). While that square is occupied he may not enter the last rank.
+3. "Finally, on reaching the end of the board for the third time, he became Shah masnu'a (adventitious King) with the King's move. The original KP became Shahzada (Prince)."
 
 </div>
 
 <div class="section">
 
-## Check, Checkmate, and Stalemate
+## Winning
 
-**Check:** If the Shah could be captured on the opponent's next turn, it is in check. A player must resolve check on their turn.
+**Checkmate** wins. **Stalemate** loses for the player stalemated, as in shatranj: "the player who found himself in this predicament was held to have lost the game" (Murray, p. 229).
 
-**Checkmate:** The Shah is in check with no legal move available to resolve it. The opponent wins.
-
-**Stalemate:** The Shah is not in check, but no legal move is available. The opponent wins. Stalemate is a loss, following Shatranj tradition, not a draw.
-
-There is no 50-move rule, no threefold repetition rule, and baring the king is not a win condition.
+Only the Shah is mated. Murray says nothing to make the Prince or the adventitious King royal, and here they are not.
 
 </div>
 
@@ -165,15 +89,21 @@ There is no 50-move rule, no threefold repetition rule, and baring the king is n
 
 ## Special Rules
 
-### Shah Exchange
+### The King's change of place
 
-Once per game, when a player's Shah is in check or stalemate, that player may swap the Shah with any other friendly piece on the board. The swap constitutes the player's entire move for that turn.
+"Shah mat could not easily be given so long as other pieces were remaining in the army of the attacked King, for he could (once only) change places with another of his pieces when so checked or staled." Once in the game, a player whose King is in check or who has no move may exchange the King with any other piece of his own. The exchange must leave the King out of check. The piece given up was called the *fida* (victim).
 
-### Citadel Draw
+### The citadels
 
-If a player moves their Shah into the citadel square on the opponent's side of the board, the game is immediately a draw. The Shah cannot enter the opponent's citadel if the opponent's Shah Masnu'a already occupies it.
+"If a player could reach the citadel in his opponent's half of the board the game was drawn, unless that square were occupied by the shah masnu'a." A King that enters the enemy's citadel draws the game. He cannot enter it while the enemy's adventitious King stands there.
 
-A player may also move their Shah into their own citadel square; the Shah cannot be captured while it occupies its own citadel.
+</div>
+
+<div class="section">
+
+## Not Played Here
+
+- **Shah qam.** Murray: "Shah qam could not happen so long as the confined King had any of his own pieces remaining in his vicinity." *Shah qam* is the drawn game, but no source says what counts as the King's vicinity.
 
 </div>
 
@@ -181,6 +111,6 @@ A player may also move their Shah into their own citadel square; the Shah cannot
 
 ## Attribution
 
-Tamerlane Chess. Origin: Central Asia, 14th century, attributed to Timur (Tamerlane). Rules documented in medieval manuscripts, now in the public domain. Sources: Murray, H.J.R., A History of Chess (1913), pp. 344–345; Maastricht University and the Ludii Project, Shatranj al-Kabir.lud (Apache 2.0, citing Murray 1913); Wikipedia, Tamerlane Chess (CC-BY-SA).
+H. J. R. Murray, *A History of Chess* (Oxford, 1913), pp. 229 and 344–5 (public domain), from the manuscript RAS and Ibn 'Arabshah's *'Aja'ib al-maqdur fi nawa'ib Timur*. Checked against Maastricht University and the Ludii Project, *Shatranj al-Kabir.lud* (Apache 2.0, citing Murray 1913: 344–345).
 
 </div>

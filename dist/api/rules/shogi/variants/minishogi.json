@@ -22,11 +22,38 @@
     ],
     "setup": "rbsgk/4p/5/P4/KGSBR",
     "render": {
+      "decorations": [
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              0,
+              0
+            ]
+          },
+          "color": "promotion-zone"
+        },
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              4,
+              4
+            ]
+          },
+          "color": "promotion-zone"
+        }
+      ],
       "cellSize": 40
     },
     "plugins": {
       "shogi": {
-        "promotionZone": 1
+        "promotionZone": 1,
+        "repetition": {
+          "count": 4,
+          "result": "draw",
+          "perpetualCheck": "loss"
+        }
       }
     }
   },

@@ -24,9 +24,131 @@
     "render": {
       "mode": "annular"
     },
-    "setup": "rp4PRRP4pr/np4PNNP4pn/bp4PBBP4pb/qp4PKQP4pk",
+    "setup": "rp4ORRP4or/np4ONNP4on/bp4OBBP4ob/qp4OKQP4ok",
+    "vocabulary": {
+      "pawn_down": {
+        "symbols": {
+          "0": "O",
+          "1": "o"
+        }
+      }
+    },
+    "pieces": {
+      "fenMap": {
+        "O": "wP",
+        "o": "bP"
+      },
+      "drawnAs": {
+        "pawn_down": "pawn"
+      }
+    },
     "castling": false,
-    "enPassant": false
+    "enPassant": false,
+    "plugins": {
+      "chess": {
+        "regions": {
+          "upEnd": {
+            "cols": [
+              [
+                15,
+                15
+              ],
+              [
+                7,
+                7
+              ]
+            ]
+          },
+          "downEnd": {
+            "cols": [
+              [
+                0,
+                0
+              ],
+              [
+                8,
+                8
+              ]
+            ]
+          }
+        },
+        "promotion": [
+          {
+            "piece": "pawn",
+            "in": "upEnd",
+            "to": [
+              "queen",
+              "rook",
+              "bishop",
+              "knight"
+            ]
+          },
+          {
+            "piece": "pawn_down",
+            "in": "downEnd",
+            "to": [
+              "queen",
+              "rook",
+              "bishop",
+              "knight"
+            ]
+          }
+        ],
+        "pieces": null,
+        "pawn": {
+          "divergent": {
+            "move": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            "capture": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            }
+          }
+        },
+        "pawn_down": {
+          "divergent": {
+            "move": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            "capture": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ]
+              ]
+            }
+          }
+        }
+      }
+    }
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/circular-chess-board.svg",

@@ -2,7 +2,7 @@
 
 {{svg:turkish-great-chess-ii-board.svg "Turkish Great Chess II (Atranj) — starting position"}}
 
-Turkish Great Chess, Variation II — known as **Atranj** or **Qatranj** — is a historical large chess variant described by H. J. R. Murray in *A History of Chess* (1913). Despite its classification under Turkish chess in Murray's survey, the source manuscript is Indian. The game is played on a 10×10 board with an expanded piece set that includes three pieces not found in standard chess.
+**Atranj** or **Qatranj** is a variety of decimal chess described in Lala Raja Babu's *Moallim ul shatranj* and reported by H. J. R. Murray in *A History of Chess* (1913), among his games from Indian sources (III (13)). The name Turkish Great Chess is John Gollon's: "all the variations of 'Turkish Great Chess' described by Gollon are different games, and not Turkish" (Markov and Härtel, *Board Game Studies* 14, 2020). The game is played on a 10×10 board with three pieces not found in standard chess.
 
 *Note: John Gollon, in mining Murray's book for his Chess Variations, inadvertently omitted each player's two central knights. The version described here is the correct full game.*
 
@@ -30,7 +30,9 @@ Turkish Great Chess, Variation II — known as **Atranj** or **Qatranj** — is 
 | e3, f3 | Ghora (Knight) — 2 more |
 | a2–d2, g2–j2 | Pawns (8 pieces) |
 
-**Black:** mirror on ranks 10, 9, 8.
+**Black** on ranks 10, 9 and 8, the array turned round rather than reflected, as Murray's bracketed squares give it: Wazir g10, Shahzadeh f10, Padshah e10, Kotwal d10. Each King stands opposite the other side's Shahzadeh.
+
+This is the source's corrected diagram. Its first diagram (p. 189) had a Bukhshi (paymaster, the Kotwal's move) on d1, the Wazir on e1, the King on f1 and the Shahzadeh on g1.
 
 ### Pieces
 
@@ -50,7 +52,7 @@ Turkish Great Chess, Variation II — known as **Atranj** or **Qatranj** — is 
 
 **Shahzadeh (Prince):** Moves as Rook, Bishop, or Knight combined — effectively an Amazon (the strongest compound piece in many chess variants). The most powerful attacking piece on the board.
 
-**Urdabegini:** A unique homing piece that always moves one square in the direction that reduces distance to the opposing Padshah. Its movement is dictated by the King's position.
+**Urdabegini:** Murray's whole description is "one square towards the opponent's King". The engine reads it as any one-square step, straight or diagonal, that leaves the Urdabegini fewer King moves from the enemy Padshah, so it has up to three choices and none that turn away. It can capture on such a step, and it gives check when it stands next to the enemy King.
 
 **Wazir:** Moves as Bishop or Rook (equivalent to the modern Queen).
 
@@ -60,10 +62,10 @@ Turkish Great Chess, Variation II — known as **Atranj** or **Qatranj** — is 
 
 - No castling
 - Pawns have no double first move
-- Stalemate rule unknown from historical sources (may follow Shatranj convention: stalemate = win)
-- Pawn promotion: reaches last rank and is promoted to Wazir (implied, not explicit in source)
+- Stalemate: no rule is given in the source; the engine plays it as a draw
+- Pawn promotion: no rule is given in the source; the engine promotes to Wazir
 - Win: Checkmate the opponent's Padshah
 
 ### Attribution
 
-Turkish Great Chess, Variation II (Atranj / Qatranj). Described by H. J. R. Murray in *A History of Chess*; source is Indian. Documented by John Ayer on chessvariants.com/large.dir/greatchessii.html.
+Atranj / Qatranj: Lala Raja Babu, *Moallim ul shatranj* (diagrams pp. 189 and 340), as described by H. J. R. Murray, *A History of Chess* (1913), III (13), p. 347. Called Turkish Great Chess, Variation II, by John Gollon, *Chess Variations* (1968), and documented by John Ayer on chessvariants.com/large.dir/greatchessii.html.

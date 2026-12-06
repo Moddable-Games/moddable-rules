@@ -82,6 +82,9 @@
     },
     "plugins": {
       "shogi": {
+        "alsoRoyal": [
+          "promoted_elephant"
+        ],
         "drops": false,
         "pieceMoves": {
           "elephant": {

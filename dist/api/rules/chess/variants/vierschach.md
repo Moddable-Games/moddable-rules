@@ -38,13 +38,13 @@ Queens start on their own color (black queens on black squares, white queens on 
 
 All standard FIDE piece movement applies.
 
-**En passant from the side:** En passant captures work in all directions. Example: if White A has a Pawn on l2 and Black B has a Pawn on m4, after 1. l2–l4 Black B may play m4×l3 e.p.
+**En passant from the side:** En passant captures work in all directions, and the chance lasts until the army that pushed moves again. Example: if White A has a Pawn on l2 and Black B has a Pawn on m4, after 1. l2–l4 Black B may play m4×l3 e.p.
 
 **Castling:** Allowed in both directions. Players generally prefer to castle toward their allied side.
 
-**Pawn promotion (White A):** Pawns promote when they reach squares a11, b11, c11, m11, n11, o11 (the side-wing ranks of North's territory) or d14–h14 (North's back rank).
+**Pawn promotion (White A):** Pawns promote when they reach squares a11, b11, c11, m11, n11, o11 (the side-wing ranks of North's territory) or d14–h14 (North's back rank). The page writes d14–h14; this site reads it as the whole of North's back rank, d14 to l14, since a Pawn on the i, k or l file would otherwise reach the far edge and never promote.
 
-**Elimination:** If one King of a team is captured (which can happen normally, like any piece), the surviving forces of the captured King's team continue playing to support their remaining allied King.
+**Elimination:** If one King of a team is captured (which can happen normally, like any piece), the surviving forces of the captured King's team continue playing to support their remaining allied King. While both Kings of a team stand, neither is in check. An army with no King and no legal move sits out its turns.
 
 ### Win Condition
 
@@ -52,4 +52,4 @@ All standard FIDE piece movement applies.
 
 ### Attribution
 
-Invented by Dr. G. Arthur Lutze (1813–1870). Documented by Theodor Müller-Alfeld and Heinz Machatscheck. Rules documented from chessvariants.com/multiplayer.dir/vierschach.html (Jörg Knappen, 2002).
+Invented by Dr. G. Arthur Lutze (1813–1870). Documented by Theodor Müller-Alfeld and Heinz Machatscheck. Rules documented from chessvariants.com/multiplayer.dir/vierschach.html (Jörg Knappen, 2002), checked from a capture of the page 2026-12-04.

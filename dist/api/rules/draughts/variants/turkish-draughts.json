@@ -29,7 +29,9 @@
         "manMove": "forward",
         "forcedCapture": true,
         "maximalCapture": true,
-        "flyingKings": true
+        "flyingKings": true,
+        "kingNoReverse": true,
+        "kingVersusManDraws": true
       }
     }
   },

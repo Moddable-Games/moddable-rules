@@ -118,12 +118,13 @@
 <p><strong>Queen (General/Firzan)</strong>: moves exactly one square diagonally. Much weaker than the FIDE Queen.</p>
 <p><strong>Pawn</strong>: advances one square forward along the ring (no double push from the starting position). Captures one square diagonally forward. <strong>Pawns cannot promote.</strong></p>
 <h3 id="special-pawn-rule">Special Pawn Rule</h3>
-<p>On a circular board, the two sets of pawns march in opposite directions. If two friendly pawns moving in opposite directions end up on mutually opposing squares such that both are blocked, the <strong>opponent</strong> may remove both of those pawns as a single action (this does not count as a move and requires no capture).</p>
+<p>On a circular board, the two sets of pawns march in opposite directions. Each pawn keeps the direction it started with: the group on files b and g advances towards later files, the group on files o and j towards earlier ones. A pawn moves one square forward along its ring and captures one square diagonally forward; there is no double step, no en passant and no promotion.</p>
+<p>If two friendly pawns moving in opposite directions end up on mutually opposing squares, so that each blocks the other, both are removed at once. This costs no move. Sources word it differently: Wikipedia says the opponent “may remove both pieces, which does not use the opponent’s turn”; Khalfine and Troyan say the player “would immediately loose both pawns, without counting a move”. Removal is played as automatic.</p>
 <h2 id="rules">Rules</h2>
 <p><strong>Check and checkmate</strong> apply as in standard chess: a player in check must escape; if they cannot, they lose.</p>
 <p><strong>Stalemate is a win</strong>: a player who stalemates the opponent wins the game.</p>
 <p><strong>Bare King (bareing)</strong>: a player who captures all of the opponent’s non-King pieces wins. However, if the opponent can bare the other King on their very next move, the game is drawn instead.</p>
-<p><em>Source: chessvariants.com/historic.dir/byzantine.html</em></p>
+<p><em>Sources: chessvariants.com/historic.dir/byzantine.html; Wikipedia, Circular chess (historical rules); A. Khalfine and E. Troyan, “Computer analysis of the two versions of Byzantine chess”, arXiv:math/0701598.</em></p>
 
 </div>
 </main>
@@ -135,12 +136,12 @@
 </nav>
 
 <footer class="doc-footer" role="contentinfo">
-  <span class="ftr-copy">Chess · Published by Moddable Games · v1.4.18</span>
+  <span class="ftr-copy">Chess · Published by Moddable Games · v1.4.21</span>
 </footer>
 
 </div>
 
-<script defer src="../../../../js/toc.js?v=1.4.18"></script>
+<script defer src="../../../../js/toc.js?v=1.4.21"></script>
 <script defer src="../../../../shared/js/surface-toggle.js"></script>
 </body>
 </html>

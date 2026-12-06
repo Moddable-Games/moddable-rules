@@ -4,9 +4,9 @@
   "title": "1906 Commercial Edition",
   "players": "2–4",
   "board": "Circular 40-space track",
-  "win": "Most wealth at end of game — every Title Deed card and every house counts 100",
+  "win": "The game ends when one player has received his wages five times; the most in cash, cards and houses wins, every card and every house counting 100",
   "special": "The first published edition. Adds houses, Chance cards, auctions, Speculation space, railroad monopoly pricing, and section rent doubling.",
-  "playable": false,
+  "playable": true,
   "order": 2,
   "designer": null,
   "category": null,
@@ -45,6 +45,148 @@
     "content": {
       "source": "landlords-game-boards.json",
       "board": "1906-egc"
+    },
+    "plugins": {
+      "landlords-game": {
+        "rules": 1906,
+        "startingCash": {
+          "2": 600,
+          "3": 500,
+          "4": 400
+        },
+        "deal": 24,
+        "wages": 100,
+        "jail": {
+          "fine": 50,
+          "maxTurns": 3,
+          "countFrom": 10
+        },
+        "taxes": [
+          [
+            0,
+            10
+          ],
+          [
+            10,
+            20
+          ],
+          [
+            25,
+            40
+          ]
+        ],
+        "houses": {
+          "cost": 100,
+          "rent": 10,
+          "max": 3,
+          "sectionDoubling": true
+        },
+        "franchises": {
+          "fee": 5,
+          "cinch": 25
+        },
+        "railroads": {
+          "1": 5,
+          "2": 10,
+          "3": 20,
+          "4": 50
+        },
+        "eitherWay": [
+          22,
+          37
+        ],
+        "officialPass": true,
+        "corners": [
+          10,
+          20,
+          30,
+          40
+        ],
+        "speculation": {
+          "ante": 10,
+          "payouts": {
+            "5": 30,
+            "6": 40,
+            "7": 50,
+            "8": 60,
+            "9": 70,
+            "10": 80,
+            "11": 90,
+            "double": 100
+          },
+          "skin": [
+            3,
+            4
+          ],
+          "brokerShare": 0.1
+        },
+        "luxury": {
+          "cost": 75,
+          "counts": 100
+        },
+        "cardValue": 100,
+        "houseValue": 100,
+        "endAfterWages": 5,
+        "bidSteps": [
+          5,
+          10,
+          25,
+          50
+        ],
+        "chance": [
+          {
+            "text": "$75. Dividends from the Gigantic Steal Combine.",
+            "take": 75
+          },
+          {
+            "text": "Caught robbing a hen-roost. Go to Jail!",
+            "jail": true
+          },
+          {
+            "text": "$50. Your Aunt Jerusha died last month and left you $50.",
+            "take": 50
+          },
+          {
+            "text": "Caught robbing the public. Sentenced to the Senate. Put your checker on Wall Street (space free).",
+            "to": 38
+          },
+          {
+            "text": "They're on to you! Fly for your life! You have another throw and a move backward.",
+            "throw": "back"
+          },
+          {
+            "text": "A little yellow dog. Bow wow! Pay your taxes on him, $5.",
+            "pay": 5
+          },
+          {
+            "text": "$25. Rebate on freight rates. Now will you vote right?",
+            "take": 25
+          },
+          {
+            "text": "$5. Birthday gift from Uncle John.",
+            "take": 5
+          },
+          {
+            "text": "A kiss. You have another throw and a move forward.",
+            "throw": "forward"
+          },
+          {
+            "text": "A baby! Well! Well!"
+          },
+          {
+            "text": "$10. Check for $10 with love from Uncle Andrew. This would buy you a nice library.",
+            "take": 10
+          },
+          {
+            "text": "A drink! Pay your taxes on your whiskey, $5.",
+            "pay": 5
+          },
+          {
+            "text": "$100. Salary as Deputy 7th Assistant Doorkeeper of the High Roller Life Insurance Company.",
+            "take": 100
+          }
+        ]
+      }
     }
   },
   "diagram": {

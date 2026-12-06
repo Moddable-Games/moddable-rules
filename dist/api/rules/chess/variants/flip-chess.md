@@ -2,30 +2,50 @@
 
 {{svg:flip-chess-board.svg "Flip Chess — starting position"}}
 
-Flip Chess is a chess variant played on a **38-square board** with an unusual shape. Created by John William Brown in 1999, it is a companion game to **Crazy 38's** — both are 38-square chess variants in the tradition of exploring compact, non-standard board geometries. A Java applet implementation by Ed Friedlander is available on chessvariants.com.
+Flip Chess was created by John William Brown, author of *Meta-Chess*, with Thomas E. Havel as chess partner and collaborator, as an entry in Hans Bodlaender's contest for a chess variant on a board of 38 squares. Every piece except the King is a flat counter with a different piece on each face, and a piece may turn over. A companion game, Flip Shogi, uses the same board and pieces and adds drops.
 
 ### The Board
 
-A 38-square board with an unusual non-rectangular shape. The board has 38 squares — 6 fewer than a standard 8×8 chess board. The compact geometry brings all pieces into conflict earlier in the game and reduces the positional depth of standard chess openings.
+Seven files by six ranks with the four corner squares removed: 42 less 4 is 38 squares. Each side's back rank runs from b to f, and the King starts on the middle file, d.
 
-### The Bare King Rule
+### The Pieces
 
-Flip Chess does **not** use standard checkmate as its win condition. Instead:
+| Piece | Letter | Moves |
+|---|---|---|
+| Pawn | P | As in usual chess |
+| Berlin Pawn | XP | To either forward-diagonal square, without capturing, or to the square straight ahead, only to capture |
+| Fers | F | One square diagonally |
+| Knight | N | As in usual chess |
+| Bishop | B | As in usual chess |
+| Rook | R | As in usual chess |
+| King | K | As in usual chess |
+| Prince | Pc | As the King, but not royal. Used only as a promotion piece |
 
-**A player whose King is the only piece remaining on the board loses immediately.**
+The counters pair the pieces face to face: **Bishop/Rook**, **Fers/Knight** and **Pawn/Berlin Pawn**. The King and the Prince have nothing on their backs.
 
-This applies regardless of whether the King is in check. Once all other pieces have been captured, the lone King loses. This shifts strategy significantly: rather than manoeuvring toward checkmate, players focus on eliminating all enemy pieces, and Kings become active fighting pieces since their loss is a forfeit condition once they are the last piece.
+### Starting Position
 
-### Special Rules
+| Rank | b | c | d | e | f |
+|---|---|---|---|---|---|
+| 6 | B/R | F/N | K | F/N | B/R |
+| 5 | P/XP | P/XP | P/XP | P/XP | P/XP |
+| 2 | P/XP | P/XP | P/XP | P/XP | P/XP |
+| 1 | B/R | F/N | K | F/N | B/R |
 
-- **No initial double Pawn move.** Pawns may advance only one square on their first move, as in Shatranj. There is consequently no en passant.
-- **Win condition:** Bare King (reduce opponent to King only); standard checkmate does not apply
-- All other standard chess movement rules apply unless modified above
+Files a and g exist only on ranks 2 to 5. The piece named first is the face turned up at the start: Bishops, Fersen and Pawns.
 
-### Piece Set
+### Rules
 
-Standard FIDE piece set (King, Queen, Rooks, Bishops, Knights, Pawns).
+1. A piece other than the King may flip over at the end of its move, or flip as a move in itself, and becomes the piece on its other face.
+2. Pawns promote to Princes on the last rank.
+3. A bare King loses.
+
+Otherwise the game is played as chess: a King is checkmated as usual.
+
+### Flip Shogi
+
+Rules 1 to 3 apply, and in addition: captured pieces may be dropped onto the board as one's own, a drop counts as a move, pieces may be dropped either side up, a piece may be dropped only to attack another piece, and pawn drops are limited to the first two ranks.
 
 ### Attribution
 
-Flip Chess was created by John William Brown, 1999. Described as an 'acclaimed 38 square variant.' Java applet implementation by Ed Friedlander. Source: chessvariants.com/play/erf/FlipChss.html
+Flip Chess / Flip Shogi by John William Brown; Thomas E. Havel served as chess partner and collaborator. Text and images by John William Brown, converted to HTML by Hans Bodlaender. Source: chessvariants.com/38.dir/flip.html (created 1998-01-05, last modified 1999-01-15).

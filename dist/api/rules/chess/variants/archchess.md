@@ -41,7 +41,7 @@ Pawns reaching the last rank **always promote to Queen**. No other promotion cho
 
 Castling in Archchess is flexible: the Rook moves one or more squares toward the King’s original square, and the King moves one or more squares toward the Rook’s original square. As an alternative to castling, the King may make a **King’s Leap**: a jump of two squares straight forward or horizontally.
 
-Conditions for either option: the King must not have moved previously; the castling Rook must not have moved; no square the King crosses is attacked by an opponent’s piece; the King does not land in check. Whether being in check prevents castling or the King’s Leap is not specified in the source.
+Conditions for either option: the King must not have moved previously; the castling Rook must not have moved; no square the King crosses is attacked by an opponent’s piece; the King does not land in check. Whether being in check prevents castling or the King’s Leap is not specified in the source, which adds that "it is not unlikely that this is not forbidden"; the engine allows both out of check. The source presents this as "the most likely castling rule to be used": Gollon's notes, the only account of the rule, do not settle it. As the engine reads it, King and Rook both land strictly between their starting squares, on different squares, and every square between them must be empty; the King's leap may jump a piece on the square it passes and may capture on landing.
 
 ### En Passant Exception
 

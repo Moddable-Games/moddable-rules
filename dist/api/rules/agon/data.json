@@ -32,7 +32,84 @@
     "players": [
       "white",
       "black"
-    ]
+    ],
+    "plugin": "chess",
+    "plugins": {
+      "agon": {
+        "castling": false,
+        "enPassant": false,
+        "noCheck": true,
+        "regions": {
+          "throne": {
+            "ring": [
+              0,
+              0
+            ]
+          },
+          "outerRing": {
+            "ring": [
+              5,
+              5
+            ]
+          },
+          "notThrone": {
+            "not": [
+              "throne"
+            ]
+          }
+        },
+        "vocabulary": {
+          "pawn": {
+            "symbols": {}
+          },
+          "queen": {
+            "symbols": {
+              "0": "Q",
+              "1": "q"
+            }
+          },
+          "guard": {
+            "symbols": {
+              "0": "P",
+              "1": "p"
+            }
+          }
+        },
+        "pieces": {
+          "queen": {
+            "type": "rider",
+            "dirs": "orthogonal",
+            "maxSteps": 1,
+            "inward": true
+          },
+          "guard": {
+            "type": "rider",
+            "dirs": "orthogonal",
+            "maxSteps": 1,
+            "inward": true,
+            "confine": "notThrone"
+          }
+        },
+        "custodial": {
+          "dirs": "orthogonal",
+          "displacement": false
+        },
+        "drops": true,
+        "capturesTo": "owner",
+        "dropsCompulsory": true,
+        "dropFirst": [
+          "queen"
+        ],
+        "dropRegions": {
+          "guard": "outerRing"
+        },
+        "goal": {
+          "piece": "queen",
+          "in": "throne",
+          "escort": "guard"
+        }
+      }
+    }
   },
   "variants": [
     {
@@ -43,7 +120,7 @@
       "board": "hex radius 5",
       "win": null,
       "special": null,
-      "playable": false,
+      "playable": true,
       "order": 99,
       "designer": null,
       "category": null,
@@ -69,7 +146,7 @@
           }
         },
         "pieces": {
-          "set": "mce-chess"
+          "set": "mce-agon"
         },
         "players": [
           "white",
@@ -102,7 +179,7 @@
         "topology": "hex",
         "svg": "games/agon/diagrams/svg/standard-board.svg",
         "rulesUrl": "agon/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered",
         "players": "2"
       }
@@ -110,7 +187,7 @@
   },
   "stats": {
     "variantCount": 1,
-    "playable": 0,
+    "playable": 1,
     "withDiagram": 1,
     "topologies": [
       "hex"

@@ -101,12 +101,12 @@
 <p><strong>Queen</strong> — combines rook and bishop movement (all 12 hex directions).</p>
 <p><strong>King</strong> — moves one step in any of the 12 directions (6 edges + 6 vertices).</p>
 <p><strong>Knight</strong> — leaps to any cell exactly 2 orthogonal steps and 1 turn away. From a centre cell, a knight threatens 12 cells (compared to 8 on a square board). Offsets in axial coordinates: (2,-1), (1,-2), (-1,-1), (-2,1), (-1,2), (1,1) and their reflections.</p>
-<p><strong>Pawn</strong> — advances toward the opponent’s edge of the board. Can move one hex forward (toward far edge) or capture one hex diagonally-forward. No double-step and no en passant in Glinski’s original rules. Promotion occurs when a pawn reaches any cell on the far edge of the board.</p>
+<p><strong>Pawn</strong> — advances toward the opponent’s edge of the board. Can move one hex forward (toward far edge) or capture one hex diagonally-forward. A pawn on its starting cell, or on the starting cell of any other pawn of its colour, may advance two cells instead, and a pawn that does may be captured en passant. Promotion occurs when a pawn reaches any cell on the far edge of the board.</p>
 <h3 id="rules">Rules</h3>
 <ul class="rules">
-<li>Standard chess rules apply for check, checkmate, and stalemate</li>
+<li>Standard chess rules apply for check and checkmate</li>
 <li>No castling (king starts centrally, no rook-corner relationship)</li>
-<li>No en passant (no double pawn step)</li>
+<li>En passant applies after a two-cell pawn advance</li>
 <li>Pawns promote on the far edge (the opposite rim of the hexagon from their starting position)</li>
 <li>Three bishops per side — one for each hex cell colour</li>
 <li>Stalemate scores 3/4 point for the player delivering it, 1/4 for the stalemated player</li>
@@ -166,12 +166,12 @@
 </nav>
 
 <footer class="doc-footer" role="contentinfo">
-  <span class="ftr-copy">Chess · Published by Moddable Games · v1.4.18</span>
+  <span class="ftr-copy">Chess · Published by Moddable Games · v1.4.21</span>
 </footer>
 
 </div>
 
-<script defer src="../../../../js/toc.js?v=1.4.18"></script>
+<script defer src="../../../../js/toc.js?v=1.4.21"></script>
 <script defer src="../../../../shared/js/surface-toggle.js"></script>
 </body>
 </html>

@@ -23,9 +23,28 @@
     "render": {
       "cellSize": 30
     },
-    "setup": "rnbckqdbNR/pppppppppp/10/10/10/10/10/10/PPPPPPPPPP/RNBDQKCBNR",
+    "setup": "rnbckqdbnr/pppppppppp/10/10/10/10/10/10/PPPPPPPPPP/RNBCKQDBNR",
+    "promotionChoices": [
+      "queen"
+    ],
+    "noDoubleStepPastPawnInCheck": true,
     "plugins": {
       "chess": {
+        "castlingFree": true,
+        "kingLeap": [
+          [
+            -2,
+            0
+          ],
+          [
+            0,
+            -2
+          ],
+          [
+            0,
+            2
+          ]
+        ],
         "vocabulary": {
           "centurion": {
             "symbols": {

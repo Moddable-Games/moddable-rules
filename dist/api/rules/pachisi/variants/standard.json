@@ -6,7 +6,7 @@
   "board": "Cross-shaped cloth board",
   "win": "Move all four pieces from the Charkoni, around the board, and back home first",
   "special": "Cowrie shell randomisation. Grace rolls on 0, 1, or 6 mouths up.",
-  "playable": false,
+  "playable": true,
   "order": 1,
   "designer": null,
   "category": null,
@@ -21,8 +21,7 @@
       "yellow",
       "green",
       "blue"
-    ],
-    "setup": "home:4Y,home:4G,home:4R,home:4B"
+    ]
   },
   "diagram": {
     "svg": "games/pachisi/diagrams/svg/standard-board.svg",

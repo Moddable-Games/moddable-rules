@@ -25,10 +25,95 @@
       "mode": "annular",
       "rotation": 270
     },
-    "setup": "2PKQP4pkqp2/2PBBP4pbbp2/2PNNP4pnnp2/2PRRP4prrp2",
+    "setup": "2OKQP4okqp2/2OBBP4obbp2/2ONNP4onnp2/2ORRP4orrp2",
+    "vocabulary": {
+      "pawn_down": {
+        "symbols": {
+          "0": "O",
+          "1": "o"
+        }
+      }
+    },
+    "pieces": {
+      "fenMap": {
+        "O": "wP",
+        "o": "bP"
+      },
+      "drawnAs": {
+        "pawn_down": "pawn"
+      }
+    },
     "notation": "ring-position",
     "castling": false,
-    "enPassant": false
+    "enPassant": false,
+    "doubleStep": false,
+    "plugins": {
+      "chess": {
+        "facingPairsRemoved": {
+          "pawn": [
+            0,
+            1
+          ],
+          "pawn_down": [
+            0,
+            -1
+          ]
+        },
+        "pieces": null,
+        "pawn": {
+          "divergent": {
+            "move": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            "capture": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  -1,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ]
+              ]
+            }
+          }
+        },
+        "pawn_down": {
+          "divergent": {
+            "move": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  0,
+                  -1
+                ]
+              ]
+            },
+            "capture": {
+              "type": "leaper",
+              "offsets": [
+                [
+                  -1,
+                  -1
+                ],
+                [
+                  1,
+                  -1
+                ]
+              ]
+            }
+          }
+        }
+      }
+    }
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/toroidal-byzantine-board.svg",

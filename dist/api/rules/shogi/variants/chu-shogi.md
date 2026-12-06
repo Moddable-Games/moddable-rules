@@ -119,12 +119,12 @@ To prevent quick Lion trades, two rules apply:
 
 Repeating a position (same side to move) is forbidden. Per the Japanese Chu Shogi Association:
 - Perpetual check: the checking side must vary.
-- If only one side is attacking with all moves since the prior occurrence, the attacker must vary.
+- If only one side attacked a piece with any of its moves since the prior occurrence, the attacker must vary.
 - If both sides are only passing, the side that began passing must vary.
 - If neither side attacks anything, a draw may be claimed.
 - Otherwise, the side whose move caused the repetition loses.
 
-(Rules trigger on the 4th repetition, as in modern Shogi.)
+(Rules trigger on the 4th repetition, as in modern Shogi. A side that must vary and repeats anyway loses. Sources: Wikipedia, *Chu shogi*; the Chess Variant Pages, *Chu Shogi*.)
 
 ## Baring Rule
 

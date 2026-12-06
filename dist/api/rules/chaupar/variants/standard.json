@@ -6,7 +6,7 @@
   "board": "Cross-shaped cloth board",
   "win": "Both teammates return all their pieces to the Charkoni first, after capturing at least one opponent piece",
   "special": "Three long dice. No grace rolls. No castle squares. Super-pieces immune to smaller groups.",
-  "playable": false,
+  "playable": true,
   "order": 1,
   "designer": null,
   "category": null,
@@ -21,8 +21,7 @@
       "yellow",
       "green",
       "blue"
-    ],
-    "setup": "home:4Y,home:4G,home:4R,home:4B"
+    ]
   },
   "diagram": {
     "svg": "games/chaupar/diagrams/svg/standard-board.svg",

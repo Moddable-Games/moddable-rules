@@ -26,7 +26,12 @@
     ],
     "plugins": {
       "morris": {
-        "piecesPerPlayer": 12
+        "piecesPerPlayer": 12,
+        "repetitionDraw": 5,
+        "quietDraw": {
+          "pieces": 3,
+          "moves": 10
+        }
       }
     },
     "setup": ""

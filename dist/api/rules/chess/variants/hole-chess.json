@@ -239,7 +239,55 @@
         ]
       }
     },
-    "setup": "3k3/2rqb2/1ppppp1/7/7/7/7/1PPPPP1/2RQB2/3K3"
+    "setup": "3k3/2bqr2/1ppppp1/7/7/7/7/1PPPPP1/2RQB2/3K3",
+    "pieces": {
+      "fenMap": {
+        "B": "wArcher",
+        "b": "bArcher"
+      },
+      "drawnAs": {
+        "psBishop": "archer"
+      }
+    },
+    "plugins": {
+      "chess": {
+        "vocabulary": {
+          "psBishop": {
+            "symbols": {
+              "0": "B",
+              "1": "b"
+            }
+          }
+        },
+        "pieces": {
+          "psBishop": {
+            "betza": "BW"
+          }
+        },
+        "castling": false,
+        "noCheck": true,
+        "loseWithout": [
+          "king",
+          "king"
+        ],
+        "promotionRow": [
+          2,
+          7
+        ],
+        "promotionChoices": [
+          "queen",
+          "rook",
+          "psBishop"
+        ],
+        "pull": {
+          "lines": {
+            "queen": "all",
+            "rook": "orthogonal",
+            "psBishop": "diagonal"
+          }
+        }
+      }
+    }
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/hole-chess-board.svg",

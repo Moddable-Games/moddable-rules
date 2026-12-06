@@ -19,27 +19,28 @@ Each player commands the same forces as in Shatranj:
 | Elephant | Fil | Leaps exactly 2 squares diagonally (may jump) | 2 |
 | Knight | Asp/Faras | Leaps as in modern chess | 2 |
 | Rook | Rukh | Slides any distance orthogonally | 2 |
-| Pawn | Baidak | Moves 1 square forward; no double first move; promotes | 8 |
+| Pawn | Baidak | Moves 1 square forward; no double first move; promotes | 8 (two rows of 4) |
 
 *Note: The General (Firzan) and Elephant (Fil) differ significantly from their modern Queen and Bishop equivalents: the Firzan moves only 1 diagonal square, and the Fil leaps exactly 2 diagonal squares.*
 
 ### Starting Position (First Setup)
 
-The source documents 7 different opening setups for White. The primary setup:
+The source documents seven opening setups. The first, which the engine plays:
 
-| Rank 1 | a1 | b1 | c1 | d1 |
+| Rank | a | b | c | d |
 |---|---|---|---|---|
-| Pieces | Elephant | General | King | Elephant |
+| 16 | Elephant | General | King | Elephant |
+| 15 | | Knight | Knight | |
+| 14 | Rook | | | Rook |
+| 12 | Pawn | Pawn | Pawn | Pawn |
+| 10 | Pawn | Pawn | Pawn | Pawn |
+| 7 | Pawn | Pawn | Pawn | Pawn |
+| 5 | Pawn | Pawn | Pawn | Pawn |
+| 3 | Rook | | | Rook |
+| 2 | | Knight | Knight | |
+| 1 | Elephant | General | King | Elephant |
 
-| Rank 2 | a2 | b2 | c2 | d2 |
-|---|---|---|---|---|
-| Pieces | Rook | Knight | Knight | Rook |
-
-Ranks 3–10: empty.
-
-Black starts on ranks 15–16 (mirror).
-
-*Pawns occupy ranks 3 and 14 (adjacent to the piece ranks), one per file.*
+White holds ranks 1 to 7 and Black ranks 10 to 16; every other rank starts empty. Each side has the full Shatranj force: King, General, two Elephants, two Knights, two Rooks and eight Pawns, in two rows of four. In this setup the Elephant on a1 may jump to c3.
 
 ### Movement Rules
 

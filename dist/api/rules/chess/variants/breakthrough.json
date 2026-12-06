@@ -20,7 +20,47 @@
       "white",
       "black"
     ],
-    "setup": "ppppppp/ppppppp/7/7/7/PPPPPPP/PPPPPPP"
+    "setup": "ppppppp/ppppppp/7/7/7/PPPPPPP/PPPPPPP",
+    "plugins": {
+      "chess": {
+        "noCheck": true,
+        "stalemateMeaning": "loss",
+        "castling": false,
+        "enPassant": false,
+        "doubleStep": false,
+        "promotionChoices": [],
+        "pawnMoveDirections": {
+          "0": [
+            [
+              -1,
+              0
+            ],
+            [
+              -1,
+              -1
+            ],
+            [
+              -1,
+              1
+            ]
+          ],
+          "1": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              -1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    }
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/breakthrough-board.svg",

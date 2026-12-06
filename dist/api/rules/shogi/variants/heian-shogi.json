@@ -22,12 +22,35 @@
     ],
     "setup": "lnsgkgsnl/9/ppppppppp/9/9/PPPPPPPPP/9/LNSGKGSNL",
     "render": {
+      "decorations": [
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              0,
+              2
+            ]
+          },
+          "color": "promotion-zone"
+        },
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              5,
+              7
+            ]
+          },
+          "color": "promotion-zone"
+        }
+      ],
       "cellSize": 36
     },
     "plugins": {
       "shogi": {
         "promotionZone": 3,
-        "drops": false
+        "drops": false,
+        "bareKing": "win"
       }
     }
   },

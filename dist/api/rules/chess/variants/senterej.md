@@ -13,8 +13,8 @@ Senterej is the traditional chess of Ethiopia and Eritrea, descended directly fr
 Each King stands just to the right of the centerline from its player's point of view; the Ferz stands to the King's left.
 
 ```
-FEN: rnbkqbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w - - 0 1
-(Piece legend: Q/q = Ferz, B/b = Fil, N/n = Feresenya)
+FEN: rnekfenr/pppppppp/8/8/8/8/PPPPPPPP/RNEFKENR w - - 0 1
+(Piece legend: F/f = Ferz, E/e = Fil, N/n = Feresenya)
 ```
 
 **White (rank 1):** Rook(a1), Feresenya(b1), Fil(c1), Ferz(d1), King(e1), Fil(f1), Feresenya(g1), Rook(h1)

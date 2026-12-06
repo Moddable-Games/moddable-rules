@@ -35,7 +35,29 @@
       }
     },
     "render": {
-      "cellSize": 50
+      "cellSize": 50,
+      "decorations": [
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              0,
+              0
+            ]
+          },
+          "color": "promotion-zone"
+        },
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              3,
+              3
+            ]
+          },
+          "color": "promotion-zone"
+        }
+      ]
     },
     "vocabulary": {
       "lion": {
@@ -67,6 +89,11 @@
       "shogi": {
         "promotionZone": 1,
         "royalType": "lion",
+        "campmate": true,
+        "repetition": {
+          "count": 3,
+          "result": "draw"
+        },
         "pieceMoves": {
           "lion": {
             "type": "rider",

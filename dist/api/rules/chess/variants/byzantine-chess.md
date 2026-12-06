@@ -59,7 +59,9 @@ Pieces move as in Shatranj, not FIDE chess:
 
 ### Special Pawn Rule
 
-On a circular board, the two sets of pawns march in opposite directions. If two friendly pawns moving in opposite directions end up on mutually opposing squares such that both are blocked, the **opponent** may remove both of those pawns as a single action (this does not count as a move and requires no capture).
+On a circular board, the two sets of pawns march in opposite directions. Each pawn keeps the direction it started with: the group on files b and g advances towards later files, the group on files o and j towards earlier ones. A pawn moves one square forward along its ring and captures one square diagonally forward; there is no double step, no en passant and no promotion.
+
+If two friendly pawns moving in opposite directions end up on mutually opposing squares, so that each blocks the other, both are removed at once. This costs no move. Sources word it differently: Wikipedia says the opponent "may remove both pieces, which does not use the opponent's turn"; Khalfine and Troyan say the player "would immediately loose both pawns, without counting a move". Removal is played as automatic.
 
 ## Rules
 
@@ -69,4 +71,4 @@ On a circular board, the two sets of pawns march in opposite directions. If two 
 
 **Bare King (bareing)**: a player who captures all of the opponent's non-King pieces wins. However, if the opponent can bare the other King on their very next move, the game is drawn instead.
 
-*Source: chessvariants.com/historic.dir/byzantine.html*
+*Sources: chessvariants.com/historic.dir/byzantine.html; Wikipedia, Circular chess (historical rules); A. Khalfine and E. Troyan, "Computer analysis of the two versions of Byzantine chess", arXiv:math/0701598.*

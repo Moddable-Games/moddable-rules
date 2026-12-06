@@ -29,6 +29,11 @@
         "manMove": "forward",
         "forcedCapture": true,
         "maximalCapture": true,
+        "majorityPrefersKing": true,
+        "captureTiebreaks": [
+          "mostKings",
+          "earliestKing"
+        ],
         "menCannotCaptureKings": true,
         "flyingKings": false
       }

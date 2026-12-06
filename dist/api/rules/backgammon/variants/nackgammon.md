@@ -1,6 +1,6 @@
 ## Nackgammon
 
-A standard Backgammon variant designed by Nick Ballard in the 1990s. Two additional checkers are placed on each player's 23-point (2-point from the opponent's perspective), creating a starting position with more contact and a longer middlegame. The opening is significantly slower than standard Backgammon, producing richer strategic positions. Popular among experienced players who find the standard opening too tactical and too dependent on early dice.
+A standard Backgammon variant designed by Nick Ballard in the 1990s. Two checkers, one each from the 6-point and the midpoint, are moved to each player's 23-point (2-point from the opponent's perspective), creating a starting position with more contact and a longer middlegame. The opening is significantly slower than standard Backgammon, producing richer strategic positions. Popular among experienced players who find the standard opening too tactical and too dependent on early dice.
 
 
 {{svg:nackgammon-board.svg "Nackgammon — starting position"}}
@@ -18,12 +18,12 @@ A standard Backgammon variant designed by Nick Ballard in the 1990s. Two additio
 **Modified starting position:**
 
 - 2 checkers on each player's 24-point (same as standard)
-- 2 checkers on each player's **23-point** (new — replaces 2 checkers from the 13-point)
+- 2 checkers on each player's **23-point** (new)
+- 4 checkers on each player's 13-point (one fewer than standard)
 - 3 checkers on each player's 8-point (same as standard)
-- 5 checkers on each player's 6-point (same as standard)
-- 3 checkers on each player's 13-point (reduced from 5 in standard)
+- 4 checkers on each player's 6-point (one fewer than standard)
 
-The net effect: 2 checkers move from the midpoint (13-point) to the vulnerable 23-point, creating immediate contact at the start of the game.
+The net effect: one checker each from the 6-point and the midpoint moves to the 23-point, so each player starts with four back checkers rather than two. Source: bkgm.com/variants/Nackgammon.html.
 
 ### Rules
 

@@ -11,9 +11,9 @@ Taikyoku Shogi (太局将棋, *Ultimate Chess*) is the largest chess variant eve
 ### Royals
 
 - **King** (does not promote) — royal
-- **Crown Prince** (promotes to King) — royal once promoted
+- **Crown Prince** (promotes to King) — royal from the start
 
-Win: capture both the opponent's King and Crown Prince (or their only royal if the Crown Prince has not promoted).
+Win: capture all of the opponent's royals, its King and Crown Prince. "When the last of these is captured, the game ends" (Wikipedia, *Taikyoku shogi*).
 
 ---
 

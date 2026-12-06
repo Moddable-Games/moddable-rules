@@ -349,7 +349,107 @@
         ]
       }
     },
-    "setup": "4kbq4/3rnbnr3/2ppppppp2/11/11/11/11/2PPPPPPP2/3RNBNR3/4KBQ4"
+    "setup": "4kbq4/3rnbnr3/2ppppppp2/11/11/11/11/2PPPPPPP2/3RNBNR3/4KBQ4",
+    "plugins": {
+      "chess": {
+        "promotionRegion": {
+          "cells": [
+            [
+              [
+                0,
+                4
+              ],
+              [
+                0,
+                5
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                1,
+                3
+              ],
+              [
+                1,
+                7
+              ],
+              [
+                2,
+                2
+              ],
+              [
+                2,
+                8
+              ]
+            ],
+            [
+              [
+                9,
+                4
+              ],
+              [
+                9,
+                5
+              ],
+              [
+                9,
+                6
+              ],
+              [
+                8,
+                3
+              ],
+              [
+                8,
+                7
+              ],
+              [
+                7,
+                2
+              ],
+              [
+                7,
+                8
+              ]
+            ]
+          ]
+        },
+        "promotionChoicesIn": [
+          {
+            "in": {
+              "cells": [
+                [
+                  [
+                    2,
+                    2
+                  ],
+                  [
+                    2,
+                    8
+                  ]
+                ],
+                [
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    7,
+                    8
+                  ]
+                ]
+              ]
+            },
+            "choices": [
+              "bishop",
+              "knight"
+            ]
+          }
+        ]
+      }
+    }
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/balbos-chess-board.svg",

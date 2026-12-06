@@ -37,7 +37,7 @@ Piece movement follows Byzantine Chess (Shatranj-era rules), per the source's di
 | Bishop | Fil | Leaps exactly 2 diagonally |
 | Rook | Rukh | Slides orthogonally |
 | Knight | Faras | Leaps as in modern chess |
-| Pawn | Baidak | Moves 1 step radially toward opponent |
+| Pawn | Baidak | Moves 1 step along the ring toward opponent |
 
 In standard Byzantine Chess, pieces travel around the rings continuously: ring position 16 connects to position 1 on the same ring.
 
@@ -65,7 +65,7 @@ This means there are truly no edges on the board — every ring is adjacent to t
 
 ### Pawns
 
-Pawns (Baidak) move radially "toward the opponent," one step at a time. In the toroidal version, the radial wrap means a Pawn advancing past ring 4 would emerge from ring 1 rather than being blocked — though given the contiguous starting blocks above, in practice most pawns will contact enemy pieces well before reaching that wrap.
+Pawns (Baidak) move "toward the opponent," one step at a time, along the ring: the armies face each other round the circle, not across it. As in Byzantine Chess, each side's pawns form two groups (files c and f for White, k and n for Black), each group advancing away from its own pieces towards the enemy, and never turning. A pawn captures one step diagonally forward, which may cross the radial wrap. There is no double step and no promotion. Two friendly pawns that meet head on are removed together, as in Byzantine Chess.
 
 ### Win Condition
 

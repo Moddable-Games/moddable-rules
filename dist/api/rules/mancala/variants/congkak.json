@@ -4,8 +4,8 @@
   "title": "Congkak",
   "players": "2",
   "board": "2×7 pits + 2 houses",
-  "win": "Have more seeds in your house than the opponent at game end",
-  "special": "Sow into your own house but skip the opponent's house. Dead pits must be bought back.",
+  "win": "Play rounds until the opponent cannot fill even one hole",
+  "special": "Sow into your own house but skip the opponent's house. Played in rounds: holes a player cannot refill with seven are burnt.",
   "playable": true,
   "order": 4,
   "designer": null,
@@ -33,7 +33,10 @@
         "sowIntoOwnStore": true,
         "relay": "nonEmpty",
         "bonusTurnOnStore": true,
-        "captureRule": "oppositeOnEmptyOwn"
+        "captureRule": "oppositeOnEmptyOwn",
+        "rounds": {
+          "fill": 7
+        }
       }
     },
     "setup": "7,7,7,7,7,7,7;0;7,7,7,7,7,7,7;0"

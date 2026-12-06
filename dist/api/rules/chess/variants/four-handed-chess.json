@@ -4,8 +4,8 @@
   "title": "Four-Handed Chess (Chaturaji)",
   "players": 4,
   "board": "8×8",
-  "win": "Accumulate the most points from captures; 54 points for capturing all three enemy Kings",
-  "special": "Ancient Indian 4-player dice chess (c. 1030 CE). No checkmate — Kings are captured for points. Dice determine which piece type moves.",
+  "win": "Sinhasana (a King on an enemy King's throne) or Chaturaji (keep your King and take the other three)",
+  "special": "Indian four-handed dice chess (al-Biruni c. 1030; Raghunandana c. 1500). No check: Kings are taken like any piece. One long die names the piece to move. Victory by Sinhasana or Chaturaji.",
   "playable": true,
   "order": 99,
   "designer": null,
@@ -13,161 +13,68 @@
   "engine": {
     "topology": {
       "type": "grid",
-      "rows": 14,
-      "cols": 14,
-      "voids": [
-        [
-          0,
-          0
-        ],
-        [
-          0,
-          1
-        ],
-        [
-          0,
-          2
-        ],
-        [
-          0,
-          11
-        ],
-        [
-          0,
-          12
-        ],
-        [
-          0,
-          13
-        ],
-        [
-          1,
-          0
-        ],
-        [
-          1,
-          1
-        ],
-        [
-          1,
-          2
-        ],
-        [
-          1,
-          11
-        ],
-        [
-          1,
-          12
-        ],
-        [
-          1,
-          13
-        ],
-        [
-          2,
-          0
-        ],
-        [
-          2,
-          1
-        ],
-        [
-          2,
-          2
-        ],
-        [
-          2,
-          11
-        ],
-        [
-          2,
-          12
-        ],
-        [
-          2,
-          13
-        ],
-        [
-          11,
-          0
-        ],
-        [
-          11,
-          1
-        ],
-        [
-          11,
-          2
-        ],
-        [
-          11,
-          11
-        ],
-        [
-          11,
-          12
-        ],
-        [
-          11,
-          13
-        ],
-        [
-          12,
-          0
-        ],
-        [
-          12,
-          1
-        ],
-        [
-          12,
-          2
-        ],
-        [
-          12,
-          11
-        ],
-        [
-          12,
-          12
-        ],
-        [
-          12,
-          13
-        ],
-        [
-          13,
-          0
-        ],
-        [
-          13,
-          1
-        ],
-        [
-          13,
-          2
-        ],
-        [
-          13,
-          11
-        ],
-        [
-          13,
-          12
-        ],
-        [
-          13,
-          13
-        ]
-      ]
+      "rows": 8,
+      "cols": 8
     },
     "players": [
       "red",
+      "black",
       "yellow",
-      "green",
-      "blue"
+      "green"
     ],
+    "pieces": {
+      "set": "mce-chaturaji",
+      "drawnAs": {
+        "elephant": "rook",
+        "horse": "knight"
+      }
+    },
+    "vocabulary": {
+      "king": {
+        "symbols": {
+          "0": "rK",
+          "1": "bK",
+          "2": "yK",
+          "3": "gK"
+        }
+      },
+      "elephant": {
+        "symbols": {
+          "0": "rE",
+          "1": "bE",
+          "2": "yE",
+          "3": "gE"
+        }
+      },
+      "horse": {
+        "symbols": {
+          "0": "rH",
+          "1": "bH",
+          "2": "yH",
+          "3": "gH"
+        }
+      },
+      "boat": {
+        "symbols": {
+          "0": "rB",
+          "1": "bB",
+          "2": "yB",
+          "3": "gB"
+        }
+      },
+      "pawn": {
+        "symbols": {
+          "0": "rP",
+          "1": "bP",
+          "2": "yP",
+          "3": "gP"
+        }
+      }
+    },
+    "setup": "bB,bP,2,yK,yE,yH,yB/bH,bP,2,yP,yP,yP,yP/bE,bP,6/bK,bP,6/6,gP,gK/6,gP,gE/rP,rP,rP,rP,2,gP,gH/rB,rH,rE,rK,2,gP,gB",
+    "render": {
+      "cellSize": 40
+    },
     "plugins": {
       "chess": {
         "playerCount": 4,
@@ -177,227 +84,113 @@
             0
           ],
           "1": [
+            0,
+            1
+          ],
+          "2": [
             1,
             0
           ],
-          "2": [
-            0,
-            -1
-          ],
           "3": [
             0,
-            1
+            -1
           ]
         },
         "doubleStep": false,
         "castling": false,
         "enPassant": false,
-        "noCheck": true
-      }
-    },
-    "pieces": {
-      "set": "mce-4player"
-    },
-    "vocabulary": {
-      "king": {
-        "symbols": {
-          "0": "rK",
-          "1": "yK",
-          "2": "gK",
-          "3": "bK"
-        }
-      },
-      "queen": {
-        "symbols": {
-          "0": "rQ",
-          "1": "yQ",
-          "2": "gQ",
-          "3": "bQ"
-        }
-      },
-      "rook": {
-        "symbols": {
-          "0": "rR",
-          "1": "yR",
-          "2": "gR",
-          "3": "bR"
-        }
-      },
-      "bishop": {
-        "symbols": {
-          "0": "rB",
-          "1": "yB",
-          "2": "gB",
-          "3": "bB"
-        }
-      },
-      "knight": {
-        "symbols": {
-          "0": "rN",
-          "1": "yN",
-          "2": "gN",
-          "3": "bN"
-        }
-      },
-      "pawn": {
-        "symbols": {
-          "0": "rP",
-          "1": "yP",
-          "2": "gP",
-          "3": "bP"
-        }
-      }
-    },
-    "setup": "3,yR,yN,yB,yK,yQ,yB,yN,yR,3/3,yP,yP,yP,yP,yP,yP,yP,yP,3/14/bR,bP,10,gP,gR/bN,bP,10,gP,gN/bB,bP,10,gP,gB/bK,bP,10,gP,gQ/bQ,bP,10,gP,gK/bB,bP,10,gP,gB/bN,bP,10,gP,gN/bR,bP,10,gP,gR/14/3,rP,rP,rP,rP,rP,rP,rP,rP,3/3,rR,rN,rB,rQ,rK,rB,rN,rR,3",
-    "render": {
-      "cellSize": 24,
-      "zones": {
-        "voids": [
-          [
-            0,
-            0
-          ],
-          [
-            0,
-            1
-          ],
+        "noCheck": true,
+        "teams": [
           [
             0,
             2
           ],
           [
-            0,
-            11
-          ],
-          [
-            0,
-            12
-          ],
-          [
-            0,
-            13
-          ],
-          [
             1,
-            0
-          ],
-          [
-            1,
-            1
-          ],
-          [
-            1,
-            2
-          ],
-          [
-            1,
-            11
-          ],
-          [
-            1,
-            12
-          ],
-          [
-            1,
-            13
-          ],
-          [
-            2,
-            0
-          ],
-          [
-            2,
-            1
-          ],
-          [
-            2,
-            2
-          ],
-          [
-            2,
-            11
-          ],
-          [
-            2,
-            12
-          ],
-          [
-            2,
-            13
-          ],
-          [
-            11,
-            0
-          ],
-          [
-            11,
-            1
-          ],
-          [
-            11,
-            2
-          ],
-          [
-            11,
-            11
-          ],
-          [
-            11,
-            12
-          ],
-          [
-            11,
-            13
-          ],
-          [
-            12,
-            0
-          ],
-          [
-            12,
-            1
-          ],
-          [
-            12,
-            2
-          ],
-          [
-            12,
-            11
-          ],
-          [
-            12,
-            12
-          ],
-          [
-            12,
-            13
-          ],
-          [
-            13,
-            0
-          ],
-          [
-            13,
-            1
-          ],
-          [
-            13,
-            2
-          ],
-          [
-            13,
-            11
-          ],
-          [
-            13,
-            12
-          ],
-          [
-            13,
-            13
+            3
           ]
-        ]
+        ],
+        "pieces": {
+          "elephant": {
+            "type": "rider",
+            "dirs": "orthogonal"
+          },
+          "horse": {
+            "type": "leaper",
+            "offsets": "knight"
+          },
+          "boat": {
+            "type": "leaper",
+            "offsets": [
+              [
+                -2,
+                -2
+              ],
+              [
+                -2,
+                2
+              ],
+              [
+                2,
+                -2
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        },
+        "throws": {
+          "faces": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "moves": {
+            "2": [
+              "boat"
+            ],
+            "3": [
+              "horse"
+            ],
+            "4": [
+              "elephant"
+            ],
+            "5": [
+              "pawn",
+              "king"
+            ]
+          }
+        },
+        "captureValues": {
+          "pawn": 1,
+          "boat": 2,
+          "horse": 3,
+          "elephant": 4,
+          "king": 5
+        },
+        "victories": {
+          "throne": {
+            "enemy": "win",
+            "ally": "command"
+          },
+          "sweep": "win"
+        },
+        "fileMasterPromotion": {
+          "barredOrigins": [
+            "king",
+            "elephant"
+          ],
+          "corners": "barred",
+          "pawnsAtMost": 2,
+          "lastStand": [
+            "boat",
+            "pawn"
+          ]
+        },
+        "squareCapture": "boat"
       }
     }
   },

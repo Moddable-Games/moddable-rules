@@ -38,13 +38,13 @@ A regular hexagon composed of 91 hexagonal cells arranged in concentric rings. C
 
 **Knight** — leaps to any cell exactly 2 orthogonal steps and 1 turn away. From a centre cell, a knight threatens 12 cells (compared to 8 on a square board). Offsets in axial coordinates: (2,-1), (1,-2), (-1,-1), (-2,1), (-1,2), (1,1) and their reflections.
 
-**Pawn** — advances toward the opponent's edge of the board. Can move one hex forward (toward far edge) or capture one hex diagonally-forward. No double-step and no en passant in Glinski's original rules. Promotion occurs when a pawn reaches any cell on the far edge of the board.
+**Pawn** — advances toward the opponent's edge of the board. Can move one hex forward (toward far edge) or capture one hex diagonally-forward. A pawn on its starting cell, or on the starting cell of any other pawn of its colour, may advance two cells instead, and a pawn that does may be captured en passant. Promotion occurs when a pawn reaches any cell on the far edge of the board.
 
 ### Rules
 
-- Standard chess rules apply for check, checkmate, and stalemate
+- Standard chess rules apply for check and checkmate
 - No castling (king starts centrally, no rook-corner relationship)
-- No en passant (no double pawn step)
+- En passant applies after a two-cell pawn advance
 - Pawns promote on the far edge (the opposite rim of the hexagon from their starting position)
 - Three bishops per side — one for each hex cell colour
 - Stalemate scores 3/4 point for the player delivering it, 1/4 for the stalemated player

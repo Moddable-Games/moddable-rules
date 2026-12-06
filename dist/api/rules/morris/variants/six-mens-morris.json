@@ -28,7 +28,8 @@
     ],
     "plugins": {
       "morris": {
-        "piecesPerPlayer": 6
+        "piecesPerPlayer": 6,
+        "flying": false
       }
     }
   },

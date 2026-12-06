@@ -30,13 +30,13 @@ Castling is permitted. The King slides two cells toward the Rook (short) or thre
 
 ### Pawns
 
-Pawns move one cell straight forward. They capture one cell diagonally forward.
+The board's cells point up, so a pawn has two forward cells: forward left and forward right. It moves to either. It captures diagonally forward along a Bishop line, to the nearest cell of its own colour on either side.
 
-An unmoved pawn has a third option: it may capture one cell **straight forward** (the direction of its non-capturing move). This gives unmoved pawns three distinct capture directions.
+A pawn still on its initial cell has a third option: it may capture **straight forward**, to the same-colour cell directly ahead (between its two forward cells). Once it has moved it may capture only to the sides.
 
-**Blockage rule:** a pawn blocked by an enemy piece in one of its forward directions is considered blocked in both forward directions. The blocked pawn cannot move straight forward even if the other forward path is clear.
+**Blockage rule:** a pawn blocked by an enemy piece in one of its forward directions is considered blocked in both forward directions. The blocked pawn cannot move forward at all, even if its other forward cell is clear. A friendly piece blocks only the cell it stands on.
 
-A pawn on its starting rank may make an initial double step. En passant applies. Draws score 1/2 to each player.
+A pawn on its initial cell may make an initial double step, two cells in the same direction. Pawns promote on the far edge of the board. En passant applies. Draws score 1/2 to each player.
 
 ### Rules
 

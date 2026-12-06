@@ -24,6 +24,7 @@
       "cellSize": 26
     },
     "setup": "rlugckfcgulr/12/12/pppppppppppp/12/12/12/12/PPPPPPPPPPPP/12/12/RLUGCKFCGULR",
+    "bareKing": "win",
     "vocabulary": {
       "lion": {
         "symbols": {
@@ -61,7 +62,7 @@
         "castling": false,
         "enPassant": false,
         "doubleStep": false,
-        "stalemateMeaning": "win",
+        "stalemateMeaning": "loss",
         "pieces": {
           "lion": {
             "type": "leaper",

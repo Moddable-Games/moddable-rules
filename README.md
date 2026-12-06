@@ -225,6 +225,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 #### 2026-12-06
 - Prosperity is playable and its page is rewritten from the 1932 Adgame rules (seven cards and $350 each, auctions, Idle Land at $100 and $300, Improvements at $250, the Big Landlord at $2,000, Prosperity at $7,000 for the poorest player). The earlier description (a Chance cube, $500, a win at $3,000) is recorded as a disputed reading, as is the $300 the rules' opening paragraph gives
 - The 1932 board's left-side lots are $75 land rent, as the board photograph shows
+- Kriegspiel's page records that the engine now rules on each try a player makes; the referee's other announcements are still to come
 
 #### 2026-12-05
 - L'Attaque Standard is playable: its army, ranks, combat exceptions, lakes and deployment rows are declared for the engine, and where this page and Wikipedia differ (when an attack is made, a Scout attacking a Scout) both readings are recorded with the one played

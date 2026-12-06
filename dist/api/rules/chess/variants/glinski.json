@@ -69,8 +69,8 @@
           }
         },
         "castling": false,
-        "enPassant": false,
-        "doubleStep": false,
+        "enPassant": true,
+        "doubleStep": true,
         "hexPawnConfig": {
           "forwardDir": {
             "0": [

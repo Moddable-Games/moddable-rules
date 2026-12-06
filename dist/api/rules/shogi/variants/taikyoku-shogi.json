@@ -1282,6 +1282,9 @@
         "drops": false,
         "promotionZone": 0,
         "royalType": "king",
+        "alsoRoyal": [
+          "crown_prince"
+        ],
         "pieceRanks": {
           "king": 1,
           "crown_prince": 1,
@@ -8711,6 +8714,7 @@
       }
     },
     "render": {
+      "decorations": [],
       "cellSize": 10
     },
     "pieces": {

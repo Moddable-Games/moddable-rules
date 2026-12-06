@@ -31,6 +31,28 @@
       }
     },
     "render": {
+      "decorations": [
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              0,
+              1
+            ]
+          },
+          "color": "promotion-zone"
+        },
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              5,
+              6
+            ]
+          },
+          "color": "promotion-zone"
+        }
+      ],
       "cellSize": 40
     },
     "vocabulary": {
@@ -81,6 +103,10 @@
       "shogi": {
         "promotionZone": 2,
         "royalType": "phoenix",
+        "repetition": {
+          "count": 3,
+          "result": "loss"
+        },
         "dropCheckmateLimit": true,
         "noDropLastRank": [
           "swallow"

@@ -20,7 +20,12 @@
       "white",
       "black"
     ],
-    "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+    "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+    "plugins": {
+      "chess": {
+        "enPassant": false
+      }
+    }
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/avalanche-board.svg",

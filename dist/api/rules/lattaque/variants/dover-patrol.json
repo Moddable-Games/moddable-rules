@@ -6,7 +6,7 @@
   "board": "8×12",
   "win": "Get both Flags — your own and the opponent's — onto your own Base",
   "special": "Naval CTF (Capture the Flag) game by H.P. Gibson & Sons. 40 pieces per player plus a separate Flag clip. The Flag starts on the Base inside the walled Harbour; seizing the enemy Flag and conveying it to your own Base wins. The Flying Boat uniquely crosses the Harbour Wall and moves 2 squares; Mine Layers are movable floating mines; Submarines sink all ships except Mine Layers and Motor Torpedo Boats.",
-  "playable": false,
+  "playable": true,
   "order": 99,
   "designer": null,
   "category": null,
@@ -18,6 +18,46 @@
     },
     "render": {
       "cellSize": 34,
+      "overlays": [
+        {
+          "type": "wall",
+          "corners": [
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              12,
+              3
+            ]
+          ],
+          "stroke": "#2b2b2b",
+          "width": 5
+        },
+        {
+          "type": "wall",
+          "corners": [
+            [
+              3,
+              7
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "stroke": "#2b2b2b",
+          "width": 5
+        }
+      ],
       "zones": {
         "fill": "sea",
         "cells": [
@@ -229,7 +269,398 @@
     "players": [
       "blue",
       "red"
-    ]
+    ],
+    "pieces": {
+      "set": "mce-dover-patrol",
+      "fenMap": {
+        "FS": "wFlagship",
+        "fs": "bFlagship",
+        "VF": "wViceFlagship",
+        "vf": "bViceFlagship",
+        "BQ": "wBattleSquadron",
+        "bq": "bBattleSquadron",
+        "BS": "wBattleship",
+        "bs": "bBattleship",
+        "BC": "wBattleCruiser",
+        "bc": "bBattleCruiser",
+        "LC": "wLightCruiser",
+        "lc": "bLightCruiser",
+        "DS": "wDestroyer",
+        "ds": "bDestroyer",
+        "AC": "wAuxiliaryCruiser",
+        "ac": "bAuxiliaryCruiser",
+        "MT": "wMotorTorpedoBoat",
+        "mt": "bMotorTorpedoBoat",
+        "PV": "wPatrolVessel",
+        "pv": "bPatrolVessel",
+        "ML": "wMineLayer",
+        "ml": "bMineLayer",
+        "MS": "wMineSweeper",
+        "ms": "bMineSweeper",
+        "SM": "wSubmarine",
+        "sm": "bSubmarine",
+        "FB": "wFlyingBoat",
+        "fb": "bFlyingBoat",
+        "MI": "wMine",
+        "mi": "bMine",
+        "HH": "wHidden",
+        "hh": "bHidden"
+      }
+    },
+    "plugins": {
+      "lattaque": {
+        "attack": "arrival",
+        "army": {
+          "flagship": 1,
+          "vice-flagship": 1,
+          "battle-squadron": 1,
+          "battleship": 2,
+          "battle-cruiser": 3,
+          "light-cruiser": 4,
+          "destroyer": 4,
+          "auxiliary-cruiser": 4,
+          "motor-torpedo-boat": 5,
+          "patrol-vessel": 5,
+          "mine-layer": 1,
+          "mine-sweeper": 2,
+          "submarine": 3,
+          "flying-boat": 1,
+          "mine": 3
+        },
+        "ranks": {
+          "flagship": 10,
+          "vice-flagship": 9,
+          "battle-squadron": 8,
+          "battleship": 7,
+          "battle-cruiser": 6,
+          "light-cruiser": 5,
+          "destroyer": 4,
+          "auxiliary-cruiser": 3,
+          "motor-torpedo-boat": 2,
+          "patrol-vessel": 1
+        },
+        "movement": {
+          "mine": "none",
+          "flying-boat": "hop"
+        },
+        "hopOver": [
+          "mine"
+        ],
+        "noAttack": [
+          "mine-layer"
+        ],
+        "proximity": [
+          {
+            "type": "mine",
+            "spares": [
+              "mine-sweeper",
+              "mine-layer",
+              "flying-boat"
+            ]
+          },
+          {
+            "type": "mine-layer",
+            "spares": [
+              "mine-layer",
+              "mine-sweeper",
+              "submarine",
+              "flying-boat",
+              "destroyer"
+            ]
+          }
+        ],
+        "combat": [
+          {
+            "attacker": "flying-boat",
+            "defender": "flying-boat",
+            "result": "neither"
+          },
+          {
+            "attacker": "flying-boat",
+            "defender": [
+              "motor-torpedo-boat",
+              "destroyer"
+            ],
+            "result": "defender"
+          },
+          {
+            "attacker": [
+              "motor-torpedo-boat",
+              "destroyer"
+            ],
+            "defender": "flying-boat",
+            "result": "attacker"
+          },
+          {
+            "attacker": "flying-boat",
+            "result": "neither"
+          },
+          {
+            "defender": "flying-boat",
+            "result": "neither"
+          },
+          {
+            "attacker": "destroyer",
+            "defender": "mine-layer",
+            "result": "attacker"
+          },
+          {
+            "attacker": [
+              "mine-sweeper",
+              "submarine"
+            ],
+            "defender": "mine-layer",
+            "result": "neither"
+          },
+          {
+            "defender": "mine-layer",
+            "result": "defender"
+          },
+          {
+            "attacker": "mine-sweeper",
+            "defender": "mine",
+            "result": "attacker"
+          },
+          {
+            "defender": "mine",
+            "result": "defender"
+          },
+          {
+            "attacker": "submarine",
+            "defender": "submarine",
+            "result": "neither"
+          },
+          {
+            "attacker": "motor-torpedo-boat",
+            "defender": "submarine",
+            "result": "attacker"
+          },
+          {
+            "attacker": "submarine",
+            "defender": "motor-torpedo-boat",
+            "result": "defender"
+          },
+          {
+            "attacker": "submarine",
+            "result": "attacker"
+          },
+          {
+            "defender": "submarine",
+            "result": "defender"
+          },
+          {
+            "attacker": "mine-sweeper",
+            "defender": "mine-sweeper",
+            "result": "neither"
+          },
+          {
+            "defender": "mine-sweeper",
+            "result": "attacker"
+          },
+          {
+            "attacker": "mine-sweeper",
+            "result": "defender"
+          }
+        ],
+        "walls": [
+          [
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              12,
+              3
+            ]
+          ],
+          [
+            [
+              3,
+              7
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              0,
+              5
+            ]
+          ]
+        ],
+        "flags": {
+          "base": [
+            [
+              11,
+              2
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "side": [
+            [
+              6,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ]
+          ],
+          "recover": [
+            "mine-sweeper"
+          ]
+        },
+        "deploy": {
+          "rows": [
+            [
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "spare": {
+            "rows": [
+              [
+                6
+              ],
+              [
+                5
+              ]
+            ],
+            "count": 1
+          }
+        },
+        "values": {
+          "mine": 4,
+          "mine-layer": 5,
+          "mine-sweeper": 4,
+          "submarine": 7,
+          "flying-boat": 6
+        },
+        "vocabulary": {
+          "flagship": {
+            "symbols": {
+              "0": "FS",
+              "1": "fs"
+            }
+          },
+          "vice-flagship": {
+            "symbols": {
+              "0": "VF",
+              "1": "vf"
+            }
+          },
+          "battle-squadron": {
+            "symbols": {
+              "0": "BQ",
+              "1": "bq"
+            }
+          },
+          "battleship": {
+            "symbols": {
+              "0": "BS",
+              "1": "bs"
+            }
+          },
+          "battle-cruiser": {
+            "symbols": {
+              "0": "BC",
+              "1": "bc"
+            }
+          },
+          "light-cruiser": {
+            "symbols": {
+              "0": "LC",
+              "1": "lc"
+            }
+          },
+          "destroyer": {
+            "symbols": {
+              "0": "DS",
+              "1": "ds"
+            }
+          },
+          "auxiliary-cruiser": {
+            "symbols": {
+              "0": "AC",
+              "1": "ac"
+            }
+          },
+          "motor-torpedo-boat": {
+            "symbols": {
+              "0": "MT",
+              "1": "mt"
+            }
+          },
+          "patrol-vessel": {
+            "symbols": {
+              "0": "PV",
+              "1": "pv"
+            }
+          },
+          "mine-layer": {
+            "symbols": {
+              "0": "ML",
+              "1": "ml"
+            }
+          },
+          "mine-sweeper": {
+            "symbols": {
+              "0": "MS",
+              "1": "ms"
+            }
+          },
+          "submarine": {
+            "symbols": {
+              "0": "SM",
+              "1": "sm"
+            }
+          },
+          "flying-boat": {
+            "symbols": {
+              "0": "FB",
+              "1": "fb"
+            }
+          },
+          "mine": {
+            "symbols": {
+              "0": "MI",
+              "1": "mi"
+            }
+          },
+          "hidden": {
+            "symbols": {
+              "0": "HH",
+              "1": "hh"
+            }
+          }
+        }
+      }
+    }
   },
   "diagram": {
     "svg": "games/lattaque/diagrams/svg/dover-patrol-board.svg",

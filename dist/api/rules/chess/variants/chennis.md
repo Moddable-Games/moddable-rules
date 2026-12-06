@@ -2,66 +2,49 @@
 
 {{svg:chennis-board.svg "Chennis — starting position"}}
 
-Designed by Couch Tomato, 2021. Chennis adapts chess to a tennis-themed format on a 7×7 board. The net divides the board between ranks 4 and 5. Victory is achieved by getting a Pawn to the opponent’s back rank, not by checkmate — though check and piece capture remain mechanically active.
+Designed by Couch Tomato in 2021 as a variant of Kyoto Shogi for chess players: longer-range pieces on a larger board, and Kings held to their own side so that they can still be mated. The restrictions happened to make the board look like a tennis court, which gave the game its name.
 
-### Board Layout
+### Flipping and Drops
 
-The board is 7×7 (files a–g, ranks 1–7). A net runs across the middle of the board, forming a barrier between ranks 4 and 5. This net restricts most pieces to their own half unless they can jump (Knights) or the rules explicitly permit crossing.
+Every piece other than the King has two sides. **After each move, the piece turns into its counterpart.** The four pairs are:
 
-### Win Condition
+| Pair | One side | Other side |
+|---|---|---|
+| Rook – Pawn | Rook: any distance orthogonally | Pawn: one square forward, capturing one square diagonally forward; no two-step move |
+| Bishop – Soldier | Bishop: any distance diagonally | Soldier: one square forward or one square sideways |
+| Knight – Mayor | Knight: as in chess | Mayor: one square in any direction (a King that is not royal) |
+| Cannon – Ferz | Cannon: as a Rook, but captures only by hopping over one piece (the Xiangqi Cannon) | Ferz: one square diagonally |
 
-The game is won by advancing any Pawn to the opponent’s back rank:
-- White wins by placing a Pawn on rank 7.
-- Black wins by placing a Pawn on rank 1.
+Each pair trades a diagonal attack for an orthogonal one. A captured piece goes into the capturer's hand. On a later turn it may be dropped onto any empty square **as either side** of its pair, in place of a move.
 
-Checkmate is NOT a win condition in Chennis. However, check and piece capture are legal actions — they affect material balance and legal moves.
+### The Court
 
-### Pieces
+The board is 7×7. Any piece but a King may go anywhere on it. The Kings are restricted:
 
-| Piece | Count | Movement | Net Rule |
-|---|---|---|---|
-| **King** | 1 | 1 step any direction | Cannot cross the net. |
-| **Queen** | 1 | Any distance, any direction | Cannot cross the net. |
-| **Rook** | 2 | Orthogonal slide, unlimited | Cannot cross the net. |
-| **Bishop** | 2 | Diagonal slide, unlimited | Cannot cross the net. |
-| **Knight** | 2 | (2+1) jump; leaps over pieces | **May cross the net freely.** A Knight can land on either side of the net at will. |
-| **Pawn** | 7 | 1 square forward; captures 1 diagonal forward | **Must cross the net to win.** Pawns cross the net by advancing from rank 4 to rank 5, or rank 5 to rank 4 (for Black). |
-
-### The Net Rule
-
-All pieces except the Knight and Pawn are confined to their half of the board and may not slide, step, or capture across the net boundary:
-- White’s pieces (except Knight and Pawn) are confined to ranks 1–4.
-- Black’s pieces (except Knight and Pawn) are confined to ranks 4–7.
-- A piece at rank 4 cannot slide to rank 5, and vice versa, except for Knights (which jump) and Pawns (which advance).
-- A piece cannot capture across the net unless it is a Knight.
-
-Note: rank 4 is accessible to both sides. The net prevents crossing rank 4 → rank 5 (or 5 → 4 for sliding pieces).
-
-### Check and the King
-
-The King may be placed in check by opponent pieces, including Knights that have crossed the net. The owner must resolve any check on their turn, even though checkmate is not the win condition. If the King cannot escape check and has no legal moves, it is checkmated — this does NOT end the game in the standard sense. The game ends only when a Pawn reaches the opponent’s back rank.
-
-(If a player is checkmated and cannot resolve it, they have no legal move; the convention is that the game continues with the checkmated state as a loss for that player in most implementations, but the primary win condition remains the Pawn race.)
-
-### Pawn Rules
-
-- No double first move.
-- No en passant.
-- A Pawn reaching rank 7 (White) or rank 1 (Black) wins the game immediately — it does not promote.
-- A Pawn at rank 4 may advance to rank 5 on its normal forward move; this constitutes crossing the net.
+- **White's court** (b1–f4) and **Black's court** (b4–f7) belong to one King each.
+- **The net** is the five squares b4–f4, shared by both courts. Both Kings may stand there, and a King can be mated at the net.
+- **The sidelines**, the a- and g-files, are closed to both Kings. A piece dropped there can attack a King that cannot answer it.
 
 ### Starting Position
 
-White (ranks 1–2):
 ```
-2 Pa Pa Pa Pa Pa Pa Pa
-1  R  N  B  K  Q  B  N  R
+7  . f k m . . .
+6  . p . s . . .
+5  . . . . . . .
+4  . . . . . . .
+3  . . . . . . .
+2  . . . S . P .
+1  . . . M K F .
+   a b c d e f g
 ```
-Rank 1 from a to g: Rook, Knight, Bishop, King, Queen, Bishop, Knight, Rook.
-Rank 2: 7 Pawns.
 
-Black mirrors on ranks 6–7.
+White moves first. Both hands start empty.
+
+### Winning
+
+- **Checkmate:** the King is in check and has no legal move.
+- **Stalemate:** a player with no legal move loses.
 
 ### Attribution
 
-Designed by Couch Tomato, 2021, as a variant of Kyoto Shogi. Rules published at pychess.org/variants/chennis and chessvariants.com/rules/chennis. Public domain rule set.
+Designed by Couch Tomato, 2021. Rules from pychess.org/variants/chennis and the variant's definition in pychess-variants' and Fairy-Stockfish's variants.ini (identical), checked 2026-12-04.

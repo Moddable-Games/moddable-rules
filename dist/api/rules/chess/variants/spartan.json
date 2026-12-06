@@ -20,7 +20,7 @@
       "white",
       "black"
     ],
-    "setup": "lwgkkgwl/hhhhhhhh/8/8/8/8/PPPPPPPP/RNBQKBNR",
+    "setup": "lgkcckwl/hhhhhhhh/8/8/8/8/PPPPPPPP/RNBQKBNR",
     "notation": "algebraic",
     "vocabulary": {
       "lieutenant": {
@@ -41,6 +41,12 @@
           "1": "g"
         }
       },
+      "captain": {
+        "symbols": {
+          "0": "C",
+          "1": "c"
+        }
+      },
       "hoplite": {
         "symbols": {
           "0": "H",
@@ -48,58 +54,158 @@
         }
       }
     },
+    "enPassant": false,
     "plugins": {
       "chess": {
+        "regions": {
+          "hopliteStart": {
+            "rows": [
+              [
+                1,
+                1
+              ],
+              [
+                1,
+                1
+              ]
+            ]
+          },
+          "hopliteEnd": {
+            "rows": [
+              [
+                0,
+                0
+              ],
+              [
+                7,
+                7
+              ]
+            ]
+          }
+        },
+        "promotion": [
+          {
+            "piece": "hoplite",
+            "in": "hopliteEnd",
+            "to": [
+              "general",
+              "warlord",
+              "lieutenant",
+              "captain",
+              "king"
+            ],
+            "limit": {
+              "king": 2
+            }
+          }
+        ],
         "pieces": {
-          "lieutenant": {
-            "type": "compose",
-            "parts": [
-              {
-                "type": "rider",
-                "dirs": "orthogonal"
-              },
-              {
-                "type": "leaper",
-                "offsets": "knight"
-              }
-            ]
-          },
-          "warlord": {
-            "type": "compose",
-            "parts": [
-              {
-                "type": "leaper",
-                "offsets": "knight"
-              },
-              {
-                "type": "rider",
-                "dirs": "all",
-                "maxSteps": 1
-              }
-            ]
-          },
-          "general": {
-            "type": "compose",
-            "parts": [
-              {
-                "type": "rider",
-                "dirs": "diagonal"
-              },
-              {
-                "type": "rider",
-                "dirs": "all",
-                "maxSteps": 1
-              }
-            ]
-          },
           "hoplite": {
+            "type": "positional",
+            "cases": [
+              {
+                "in": "hopliteStart",
+                "move": {
+                  "divergent": {
+                    "move": {
+                      "type": "leaper",
+                      "offsets": [
+                        [
+                          1,
+                          -1
+                        ],
+                        [
+                          1,
+                          1
+                        ],
+                        [
+                          2,
+                          -2
+                        ],
+                        [
+                          2,
+                          2
+                        ]
+                      ]
+                    },
+                    "capture": {
+                      "type": "leaper",
+                      "offsets": [
+                        [
+                          1,
+                          0
+                        ]
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "move": {
+                  "divergent": {
+                    "move": {
+                      "type": "leaper",
+                      "offsets": [
+                        [
+                          1,
+                          -1
+                        ],
+                        [
+                          1,
+                          1
+                        ]
+                      ]
+                    },
+                    "capture": {
+                      "type": "leaper",
+                      "offsets": [
+                        [
+                          1,
+                          0
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "lieutenant": {
             "divergent": {
               "move": {
                 "type": "leaper",
                 "offsets": [
                   [
+                    -1,
+                    -1
+                  ],
+                  [
+                    -1,
+                    1
+                  ],
+                  [
                     1,
-                    0
+                    -1
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    2
+                  ],
+                  [
+                    2,
+                    -2
+                  ],
+                  [
+                    2,
+                    2
                   ],
                   [
                     0,
@@ -115,6 +221,97 @@
                 "type": "leaper",
                 "offsets": [
                   [
+                    -1,
+                    -1
+                  ],
+                  [
+                    -1,
+                    1
+                  ],
+                  [
+                    1,
+                    -1
+                  ],
+                  [
+                    1,
+                    1
+                  ],
+                  [
+                    -2,
+                    -2
+                  ],
+                  [
+                    -2,
+                    2
+                  ],
+                  [
+                    2,
+                    -2
+                  ],
+                  [
+                    2,
+                    2
+                  ]
+                ]
+              }
+            }
+          },
+          "captain": {
+            "type": "leaper",
+            "offsets": [
+              [
+                -1,
+                0
+              ],
+              [
+                1,
+                0
+              ],
+              [
+                0,
+                -1
+              ],
+              [
+                0,
+                1
+              ],
+              [
+                -2,
+                0
+              ],
+              [
+                2,
+                0
+              ],
+              [
+                0,
+                -2
+              ],
+              [
+                0,
+                2
+              ]
+            ]
+          },
+          "general": {
+            "type": "compose",
+            "parts": [
+              {
+                "type": "rider",
+                "dirs": "orthogonal"
+              },
+              {
+                "type": "leaper",
+                "offsets": [
+                  [
+                    -1,
+                    -1
+                  ],
+                  [
+                    -1,
+                    1
+                  ],
+                  [
                     1,
                     -1
                   ],
@@ -124,7 +321,20 @@
                   ]
                 ]
               }
-            }
+            ]
+          },
+          "warlord": {
+            "type": "compose",
+            "parts": [
+              {
+                "type": "rider",
+                "dirs": "diagonal"
+              },
+              {
+                "type": "leaper",
+                "offsets": "knight"
+              }
+            ]
           }
         }
       }

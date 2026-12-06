@@ -49,7 +49,7 @@ A piece may also remain stationary and use only Action 2 (no movement on that tu
 
 ### Pawns
 
-Pawns move and capture as in standard chess. On their first move they may advance two squares — except the central pawns (d3/d8) which cannot advance at all (holes block them). En passant applies.
+Pawns move and capture as in standard chess. On their first move they may advance two squares — except the central pawns (d3/d8) which cannot advance at all (holes block them), and can move only by capturing diagonally. A Pawn cannot advance two squares over a hole, as it would fall through; nothing passes over a hole. En passant applies.
 
 Promotion: if a Pawn reaches the opponent's third rank (the furthest reachable rank), it must promote to a Queen, Rook, or PS-Bishop.
 

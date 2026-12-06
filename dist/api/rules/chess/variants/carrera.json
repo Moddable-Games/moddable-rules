@@ -26,6 +26,7 @@
     "setup": "rAnbqkbnCr/pppppppppp/10/10/10/10/PPPPPPPPPP/RANBQKBNCR",
     "castling": false,
     "enPassant": false,
+    "noDoubleStepPastPawnInCheck": true,
     "promotionChoices": [
       "queen",
       "rook",

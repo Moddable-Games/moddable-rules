@@ -18,8 +18,7 @@
     "topology": {
       "type": "grid",
       "rows": 9,
-      "cols": 9,
-      "layout": "intersections"
+      "cols": 9
     },
     "surface": {
       "colors": {
@@ -55,20 +54,20 @@
           "type": "markers",
           "at": [
             [
-              2,
-              2
+              2.5,
+              2.5
             ],
             [
-              2,
-              6
+              2.5,
+              5.5
             ],
             [
-              6,
-              2
+              5.5,
+              2.5
             ],
             [
-              6,
-              6
+              5.5,
+              5.5
             ]
           ],
           "fill": "hoshi",
@@ -131,7 +130,12 @@
         "setup": "lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL",
         "plugins": {
           "shogi": {
-            "promotionZone": 3
+            "promotionZone": 3,
+            "repetition": {
+              "count": 4,
+              "result": "draw",
+              "perpetualCheck": "loss"
+            }
           }
         }
       },
@@ -230,6 +234,9 @@
         },
         "plugins": {
           "shogi": {
+            "alsoRoyal": [
+              "promoted_elephant"
+            ],
             "drops": false,
             "pieceMoves": {
               "elephant": {
@@ -323,7 +330,29 @@
           }
         },
         "render": {
-          "cellSize": 50
+          "cellSize": 50,
+          "decorations": [
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  0,
+                  0
+                ]
+              },
+              "color": "promotion-zone"
+            },
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  3,
+                  3
+                ]
+              },
+              "color": "promotion-zone"
+            }
+          ]
         },
         "vocabulary": {
           "lion": {
@@ -355,6 +384,11 @@
           "shogi": {
             "promotionZone": 1,
             "royalType": "lion",
+            "campmate": true,
+            "repetition": {
+              "count": 3,
+              "result": "draw"
+            },
             "pieceMoves": {
               "lion": {
                 "type": "rider",
@@ -450,6 +484,28 @@
         ],
         "setup": "sgkgs/5/1ppp1/1PPP1/5/SGKGS",
         "render": {
+          "decorations": [
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  0,
+                  1
+                ]
+              },
+              "color": "promotion-zone"
+            },
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  4,
+                  5
+                ]
+              },
+              "color": "promotion-zone"
+            }
+          ],
           "cellSize": 40
         },
         "plugins": {
@@ -512,6 +568,28 @@
           }
         },
         "render": {
+          "decorations": [
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  0,
+                  1
+                ]
+              },
+              "color": "promotion-zone"
+            },
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  5,
+                  6
+                ]
+              },
+              "color": "promotion-zone"
+            }
+          ],
           "cellSize": 40
         },
         "vocabulary": {
@@ -562,6 +640,10 @@
           "shogi": {
             "promotionZone": 2,
             "royalType": "phoenix",
+            "repetition": {
+              "count": 3,
+              "result": "loss"
+            },
             "dropCheckmateLimit": true,
             "noDropLastRank": [
               "swallow"
@@ -1212,6 +1294,28 @@
           }
         },
         "render": {
+          "decorations": [
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  0,
+                  3
+                ]
+              },
+              "color": "promotion-zone"
+            },
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  8,
+                  11
+                ]
+              },
+              "color": "promotion-zone"
+            }
+          ],
           "cellSize": 28
         },
         "vocabulary": {
@@ -1344,6 +1448,16 @@
         },
         "plugins": {
           "shogi": {
+            "alsoRoyal": [
+              "promoted_elephant"
+            ],
+            "repetition": {
+              "count": 4,
+              "perpetualCheck": "loss",
+              "attacker": "loss",
+              "bothAttacked": "loss",
+              "result": "draw"
+            },
             "drops": false,
             "promotionZone": 4,
             "pieceMoves": {
@@ -1852,6 +1966,28 @@
         ],
         "setup": "[ln][kn][st][ig][cg][sg][gg][ki][gg][sg][cg][ig][st][kn][ln]/[rc]1[ct]1[fl]1[bt][de][bt]1[fl]1[ct]1[rc]/1[vo]1[ab]1[ew][ph][li][kr][ew]1[ab]1[vo]1/[rk][fy][sm][vm][bi][dh][dk][fk][dk][dh][bi][vm][sm][fy][rk]/[pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw]/4[gb]5[gb]4/15/15/15/4[GB]5[GB]4/[PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW]/[RK][FY][SM][VM][BI][DH][DK][FK][DK][DH][BI][VM][SM][FY][RK]/1[VO]1[AB]1[EW][KR][LI][PH][EW]1[AB]1[VO]1/[RC]1[CT]1[FL]1[BT][DE][BT]1[FL]1[CT]1[RC]/[LN][KN][ST][IG][CG][SG][GG][KI][GG][SG][CG][IG][ST][KN][LN]",
         "render": {
+          "decorations": [
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  0,
+                  4
+                ]
+              },
+              "color": "promotion-zone"
+            },
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  10,
+                  14
+                ]
+              },
+              "color": "promotion-zone"
+            }
+          ],
           "cellSize": 22
         },
         "vocabulary": {
@@ -2032,6 +2168,16 @@
         },
         "plugins": {
           "shogi": {
+            "alsoRoyal": [
+              "prince"
+            ],
+            "repetition": {
+              "count": 4,
+              "perpetualCheck": "loss",
+              "attacker": "loss",
+              "bothAttacked": "loss",
+              "result": "draw"
+            },
             "drops": false,
             "promotionZone": 5,
             "promotionMap": {
@@ -3385,12 +3531,35 @@
         ],
         "setup": "lnsgkgsnl/9/ppppppppp/9/9/PPPPPPPPP/9/LNSGKGSNL",
         "render": {
+          "decorations": [
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  0,
+                  2
+                ]
+              },
+              "color": "promotion-zone"
+            },
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  5,
+                  7
+                ]
+              },
+              "color": "promotion-zone"
+            }
+          ],
           "cellSize": 36
         },
         "plugins": {
           "shogi": {
             "promotionZone": 3,
-            "drops": false
+            "drops": false,
+            "bareKing": "win"
           }
         }
       },
@@ -3669,6 +3838,28 @@
         ],
         "setup": "rbsgkn/5p/6/6/P5/NKGSBR",
         "render": {
+          "decorations": [
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  0,
+                  1
+                ]
+              },
+              "color": "promotion-zone"
+            },
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  4,
+                  5
+                ]
+              },
+              "color": "promotion-zone"
+            }
+          ],
           "cellSize": 40
         },
         "plugins": {
@@ -3826,6 +4017,7 @@
         },
         "setup": "pgkst/5/5/5/TSKGP",
         "render": {
+          "decorations": [],
           "cellSize": 40
         }
       },
@@ -3864,6 +4056,7 @@
         ],
         "setup": "[ln][eg][st][tg][ig][cg][sg][gg][ds][ki][dv][gg][sg][cg][ig][tg][st][eg][ln]/[rc]1[ct]1[bm]1[rd][fl][bt][de][bt][fl][co]1[cc]1[ct]1[rc]/1[or]1[ab]1[bb]1[ew][ph][li][kr][ew]1[bb]1[ab]1[or]1/[dy][kn]1[vo]1[fy]1[sd][gd][ld][wr][bv][fy]1[vo]1[kn]1[dy]/[rk][rt][sm][sf][vm][bi][dh][dk][hm][fk][cp][dk][dh][bi][vm][sf][sm][lc][rk]/[pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw]/5[gb]7[gb]5/19/19/19/19/19/5[GB]7[GB]5/[PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW]/[RK][LC][SM][SF][VM][BI][DH][DK][CP][FK][HM][DK][DH][BI][VM][SF][SM][RT][RK]/[DY]1[KN]1[VO]1[FY][BV][WR][LD][GD][SD]1[FY]1[VO]1[KN][DY]/1[OR]1[AB]1[BB]1[EW][KR][LI][PH][EW]1[BB]1[AB]1[OR]1/[RC]1[CT]1[CC]1[CO][FL][BT][DE][BT][FL][RD]1[BM]1[CT]1[RC]/[LN][EG][ST][TG][IG][CG][SG][GG][DV][KI][DS][GG][SG][CG][IG][TG][ST][EG][LN]",
         "render": {
+          "decorations": [],
           "cellSize": 18
         },
         "vocabulary": {
@@ -4173,6 +4366,16 @@
             "drops": false,
             "promotionZone": 0,
             "royalType": "king",
+            "alsoRoyal": [
+              "prince"
+            ],
+            "repetition": {
+              "count": 4,
+              "perpetualCheck": "loss",
+              "attacker": "loss",
+              "bothAttacked": "loss",
+              "result": "draw"
+            },
             "promotionMap": {
               "king": "emperor",
               "deva": "teaching_king",
@@ -4519,11 +4722,38 @@
         ],
         "setup": "rbsgk/4p/5/P4/KGSBR",
         "render": {
+          "decorations": [
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  0,
+                  0
+                ]
+              },
+              "color": "promotion-zone"
+            },
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  4,
+                  4
+                ]
+              },
+              "color": "promotion-zone"
+            }
+          ],
           "cellSize": 40
         },
         "plugins": {
           "shogi": {
-            "promotionZone": 1
+            "promotionZone": 1,
+            "repetition": {
+              "count": 4,
+              "result": "draw",
+              "perpetualCheck": "loss"
+            }
           }
         }
       },
@@ -5350,6 +5580,9 @@
             "drops": false,
             "promotionZone": 0,
             "royalType": "emperor",
+            "alsoRoyal": [
+              "prince"
+            ],
             "pieceMoves": {
               "angry_boar": {
                 "betza": "W"
@@ -5691,6 +5924,7 @@
           }
         },
         "render": {
+          "decorations": [],
           "cellSize": 14
         },
         "pieces": {
@@ -6992,6 +7226,9 @@
             "drops": false,
             "promotionZone": 0,
             "royalType": "king",
+            "alsoRoyal": [
+              "crown_prince"
+            ],
             "pieceRanks": {
               "king": 1,
               "crown_prince": 1,
@@ -14421,6 +14658,7 @@
           }
         },
         "render": {
+          "decorations": [],
           "cellSize": 10
         },
         "pieces": {
@@ -14462,6 +14700,28 @@
         ],
         "setup": "[ln][kn][fl][ig][cg][sg][gg][de][ki][gg][sg][cg][ig][fl][kn][ln]/[rc]1[cs][cs]1[bt][ph][fk][li][kr][bt]1[cs][cs]1[rc]/[ss][vt][bi][dh][dk][wb][fd][fe][lw][fd][wb][dk][dh][bi][vt][ss]/[sm][vm][rk][hf][se][bg][rg][vg][gr][rg][bg][se][hf][rk][vm][sm]/[pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw][pw]/4[dg]6[dg]4/16/16/16/16/4[DG]6[DG]4/[PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW][PW]/[SM][VM][RK][HF][SE][BG][RG][GR][VG][RG][BG][SE][HF][RK][VM][SM]/[SS][VT][BI][DH][DK][WB][FD][LW][FE][FD][WB][DK][DH][BI][VT][SS]/[RC]1[CS][CS]1[BT][KR][LI][FK][PH][BT]1[CS][CS]1[RC]/[LN][KN][FL][IG][CG][SG][GG][KI][DE][GG][SG][CG][IG][FL][KN][LN]",
         "render": {
+          "decorations": [
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  0,
+                  4
+                ]
+              },
+              "color": "promotion-zone"
+            },
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  11,
+                  15
+                ]
+              },
+              "color": "promotion-zone"
+            }
+          ],
           "cellSize": 20
         },
         "vocabulary": {
@@ -14735,6 +14995,16 @@
             "drops": false,
             "promotionZone": 5,
             "royalType": "king",
+            "alsoRoyal": [
+              "prince"
+            ],
+            "repetition": {
+              "count": 4,
+              "perpetualCheck": "loss",
+              "attacker": "loss",
+              "bothAttacked": "loss",
+              "result": "draw"
+            },
             "pieceRanks": {
               "king": 1,
               "prince": 1,
@@ -14951,6 +15221,28 @@
         ],
         "setup": "[lh][cm][so][fc][vs][ck][vw][fg][sc][bd][oc]/1[ce]3[sw]3[ff]1/[sp][sp][sp][rr][sp][sp][sp][tf][sp][sp][sp]/3[sp]3[sp]3/11/11/11/3[SP]3[SP]3/[SP][SP][SP][TF][SP][SP][SP][RR][SP][SP][SP]/1[FF]3[SW]3[CE]1/[OC][BD][SC][FG][VW][CK][VS][FC][SO][CM][LH]",
         "render": {
+          "decorations": [
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  0,
+                  2
+                ]
+              },
+              "color": "promotion-zone"
+            },
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  8,
+                  10
+                ]
+              },
+              "color": "promotion-zone"
+            }
+          ],
           "cellSize": 30
         },
         "vocabulary": {
@@ -15111,6 +15403,11 @@
             "promotionZone": 3,
             "royalType": "crane_king",
             "winCondition": "capture",
+            "repetition": {
+              "count": 4,
+              "result": "draw",
+              "perpetualCheck": "loss"
+            },
             "promotionMap": {
               "sparrow_pawn": "golden_bird",
               "running_rabbit": "treacherous_fox",
@@ -15248,6 +15545,28 @@
           "set": "mce-shogi-fairy"
         },
         "render": {
+          "decorations": [
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  0,
+                  2
+                ]
+              },
+              "color": "promotion-zone"
+            },
+            {
+              "type": "tint",
+              "region": {
+                "rows": [
+                  6,
+                  8
+                ]
+              },
+              "color": "promotion-zone"
+            }
+          ],
           "cellSize": 36
         },
         "vocabulary": {

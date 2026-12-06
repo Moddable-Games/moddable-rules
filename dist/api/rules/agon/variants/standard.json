@@ -6,7 +6,7 @@
   "board": "hex radius 5",
   "win": null,
   "special": null,
-  "playable": false,
+  "playable": true,
   "order": 99,
   "designer": null,
   "category": null,
@@ -32,7 +32,7 @@
       }
     },
     "pieces": {
-      "set": "mce-chess"
+      "set": "mce-agon"
     },
     "players": [
       "white",

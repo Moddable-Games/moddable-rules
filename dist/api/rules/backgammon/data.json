@@ -306,7 +306,7 @@
       "players": "2",
       "board": "24-point board",
       "win": "Bear off all 15 pieces before your opponent",
-      "special": "2 extra checkers placed on the 23-point create a slower, more complex opening than standard Backgammon.",
+      "special": "2 checkers placed on the 23-point, taken from the 6-point and midpoint, create a slower, more complex opening than standard Backgammon.",
       "playable": true,
       "order": 7,
       "designer": null,
@@ -325,7 +325,7 @@
             "doublingCube": true
           }
         },
-        "setup": "0:2W,1:2W,5:3B,7:3B,11:5W,12:5B,16:3W,18:3W,22:2B,23:2B"
+        "setup": "0:2W,1:2W,5:4B,7:3B,11:4W,12:4B,16:3W,18:4W,22:2B,23:2B"
       },
       "diagram": {
         "svg": "games/backgammon/diagrams/svg/nackgammon-board.svg",

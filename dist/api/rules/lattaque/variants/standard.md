@@ -52,6 +52,8 @@ If the player chooses to attack:
 - **Any piece vs. Mine:** Any piece (except Sapper) that attacks a Mine is removed; the Mine remains in place. A Sapper attacking a Mine captures the Mine safely.
 - Capturing the Flag immediately wins the game.
 
+Wikipedia (L'Attaque) words the attack as a turn of its own: "If two pieces come face-to-face, the player whose turn it is can choose to attack." It adds that "an attacking Scout returns to their space after attacking", and that a Scout "cannot capture another Scout". Where this differs from the reading above, both are recorded in this page's `disputed` list, with the one the engine plays.
+
 ### Hidden Information
 
 Piece ranks remain hidden from the opponent until revealed in combat. Once a piece has been revealed in combat, its identity is known to both players.
@@ -63,4 +65,4 @@ Piece ranks remain hidden from the opponent until revealed in combat. Once a pie
 
 ### Attribution
 
-L'Attaque. Designed by Hermance Edan. French patent No. 396,795 filed 26 November 1908. First published 1910 by Au Jeu Retrouvé, France. Rights acquired 1925 by H.P. Gibson & Sons, London. Public domain rule set. Sources: Wikipedia (L'Attaque); Solomon, Eric, *Games & Puzzles* No. 24 (May 1974); V&A Museum collection; patent diagram (lake positions confirmed from original patent No. 396,795).
+L'Attaque. Designed by Hermance Edan. French patent No. 396,795 filed 26 November 1908. First published 1910 by Au Jeu Retrouvé, France. Rights acquired 1925 by H.P. Gibson & Sons, London. Public domain rule set. Sources: Wikipedia (L'Attaque); Solomon, Eric, *Games & Puzzles* No. 24 (May 1974); V&A Museum collection; patent diagram (lake positions confirmed from original patent No. 396,795). The attack and Scout rules from Wikipedia were added on 2026-12-05, when the game became playable.

@@ -2,11 +2,11 @@
   "slug": "prosperity",
   "parent": "landlords-game",
   "title": "Prosperity",
-  "players": "2–4",
+  "players": "4",
   "board": "Circular 36-space track (dual-game board)",
-  "win": "Two rulesets in one box. Under Landlord's Game rules, the first player to accumulate $2,000 is the Big Landlord. Under Prosperity rules, all players win together when the player with the LEAST money reaches $7,000, double their starting capital.",
-  "special": "Magie's 1932 patent. Chance cube on doubles, No Trespassing signs, Idle Land speculation, railroad jumps, improvement tags. A complete standalone game, not a variant of 1906.",
-  "playable": false,
+  "win": "Under the Landlord's Game Rules the first player to hold $2,000 is the Big Landlord, unless the other three establish Prosperity Rules. Under Prosperity Rules every player wins once the player with the least money has $7,000.",
+  "special": "The Landlord's Game and Prosperity on one board (Adgame Co., 1932): auctions, Improvements, No Trespassing Signs, Idle Land speculation, railroad rides and a wages scale set by the throw; the players may change rules mid-game, after which land rent buys the utilities for the public.",
+  "playable": true,
   "order": 4,
   "designer": null,
   "category": null,
@@ -55,6 +55,114 @@
     "content": {
       "source": "landlords-game-boards.json",
       "board": "1932-prosperity"
+    },
+    "plugins": {
+      "landlords-game": {
+        "rules": 1932,
+        "playerCount": 4,
+        "deal": 7,
+        "startingCash": 350,
+        "money": 8215,
+        "idleLand": {
+          "cards": 8,
+          "buy": 100,
+          "sell": 300,
+          "goldMineSells": 500
+        },
+        "improvements": {
+          "cost": 250,
+          "rent": 100,
+          "doubleAt": 4
+        },
+        "franchises": {
+          "fare": 50,
+          "monopoly": 100
+        },
+        "railroads": {
+          "fare": 100,
+          "monopoly": 200,
+          "ride": 8
+        },
+        "taxOffices": {
+          "7": "personal",
+          "15": "land",
+          "24": "improvements"
+        },
+        "taxes": {
+          "personal": [
+            10,
+            100
+          ],
+          "land": [
+            5,
+            10
+          ],
+          "improvements": [
+            25,
+            25
+          ]
+        },
+        "jail": {
+          "fine": 50,
+          "leaveOn": 6
+        },
+        "hotel": {
+          "charge": 25,
+          "unless": 1000
+        },
+        "wages": {
+          "notExact": 400,
+          "exact": 500,
+          "doubles": {
+            "2": 600,
+            "3": 600,
+            "4": 600,
+            "5": 700,
+            "6": 800
+          }
+        },
+        "bigLandlord": 2000,
+        "bidSteps": [
+          10,
+          25,
+          50,
+          100
+        ],
+        "prosperity": {
+          "vote": 3,
+          "condemn": [
+            [
+              22,
+              200
+            ],
+            [
+              13,
+              200
+            ],
+            [
+              32,
+              200
+            ],
+            [
+              10,
+              300
+            ],
+            [
+              19,
+              300
+            ],
+            [
+              28,
+              300
+            ]
+          ],
+          "localRate": 25,
+          "railroadRate": 50,
+          "idleRent": 5,
+          "franchiseRent": 25,
+          "target": 7000
+        }
+      }
     }
   },
   "diagram": {

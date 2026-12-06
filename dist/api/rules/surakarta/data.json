@@ -16,7 +16,89 @@
       "type": "grid",
       "rows": 6,
       "cols": 6,
-      "layout": "intersections"
+      "layout": "intersections",
+      "arcs": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        [
+          [
+            5,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        [
+          [
+            5,
+            4
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        [
+          [
+            5,
+            3
+          ],
+          [
+            3,
+            5
+          ]
+        ]
+      ]
     },
     "surface": {
       "colors": {
@@ -30,31 +112,34 @@
       "cellSize": 50,
       "cellColor": "uniform",
       "boardStyle": "surakarta",
+      "insetFactor": 2.3,
       "ops": [
         {
-          "op": "cells",
-          "pattern": "uniform",
-          "fill": "#d9c5a0",
-          "stroke": "#8b7355",
-          "interactive": true
+          "op": "rect",
+          "fill": "cell-light",
+          "scope": "board",
+          "rx": 4
         },
         {
           "op": "grid-lines",
-          "color": "#8b7355",
+          "color": "stroke",
           "width": 2,
           "grouped": false
+        },
+        {
+          "op": "markers",
+          "allCells": true,
+          "radius": 3.5,
+          "fill": "stroke",
+          "hits": {
+            "radiusFactor": 0.4,
+            "idStyle": "algebraic"
+          }
         }
       ],
       "decorations": [
         {
-          "type": "arcs",
-          "rings": 2,
-          "cornerOffset": 2
-        },
-        {
-          "type": "markers",
-          "auto": "all-cells",
-          "size": 3.5
+          "type": "arcs"
         }
       ]
     },
@@ -68,7 +153,47 @@
     "players": [
       "white",
       "black"
-    ]
+    ],
+    "plugin": "chess",
+    "plugins": {
+      "surakarta": {
+        "castling": false,
+        "enPassant": false,
+        "noCheck": true,
+        "stalemateMeaning": "loss",
+        "quietLimit": {
+          "plies": 100,
+          "decide": "material"
+        },
+        "vocabulary": {
+          "bishop": {
+            "symbols": {}
+          },
+          "stone": {
+            "symbols": {
+              "0": "w",
+              "1": "b"
+            }
+          }
+        },
+        "pieces": {
+          "stone": {
+            "divergent": {
+              "move": {
+                "type": "rider",
+                "dirs": "all",
+                "maxSteps": 1
+              },
+              "capture": {
+                "type": "rail",
+                "dirs": "orthogonal",
+                "minArcs": 1
+              }
+            }
+          }
+        }
+      }
+    }
   },
   "variants": [
     {
@@ -79,7 +204,7 @@
       "board": "6×6",
       "win": null,
       "special": null,
-      "playable": false,
+      "playable": true,
       "order": 99,
       "designer": null,
       "category": null,
@@ -140,7 +265,7 @@
         "topology": "grid",
         "svg": "games/surakarta/diagrams/svg/standard-board.svg",
         "rulesUrl": "surakarta/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered",
         "players": "2"
       }
@@ -148,7 +273,7 @@
   },
   "stats": {
     "variantCount": 1,
-    "playable": 0,
+    "playable": 1,
     "withDiagram": 1,
     "topologies": [
       "grid"

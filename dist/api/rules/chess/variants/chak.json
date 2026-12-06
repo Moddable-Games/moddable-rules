@@ -4,8 +4,8 @@
   "title": "Chak",
   "players": "2",
   "board": "9×9",
-  "win": "Checkmate or Temple Capture",
-  "special": "Mesoamerican-themed chess on a 9×9 board. Win by mating the Ajaw or landing your promoted Ajaw on the opponent's temple square. Pieces promote when crossing the river. Designed by Couch Tomato, 2021.",
+  "win": "Checkmate, stalemate, or the Divine King on the enemy altar",
+  "special": "Maya-themed chess on a 9×9 board. The King and Pawns promote on reaching the river, the middle rank, and may not go back behind it. The Divine King wins by reaching the enemy altar. Designed by Couch Tomato, 2021.",
   "playable": true,
   "order": 99,
   "designer": null,
@@ -21,14 +21,99 @@
       "black"
     ],
     "render": {
-      "cellSize": 38
+      "cellSize": 38,
+      "zones": {
+        "cells": [
+          {
+            "type": "river-light",
+            "at": [
+              [
+                4,
+                0
+              ],
+              [
+                4,
+                2
+              ],
+              [
+                4,
+                4
+              ],
+              [
+                4,
+                6
+              ],
+              [
+                4,
+                8
+              ]
+            ]
+          },
+          {
+            "type": "river-dark",
+            "at": [
+              [
+                4,
+                1
+              ],
+              [
+                4,
+                3
+              ],
+              [
+                4,
+                5
+              ],
+              [
+                4,
+                7
+              ]
+            ]
+          },
+          {
+            "type": "altar",
+            "at": [
+              [
+                1,
+                4
+              ],
+              [
+                7,
+                4
+              ]
+            ]
+          }
+        ]
+      }
     },
-    "setup": "sjvdadvjs/9/1ppppppp1/9/9/9/1PPPPPPP1/9/SJVDADVJS",
+    "surface": {
+      "colors": {
+        "river-light": "#7ab4dd",
+        "river-light-stroke": "#5590b8",
+        "river-dark": "#4a90c8",
+        "river-dark-stroke": "#2a6a9a",
+        "altar": "#c8a050",
+        "altar-stroke": "#9a7a30"
+      }
+    },
+    "setup": "rvsqkjsvr/4o4/p1p1p1p1p/9/9/9/P1P1P1P1P/4O4/RVSJKQSVR",
     "vocabulary": {
-      "serpent": {
+      "knight": {
+        "symbols": {
+          "0": "V",
+          "1": "v"
+        }
+      },
+      "shaman": {
         "symbols": {
           "0": "S",
           "1": "s"
+        }
+      },
+      "quetzal": {
+        "symbols": {
+          "0": "Q",
+          "1": "q"
         }
       },
       "jaguar": {
@@ -37,59 +122,167 @@
           "1": "j"
         }
       },
-      "vulture": {
+      "offering": {
         "symbols": {
-          "0": "V",
-          "1": "v"
+          "0": "O",
+          "1": "o"
         }
       },
-      "shaman": {
+      "warrior": {
+        "symbols": {
+          "0": "W",
+          "1": "w"
+        }
+      },
+      "divineKing": {
         "symbols": {
           "0": "D",
           "1": "d"
         }
-      },
-      "ajaw": {
-        "symbols": {
-          "0": "A",
-          "1": "a"
-        }
+      }
+    },
+    "pieces": {
+      "set": "mce-fairy-complete",
+      "fenMap": {
+        "V": "wN",
+        "v": "bN",
+        "J": "wW",
+        "j": "bW",
+        "S": "wShaman",
+        "s": "bShaman",
+        "W": "wWarrior",
+        "w": "bWarrior",
+        "Q": "wQuetzal",
+        "q": "bQuetzal",
+        "O": "wOffering",
+        "o": "bOffering",
+        "D": "wDivineKing",
+        "d": "bDivineKing"
       }
     },
     "plugins": {
       "chess": {
-        "pieces": {
-          "serpent": {
-            "type": "rider",
-            "dirs": "orthogonal"
-          },
-          "jaguar": {
-            "type": "compose",
-            "parts": [
-              {
-                "type": "rider",
-                "dirs": "orthogonal"
-              },
-              {
-                "type": "rider",
-                "dirs": "diagonal",
-                "maxSteps": 1
-              }
+        "castling": false,
+        "doubleStep": false,
+        "enPassant": false,
+        "alsoRoyal": [
+          "divineKing"
+        ],
+        "stalemateMeaning": "loss",
+        "quietLimit": {
+          "plies": 100,
+          "resets": "capture"
+        },
+        "regions": {
+          "beyondRiver": {
+            "rows": [
+              [
+                0,
+                4
+              ],
+              [
+                4,
+                8
+              ]
             ]
           },
-          "vulture": {
-            "type": "rider",
-            "dirs": "diagonal"
+          "enemyAltar": {
+            "cells": [
+              [
+                [
+                  1,
+                  4
+                ]
+              ],
+              [
+                [
+                  7,
+                  4
+                ]
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "piece": "divineKing",
+          "in": "enemyAltar"
+        },
+        "promotion": [
+          {
+            "piece": "pawn",
+            "in": "beyondRiver",
+            "to": [
+              "warrior"
+            ]
+          },
+          {
+            "piece": "king",
+            "in": "beyondRiver",
+            "to": [
+              "divineKing"
+            ]
+          }
+        ],
+        "pieces": {
+          "jaguar": {
+            "betza": "KN"
           },
           "shaman": {
-            "type": "rider",
-            "dirs": "all",
-            "maxSteps": 1
+            "betza": "FvW"
           },
-          "ajaw": {
+          "warrior": {
+            "betza": "FvW",
+            "confine": "beyondRiver"
+          },
+          "quetzal": {
+            "type": "hopper",
+            "dirs": "all",
+            "moveSlide": true
+          },
+          "divineKing": {
             "type": "rider",
             "dirs": "all",
-            "maxSteps": 1
+            "maxSteps": 2,
+            "confine": "beyondRiver"
+          },
+          "offering": {
+            "type": "leaper",
+            "offsets": []
+          },
+          "pawn": {
+            "directional": true,
+            "divergent": {
+              "move": {
+                "type": "leaper",
+                "offsets": [
+                  [
+                    -1,
+                    0
+                  ],
+                  [
+                    0,
+                    -1
+                  ],
+                  [
+                    0,
+                    1
+                  ]
+                ]
+              },
+              "capture": {
+                "type": "leaper",
+                "offsets": [
+                  [
+                    -1,
+                    -1
+                  ],
+                  [
+                    -1,
+                    1
+                  ]
+                ]
+              }
+            }
           }
         }
       }

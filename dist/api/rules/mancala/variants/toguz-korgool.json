@@ -25,7 +25,9 @@
     "plugins": {
       "mancala": {
         "sowIntoOwnStore": false,
-        "captureRule": "evenInEnemy"
+        "captureRule": "evenInEnemy",
+        "tuzduk": true,
+        "sowFromOrigin": true
       }
     },
     "setup": "9,9,9,9,9,9,9,9,9;0;9,9,9,9,9,9,9,9,9;0"

@@ -14,7 +14,7 @@ Published by the Economic Game Company of New York in 1906, this edition introdu
 
 ### Rules
 
-**Movement:** On each turn, throw the dice and move forward that many spaces. Follow the rule for the space landed on.
+**Movement:** On each turn, throw the dice and move forward that many spaces. Follow the rule for the space landed on. A player on any space between the two Chances may move either way. Checkers may share a space, each paying what it calls for.
 
 **MOTHER EARTH:** Receive $100 wages from MISCELLANEOUS each time this space is reached or passed.
 
@@ -24,11 +24,11 @@ Published by the Economic Game Company of New York in 1906, this edition introdu
 
 **D.F. Hogg's Game Preserves / Lord Blueblood's Estate (No Trespassing):** Player immediately goes to JAIL.
 
-**JAIL:** Player remains until their next turn. To exit: pay a $50 fine to the Public Treasury, or throw a double (serves time, no fine). Maximum 3 turns in jail if the player has sufficient property.
+**JAIL:** Player remains until their next turn. To exit: pay a $50 fine to the Public Treasury, or throw a double (serves time, no fine). Maximum 3 turns in jail if the player has sufficient property. A player coming out of Jail begins to count his move on SHELTER, the space in front of the Jail.
 
 **Franchise spaces (Soakum Lighting System / Slambang Trolley):** Pay $5 to the owner. If unowned, auction as per lot spaces. Municipal Cinch: a player owning both franchise spaces raises the rate for both to $25.
 
-**Railroad spaces:** Pay $5 fare. Railroad monopoly pricing applies based on how many railroads one player owns: 2 owned = $10 fare, 3 = $20, 4 = $50. Trust: if two players together own all four railroads, they may pool them and charge $40.
+**Railroad spaces:** Railroads are franchises too, sold and paid for in the same way. Pay $5 fare. Railroad monopoly pricing applies based on how many railroads one player owns: 2 owned = $10 fare, 3 = $20, 4 = $50. Trust: if two players together own all four railroads, they may pool them and charge $40.
 
 **CENTRAL PARK:** Free. No payment required.
 
@@ -36,15 +36,43 @@ Published by the Economic Game Company of New York in 1906, this edition introdu
 
 **Speculation:** The player may refuse to move and stay in place. If they choose to play: pay $10 ante to the Broker (the holder of the Speculation card) or to MISCELLANEOUS; then throw again. Payouts: double = win $100, 11 = $90, 10 = $80, 9 = $70, 8 = $60, 7 = $50, 6 = $40, 5 = $30. Pay 10% of winnings to the Broker. If the throw is 3 or 4: the Broker goes to Jail and the Speculation card is returned.
 
-**Poor House:** A player with no money and no mortgageable property goes here. Throws to move out on the next turn.
+**Poor House:** A player with no money and no mortgageable property goes here. Throws to move out on the next turn, if he can afford the move.
+
+**Luxury:** Pay $75 into the MISCELLANEOUS pile and take a purple card, which counts 100 at the end of the game. A player who does not buy it moves backward from the space he last occupied, by the same throw, and pays what that space calls for.
+
+**Doubles:** A double frees a player from Jail, and is an "official pass" on the railroad: the player may jump the nine spaces between the next two corners, unless his count is used up on or before reaching a corner. He may move straight on instead.
+
+### Chance cards
+
+The red pack, as transcribed from a modern replica (see Attribution). Every card is returned to the pack after it is followed. The MISCELLANEOUS pile is the bank.
+
+| Card | Instruction |
+|---|---|
+| $75. Dividends from the Gigantic Steal Combine. | Take $75 from Miscellaneous Pile. |
+| Caught robbing a hen-roost. | Go to Jail! |
+| $50. Your Aunt Jerusha died last month and left you $50. | Take $50 from Miscellaneous Pile. |
+| Caught robbing the public. Sentenced to the Senate. | Put your checker on Wall Street (space free). |
+| They're on to you! Fly for your life! | You have another throw and a move backward. |
+| A little yellow dog. Bow wow! Pay your taxes on him, $5. | Put $5 into Public Treasury. |
+| $25. Rebate on freight rates. Now will you vote right? | Take $25 from Miscellaneous Pile. |
+| $5. Birthday gift from Uncle John. | Take $5 from Miscellaneous Pile. |
+| A kiss. | You have another throw and a move forward. |
+| A baby! Well! Well! | (No instruction.) |
+| $10. Check for $10 with love from Uncle Andrew. This would buy you a nice library. | Take $10 from Miscellaneous Pile. |
+| A drink! Pay your taxes on your whiskey, $5. | Put $5 into Public Treasury. |
+| $100. Salary as Deputy 7th Assistant Doorkeeper of the High Roller Life Insurance Company. | Take $100 from Miscellaneous Pile. |
+
+Each card also carries a quotation (Jefferson, Ruskin, Carnegie, Burns, Henry George, John Z. White and unattributed lines), which changes nothing in play.
+
+**Luxuries** in the same replica, each "Keep this card. It counts 100 at end of game.": A Set of Diamonds, A Winter in the South, A Summer at the Seashore, A Pair of Fast Horses, An Automobile, A Gown from Paris, A Motor Yacht, A Castle on the Hudson, A Trip Abroad, An Airship.
 
 ### Houses
 
-Players may erect up to 3 houses per lot. House rent of $10 per house is paid by any player stopping on that lot, in addition to land rent.
+In his turn a player may build on any of his lots, paying $100 into the MISCELLANEOUS pile for each house, up to 3 houses per lot. House rent of $10 per house is paid by any player stopping on that lot, in addition to land rent.
 
-**Land rent table** (base / 1 house / 2 houses / 3 houses):
+**Land rent table**, by the houses on every lot of the section (see Section doubling, below the table):
 
-| Base rent | 1 house | 2 houses | 3 houses |
+| No houses | 1 house each | 2 houses each | 3 houses each |
 |---|---|---|---|
 | $2 | $4 | $8 | $16 |
 | $4 | $8 | $16 | $32 |
@@ -64,10 +92,10 @@ Players may erect up to 3 houses per lot. House rent of $10 per house is paid by
 
 ### Winning
 
-The game ends by agreement or when play cannot continue. The player with the most total wealth wins.
+The game ends when one player has received his wages five times. The players may agree to play on and stop later, say at the next double thrown. The player with the most in cash, cards and houses wins.
 
-Scoring: every Title Deed card counts 100; every house counts 100; add cash on hand.
+Scoring: every card (Title Deeds, Charters, the Broker's License, Luxuries) counts 100; every house counts 100; add cash on hand.
 
 ### Attribution
 
-1906 Commercial Edition. Rules from the Economic Game Company edition, New York, 1906. Designed by Elizabeth J. Magie. Public domain. Source: landlordsgame.info/rules/lg-1906_rulebook.html (transcription via hoelzl/L3 public repository).
+1906 Commercial Edition. Rules from the Economic Game Company edition, New York, 1906. Designed by Elizabeth J. Magie. Public domain. Source: landlordsgame.info/rules/lg-1906_rulebook.html (transcription via hoelzl/L3 public repository). The rules were re-read against landlordsgame.info/games/lg-1906/lg-1906_egc-rules.html on 2026-12-05, which settles the end of the game, the Luxury rule, house prices and the section rents. The Chance and Luxury cards are transcribed (text extracted from the PDF, not retyped) from Tessaria, "The Landlord's Game 1906 Print + Play" (Canva PDF, 31 pages), which describes itself as "a very close replica, but not exact", recreated from the Steam version of the game, itself based on the replica made by yourPlay, LLC (landlords-game.com); its board is "a copy of SG Pottery's with some minor fixes". They are a modern reconstruction, not an original pack: no original card list has been found (searched 2026-09-27).

@@ -75,7 +75,7 @@ A piece captures by moving onto an opponent’s piece’s square:
 When an animal enters an opponent’s trap square, it loses all rank advantages:
 - A trapped piece may be captured by any opponent’s piece, regardless of rank.
 - A trapped piece regains its rank if it moves off the trap square.
-- Pieces cannot enter their own trap squares (they are only dangerous to the opponent).
+- Either side may move into and out of any trap square; a trap weakens only an opponent's piece.
 
 ### Win Conditions
 

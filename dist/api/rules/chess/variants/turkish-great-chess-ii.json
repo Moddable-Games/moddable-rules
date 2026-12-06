@@ -5,7 +5,7 @@
   "players": "2",
   "board": "10×10",
   "win": "Checkmate",
-  "special": "Historical large chess variant known as Atranj or Qatranj, described by H. J. R. Murray in A History of Chess. Played on a 10×10 board with an expanded piece set including the Prince (moves as Rook, Bishop, or Knight), Kotwal (Bishop or Knight), and Urdabegini (moves one square toward the opposing King). Despite its Turkish classification in Murray's work, the source manuscript is Indian. No castling.",
+  "special": "Atranj or Qatranj, a variety of decimal chess from Lala Raja Babu's Moallim ul shatranj, described by H. J. R. Murray in A History of Chess (1913), III (13). Played on a 10×10 board with three extra pieces: the Shahzada (Queen + Knight), the Kotwal (Bishop + Knight), and two Urdabegini, which move one square towards the opposing King. The name Turkish Great Chess is Gollon's; the game is Indian. No castling and no double step.",
   "playable": true,
   "order": 99,
   "designer": null,
@@ -23,7 +23,84 @@
     "render": {
       "cellSize": 30
     },
-    "setup": "rnbpqkpbnr/pppppppppp/10/10/10/10/10/10/PPPPPPPPPP/RNBPQKPBNR"
+    "setup": "rnbakmqbnr/ppppuupppp/4nn4/10/10/10/10/4NN4/PPPPUUPPPP/RNBQMKABNR",
+    "vocabulary": {
+      "amazon": {
+        "symbols": {
+          "0": "M",
+          "1": "m"
+        }
+      },
+      "archbishop": {
+        "symbols": {
+          "0": "A",
+          "1": "a"
+        }
+      },
+      "urdabegini": {
+        "symbols": {
+          "0": "U",
+          "1": "u"
+        }
+      }
+    },
+    "pieces": {
+      "fenMap": {
+        "U": "wUrdabegini",
+        "u": "bUrdabegini"
+      }
+    },
+    "castling": false,
+    "plugins": {
+      "chess": {
+        "doubleStep": false,
+        "enPassant": false,
+        "promotionChoices": [
+          "queen"
+        ],
+        "pieces": {
+          "amazon": {
+            "type": "compose",
+            "parts": [
+              {
+                "type": "rider",
+                "dirs": "all"
+              },
+              {
+                "type": "leaper",
+                "offsets": "knight"
+              }
+            ]
+          },
+          "archbishop": {
+            "type": "compose",
+            "parts": [
+              {
+                "type": "rider",
+                "dirs": "diagonal"
+              },
+              {
+                "type": "leaper",
+                "offsets": "knight"
+              }
+            ]
+          },
+          "urdabegini": {
+            "type": "toward",
+            "move": {
+              "type": "rider",
+              "dirs": "all",
+              "maxSteps": 1
+            },
+            "target": {
+              "type": "king",
+              "side": "enemy"
+            },
+            "measure": "chebyshev"
+          }
+        }
+      }
+    }
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/turkish-great-chess-ii-board.svg",

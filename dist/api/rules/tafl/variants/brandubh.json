@@ -6,7 +6,7 @@
   "board": null,
   "win": null,
   "special": null,
-  "playable": false,
+  "playable": true,
   "order": 99,
   "designer": null,
   "category": null,
@@ -116,7 +116,85 @@
         }
       ]
     },
-    "setup": "3b3/3b3/3w3/bbwKwbb/3w3/3b3/3b3"
+    "setup": "3b3/3b3/3w3/bbwKwbb/3w3/3b3/3b3",
+    "plugins": {
+      "tafl": {
+        "regions": {
+          "throne": {
+            "cells": [
+              [
+                3,
+                3
+              ]
+            ]
+          },
+          "corners": {
+            "cells": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                6
+              ],
+              [
+                6,
+                0
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          },
+          "common": {
+            "not": [
+              "throne",
+              "corners"
+            ]
+          },
+          "royal": {
+            "not": [
+              "throne"
+            ]
+          }
+        },
+        "pieces": {
+          "attacker": {
+            "type": "rider",
+            "dirs": "orthogonal",
+            "confine": "common"
+          },
+          "defender": {
+            "type": "rider",
+            "dirs": "orthogonal",
+            "confine": "common"
+          },
+          "king": {
+            "type": "rider",
+            "dirs": "orthogonal",
+            "confine": "royal"
+          }
+        },
+        "custodial": {
+          "dirs": "orthogonal",
+          "displacement": false,
+          "hostile": [
+            "throne",
+            "corners"
+          ],
+          "enclose": {
+            "piece": "king",
+            "near": "throne"
+          }
+        },
+        "goal": {
+          "piece": "king",
+          "in": "corners"
+        }
+      }
+    }
   },
   "diagram": {
     "svg": "games/tafl/diagrams/svg/brandubh-board.svg",

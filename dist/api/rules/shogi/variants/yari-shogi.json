@@ -25,6 +25,28 @@
       "set": "mce-shogi-fairy"
     },
     "render": {
+      "decorations": [
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              0,
+              2
+            ]
+          },
+          "color": "promotion-zone"
+        },
+        {
+          "type": "tint",
+          "region": {
+            "rows": [
+              6,
+              8
+            ]
+          },
+          "color": "promotion-zone"
+        }
+      ],
       "cellSize": 36
     },
     "vocabulary": {

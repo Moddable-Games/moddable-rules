@@ -6,7 +6,7 @@
   "board": "Cross-shaped cloth board",
   "win": "Move all eight pieces (two colours) home before your opponent",
   "special": "Each player controls two opposite arms. Rules otherwise identical to standard.",
-  "playable": false,
+  "playable": true,
   "order": 2,
   "designer": null,
   "category": null,
@@ -20,7 +20,53 @@
       "red",
       "yellow"
     ],
-    "setup": "home:4Y,home:4G"
+    "pieces": {
+      "set": "playstrategy-draughts-plain"
+    },
+    "plugins": {
+      "pachisi": {
+        "vocabulary": {
+          "piece": {
+            "symbols": {
+              "0": "M",
+              "1": "m"
+            }
+          }
+        },
+        "seatRoutes": [
+          [
+            "south",
+            "north"
+          ],
+          [
+            "west",
+            "east"
+          ]
+        ],
+        "start": [
+          [
+            [
+              11,
+              9
+            ],
+            [
+              7,
+              9
+            ]
+          ],
+          [
+            [
+              9,
+              7
+            ],
+            [
+              9,
+              11
+            ]
+          ]
+        ]
+      }
+    }
   },
   "diagram": {
     "svg": "games/pachisi/diagrams/svg/two-player-board.svg",

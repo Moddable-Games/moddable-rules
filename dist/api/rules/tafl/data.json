@@ -69,16 +69,49 @@
       }
     },
     "pieces": {
-      "set": "playstrategy-go-classic",
+      "set": "mce-tafl",
       "vocabulary": {
         "b": "bS",
-        "w": "wS"
+        "w": "wS",
+        "K": "wK"
       }
     },
     "players": [
       "attackers",
       "defenders"
-    ]
+    ],
+    "plugin": "chess",
+    "plugins": {
+      "tafl": {
+        "castling": false,
+        "enPassant": false,
+        "noCheck": true,
+        "vocabulary": {
+          "bishop": {
+            "symbols": {}
+          },
+          "attacker": {
+            "symbols": {
+              "0": "b"
+            }
+          },
+          "defender": {
+            "symbols": {
+              "1": "w"
+            }
+          },
+          "king": {
+            "symbols": {
+              "1": "K"
+            }
+          }
+        },
+        "loseWithout": [
+          null,
+          "king"
+        ]
+      }
+    }
   },
   "variants": [
     {
@@ -89,7 +122,7 @@
       "board": null,
       "win": null,
       "special": null,
-      "playable": false,
+      "playable": true,
       "order": 1,
       "designer": null,
       "category": null,
@@ -163,6 +196,76 @@
               }
             }
           ]
+        },
+        "plugins": {
+          "tafl": {
+            "regions": {
+              "throne": {
+                "cells": [
+                  [
+                    4,
+                    4
+                  ]
+                ]
+              },
+              "interior": {
+                "rows": [
+                  1,
+                  7
+                ],
+                "cols": [
+                  1,
+                  7
+                ]
+              },
+              "edge": {
+                "not": [
+                  "interior"
+                ]
+              },
+              "common": {
+                "not": [
+                  "throne"
+                ]
+              },
+              "royal": {
+                "not": [
+                  "throne"
+                ]
+              }
+            },
+            "pieces": {
+              "attacker": {
+                "type": "rider",
+                "dirs": "orthogonal",
+                "confine": "common"
+              },
+              "defender": {
+                "type": "rider",
+                "dirs": "orthogonal",
+                "confine": "common"
+              },
+              "king": {
+                "type": "rider",
+                "dirs": "orthogonal",
+                "confine": "royal"
+              }
+            },
+            "custodial": {
+              "dirs": "orthogonal",
+              "displacement": false,
+              "hostile": [
+                "throne"
+              ],
+              "enclose": {
+                "piece": "king"
+              }
+            },
+            "goal": {
+              "piece": "king",
+              "in": "edge"
+            }
+          }
         }
       },
       "diagram": {
@@ -184,7 +287,7 @@
       "board": null,
       "win": null,
       "special": null,
-      "playable": false,
+      "playable": true,
       "order": 99,
       "designer": null,
       "category": null,
@@ -294,7 +397,85 @@
             }
           ]
         },
-        "setup": "3b3/3b3/3w3/bbwKwbb/3w3/3b3/3b3"
+        "setup": "3b3/3b3/3w3/bbwKwbb/3w3/3b3/3b3",
+        "plugins": {
+          "tafl": {
+            "regions": {
+              "throne": {
+                "cells": [
+                  [
+                    3,
+                    3
+                  ]
+                ]
+              },
+              "corners": {
+                "cells": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    6
+                  ],
+                  [
+                    6,
+                    0
+                  ],
+                  [
+                    6,
+                    6
+                  ]
+                ]
+              },
+              "common": {
+                "not": [
+                  "throne",
+                  "corners"
+                ]
+              },
+              "royal": {
+                "not": [
+                  "throne"
+                ]
+              }
+            },
+            "pieces": {
+              "attacker": {
+                "type": "rider",
+                "dirs": "orthogonal",
+                "confine": "common"
+              },
+              "defender": {
+                "type": "rider",
+                "dirs": "orthogonal",
+                "confine": "common"
+              },
+              "king": {
+                "type": "rider",
+                "dirs": "orthogonal",
+                "confine": "royal"
+              }
+            },
+            "custodial": {
+              "dirs": "orthogonal",
+              "displacement": false,
+              "hostile": [
+                "throne",
+                "corners"
+              ],
+              "enclose": {
+                "piece": "king",
+                "near": "throne"
+              }
+            },
+            "goal": {
+              "piece": "king",
+              "in": "corners"
+            }
+          }
+        }
       },
       "diagram": {
         "svg": "games/tafl/diagrams/svg/brandubh-board.svg",
@@ -315,7 +496,7 @@
       "board": null,
       "win": null,
       "special": null,
-      "playable": false,
+      "playable": true,
       "order": 99,
       "designer": null,
       "category": null,
@@ -425,7 +606,79 @@
             }
           ]
         },
-        "setup": "3bbbbb3/5b5/11/b4w4b/b3www3b/bb1wwKww1bb/b3www3b/b4w4b/11/5b5/3bbbbb3"
+        "setup": "3bbbbb3/5b5/11/b4w4b/b3www3b/bb1wwKww1bb/b3www3b/b4w4b/11/5b5/3bbbbb3",
+        "plugins": {
+          "tafl": {
+            "regions": {
+              "throne": {
+                "cells": [
+                  [
+                    5,
+                    5
+                  ]
+                ]
+              },
+              "corners": {
+                "cells": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    0,
+                    10
+                  ],
+                  [
+                    10,
+                    0
+                  ],
+                  [
+                    10,
+                    10
+                  ]
+                ]
+              },
+              "common": {
+                "not": [
+                  "throne",
+                  "corners"
+                ]
+              }
+            },
+            "pieces": {
+              "attacker": {
+                "type": "rider",
+                "dirs": "orthogonal",
+                "confine": "common"
+              },
+              "defender": {
+                "type": "rider",
+                "dirs": "orthogonal",
+                "confine": "common"
+              },
+              "king": {
+                "type": "rider",
+                "dirs": "orthogonal"
+              }
+            },
+            "custodial": {
+              "dirs": "orthogonal",
+              "displacement": false,
+              "hostile": [
+                "throne",
+                "corners"
+              ],
+              "enclose": {
+                "piece": "king",
+                "near": "throne"
+              }
+            },
+            "goal": {
+              "piece": "king",
+              "in": "corners"
+            }
+          }
+        }
       },
       "diagram": {
         "svg": "games/tafl/diagrams/svg/hnefatafl-board.svg",
@@ -446,7 +699,7 @@
       "board": null,
       "win": null,
       "special": null,
-      "playable": false,
+      "playable": true,
       "order": 99,
       "designer": null,
       "category": null,
@@ -556,7 +809,59 @@
             }
           ]
         },
-        "setup": "3bbbbb3/5b5/11/b4w4b/b3www3b/bb1wwKww1bb/b3www3b/b4w4b/11/5b5/3bbbbb3"
+        "setup": "3bbbbb3/5b5/11/b4w4b/b3www3b/bb1wwKww1bb/b3www3b/b4w4b/11/5b5/3bbbbb3",
+        "plugins": {
+          "tafl": {
+            "regions": {
+              "throne": {
+                "cells": [
+                  [
+                    5,
+                    5
+                  ]
+                ]
+              },
+              "interior": {
+                "rows": [
+                  1,
+                  9
+                ],
+                "cols": [
+                  1,
+                  9
+                ]
+              },
+              "edge": {
+                "not": [
+                  "interior"
+                ]
+              }
+            },
+            "pieces": {
+              "attacker": {
+                "type": "rider",
+                "dirs": "orthogonal"
+              },
+              "defender": {
+                "type": "rider",
+                "dirs": "orthogonal"
+              },
+              "king": {
+                "type": "rider",
+                "dirs": "orthogonal"
+              }
+            },
+            "custodial": {
+              "dirs": "orthogonal",
+              "displacement": false,
+              "line": 3
+            },
+            "goal": {
+              "piece": "king",
+              "in": "edge"
+            }
+          }
+        }
       },
       "diagram": {
         "svg": "games/tafl/diagrams/svg/tawlbwrdd-board.svg",
@@ -583,7 +888,7 @@
         "topology": "grid",
         "svg": "games/tafl/diagrams/svg/brandubh-board.svg",
         "rulesUrl": "tafl/variants/brandubh/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered"
       },
       {
@@ -594,7 +899,7 @@
         "topology": "grid",
         "svg": "games/tafl/diagrams/svg/hnefatafl-board.svg",
         "rulesUrl": "tafl/variants/hnefatafl/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered"
       },
       {
@@ -605,7 +910,7 @@
         "topology": "grid",
         "svg": "games/tafl/diagrams/svg/standard-board.svg",
         "rulesUrl": "tafl/variants/standard/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered"
       },
       {
@@ -616,14 +921,14 @@
         "topology": "grid",
         "svg": "games/tafl/diagrams/svg/tawlbwrdd-board.svg",
         "rulesUrl": "tafl/variants/tawlbwrdd/index.html",
-        "playable": false,
+        "playable": true,
         "status": "rendered"
       }
     ]
   },
   "stats": {
     "variantCount": 4,
-    "playable": 0,
+    "playable": 4,
     "withDiagram": 4,
     "topologies": [
       "grid"

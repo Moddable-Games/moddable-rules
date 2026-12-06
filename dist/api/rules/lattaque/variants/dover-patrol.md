@@ -155,4 +155,4 @@ The rulebook includes four shorter variants:
 
 ### Attribution
 
-The “Dover Patrol” or Naval Tactics. Published by H.P. Gibson & Sons Ltd., London. Part of the Gibson hidden-rank warfare series alongside L’Attaque, Aviation, and Tri-Tactics. Public domain rule set. Source: original H.P. Gibson & Sons rulebook (scanned from physical copy).
+The “Dover Patrol” or Naval Tactics. Published by H.P. Gibson & Sons Ltd., London. Part of the Gibson hidden-rank warfare series alongside L’Attaque, Aviation, and Tri-Tactics. Public domain rule set. Source: original H.P. Gibson & Sons rulebook (scanned from physical copy). The engine's rules were checked on 2026-12-05 against the transcription of the original rules booklet in the V&A Museum of Childhood's record for "Dover Patrol or Naval Tactics" (collections.vam.ac.uk/item/O26364/, read through api.vam.ac.uk/v2/museumobject/O26364); where it differs from this page, the readings are recorded under disputed and approximations.

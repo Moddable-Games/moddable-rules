@@ -35,7 +35,11 @@ A player wins when the opponent is reduced to 2 cows (cannot form a mill) or can
 
 ### Draws
 
-The game is a draw when a position repeats five times (more lenient than international chess draw rules), or when both players agree.
+The game is drawn:
+
+- when a position repeats five times;
+- when either player is down to three cows and neither player shoots a cow within ten moves each (Wikipedia, Morabaraba);
+- when both players agree.
 
 ### Attribution
 

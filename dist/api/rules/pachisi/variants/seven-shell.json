@@ -6,7 +6,7 @@
   "board": "Cross-shaped cloth board",
   "win": "Move all pieces home before your opponents",
   "special": "Uses seven cowrie shells with named throw values. Higher potential scores than the standard six-shell form.",
-  "playable": false,
+  "playable": true,
   "order": 3,
   "designer": null,
   "category": null,
@@ -22,7 +22,34 @@
       "green",
       "blue"
     ],
-    "setup": "home:4Y,home:4G,home:4R,home:4B"
+    "plugins": {
+      "pachisi": {
+        "throw": {
+          "lots": 7,
+          "scores": {
+            "0": 7,
+            "1": 10,
+            "5": 25,
+            "6": 35,
+            "7": 14
+          },
+          "again": [
+            7,
+            10,
+            25,
+            35,
+            14
+          ]
+        },
+        "enterWith": [
+          7,
+          10,
+          25,
+          35,
+          14
+        ]
+      }
+    }
   },
   "diagram": {
     "svg": "games/pachisi/diagrams/svg/seven-shell-board.svg",

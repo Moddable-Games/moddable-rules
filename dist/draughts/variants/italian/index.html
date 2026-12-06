@@ -77,18 +77,18 @@
 <li><strong>Mandatory capture:</strong> Captures are compulsory.</li>
 <li><strong>Capture priority (strict):</strong> When multiple capture sequences are available, the player must follow this hierarchy:
 <ol>
-<li>A king must capture rather than a man (if both have captures available).</li>
 <li>Choose the sequence capturing the most pieces.</li>
-<li>If tied, choose the sequence capturing the most kings.</li>
-<li>If still tied, choose the sequence where a king is doing the capturing (over a man).</li>
+<li>If tied, the capture must be made with a king rather than a man.</li>
+<li>If still tied, choose the sequence capturing the most kings.</li>
+<li>If still tied, choose the sequence that captures a king first.</li>
 </ol>
 </li>
 <li><strong>Immediate removal:</strong> Captured pieces are removed from the board immediately.</li>
 </ul>
 <h3 id="king-promotion">King Promotion</h3>
 <ul class="rules">
-<li><strong>Flying kings:</strong> Kings move any number of unoccupied squares diagonally in any direction.</li>
-<li><strong>King capture:</strong> Kings capture by jumping over a single opponent piece at any distance along a diagonal, landing on any open square beyond.</li>
+<li><strong>Kings:</strong> Kings move one square diagonally in any direction; they do not fly.</li>
+<li><strong>King capture:</strong> Kings capture by jumping diagonally, forwards or backwards, over an adjacent opponent piece to the vacant square beyond.</li>
 <li><strong>Promotion rule:</strong> A man reaching the back row is promoted. If it reaches the back row during a multi-jump, the sequence ends and it is promoted (no continued capture as king).</li>
 </ul>
 <h3 id="winning">Winning</h3>
@@ -108,12 +108,12 @@
 </nav>
 
 <footer class="doc-footer" role="contentinfo">
-  <span class="ftr-copy">Draughts · Published by Moddable Games · v1.4.18</span>
+  <span class="ftr-copy">Draughts · Published by Moddable Games · v1.4.21</span>
 </footer>
 
 </div>
 
-<script defer src="../../../../js/toc.js?v=1.4.18"></script>
+<script defer src="../../../../js/toc.js?v=1.4.21"></script>
 <script defer src="../../../../shared/js/surface-toggle.js"></script>
 </body>
 </html>

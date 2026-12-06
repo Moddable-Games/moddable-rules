@@ -21,8 +21,17 @@
       "black"
     ],
     "setup": "rnbqkbnr/pppppppp/3A4/8/8/3a4/PPPPPPPP/RNBQKBNR",
+    "pieces": {
+      "fenMap": {
+        "A": "wAntiKing",
+        "a": "bAntiKing"
+      }
+    },
     "plugins": {
       "chess": {
+        "antiRoyal": [
+          "antiking"
+        ],
         "vocabulary": {
           "antiking": {
             "symbols": {

@@ -2,74 +2,97 @@
 
 {{svg:four-handed-chess-board.svg "Four-Handed Chess (Chaturaji) — starting position"}}
 
-Chaturaji (Sanskrit: चतुरजी, "four kings") is a four-player chess-like game first described in detail by Al-Biruni around 1030 CE in his book *India*. It is one of the oldest documented multiplayer board games. Originally a dice game, a diceless form was still played in India at the close of the 19th century.
+Chaturaji ("four kings") is the four-handed dice chess of medieval India. Al-Biruni described it around 1030 in his *India*; a fuller account survives in Raghunandana's *Tithitattva* (c. 1500), a dialogue in which the sage Vyasa explains the game to King Yudhisthira. H. J. R. Murray translated it in *A History of Chess* (1913), and found the two accounts "consistent with one another" on the names, positions and moves of the pieces and the throws of the dice.
 
-Chaturaji is distinct from the two-player game Chaturanga despite the similar name. Historians debate whether Chaturaji preceded or followed Chaturanga; the Cox–Forbes theory (18th–19th century) that Chaturaji was the ancestor of modern chess was rejected by H.J.R. Murray in 1913 and is not accepted by modern scholars.
+This page plays Raghunandana's account, the fuller of the two, as Murray reads it. Al-Biruni supplies the value of each piece, which the poem does not give. Where the sources leave something open, the reading played here is stated.
 
 ## Board and Setup
 
-Played on a standard 8×8 board. Four players each occupy one corner with a small army of 8 pieces. Player positions and army colours:
+An 8×8 board. "Place the red forces in front, the green to the right, the yellow at the back, and the black to the left":
 
-- **Red** — South (bottom)
-- **Yellow** — West (left)
-- **Green** — North (top)
-- **Black** — East (right)
+- **Red**: south
+- **Black**: west
+- **Yellow**: north
+- **Green**: east
 
-Each player's army occupies 2 ranks × 4 files in their corner. The back rank (2 squares wide by 4 squares, reading from the corner toward the center) holds 4 pieces; the next rank holds 4 Pawns.
+Each army holds a corner. "To the left of the King, place the Elephant, then the Horse, then the Boat, and then four Pawns in front ... Opposite place the Boat in the corner, the Horse in the second square, the Elephant in the third, and the King in the fourth. In front of each place a Pawn."
 
-Back rank piece order (corner to center): **King — Elephant — Horse — Boat**
+| Army | Boat | Horse | Elephant | King | Pawns |
+|---|---|---|---|---|---|
+| Red | a1 | b1 | c1 | d1 | a2–d2 |
+| Black | a8 | a7 | a6 | a5 | b8–b5 |
+| Yellow | h8 | g8 | f8 | e8 | h7–e7 |
+| Green | h1 | h2 | h3 | h4 | g1–g4 |
 
-Pawns occupy the rank directly in front of the back rank, on the same 4 files.
+"In the poem red and yellow are allies, green and black" (Murray): partners sit opposite each other.
 
 ## Pieces
 
-**King** — moves one square in any direction. The King can be captured like any other piece; there is no check or checkmate rule.
+- **King** — "moves one square in every direction".
+- **Elephant** — "moves at pleasure in the four cardinal directions", as a modern Rook.
+- **Horse** — "moves aslant, crossing three squares at a time", as a Knight.
+- **Boat** — "moves aslant two squares at a time": a leap to the second square diagonally, jumping the square between (al-Biruni: "as the Elephant moves in our chess").
+- **Pawn** — "moves the same [one square], only forwards, and takes what happens to be in either angle in advance". There is no double step. Each army's Pawns advance away from its own edge.
 
-**Elephant** — moves any number of squares orthogonally (like a FIDE Rook). Despite the name, this piece functions as a Rook.
+## The Throw
 
-**Horse** — moves in an L-shape: two squares in one direction, one square perpendicular. Leaping — cannot be blocked.
+"On throwing 5, play Pawn or King; if 4, the Elephant; if 3, the Horse; if 2, then the Boat must move." The die is the long die of four faces, 2, 3, 4 and 5 (Murray: "The chaturaji die would presumably have had faces 2 + 5, 3 + 4"). Each turn the player throws once and moves one piece of the kind thrown.
 
-**Boat** — jumps exactly two squares diagonally in any direction, jumping over the intervening square (the Alfil move). Permanently color-bound.
+Neither source says what happens when the throw names a piece that cannot move. Murray asks: "Did the player lose his turn, or could he throw again?" Here the turn passes.
 
-**Pawn** — advances one square forward (toward the opposing side). Captures one square diagonally forward. No initial double-step. Each player's Pawns advance in the direction toward the opposite player: Red's Pawns advance northward (toward Green), Yellow's advance eastward (toward Black), etc. Promotion: upon reaching the far rank, a Pawn promotes to the piece type that originally started on the same file — but only if that piece has already been captured. If the required piece has not been captured, promotion cannot occur.
+## Kings and Captures
 
-## Dice Rules
+"It is a peculiarity of the game that the King is not obliged to move when attacked, and that the King is liable to capture precisely in the same way that every other piece is liable in the ordinary game" (Murray). There is no check. A player who has lost his King plays on with the rest of his army.
 
-On each turn, the active player rolls two dice and makes one move for each die result. The same piece may be moved twice, two different pieces may be moved, or one or both moves may be skipped.
+Any piece may be taken, an ally's included: "it was equally profitable to capture the ally's King or an enemy's King".
 
-| Die value | Piece moved |
-|-----------|-------------|
-| 1 or 5 | Pawn or King |
-| 2 | Boat |
-| 3 | Horse |
-| 4 or 6 | Elephant |
+Captures are counted with al-Biruni's values:
 
-Historical sources disagree on whether six-sided or four-sided (stick) dice were used; H.J.R. Murray believed cubical dice were a substitute for oblong dice.
-
-## Scoring
-
-There is no check or checkmate. The King can be captured like any other piece. The winner is the player with the most points at the end of the game:
-
-| Piece captured | Points |
-|----------------|--------|
+| Piece | Value |
+|---|---|
 | Pawn | 1 |
 | Boat | 2 |
 | Horse | 3 |
 | Elephant | 4 |
 | King | 5 |
 
-**Perfect score:** A player who captures all three opponents' Kings while keeping their own King on the board scores 54 points — the sum of all pieces in three complete armies. This is the game's highest achievement.
+## Winning
+
+The poem names the ways of winning and their stakes.
+
+**Sinhasana (the throne).** "If a King enters the square of another King ... he is said to have gained a Sinhasana. If he takes the King when he gains Sinhasana, he gains a double stake; otherwise it is a single one." Entering an enemy King's starting square wins the game.
+
+"If the King mounts his ally's throne, he gains a Sinhasana, and takes over the command of both armies." The ally leaves the game, and his army is moved by the player who took the throne. Armies under one command do not take each other.
+
+**Chaturaji (the four Kings).** "If you still keep your own King, and take the other Kings, you obtain Chaturaji. If your own King slays the others in obtaining Chaturaji, you gain a double stake ... If the King slays the other Kings on their own squares, his stakes are fourfold." Where a move gains both, "the latter deserves the preference".
+
+**Kakakashtha (a draw).** "If there are no forces left upon the board it is called Kakakashtha ... It is a drawn game."
+
+If every King has gone without either victory, the sources say nothing more. Here the game ends there, and the player with the most points wins.
 
 ## Special Rules
 
-**Boat Triumph (Vrihannauka):** When a Boat moves such that a 2×2 square is formed consisting entirely of Boats (one from each player), the player who completed the formation captures all three other players' Boats.
+**Shatpada (Pawn promotion).** "If a Pawn reaches the edge excepting in the corner and the King's square, he assumes the power of the square." Murray reads the slokas this way, and it is played so:
 
-**Sinhasana (Throne):** If a King moves onto the original starting square of another player's King, it claims the Sinhasana. If the throne entered belongs to the allied player (the player across the board), the claiming player takes command of both armies.
+- A Pawn promotes only on the edge opposite its start.
+- "Promotion is not allowed on the squares originally occupied by King or Elephant", nor in a corner.
+- "Promotion is to the rank of the master-piece of the file": the piece of the Pawn's own army that started on the line it advances along. For Red, the a- to d-files give Boat, Horse, Elephant and King.
+- "probably also ... until the master-piece of the file has been lost. Probably in such a case it is debarred from moving to the 8th rank." A Pawn that cannot promote may not step onto the edge.
+- "If the player has three Pawns left ... he cannot take Shatpada": a player promotes only with two Pawns or fewer.
+- "When a player has lost all his superior men save his Boat and one Pawn he may promote this Pawn on any square of the opposite edge to the rank of any piece, King included."
+
+**Vrihannauka (the Boat's triumph).** "If a square is occupied, and on the four squares behind it the four Boats are collected, he who causes this to happen by his Boat obtains all four ships." A Boat that completes a 2×2 square of the four Boats takes the other three.
 
 ## Turn Order
 
-Players take turns clockwise: Red → Yellow → Green → Black → Red…
+Murray: "We do not know for certain how the move circulated." Forbes argued from the poem's advice to take the left-hand Elephant that it went clockwise, and Murray found that argument "prima facie ... sound". Play here goes clockwise: Red, Black, Yellow, Green.
+
+## Not Played Here
+
+- **Nripakrishta** (the exchange of Kings, slokas 22–24). "If you have two Kings in your hand, and your own King is still there, the King who is taken by the enemy is taken back again." The slokas do not say clearly who may exchange which King, and Murray offers no reading.
+- **Naukakrishta** (the exchange of Boats). The text has a gap where this rule should be: "the rules that define the circumstances under which the exchange of Boats was permitted are wanting" (Murray).
+- **Al-Biruni's pair of dice.** Al-Biruni has two dice thrown, with 1 counted as 5 and 6 as 4. The poem has one die, and that is what is played here.
 
 ## Attribution
 
-Rules documented from Wikipedia (en.wikipedia.org/wiki/Chaturaji), citing H.J.R. Murray, *A History of Chess* (1913); Al-Biruni, *India* (c. 1030 CE); D.B. Pritchard, *The Encyclopedia of Chess Variants* (1994).
+Raghunandana, *Tithitattva* (c. 1500), and al-Biruni, *India* (c. 1030), as translated and discussed in H. J. R. Murray, *A History of Chess* (Oxford, 1913), pp. 57–9 and 68–75 (public domain). The starting position was checked against Ludii's Chaturaji (Apache 2.0, citing Murray 1913: 68–75) and Wikipedia, *Chaturaji* (CC BY-SA).
