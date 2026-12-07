@@ -17,6 +17,8 @@ engine:
       armSize: 4
       spacing: 24
   players: [red, black]
+  render:
+    seatTurns: ["1/2", 0]
   setup: "h1:red-circle,h2:red-circle,h3:red-circle,h4:red-circle,h5:red-circle,h6:red-circle,h7:red-circle,h8:red-circle,h9:red-circle,h10:red-circle,h112:black-circle,h113:black-circle,h114:black-circle,h115:black-circle,h116:black-circle,h117:black-circle,h118:black-circle,h119:black-circle,h120:black-circle,h121:black-circle"
   plugins:
     stern-halma:

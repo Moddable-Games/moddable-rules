@@ -19,6 +19,7 @@ engine:
   # round the table, which is the engine's own rotation.
   players: [white1, black2, white3, black4]
   render:
+    seatTurns: [0, "1/2", 0, "1/2"]
     cellSize: 34
   setup:
     - "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"

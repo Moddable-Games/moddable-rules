@@ -23,6 +23,7 @@ engine:
   players: [red, yellow, green, blue]
   defaultSeat: 3
   render:
+    seatTurns: [0, "1/2", "1/4", "3/4"]
     cellSize: 38
     decorations:
       - type: markers

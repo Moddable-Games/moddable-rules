@@ -13,6 +13,8 @@ engine:
     type: track
     positions: 24
   players: [player1, player2, player3]
+  render:
+    seatTurns: [0, "1/2", "1/2"]
   deal:
     minPlayers: 3
     maxPlayers: 6

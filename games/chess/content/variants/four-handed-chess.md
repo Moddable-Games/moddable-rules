@@ -79,6 +79,7 @@ engine:
   # third, and the King in the fourth. In front of each place a Pawn" (3-5).
   setup: "bB,bP,2,yK,yE,yH,yB/bH,bP,2,yP,yP,yP,yP/bE,bP,6/bK,bP,6/6,gP,gK/6,gP,gE/rP,rP,rP,rP,2,gP,gH/rB,rH,rE,rK,2,gP,gB"
   render:
+    seatTurns: [0, "3/4", "1/2", "1/4"]
     cellSize: 40
   plugins:
     chess:

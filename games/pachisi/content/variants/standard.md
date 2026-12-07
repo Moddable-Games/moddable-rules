@@ -14,6 +14,8 @@ engine:
     rows: 19
     cols: 19
   players: [red, yellow, green, blue]
+  render:
+    seatTurns: [0, "3/4", "1/2", "1/4"]
 ---
 
 ## Pachisi (Standard)

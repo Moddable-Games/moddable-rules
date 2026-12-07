@@ -52,6 +52,7 @@ engine:
       playerCount: 3
       matedArmy: mater
   render:
+    seatTurns: [0, "1/3", "2/3"]
     cellSize: 24
 ---
 

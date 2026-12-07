@@ -223,6 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-07
+- Every game for three or more seats, and the two-player stars, says which way round each seat sees the board (`render.seatTurns`): quarter turns round the four-player boards, thirds round Yalta, sixths round the Stern-Halma star, half turns between teams
 - The Landlord's Game rulebook, 1904 Original and Single Tax pages read without em dashes, including the tagline
 
 #### 2026-12-06

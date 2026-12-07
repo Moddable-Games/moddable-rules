@@ -17,6 +17,8 @@ engine:
       armSize: 4
       spacing: 24
   players: [red, blue, green, black, purple, brown]
+  render:
+    seatTurns: ["1/2", "1/3", "1/6", 0, "5/6", "2/3"]
   setup: "h1:red-circle,h2:red-circle,h3:red-circle,h4:red-circle,h5:red-circle,h6:red-circle,h7:red-circle,h8:red-circle,h9:red-circle,h10:red-circle,h20:blue-circle,h21:blue-circle,h22:blue-circle,h23:blue-circle,h33:blue-circle,h34:blue-circle,h35:blue-circle,h45:blue-circle,h46:blue-circle,h56:blue-circle,h75:green-circle,h85:green-circle,h86:green-circle,h96:green-circle,h97:green-circle,h98:green-circle,h108:green-circle,h109:green-circle,h110:green-circle,h111:green-circle,h112:black-circle,h113:black-circle,h114:black-circle,h115:black-circle,h116:black-circle,h117:black-circle,h118:black-circle,h119:black-circle,h120:black-circle,h121:black-circle,h66:purple-circle,h76:purple-circle,h77:purple-circle,h87:purple-circle,h88:purple-circle,h89:purple-circle,h99:purple-circle,h100:purple-circle,h101:purple-circle,h102:purple-circle,h11:brown-circle,h12:brown-circle,h13:brown-circle,h14:brown-circle,h24:brown-circle,h25:brown-circle,h26:brown-circle,h36:brown-circle,h37:brown-circle,h47:brown-circle"
   plugins:
     stern-halma:

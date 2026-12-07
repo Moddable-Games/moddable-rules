@@ -14,6 +14,8 @@ engine:
     rows: 16
     cols: 16
   players: [red, yellow, green, blue]
+  render:
+    seatTurns: [0, "3/4", "1/2", "1/4"]
   pieces:
     set: mce-cross-race
   setup: "gM,gM,gM,gM,8,bM,bM,bM,bM/gM,gM,gM,gM,8,bM,bM,bM,bM/gM,gM,gM,10,bM,bM,bM/gM,gM,12,bM,bM/16/16/16/16/16/16/16/16/yM,yM,12,rM,rM/yM,yM,yM,10,rM,rM,rM/yM,yM,yM,yM,8,rM,rM,rM,rM/yM,yM,yM,yM,8,rM,rM,rM,rM"

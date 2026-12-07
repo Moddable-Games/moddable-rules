@@ -31,6 +31,7 @@ engine:
   # The prose: no castling.
   castling: false
   render:
+    seatTurns: [0, "1/2", "1/4", "3/4"]
     cellSize: 30
     zones:
       voids: [[0,0],[0,1],[0,8],[0,9],[1,0],[1,1],[1,8],[1,9],[8,0],[8,1],[8,8],[8,9],[9,0],[9,1],[9,8],[9,9]]

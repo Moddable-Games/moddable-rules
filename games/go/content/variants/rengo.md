@@ -18,6 +18,8 @@ engine:
   # rather than to whoever placed it, so the pair share their stones by sharing
   # a colour - which is what a team is here.
   players: [black1, white1, black2, white2]
+  render:
+    seatTurns: [0, "1/2", 0, "1/2"]
   playerColours: [black, white, black, white]
   setup: ""
 ---

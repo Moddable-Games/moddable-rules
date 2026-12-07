@@ -26,6 +26,7 @@ engine:
     opening: [0]
     cycle: [1, 2, 0, 3]
   render:
+    seatTurns: [0, "1/2", 0, "1/2"]
     cellSize: 34
   setup:
     - "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
