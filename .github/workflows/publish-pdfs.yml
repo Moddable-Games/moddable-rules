@@ -34,7 +34,11 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
+      # Full history: the uploader compares with the commit the release was
+      # last made current at, to publish only the games changed since.
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -65,7 +69,9 @@ jobs:
       - name: Verify the uploader still stages files
         run: node scripts/check-pdf-upload.mjs
 
+      # Only the games changed since the release was last made current: all
+      # 584 PDFs on every push tripped GitHub's secondary rate limit.
       - name: Upload to the pdfs release
-        run: bash scripts/upload-pdfs.sh
+        run: bash scripts/upload-pdfs.sh --changed
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

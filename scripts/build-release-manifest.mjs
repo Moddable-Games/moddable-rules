@@ -70,9 +70,24 @@ for (const key of Object.keys(sources)) {
   if (republished && !(key in local)) delete sources[key]
 }
 
+// The commit the release is current at: set by the uploader only when this
+// upload brings every game up to date (everything, or everything changed since
+// the last such commit). pdf-changed-games.mjs reads it to know what has
+// changed since. A hand-picked upload keeps the commit already recorded.
+let previousCommit = null
+try {
+  previousCommit = JSON.parse(execFileSync('gh', [
+    'release', 'download', TAG, '--repo', REPO, '--pattern', ASSET, '--output', '-',
+  ], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })).commit || null
+} catch {
+  // Nothing published yet.
+}
+const commit = process.env.RELEASE_COMMIT || previousCommit
+
 writeFileSync(outPath, JSON.stringify({
   generated: new Date().toISOString(),
   games: games.length ? games : 'all',
+  ...(commit ? { commit } : {}),
   sources,
 }, null, 2) + '\n')
 

@@ -6,6 +6,8 @@
 #   ./scripts/upload-pdfs.sh              every game
 #   ./scripts/upload-pdfs.sh chess        one game
 #   ./scripts/upload-pdfs.sh chess shogi  several
+#   ./scripts/upload-pdfs.sh --changed     only games changed since the release
+#                                          was last made current (what CI runs)
 #   ./scripts/upload-pdfs.sh --dry-run go  stage and report, upload nothing
 #   ./scripts/upload-pdfs.sh --record      write the source record only, no PDFs
 #
@@ -31,15 +33,41 @@ ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 # at all.
 DRY_RUN=0
 RECORD_ONLY=0
+CHANGED=0
 ARGS=()
 for arg in "$@"; do
   case "$arg" in
     --dry-run) DRY_RUN=1 ;;
     --record)  RECORD_ONLY=1 ;;
+    --changed) CHANGED=1 ;;
     *)         ARGS+=("$arg") ;;
   esac
 done
 set -- ${ARGS[@]+"${ARGS[@]}"}
+
+# --changed publishes only the games whose content changed since the release
+# was last made current. Uploading all 584 PDFs on every push tripped GitHub's
+# secondary rate limit, and the job failed on four pushes running, so those
+# days' rulebook changes never reached a reader.
+if [ "$CHANGED" -eq 1 ]; then
+  [ "$#" -eq 0 ] || { echo "--changed works out the games itself; name none" >&2; exit 1; }
+  CHANGED_GAMES="$(node "$ROOT/scripts/lib/pdf-changed-games.mjs")"
+  if [ -z "$CHANGED_GAMES" ]; then
+    echo "No game's PDFs changed since the release was last made current. Nothing to upload."
+    exit 0
+  fi
+  if [ "$CHANGED_GAMES" != "ALL" ]; then
+    # shellcheck disable=SC2086
+    set -- $CHANGED_GAMES
+  fi
+fi
+
+# The release record names the commit it is current at only when this upload
+# brings every game up to date: everything, or everything changed since the
+# last time. A hand-picked upload (`upload-pdfs.sh chess`) leaves it alone.
+if [ "$CHANGED" -eq 1 ] || [ "$#" -eq 0 ]; then
+  export RELEASE_COMMIT="$(git -C "$ROOT" rev-parse HEAD)"
+fi
 
 TAG="pdfs"
 REPO="Moddable-Games/moddable-rules"
@@ -103,15 +131,41 @@ if [ "$DRY_RUN" -eq 1 ]; then
   exit 0
 fi
 
-# Upload all at once (gh release upload accepts multiple files)
-# Split into batches of 50 to avoid argument length limits
+# One file at a time, paced, and retried when GitHub asks for a pause.
+#
+# This uploaded in batches of 50 as fast as gh could go, and GitHub's secondary
+# rate limit for content-creating requests (about 80 a minute, 500 an hour)
+# refused the rest part way through. A refusal now waits and tries again,
+# longer each time, rather than failing the whole publish; the pause between
+# files keeps an ordinary push well under the limit.
+upload_one() {
+  local file="$1" attempt=1 wait
+  until gh release upload "$TAG" --repo "$REPO" --clobber "$file"; do
+    if [ "$attempt" -ge 8 ]; then
+      echo "Gave up on $file after $attempt attempts" >&2
+      return 1
+    fi
+    wait=$((attempt * 60))
+    echo "Upload of $file refused (attempt $attempt); waiting ${wait}s" >&2
+    sleep "$wait"
+    attempt=$((attempt + 1))
+  done
+}
+
 cd "$STAGING"
-find . -name "*.pdf" -print0 | xargs -0 -n 50 gh release upload "$TAG" --repo "$REPO" --clobber
+done_count=0
+while IFS= read -r -d '' file; do
+  upload_one "$file"
+  done_count=$((done_count + 1))
+  [ $((done_count % 50)) -eq 0 ] && echo "  $done_count of $count uploaded"
+  sleep 1
+done < <(find . -name "*.pdf" -print0 | sort -z)
 
 # The record goes up with them, and separately: it is not a .pdf, so the find
 # above never saw it and the release carried a source record that no ordinary
-# upload ever refreshed.
-gh release upload "$TAG" --repo "$REPO" --clobber "$STAGING/release-manifest.json"
+# upload ever refreshed. It goes last, so a publish that dies part way leaves
+# the old record, and the next run publishes those games again.
+upload_one "$STAGING/release-manifest.json"
 
 rm -rf "$STAGING"
 echo "Done: $count PDFs uploaded to https://github.com/$REPO/releases/tag/$TAG"

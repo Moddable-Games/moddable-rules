@@ -223,6 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-07
+- PDFs publish only the games changed since the release was last brought up to date, one file at a time with retries. Uploading all 584 on every push hit GitHub's rate limit, and the failed runs had left 16 families' PDFs missing from the downloads
 - Every game for three or more seats, and the two-player stars, says which way round each seat sees the board (`render.seatTurns`): quarter turns round the four-player boards, thirds round Yalta, sixths round the Stern-Halma star, half turns between teams
 - The Landlord's Game rulebook, 1904 Original and Single Tax pages read without em dashes, including the tagline
 
