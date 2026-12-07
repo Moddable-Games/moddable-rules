@@ -2,15 +2,15 @@
 
 ## History
 
-The Landlord's Game was designed by Elizabeth J. Magie (May 9, 1866 — March 2, 1948) as, in her own words, "a practical demonstration of the present system of land grabbing with all its usual outcomes and consequences." Playtested in Arden, Delaware, from 1902–1903, the game embodies the economic philosophy of Henry George, whose single-tax theory held that land rents enrich property owners at the expense of tenants and the broader public.
+The Landlord's Game was designed by Elizabeth J. Magie (May 9, 1866 – March 2, 1948) as, in her own words, "a practical demonstration of the present system of land grabbing with all its usual outcomes and consequences." Playtested in Arden, Delaware, from 1902–1903, the game embodies the economic philosophy of Henry George, whose single-tax theory held that land rents enrich property owners at the expense of tenants and the broader public.
 
-The patent was filed on March 23, 1903, and granted on January 5, 1904, as US Patent 748,626. The design is notable for including two sets of rules from the outset: a Monopolist version, in which individual accumulation is the goal, and an Anti-Monopolist (later named Prosperity) version, in which players win collectively when the poorest player doubles their starting wealth. Magie considered the Prosperity version the game's true purpose — the Monopolist version was intended to demonstrate the injustice of the current system, not to celebrate it.
+The patent was filed on March 23, 1903, and granted on January 5, 1904, as US Patent 748,626. The design is notable for including two sets of rules from the outset: a Monopolist version, in which individual accumulation is the goal, and an Anti-Monopolist (later named Prosperity) version, in which players win collectively when the poorest player doubles their starting wealth. Magie considered the Prosperity version the game's true purpose: the Monopolist version was intended to demonstrate the injustice of the current system, not to celebrate it.
 
-In 1906, Magie and fellow Georgists formed the Economic Game Company in New York, publishing the first commercial edition with Chance cards bearing quotations from Thomas Jefferson, John Ruskin, and Andrew Carnegie, along with houses, auction mechanics, and railroad monopoly pricing. The game spread through left-wing intellectual circles in the northeastern United States — Scott Nearing, socialist economics professor at Wharton, taught it to students from 1906–1915. Hand-copied boards circulated under names including Monopoly, Finance, and Auction.
+In 1906, Magie and fellow Georgists formed the Economic Game Company in New York, publishing the first commercial edition with Chance cards bearing quotations from Thomas Jefferson, John Ruskin, and Andrew Carnegie, along with houses, auction mechanics, and railroad monopoly pricing. The game spread through left-wing intellectual circles in the northeastern United States. Scott Nearing, socialist economics professor at Wharton, taught it to students from 1906–1915. Hand-copied boards circulated under names including Monopoly, Finance, and Auction.
 
-The 1904 patent expired in 1921. Magie applied for a second patent in 1923; it was granted on September 23, 1924 (US Patent 1,509,312). In 1932, the Adgame Company published "Landlord's Game and Prosperity" under this patent — the first confirmed publication naming the Prosperity rules as a distinct variant with an explicit win condition.
+The 1904 patent expired in 1921. Magie applied for a second patent in 1923; it was granted on September 23, 1924 (US Patent 1,509,312). In 1932, the Adgame Company published "Landlord's Game and Prosperity" under this patent, the first confirmed publication naming the Prosperity rules as a distinct variant with an explicit win condition.
 
-Ruth Hoskins brought a hand-copied version of the game to Atlantic City in 1929, renaming properties after local streets. Jesse Raiford grouped them by colour and assigned prices. This Atlantic City folk version was the game Charles Darrow encountered around 1933 and sold to Parker Brothers in 1935 as his own invention. Parker Brothers subsequently acquired Magie's 1924 patent for $500, with no royalties, to secure their rights. They printed a small run of The Landlord's Game to assert the purchase, then sidelined it for Darrow's version by 1936. Magie gave two newspaper interviews — in the Washington Post and the Evening Star — displaying her original boards and documenting that Darrow was not the inventor.
+Ruth Hoskins brought a hand-copied version of the game to Atlantic City in 1929, renaming properties after local streets. Jesse Raiford grouped them by colour and assigned prices. This Atlantic City folk version was the game Charles Darrow encountered around 1933 and sold to Parker Brothers in 1935 as his own invention. Parker Brothers subsequently acquired Magie's 1924 patent for $500, with no royalties, to secure their rights. They printed a small run of The Landlord's Game to assert the purchase, then sidelined it for Darrow's version by 1936. Magie gave two newspaper interviews (in the Washington Post and the Evening Star), displaying her original boards and documenting that Darrow was not the inventor.
 
 </div>
 
@@ -18,7 +18,7 @@ Ruth Hoskins brought a hand-copied version of the game to Atlantic City in 1929,
 
 ## The Board
 
-The Landlord's Game uses a continuous circular track of 40 spaces. Unlike Monopoly's colour-grouped properties, the board is not divided into sections by colour — instead, spaces alternate between lot spaces, railroads, franchises, and special spaces arranged around the perimeter.
+The Landlord's Game uses a continuous circular track of 40 spaces. Unlike Monopoly's colour-grouped properties, the board is not divided into sections by colour. Instead, spaces alternate between lot spaces, railroads, franchises, and special spaces arranged around the perimeter.
 
 {{svg:1904-original-board.svg "The Landlord's Game — board layout, 40 spaces"}}
 
@@ -36,7 +36,7 @@ The Landlord's Game uses a continuous circular track of 40 spaces. Unlike Monopo
 | Type | Colour | Effect |
 |---|---|---|
 | Lot spaces (22 total) | Green | For sale or rent; rent paid to owner, or to Public Treasury if unowned |
-| Absolute Necessities | Blue | Food, Fuel, Shelter, Clothing — tax paid to Public Treasury |
+| Absolute Necessities | Blue | Food, Fuel, Shelter, Clothing: tax paid to Public Treasury |
 | Railroad spaces | Pink | Fare paid to Railroad fund; monopoly pricing in 1906 edition |
 | Franchise spaces | Yellow | Soakum Lighting System; Slambang Trolley |
 | Luxury spaces | Purple | Pay $50 to Public Treasury; receive luxury ticket (1904 patent only) |
@@ -45,7 +45,7 @@ The Landlord's Game uses a continuous circular track of 40 spaces. Unlike Monopo
 | Poor House | — | Refuge for players who cannot continue |
 | Legacy | — | Receive $100 cash and a legacy ticket (1904 patent only) |
 
-**Confirmed lot names — 1906 edition:**
+**Confirmed lot names (1906 edition):**
 
 The Pike ($25), Goat Alley ($50), Lonely Lane ($25), Beggarman's Court ($50), The Bowery ($75), Boomtown ($50), Fairhope Avenue ($75), George Street ($75), Easy Street ($75), Cottage Terrace ($50), Market Place ($50), Grand Boulevard ($100), Wall Street ($100), Broadway ($100), Fifth Avenue ($100).
 
@@ -108,7 +108,7 @@ Four boxes in the centre: **Bank**, **Wages**, **Public Treasury**, **Railroad**
 
 ## Variant Library
 
-The Landlord's Game spans over a century of editions, from Elizabeth Magie's 1904 patent to the Quaker community versions that became the direct ancestor of Monopoly. This library documents five historically significant rulesets — from the austere patent original to Magie's intended Prosperity mode to the pedagogical Monarch of the World demonstration.
+The Landlord's Game spans over a century of editions, from Elizabeth Magie's 1904 patent to the Quaker community versions that became the direct ancestor of Monopoly. This library documents five historically significant rulesets, from the austere patent original to Magie's intended Prosperity mode to the pedagogical Monarch of the World demonstration.
 
 This library includes {{variant_count}} variants.
 

@@ -98,14 +98,14 @@ Single Tax mode may be entered at any point during a 1906 Commercial Edition gam
 
 **Rule 3:** Railroad fares and franchise rates continue to be paid to individual owners until the Public Treasury acquires them (see Rule 6). Thereafter they are free.
 
-**Rule 4:** When stopping at an unimproved lot — pay full land rent to the Public Treasury; the player may then improve the lot with a house. When stopping at a lot with another player's house — pay full land rent to the Public Treasury AND full house rent to the house owner. A player may erect a house on any unimproved lot on their turn (not only where their checker currently stands), subject to competitive bidding.
+**Rule 4:** When stopping at an unimproved lot, pay full land rent to the Public Treasury; the player may then improve the lot with a house. When stopping at a lot with another player's house, pay full land rent to the Public Treasury AND full house rent to the house owner. A player may erect a house on any unimproved lot on their turn (not only where their checker currently stands), subject to competitive bidding.
 
 **Rule 5:** D.F. Hogg's Game Preserves and Lord Blueblood's Estate are reserved as sites for Free Colleges. The Jail penalty for landing on these spaces remains in effect until the Free Colleges are built.
 
-**Rule 6 — Public acquisition sequence.** The Public Treasury's cash from land rents and fines buys, at each $50:
+**Rule 6:** Public acquisition sequence. The Public Treasury's cash from land rents and fines buys, at each $50:
 
-1. First $50: buy out Soakum Lighting System — that space becomes free to all players.
-2. Next $50: buy out Slambang Trolley — free.
+1. First $50: buy out Soakum Lighting System; that space becomes free to all players.
+2. Next $50: buy out Slambang Trolley, which also becomes free.
 3. Each further $50: the next railroad, P.D.Q. R.R. first, then Gee Whiz R.R., "and so on around the board until all the railroads are free."
 4. Then: Free College built on Lord Blueblood's Estate (Jail penalty annulled for that space).
 5. Then: Free College built on D.F. Hogg's Game Preserves (Jail penalty annulled for that space).

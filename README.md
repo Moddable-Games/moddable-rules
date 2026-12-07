@@ -223,7 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-07
-- The Landlord's Game tagline is a single phrase, without the dash
+- The Landlord's Game rulebook, 1904 Original and Single Tax pages read without em dashes, including the tagline
 
 #### 2026-12-06
 - Prosperity is playable and its page is rewritten from the 1932 Adgame rules (seven cards and $350 each, auctions, Idle Land at $100 and $300, Improvements at $250, the Big Landlord at $2,000, Prosperity at $7,000 for the poorest player). The earlier description (a Chance cube, $500, a win at $3,000) is recorded as a disputed reading, as is the $300 the rules' opening paragraph gives

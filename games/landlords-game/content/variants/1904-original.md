@@ -7,7 +7,7 @@ players: "2–6"
 parent: landlords-game
 order: 1
 win: Complete 5 circuits with the highest total wealth (lots + cash + luxuries)
-special: The pure patent ruleset — no houses, no Chance cards, lot tickets drawn at start. The ur-game.
+special: "The pure patent ruleset: no houses, no Chance cards, lot tickets drawn at start. The ur-game."
 engine:
   topology:
     type: track
@@ -67,7 +67,7 @@ This is the ruleset as described in US Patent 748,626, granted January 5, 1904. 
 
 **MOTHER EARTH:** Receive $100 wages from the Wages box each time this space is reached or passed. Recorded on a tally sheet.
 
-**Lot spaces:** If a player lands on a lot for which they hold the lot ticket, other players landing on that lot pay rent to the ticket holder at the lowest marked price. If the landing player holds no ticket for that lot, they may purchase it at the highest marked price (paid to the Public Treasury). If two players land on the same lot, the second pays half rent. A third player cannot occupy — they must stop one space before and count their throw one less.
+**Lot spaces:** If a player lands on a lot for which they hold the lot ticket, other players landing on that lot pay rent to the ticket holder at the lowest marked price. If the landing player holds no ticket for that lot, they may purchase it at the highest marked price (paid to the Public Treasury). If two players land on the same lot, the second pays half rent. A third player cannot occupy it: they must stop one space before and count their throw one less.
 
 **Absolute Necessities (Food, Fuel, Shelter, Clothing):** Pay $5 to the Public Treasury.
 
@@ -75,7 +75,7 @@ This is the ruleset as described in US Patent 748,626, granted January 5, 1904. 
 
 **Railroad spaces:** Pay $5 to the Railroad fund. Throwing a double on a Railroad space grants a pass: the player may jump once between railroad spaces when passing one in normal movement.
 
-**Luxury spaces:** Pay $50 to the Public Treasury and receive a luxury ticket worth $60 at the end of the game. This is optional — if not purchased, the player loses their move.
+**Luxury spaces:** Pay $50 to the Public Treasury and receive a luxury ticket worth $60 at the end of the game. This is optional: if not purchased, the player loses their move.
 
 **Franchise spaces:** The first player to stop on a franchise space places a charter on it. All subsequent players pay $5 to the charter holder whenever stopping there. Placing a charter costs nothing and the charter counts nothing at end of game.
 
