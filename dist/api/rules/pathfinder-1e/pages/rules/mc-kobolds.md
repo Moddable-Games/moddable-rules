@@ -76,7 +76,7 @@ Each of these animal companions has a different starting speed, attacks, ability
 
 ##### Cave Salamander
 
-**Ability scores** Str 13, Dex 12, Con 13, Int 1, Wis 12, Cha 4; **Ac** +2 natural armor; **Attack** bite (1d6); **Size** Medium; **Special qualities** darkvision 60 ft.; **Speed** 40 ft.
+**Ability scores** Str 13, Dex 12, Con 13, Int 1, Wis 12, Cha 4; **AC** +2 natural armor; **Attack** bite (1d6); **Size** Medium; **Special qualities** darkvision 60 ft.; **Speed** 40 ft.
 
 ###### 4th-Level Advancement
 
@@ -84,7 +84,7 @@ Each of these animal companions has a different starting speed, attacks, ability
 
 ##### Riding Python
 
-**Ability scores** Str 11, Dex 14, Con 13, Int 1, Wis 10, Cha 4; **Ac** +1 natural armor; **Attack** bite (1d6); **Cmd** (can't be tripped); **Size** Medium; **Special qualities** blindsight 60 ft.; **Speed** 30 ft.
+**Ability scores** Str 11, Dex 14, Con 13, Int 1, Wis 10, Cha 4; **AC** +1 natural armor; **Attack** bite (1d6); **CMD** (can't be tripped); **Size** Medium; **Special qualities** blindsight 60 ft.; **Speed** 30 ft.
 
 ###### 4th-Level Advancement
 

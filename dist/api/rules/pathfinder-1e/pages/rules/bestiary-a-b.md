@@ -1060,11 +1060,11 @@ The dire bat generally doesn't shelter in groups larger than eight, often living
 
 #### Dire Bat
 
-**Ability scores** Str 9, Dex 17, Con 9, Int 2, Wis 14, Cha 6; **Ac** +0 natural armor; **Attack** bite (1d6); **Size** Medium; **Special qualities** blindsense 40 ft.; **Speed** 20 ft., fly 40 ft. (good)
+**Ability scores** Str 9, Dex 17, Con 9, Int 2, Wis 14, Cha 6; **AC** +0 natural armor; **Attack** bite (1d6); **Size** Medium; **Special qualities** blindsense 40 ft.; **Speed** 20 ft., fly 40 ft. (good)
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4.; **Ac** +3 natural armor; **Attack** bite (1d8); **Level** 7th; **Size** Large
+**Ability scores** Str +8, Dex -2, Con +4.; **AC** +3 natural armor; **Attack** bite (1d8); **Level** 7th; **Size** Large
 
 ### Bear, Dire
 

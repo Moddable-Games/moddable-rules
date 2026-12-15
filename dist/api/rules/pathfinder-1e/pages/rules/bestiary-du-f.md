@@ -197,7 +197,7 @@ The electric eel is a curious fish that breathes air instead of water, yet certa
 
 ##### 4th-Level Advancement
 
-**Ability scores** Dex +2, Con +2; **Ac** +2 natural armor; **Level** 4th; **Special qualities** electricity (1d6), electricity resistance 10.
+**Ability scores** Dex +2, Con +2; **AC** +2 natural armor; **Level** 4th; **Special qualities** electricity (1d6), electricity resistance 10.
 
 ### Eel, Giant Moray
 
@@ -238,11 +238,11 @@ The moray eel is a ferocious predator, capable of holding prey in its primary ja
 
 #### Moray Eel
 
-**Ability scores** Str 14, Dex 16, Con 12, Int 1, Wis 12, Cha 8; **Ac** +5 natural armor; **Attack** bite (1d8); **Size** Medium; **Special qualities** low-light vision, grab.; **Speed** swim 30 ft.
+**Ability scores** Str 14, Dex 16, Con 12, Int 1, Wis 12, Cha 8; **AC** +5 natural armor; **Attack** bite (1d8); **Size** Medium; **Special qualities** low-light vision, grab.; **Speed** swim 30 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +3 natural armor; **Attack** bite (2d6); **Level** 7th; **Size** Large; **Special qualities** gnaw.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +3 natural armor; **Attack** bite (2d6); **Level** 7th; **Size** Large; **Special qualities** gnaw.
 
 ### Elemental, Air
 
@@ -1008,11 +1008,11 @@ The great mastodons are primeval cousins of elephants. Their large tusks dwarf t
 
 #### Elephant/Mastodon
 
-**Ability scores** Str 14, Dex 14, Con 13, Int 2, Wis 13, Cha 7; **Ac** +4 natural armor; **Attack** gore (1d8), slam (1d6); **Size** Medium; **Special abilities** low-light vision, scent.; **Speed** 40 ft.
+**Ability scores** Str 14, Dex 14, Con 13, Int 2, Wis 13, Cha 7; **AC** +4 natural armor; **Attack** gore (1d8), slam (1d6); **Size** Medium; **Special abilities** low-light vision, scent.; **Speed** 40 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** +8 Str, -2 Dex, +4 Con; **Ac** +3 natural armor; **Attack** gore (2d6), slam (1d8); **Level** 7th; **Size** Large; **Special abilities** trample (2d6).
+**Ability scores** +8 Str, -2 Dex, +4 Con; **AC** +3 natural armor; **Attack** gore (2d6), slam (1d8); **Level** 7th; **Size** Large; **Special abilities** trample (2d6).
 
 ### Ettercap
 
@@ -1529,7 +1529,7 @@ Giant frogs have razor-sharp teeth lining their mouths. They are 6 feet long and
 
 #### Frog
 
-**Ability scores** Str 15, Dex 13, Con 16, Int 1, Wis 9, Cha 6; **Ac** +1 natural armor; **Attack** bite (1d6); **Size** Medium; **Special qualities** low-light vision, scent, tongue, pull.; **Speed** 30 ft., swim 30 ft.
+**Ability scores** Str 15, Dex 13, Con 16, Int 1, Wis 9, Cha 6; **AC** +1 natural armor; **Attack** bite (1d6); **Size** Medium; **Special qualities** low-light vision, scent, tongue, pull.; **Speed** 30 ft., swim 30 ft.
 
 ##### 4th-Level Advancement
 

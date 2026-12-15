@@ -51,7 +51,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook, Bestiary 1 to 4, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Monster Codex, the NPC Codex, the Technology Guide, Ultimate Combat and Ultimate Campaign. Other Paizo books (Ultimate Magic, Ultimate Equipment, Mythic Adventures) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
+**Scope note:** This hub covers the Core Rulebook, Bestiary 1 to 4, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Monster Codex, the NPC Codex, the Technology Guide, Ultimate Combat, Ultimate Magic and Ultimate Campaign. Other Paizo books (Ultimate Equipment, Mythic Adventures) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
 
 </div>
 
@@ -226,6 +226,19 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Variant Rules: Armor as Damage Reduction and Called Shots](rules/ucb-variant-rules-1/) — Optional rules
 - [Variant Rules: Piecemeal Armor and Wounds and Vigor](rules/ucb-variant-rules-2/) — Optional rules
 - [Vehicles](rules/ucb-vehicles/) — Vehicle rules and every land, water and air vehicle
+
+**Ultimate Magic**
+
+- Classes: [Magus](rules/um-magus/)
+- Class options and archetypes: [Alchemist, bard](rules/um-class-options-1/) · [Cleric, druid](rules/um-class-options-2/) · [Inquisitor, magus, monk, paladin](rules/um-class-options-3/) · [Oracle, ranger, sorcerer](rules/um-class-options-4/) · [Summoner, witch, wizard](rules/um-class-options-5/)
+- [Feats: Ultimate Magic](rules/um-feats/); spells: [A to C](rules/um-spells-a-c/) · [D to L](rules/um-spells-d-l/) · [M to R](rules/um-spells-m-r/) · [S to Z](rules/um-spells-s-z/)
+- [Spellblights and Spell Duels](rules/um-spellblights-duels/) — Magical afflictions of spellcasting, and duels between casters
+- [New Familiars](rules/um-familiars/) — Stat blocks for twelve new familiars
+- [Building and Modifying Constructs](rules/um-constructs/) — Building, repairing and modifying constructs
+- [Binding Outsiders](rules/um-binding-outsiders/) — Calling, binding and bargaining with outsiders
+- [Spellbooks and Preparation Rituals](rules/um-spellbooks/) — Preparation rituals and sample spellbooks
+- [Designing Spells](rules/um-designing-spells/) — Guidelines for designing new spells
+- [Words of Power](rules/um-words-of-power-1/) · [Effect, meta and target words](rules/um-words-of-power-2/) — The words of power spellcasting system
 
 **Ultimate Campaign**
 

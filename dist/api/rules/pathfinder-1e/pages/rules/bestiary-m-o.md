@@ -1229,7 +1229,7 @@ The octopus is a cunning animal capable of using complex tactics to get food.
 
 #### Octopus
 
-**Ability scores** Str 12, Dex 17, Con 14, Int 2, Wis 12, Cha 3; **Ac** +1 natural; **Attack** bite (1d3), tentacles (grab); **Size** Small; **Special qualities** low-light vision, ink cloud.; **Speed** 20 ft., swim 30 ft., jet 200 ft.
+**Ability scores** Str 12, Dex 17, Con 14, Int 2, Wis 12, Cha 3; **AC** +1 natural; **Attack** bite (1d3), tentacles (grab); **Size** Small; **Special qualities** low-light vision, ink cloud.; **Speed** 20 ft., swim 30 ft., jet 200 ft.
 
 ##### 4th-Level Advancement
 

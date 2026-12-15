@@ -363,11 +363,11 @@ Aurochs (both singular and plural) are large herd animals similar to domesticate
 
 #### Aurochs
 
-**Ability scores** Str 14, Dex 12, Con 12, Int 2, Wis 11, Cha 4; **Ac** +1 natural armor; **Attack** gore (1d6); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 40 ft.
+**Ability scores** Str 14, Dex 12, Con 12, Int 2, Wis 11, Cha 4; **AC** +1 natural armor; **Attack** gore (1d6); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 40 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +3 natural armor; **Attack** gore (1d8); **Level** 7th; **Size** Large; **Special qualities** stampede, trample.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +3 natural armor; **Attack** gore (1d8); **Level** 7th; **Size** Large; **Special qualities** stampede, trample.
 
 ### Herd Animal, Bison
 
@@ -751,7 +751,7 @@ Many of the savage humanoid races, particularly gnolls, use hyenas as guard dogs
 
 #### Hyena
 
-**Ability scores** Str 10, Dex 17, Con 13, Int 2, Wis 13, Cha 6; **Ac** +2 natural armor; **Attack** bite (1d4 plus trip); **Size** Small; **Special qualities** low-light vision, scent.; **Speed** 50 ft.
+**Ability scores** Str 10, Dex 17, Con 13, Int 2, Wis 13, Cha 6; **AC** +2 natural armor; **Attack** bite (1d4 plus trip); **Size** Small; **Special qualities** low-light vision, scent.; **Speed** 50 ft.
 
 ##### 4th-Level Advancement
 
@@ -1628,11 +1628,11 @@ Monitor lizards are large enough to pose a threat to humans, and in some societi
 
 #### Monitor Lizard
 
-**Ability scores** Str 13, Dex 17, Con 12, Int 2, Wis 12, Cha 6; **Ac** +1 natural armor; **Attack** bite (1d6 plus grab); **Size** Small; **Special qualities** low-light vision, scent.; **Speed** 30 ft., swim 30 ft.
+**Ability scores** Str 13, Dex 17, Con 12, Int 2, Wis 12, Cha 6; **AC** +1 natural armor; **Attack** bite (1d6 plus grab); **Size** Small; **Special qualities** low-light vision, scent.; **Speed** 30 ft., swim 30 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +4, Dex -2, Con +4.; **Ac** +2 natural armor; **Attack** bite (1d8 plus grab and poison); **Level** 7th; **Size** Medium
+**Ability scores** Str +4, Dex -2, Con +4.; **AC** +2 natural armor; **Attack** bite (1d8 plus grab and poison); **Level** 7th; **Size** Medium
 
 ### Lizardfolk
 

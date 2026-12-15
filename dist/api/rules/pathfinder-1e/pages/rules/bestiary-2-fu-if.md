@@ -82,11 +82,11 @@ Gars are predatory fish that live in deep lakes and rivers. Sleek and swift, the
 
 #### Gar
 
-**Ability scores** Str 14, Dex 14, Con 15, Int 1, Wis 13, Cha 2; **Ac** +1 natural; **Attack** bite (1d6); **Size** Medium; **Special abilities** grab.; **Speed** swim 60 ft.
+**Ability scores** Str 14, Dex 14, Con 15, Int 1, Wis 13, Cha 2; **AC** +1 natural; **Attack** bite (1d6); **Size** Medium; **Special abilities** grab.; **Speed** swim 60 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +3 natural; **Attack** bite (1d8); **Level** 7th; **Size** Large
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +3 natural; **Attack** bite (1d8); **Level** 7th; **Size** Large
 
 ### Gar, Giant
 
@@ -1421,7 +1421,7 @@ A typical ram stands about 3 feet tall, is 5 feet long, and weighs up to 300 pou
 
 #### Ram
 
-**Ability scores** Str 10, Dex 17, Con 11, Int 2, Wis 14, Cha 7; **Ac** +1 natural; **Attack** gore (1d3); **Size** Small; **Special qualities** low-light vision, scent.; **Speed** 40 ft.
+**Ability scores** Str 10, Dex 17, Con 11, Int 2, Wis 14, Cha 7; **AC** +1 natural; **Attack** gore (1d3); **Size** Small; **Special qualities** low-light vision, scent.; **Speed** 40 ft.
 
 ##### 4th-Level Advancement
 
@@ -1551,11 +1551,11 @@ The ill-tempered “river horse” has a well-earned reputation for hostility, d
 
 #### Hippo
 
-**Ability scores** Str 11, Dex 12, Con 12, Int 2, Wis 13, Cha 5; **Ac** +6 natural armor; **Attack** bite (1d8); **Size** Medium; **Special qualities** low-light vision, scent, sweat.; **Speed** 40 ft.
+**Ability scores** Str 11, Dex 12, Con 12, Int 2, Wis 13, Cha 5; **AC** +6 natural armor; **Attack** bite (1d8); **Size** Medium; **Special qualities** low-light vision, scent, sweat.; **Speed** 40 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 nat. arm.; **Attack** bite (2d8); **Level** 7th; **Size** Large; **Special abilities** trample.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 nat. arm.; **Attack** bite (2d8); **Level** 7th; **Size** Large; **Special abilities** trample.
 
 ### Hippopotamus, Behemoth
 

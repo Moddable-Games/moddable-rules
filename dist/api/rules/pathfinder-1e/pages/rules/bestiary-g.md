@@ -1026,7 +1026,7 @@ A goblin dog is 5 feet long but weighs only 75 pounds.
 
 ##### 4th-Level Advancement
 
-**Ability scores** Str +4, Dex -2, Con +4.; **Ac** +1 natural armor; **Attack** bite (1d6); **Level** 4th; **Size** Medium
+**Ability scores** Str +4, Dex -2, Con +4.; **AC** +1 natural armor; **Attack** bite (1d6); **Level** 4th; **Size** Medium
 
 ### Golem, Clay
 

@@ -603,11 +603,11 @@ An orc who takes the Beast Rider feat can choose a gorthek as an animal companio
 
 ###### Gorthek
 
-**Ability scores** Str 16, Dex 11, Con 13, Int 2, Wis 10, Cha 5; **Ac** +4 natural armor; **Attack** gore (1d8); **Size** Medium; **Special qualities** darkvision 60 ft., low-light vision.; **Speed** 40 ft.
+**Ability scores** Str 16, Dex 11, Con 13, Int 2, Wis 10, Cha 5; **AC** +4 natural armor; **Attack** gore (1d8); **Size** Medium; **Special qualities** darkvision 60 ft., low-light vision.; **Speed** 40 ft.
 
 ###### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +3 natural armor; **Attack** gore (2d6); **Level** 7th; **Size** Large; **Special attacks** powerful charge (gore, 4d6 + twice Strength modifier).
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +3 natural armor; **Attack** gore (2d6); **Level** 7th; **Size** Large; **Special attacks** powerful charge (gore, 4d6 + twice Strength modifier).
 
 ### Orc Encounters
 

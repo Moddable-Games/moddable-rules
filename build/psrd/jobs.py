@@ -797,3 +797,86 @@ JOBS["ultimate-combat"] = {
          "fields": ["price", "weight"], "link_pages": UCB_GEAR_PAGES},
     ],
 }
+
+
+# --- Ultimate Magic ----------------------------------------------------------------------
+
+UM = "ultimate_magic"
+UM_WOP_FIRST = ["Becoming a Wordcaster", "Words of Power in the World", "Introducing Words of Power",
+                "Learning Words of Power", "Class-Specific Rules", "Arranging Words of Power", "Casting Wordspells",
+                "Magic Item Creation", "Examples", "Wordcaster Feats", "Experimental Spellcaster", "Extra Word",
+                "Meta Word Mastery", "Class Word Lists"]
+
+
+def um_options(slug, classes, intro):
+    return apg_page(slug, f"Class Options: Ultimate Magic ({', '.join(classes)})", intro,
+                    *chapter_sections(UM, "spellcasting_class_options", classes))
+
+
+UM_PAGES = [
+    apg_page("um-magus", "Magus", "The magus, from Ultimate Magic: role, class skills, the full level progression and every class feature.",
+             (UM, ENTITY, "class/base/magus")),
+    apg_page("um-class-options-1", "Class Options: Ultimate Magic (Alchemist, Bard)",
+             "How Ultimate Magic's alternate class features and spellcaster archetypes work, then new discoveries, masterpieces and archetypes for the alchemist and bard.",
+             *chapter_sections(UM, "spellcasting_class_options", ["Spellcasting Class Options", "Alchemist", "Bard"])),
+    um_options("um-class-options-2", ["Cleric", "Druid"],
+               "Variant channeling and cleric archetypes; animal and terrain domains, vermin companions and druid archetypes."),
+    um_options("um-class-options-3", ["Inquisitor", "Magus", "Monk", "Paladin"],
+               "New inquisitions, magus archetypes, monk vows and paladin options and archetypes from Ultimate Magic."),
+    um_options("um-class-options-4", ["Oracle", "Ranger", "Sorcerer"],
+               "New oracle mysteries, ranger traps and sorcerer bloodlines, with each class's archetypes."),
+    um_options("um-class-options-5", ["Summoner", "Witch", "Wizard"],
+               "Eidolon models and evolutions, new hexes and patron themes, arcane discoveries and elemental schools, with each class's archetypes."),
+    apg_page("um-feats", "Feats: Ultimate Magic", "The types of feats in Ultimate Magic, then every feat in full.",
+             *chapter_sections(UM, "feats", ["Types of Feats", "Feat Descriptions"]), (UM, ENTITIES, "feat")),
+] + [
+    apg_page(f"um-spells-{a}-{b}", f"Spells {a.upper()} to {b.upper()}: Ultimate Magic",
+             f"Every Ultimate Magic spell from {a.upper()} to {b.upper()} with its full stat block.",
+             (UM, ENTITIES, f"spell:{a}-{b}"))
+    for a, b in (("a", "c"), ("d", "l"), ("m", "r"), ("s", "z"))
+] + [
+    apg_page("um-spellblights-duels", "Spellblights and Spell Duels",
+             "Magical afflictions that corrupt a caster's spells, and rules for formal duels between spellcasters.",
+             *chapter_sections(UM, "mastering_magic", ["Mastering Magic", "Spellblights", "Spell Duels"])),
+    apg_page("um-familiars", "New Familiars",
+             "Statistics for Ultimate Magic's new familiars, from the blue-ringed octopus and the donkey rat to the king crab and the turtle.",
+             (UM, ENTITIES, "creature")),
+    apg_page("um-constructs", "Building and Modifying Constructs",
+             "Building new constructs, repairing them, and construct modifications.",
+             (UM, "mastering_magic", ["Building and Modifying Constructs"])),
+    apg_page("um-binding-outsiders", "Binding Outsiders", "Calling and binding outsiders, true names, bargaining with them, and the categories of outsider.",
+             (UM, "mastering_magic", ["Binding Outsiders"])),
+    apg_page("um-spellbooks", "Spellbooks and Preparation Rituals", "Preparation rituals and sample spellbooks with their rituals.",
+             (UM, "mastering_magic", ["Spellbooks"])),
+    apg_page("um-designing-spells", "Designing Spells",
+             "Guidelines for designing new spells: spell research, terminology, level, damage and targets, with Ultimate Magic's new spell descriptors and updated improved familiar list.",
+             (UM, "mastering_magic", ["Designing Spells"]), (UM, "updates", ALL)),
+    apg_page("um-words-of-power-1", "Words of Power", "The words of power system: learning words, class rules, building and casting wordspells, wordcaster feats and the class word lists.",
+             *chapter_sections(UM, "words_of_power", UM_WOP_FIRST)),
+    apg_page("um-words-of-power-2", "Words of Power: Effect, Meta and Target Words", "Every effect word, meta word and target word.",
+             *chapter_sections(UM, "words_of_power", ["Effect Words", "Meta Words", "Target Words"])),
+]
+UM_OPTION_CLASSES = ["Alchemist", "Bard", "Cleric", "Druid", "Inquisitor", "Magus", "Monk", "Paladin", "Oracle",
+                     "Ranger", "Sorcerer", "Summoner", "Witch", "Wizard"]
+UM_LINKS = [p["slug"] for p in UM_PAGES]
+
+JOBS["ultimate-magic"] = {
+    "pages": UM_PAGES,
+    "data": [
+        {"file": "archetypes.json", "record_type": "class_archetype", "fields": [],
+         "sections": [(UM, "spellcasting_class_options", [c], c.lower()) for c in UM_OPTION_CLASSES]},
+        {"file": "traps.json", "record_type": "trap",
+         "fields": ["cr", "trap_type", "perception", "disable_device", "trigger", "duration", "reset", "effect"],
+         "sections": [(UM, "spellcasting_class_options", ["Ranger"], None)]},
+    ],
+    "entities": [
+        {"file": "feats.json", "mapper": "feat", "entities": [(UM, "feat")], "link_pages": ["um-feats", "um-words-of-power-1"]},
+        {"file": "spells.json", "mapper": "spell", "entities": [(UM, "spell")],
+         "link_pages": [s for s in UM_LINKS if s.startswith("um-spells-")]},
+        {"file": "magic-items.json", "mapper": "item", "where": "magic", "entities": [(UM, "item")],
+         "fields": ["aura", "cl", "slot", "price", "weight"], "link_pages": UM_LINKS},
+        {"file": "equipment.json", "mapper": "item", "where": "mundane", "entities": [(UM, "item")],
+         "fields": ["price", "weight"], "link_pages": UM_LINKS},
+        {"file": "monsters.json", "mapper": "creature", "entities": [(UM, "creature")], "link_pages": ["um-familiars"]},
+    ],
+}

@@ -504,11 +504,11 @@ The ankylosaurus is a powerful, squat dinosaur more than capable of defending it
 
 #### Ankylosaurus
 
-**Ability scores** Str 10, Dex 14, Con 9, Int 2, Wis 12, Cha 8; **Ac** +9 natural armor; **Attack** tail (1d6); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
+**Ability scores** Str 10, Dex 14, Con 9, Int 2, Wis 12, Cha 8; **AC** +9 natural armor; **Attack** tail (1d6); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 natural armor; **Attack** tail (2d6); **Level** 7th; **Size** Large; **Special qualities** stun.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 natural armor; **Attack** tail (2d6); **Level** 7th; **Size** Large; **Special qualities** stun.
 
 ### Dinosaur, Brachiosaurus
 
@@ -545,11 +545,11 @@ A brachiosaurus is 80 feet long and weighs 32 tons.
 
 #### Brachiosaurus
 
-**Ability scores** Str 13, Dex 14, Con 11, Int 2, Wis 13, Cha 10; **Ac** +3 natural armor; **Attack** tail (2d4); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
+**Ability scores** Str 13, Dex 14, Con 11, Int 2, Wis 13, Cha 10; **AC** +3 natural armor; **Attack** tail (2d4); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 natural armor; **Attack** tail (2d6); **Level** 7th; **Size** Large; **Special qualities** trample (1d8).
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 natural armor; **Attack** tail (2d6); **Level** 7th; **Size** Large; **Special qualities** trample (1d8).
 
 ### Dinosaur, Deinonychus
 
@@ -619,11 +619,11 @@ The sleek elasmosaurus is a long-necked, aquatic reptile. Although not technical
 
 #### Elasmosaurus
 
-**Ability scores** Str 10, Dex 18, Con 12, Int 2, Wis 13, Cha 9; **Ac** +2 natural armor; **Attack** bite (1d8); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 20 ft., swim 50 ft.
+**Ability scores** Str 10, Dex 18, Con 12, Int 2, Wis 13, Cha 9; **AC** +2 natural armor; **Attack** bite (1d8); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 20 ft., swim 50 ft.
 
 ##### 4th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4.; **Ac** +3 natural armor; **Attack** bite (2d6); **Level** 4th; **Size** Large
+**Ability scores** Str +8, Dex -2, Con +4.; **AC** +3 natural armor; **Attack** bite (2d6); **Level** 4th; **Size** Large
 
 ### Dinosaur, Pteranodon
 
@@ -661,11 +661,11 @@ A pteranodon has a wingspan of 30 feet but only weighs 40 pounds.
 
 #### Pteranodon
 
-**Ability scores** Str 8, Dex 21, Con 10, Int 2, Wis 14, Cha 12; **Ac** +0 natural armor; **Attack** bite (1d8); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 10 ft., fly 50 ft. (clumsy)
+**Ability scores** Str 8, Dex 21, Con 10, Int 2, Wis 14, Cha 12; **AC** +0 natural armor; **Attack** bite (1d8); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 10 ft., fly 50 ft. (clumsy)
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4.; **Ac** +2 natural armor; **Attack** bite (2d6); **Level** 7th; **Size** Large
+**Ability scores** Str +8, Dex -2, Con +4.; **AC** +2 natural armor; **Attack** bite (2d6); **Level** 7th; **Size** Large
 
 ### Dinosaur, Stegosaurus
 
@@ -701,11 +701,11 @@ The stegosaurus is one of the most distinctive-looking dinosaurs—its twin rows
 
 #### Stegosaurus
 
-**Ability scores** Str 10, Dex 18, Con 10, Int 2, Wis 12, Cha 10; **Ac** +6 natural armor; **Attack** tail (2d6); **Size** Med.; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
+**Ability scores** Str 10, Dex 18, Con 10, Int 2, Wis 12, Cha 10; **AC** +6 natural armor; **Attack** tail (2d6); **Size** Med.; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4.; **Ac** +3 natural armor; **Attack** tail (2d8 plus trip); **Level** 7th; **Size** Large
+**Ability scores** Str +8, Dex -2, Con +4.; **AC** +3 natural armor; **Attack** tail (2d8 plus trip); **Level** 7th; **Size** Large
 
 ### Dinosaur, Triceratops
 
@@ -744,11 +744,11 @@ A typical triceratops is 30 feet long and weighs 20,000 pounds.
 
 #### Triceratops
 
-**Ability scores** Str 10, Dex 13, Con 11, Int 2, Wis 12, Cha 7.; **Ac** +6 natural armor; **Attack** gore (1d8); **Size** Medium; **Speed** 30 ft.
+**Ability scores** Str 10, Dex 13, Con 11, Int 2, Wis 12, Cha 7.; **AC** +6 natural armor; **Attack** gore (1d8); **Size** Medium; **Speed** 30 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +3 natural armor; **Attack** gore (2d6); **Level** 7th; **Size** Large; **Special qualities** powerful charge.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +3 natural armor; **Attack** gore (2d6); **Level** 7th; **Size** Large; **Special qualities** powerful charge.
 
 ### Dinosaur, Tyrannosaurus
 
@@ -790,11 +790,11 @@ The tyrannosaurus is an apex predator that measures 40 feet long and weighs 14,0
 
 #### Tyrannosaurus
 
-**Ability scores** Str 14, Dex 16, Con 10, Int 2, Wis 15, Cha 10; **Ac** +4 natural armor; **Attack** bite (1d8); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
+**Ability scores** Str 14, Dex 16, Con 10, Int 2, Wis 15, Cha 10; **AC** +4 natural armor; **Attack** bite (1d8); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +3 natural armor; **Attack** bite (2d6); **Level** 7th; **Size** Large; **Special qualities** grab, powerful bite.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +3 natural armor; **Attack** bite (2d6); **Level** 7th; **Size** Large; **Special qualities** grab, powerful bite.
 
 ### Dog
 
@@ -902,7 +902,7 @@ Dolphins are social predators that hunt shallow seas and rivers in large family 
 
 #### Dolphin
 
-**Ability scores** Str 12, Dex 15, Con 13, Int 2, Wis 12, Cha 6; **Ac** +1 natural armor; **Attack** slam (1d4); **Size** Medium; **Special qualities** low-light vision, hold breath.; **Speed** swim 80 ft.
+**Ability scores** Str 12, Dex 15, Con 13, Int 2, Wis 12, Cha 6; **AC** +1 natural armor; **Attack** slam (1d4); **Size** Medium; **Special qualities** low-light vision, hold breath.; **Speed** swim 80 ft.
 
 ##### 4th-Level Advancement
 
@@ -943,11 +943,11 @@ The orca, or “killer whale,” is actually the largest species of dolphin. Adu
 
 #### Orca
 
-**Ability scores** Str 11, Dex 19, Con 10, Int 2, Wis 14, Cha 6; **Ac** +1 natural armor; **Attack** bite (1d6); **Size** Medium; **Special qualities** low-light vision, hold breath.; **Speed** swim 80 ft.
+**Ability scores** Str 11, Dex 19, Con 10, Int 2, Wis 14, Cha 6; **AC** +1 natural armor; **Attack** bite (1d6); **Size** Medium; **Special qualities** low-light vision, hold breath.; **Speed** swim 80 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 natural armor; **Attack** bite (1d8); **Level** 7th; **Size** Large; **Special qualities** blindsight 120 ft.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 natural armor; **Attack** bite (1d8); **Level** 7th; **Size** Large; **Special qualities** blindsight 120 ft.
 
 ### Doppelganger
 
