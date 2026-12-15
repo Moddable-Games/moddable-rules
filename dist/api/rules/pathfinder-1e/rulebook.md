@@ -7,7 +7,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook, the Bestiary, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the NPC Codex, the Technology Guide and Ultimate Campaign. Other Paizo books (Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
+**Scope note:** This hub covers the Core Rulebook, the Bestiary, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Monster Codex, the NPC Codex, the Technology Guide and Ultimate Campaign. Other Paizo books (Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
 
 </div>
 
@@ -141,6 +141,11 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Planar Adventures](rules/gmg-planar-adventures/) — Planar traits and the planes of the Great Beyond
 - [Sanity and Madness](rules/gmg-sanity-madness/) — Insanity and its cures
 - [Settlements](rules/gmg-settlements/) — Settlement statistics, qualities and sample settlements
+
+**Monster Codex**
+
+- Monster races, each with new rules, example stat blocks and encounters: [Boggards](rules/mc-boggards/) · [Bugbears](rules/mc-bugbears/) · [Drow](rules/mc-drow/) · [Duergar](rules/mc-duergar/) · [Fire Giants](rules/mc-fire-giants/) · [Frost Giants](rules/mc-frost-giants/) · [Ghouls](rules/mc-ghouls/) · [Gnolls](rules/mc-gnolls/) · [Goblins](rules/mc-goblins/) · [Hobgoblins](rules/mc-hobgoblins/) · [Kobolds](rules/mc-kobolds/) · [Lizardfolk](rules/mc-lizardfolk/) · [Ogres](rules/mc-ogres/) · [Orcs](rules/mc-orcs/) · [Ratfolk](rules/mc-ratfolk/) · [Sahuagin](rules/mc-sahuagin/) · [Serpentfolk](rules/mc-serpentfolk/) · [Troglodytes](rules/mc-troglodytes/) · [Trolls](rules/mc-trolls/) · [Vampires](rules/mc-vampires/)
+- [Modifying Monsters](rules/mc-modifying-monsters/) — Adding class levels, simple templates and quick adjustments
 
 **NPC Codex**
 

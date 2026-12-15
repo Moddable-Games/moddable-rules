@@ -599,3 +599,39 @@ JOBS["npc-codex"] = {
     "entities": [{"file": "monsters.json", "mapper": "creature", "entities": [(NPC, "creature")],
                   "link_pages": [p["slug"] for p in NPC_PAGES]}],
 }
+
+
+# --- Monster Codex ----------------------------------------------------------------------
+
+MC = "monster_codex"
+MC_CHAPTERS = {"boggards": "Boggards", "bugbears": "Bugbears", "drow": "Drow", "duergar": "Duergar",
+               "fire_giants": "Fire Giants", "frost_giants": "Frost Giants", "ghouls": "Ghouls", "gnolls": "Gnolls",
+               "goblins": "Goblins", "hobgoblins": "Hobgoblins", "kobolds": "Kobolds", "lizardfolk": "Lizardfolk",
+               "ogres": "Ogres", "orcs": "Orcs", "ratfolk": "Ratfolk", "sahuagin": "Sahuagin",
+               "serpentfolk": "Serpentfolk", "troglodytes": "Troglodytes", "trolls": "Trolls", "vampires": "Vampires"}
+MC_PAGES = [
+    apg_page(f"mc-{chapter.replace('_', '-')}", f"Monster Codex: {name}",
+             f"{name} from the Monster Codex: their society and tactics, new rules (feats, spells, items and more), a range of example {name.lower()} as full stat blocks, and sample encounters.",
+             (MC, chapter, ALL))
+    for chapter, name in MC_CHAPTERS.items()
+] + [
+    apg_page("mc-modifying-monsters", "Monster Codex: Modifying Monsters",
+             "The Monster Codex appendix on modifying monsters: adding class levels, simple templates and other quick adjustments.",
+             (MC, "appendix", ALL)),
+]
+MC_LINKS = [p["slug"] for p in MC_PAGES]
+
+JOBS["monster-codex"] = {
+    "pages": MC_PAGES,
+    "data": [{"file": "traps.json", "record_type": "trap",
+              "fields": ["cr", "trap_type", "perception", "disable_device", "trigger", "duration", "reset", "effect"],
+              "sections": [(MC, "kobolds", ALL, None)]}],
+    "entities": [
+        {"file": "monsters.json", "mapper": "creature", "entities": [(MC, "creature")], "link_pages": MC_LINKS},
+        {"file": "spells.json", "mapper": "spell", "entities": [(MC, "spell")], "link_pages": MC_LINKS},
+        {"file": "magic-items.json", "mapper": "item", "where": "magic", "entities": [(MC, "item")],
+         "fields": ["aura", "cl", "slot", "price", "weight"], "link_pages": MC_LINKS},
+        {"file": "equipment.json", "mapper": "item", "where": "mundane", "entities": [(MC, "item")],
+         "fields": ["price", "weight"], "link_pages": MC_LINKS},
+    ],
+}

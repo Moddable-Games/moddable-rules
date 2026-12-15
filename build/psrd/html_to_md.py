@@ -296,6 +296,8 @@ def prepare(fragment):
     fragment = fragment or ""
     for wrong, right in MARKUP_FIXES.items():
         fragment = fragment.replace(wrong, right)
+    # Inline tags the source escaped twice (Monster Codex: "&lt;i&gt;Bestiary&lt;/i&gt;").
+    fragment = re.sub(r"&lt;(/?(?:i|b|em|strong))&gt;", r"<\1>", fragment)
     return re.sub(r"&(mdash|ndash|times|frac12|frac14|frac34)(?![;a-z])", r"&\1;", fragment)
 
 
