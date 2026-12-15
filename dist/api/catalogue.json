@@ -5,7 +5,7 @@
     "totalVariants": 296,
     "totalComponentGames": 40,
     "totalPages": 185,
-    "totalOracleTables": 458,
+    "totalOracleTables": 520,
     "totalDataFiles": 53,
     "byType": {
       "standalone": 3,
@@ -4397,7 +4397,7 @@
         "spells",
         "traps"
       ],
-      "oracleCount": 0,
+      "oracleCount": 62,
       "sections": [
         "Pathfinder 1st Edition"
       ],
@@ -4405,7 +4405,8 @@
         "rulebook": "/api/rules/pathfinder-1e/rulebook.md",
         "meta": "/api/rules/pathfinder-1e/meta.json",
         "pages": "/api/rules/pathfinder-1e/pages/",
-        "data": "/api/rules/pathfinder-1e/data/"
+        "data": "/api/rules/pathfinder-1e/data/",
+        "oracles": "/api/rules/pathfinder-1e/oracles.json"
       }
     },
     {

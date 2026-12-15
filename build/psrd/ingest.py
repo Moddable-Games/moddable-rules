@@ -20,8 +20,9 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
-from render import find, plain_text, render, stat_line, misc_lines  # noqa: E402
-from html_to_md import decode, html_to_md  # noqa: E402
+import render as render_module  # noqa: E402
+from render import DIE, find, plain_text, render, roll_range  # noqa: E402
+from html_to_md import decode, html_to_md, parse_tables  # noqa: E402
 import jobs  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -88,6 +89,8 @@ def write_page(page, source_root):
 def records(section, record_type, category=None):
     """Yield (category, record) for every typed record under a section."""
     for child in section.get("sections") or []:
+        if (child.get("name") or "").strip() in render_module.EXCLUDED:
+            continue
         if child.get("type") == record_type:
             yield category, child
         else:
@@ -140,18 +143,111 @@ def write_data(spec, source_root, pages):
     return target, len(rows)
 
 
+GRADES = ("Minor", "Medium", "Major")
+GENERIC = {"description", "d%", "%"}
+
+
+def table_title(table, trail):
+    """A table's own caption, else the nearest section name that says what it is."""
+    if table["caption"]:
+        return re.sub(r"^Table:\s*", "", table["caption"])
+    for name in reversed(trail):
+        if name.lower() not in GENERIC and not DIE.match(name):
+            return re.sub(r"^Table:\s*", "", name)
+    return "Table"
+
+
+def roll_tables(section, trail=()):
+    """Yield (title, trail, roll type, header, rows) for every roll table under a section.
+
+    A table rolls if its first column is a die (d%, d20...). A table whose
+    leading columns are Minor / Medium / Major holds one roll range per grade,
+    and yields one table per grade.
+    """
+    name = (section.get("name") or "").strip()
+    if name in render_module.EXCLUDED:
+        return
+    trail = trail + ((name,) if name else ())
+    for table in parse_tables(section.get("body")):
+        header = [plain_text(h).strip() for h in table["header"]]
+        if not header:
+            continue
+        title = table_title(table, trail)
+        if DIE.match(header[0]):
+            yield title, trail, "d%" if header[0] == "%" else header[0], header, table["rows"], table["notes"]
+            continue
+        grades = [h for h in header if h in GRADES]
+        if grades and header[:len(grades)] == grades:
+            rest = header[len(grades):]
+            for index, grade in enumerate(grades):
+                rows = [[row[index]] + row[len(grades):] for row in table["rows"]]
+                yield f"{title} ({grade})", trail, "d%", ["d%"] + rest, rows, table["notes"]
+    for child in section.get("sections") or []:
+        yield from roll_tables(child, trail)
+
+
+def write_oracles(spec, source_root, pages):
+    tables = []
+    for book, chapter, path in spec["sections"]:
+        section = find(load_chapter(source_root, book, chapter), path)
+        page = page_for(pages, book, chapter, path)
+        for title, trail, roll_type, header, rows, notes in roll_tables(section):
+            entries = []
+            for row in rows:
+                span = roll_range(row[0])
+                if not span or not any(row[1:]):
+                    continue
+                entry = {"min": span[0], "max": span[1], "result": row[1]}
+                # Further columns (price, CP, ego modifier...) keep their own names.
+                for column, value in zip(header[2:], row[2:]):
+                    if value and value not in ("—", "-"):
+                        entry[slugify(re.sub(r"<sup>.*?</sup>", "", column))] = value
+                entries.append(entry)
+            if not entries:
+                continue
+            tables.append({
+                "id": slugify(title).replace("_", "-"),
+                "name": title,
+                "section": " > ".join(re.sub(r"^Table:\s*", "", t) for t in trail),
+                "roll_type": roll_type,
+                "page": page,
+                "entries": entries,
+                **({"notes": notes} if notes else {}),
+            })
+    # Ids must be unique for tools to address a table.
+    seen = {}
+    for table in tables:
+        count = seen.get(table["id"], 0)
+        seen[table["id"]] = count + 1
+        if count:
+            table["id"] = f"{table['id']}-{count + 1}"
+    document = {key: spec[key] for key in ("name", "usage_note")}
+    document.update({"game": "pathfinder-1e", "licence": "OGL 1.0a",
+                     "attribution": spec["attribution"], "tables": tables})
+    os.makedirs(os.path.join(GAME, "oracles"), exist_ok=True)
+    target = os.path.join(GAME, "oracles", spec["file"])
+    with open(target, "w") as f:
+        json.dump(document, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    return target, len(tables)
+
+
 def main():
     if len(sys.argv) < 3:
         sys.exit(__doc__)
     source_root = sys.argv[1]
     for job_name in sys.argv[2:]:
         job = jobs.JOBS[job_name]
+        render_module.EXCLUDED = set(job.get("exclude", []))
         for page in job.get("pages", []):
             target, size = write_page(page, source_root)
             print(f"  page {os.path.relpath(target, ROOT)}  {size:,} chars")
         for spec in job.get("data", []):
             target, count = write_data(spec, source_root, job.get("pages", []))
             print(f"  data {os.path.relpath(target, ROOT)}  {count} records")
+        for spec in job.get("oracles", []):
+            target, count = write_oracles(spec, source_root, job.get("pages", []))
+            print(f"  oracles {os.path.relpath(target, ROOT)}  {count} tables")
 
 
 if __name__ == "__main__":

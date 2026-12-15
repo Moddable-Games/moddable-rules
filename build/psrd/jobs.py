@@ -85,6 +85,18 @@ JOBS = {
                              (CR, MI, ["Specific Cursed Items"]), (CR, MI, ["Artifacts"])],
             },
         ],
+        "oracles": [
+            {
+                "file": "magic-item-generation.json",
+                "name": "Pathfinder 1e: Random Magic Item Generation",
+                "usage_note": "The Core Rulebook's d% tables for generating magic items. Roll on the table for the item type (armor, weapons, potions, rings, rods, scrolls, staves, wands or wondrous items) at the minor, medium or major grade; special ability tables chain from the armor and weapon results. Full item descriptions are on the Magic Items pages.",
+                "attribution": "Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Open Game Content under OGL 1.0a; see the hub's Open Game License appendix.",
+                "sections": [(CR, MI, [s]) for s in ("Magic Items", "Armor", "Weapons", "Potions", "Rings", "Rods",
+                                                     "Scrolls", "Staves", "Wands", "Wondrous Items",
+                                                     "Intelligent Items", "Cursed Items",
+                                                     "Specific Cursed Items")],
+            },
+        ],
         "data": [
             {
                 "file": "magic-items.json",

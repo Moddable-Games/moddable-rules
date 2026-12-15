@@ -265,6 +265,25 @@
         "description": "description"
       },
       "linkPath": "rules/skills/"
+    },
+    {
+      "id": "magic-item-generation",
+      "label": "Magic Item Generation",
+      "file": "../oracles/magic-item-generation.json",
+      "color": "#8e44ad",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
     }
   ],
   "chargen": {

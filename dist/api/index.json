@@ -22,7 +22,7 @@
     },
     {
       "path": "/api/oracles.json",
-      "description": "All oracle tables (6 games)",
+      "description": "All oracle tables (7 games)",
       "type": "json"
     },
     {
@@ -756,6 +756,11 @@
       "type": "json"
     },
     {
+      "path": "/api/rules/pathfinder-1e/oracles.json",
+      "description": "Pathfinder 1st Edition (PFSRD) oracle tables (62)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/pathfinder-1e/pages/",
       "description": "Pathfinder 1st Edition (PFSRD) sub-pages (47)",
       "type": "directory"
@@ -1022,7 +1027,7 @@
     "totalVariants": 296,
     "totalComponentGames": 40,
     "totalPages": 185,
-    "totalOracleTables": 458,
+    "totalOracleTables": 520,
     "totalDataFiles": 53,
     "byType": {
       "standalone": 3,

@@ -85,6 +85,7 @@ class Converter(HTMLParser):
         self.table = None         # dict while inside a table
         self.cell = None          # list of inline pieces while inside a cell
         self.in_sup = False
+        self.tables = []          # parsed tables, kept for data extraction
 
     # --- inline text -------------------------------------------------------
     def emit(self, text):
@@ -178,6 +179,7 @@ class Converter(HTMLParser):
             self.table[section].append(row)
             self.table["row"] = None
         elif tag == "table" and self.table is not None:
+            self.tables.append(self.table)
             self.blocks.append(render_table(self.table))
             self.table = None
 
@@ -204,3 +206,26 @@ def html_to_md(fragment):
     converter.feed(re.sub(r"&(mdash|ndash|times|frac12|frac14|frac34)(?![;a-z])", r"&\1;", fragment or ""))
     converter.close()
     return converter.result()
+
+
+def parse_tables(fragment):
+    """Every table in a fragment as {caption, header, rows}, cells as markdown."""
+    converter = Converter()
+    converter.feed(re.sub(r"&(mdash|ndash|times|frac12|frac14|frac34)(?![;a-z])", r"&\1;", fragment or ""))
+    converter.close()
+    parsed = []
+    for table in converter.tables:
+        rows = table["head"] + table["body"]
+        if not rows:
+            continue
+        width = max(sum(span for _, span, _ in row) for row in rows)
+        if table["head"]:
+            header = [" ".join(h[i] for h in (expand(r, width) for r in table["head"]) if h[i]).strip()
+                      for i in range(width)]
+            body = table["body"]
+        else:
+            header, body = expand(table["body"][0], width), table["body"][1:]
+        notes = [" ".join(text for text, _, _ in row if text) for row in table["foot"]]
+        parsed.append({"caption": table["caption"], "header": header,
+                       "rows": [expand(r, width) for r in body], "notes": [n for n in notes if n]})
+    return parsed

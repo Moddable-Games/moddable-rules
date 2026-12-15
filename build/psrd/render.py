@@ -40,6 +40,11 @@ FIELD_ORDER = {
 }
 
 
+# Section names left out of every page, record list and oracle: set per job,
+# for content that is the publisher's Product Identity (OGL Section 7).
+EXCLUDED = set()
+
+
 def label(field):
     return LABELS.get(field, field.replace("_", " ").capitalize())
 
@@ -98,6 +103,8 @@ def render(section, level, skip_names=(), in_record=False):
         out.append(body)
     for child in section.get("sections") or []:
         child_name = (child.get("name") or "").strip()
+        if child_name in EXCLUDED:
+            continue
         # A record's own "Description" heading adds nothing under the record's name.
         inside = in_record or typed
         if typed and child_name.lower() == "description":
@@ -122,3 +129,15 @@ def find(section, path):
 def plain_text(markdown):
     """Strip emphasis for data fields that are read as plain prose."""
     return re.sub(r"\*{1,2}([^*]+)\*{1,2}", r"\1", markdown)
+
+
+DIE = re.compile(r"^(d%|%|d\d+)$")
+
+
+def roll_range(text):
+    """'01-20' -> (1, 20); '96-100' -> (96, 100); '07' -> (7, 7); '00' -> (100, 100)."""
+    numbers = [int(n) for n in re.findall(r"\d+", text)]
+    if not numbers:
+        return None
+    numbers = [100 if n == 0 and len(text.strip()) == 2 else n for n in numbers]
+    return numbers[0], numbers[-1]
