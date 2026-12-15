@@ -1656,7 +1656,15 @@
           "yellow",
           "green",
           "blue"
-        ]
+        ],
+        "render": {
+          "seatTurns": [
+            0,
+            "3/4",
+            "1/2",
+            "1/4"
+          ]
+        }
       },
       "diagram": {
         "svg": "games/pachisi/diagrams/svg/standard-board.svg",
@@ -1774,6 +1782,14 @@
           "green",
           "blue"
         ],
+        "render": {
+          "seatTurns": [
+            0,
+            "3/4",
+            "1/2",
+            "1/4"
+          ]
+        },
         "plugins": {
           "pachisi": {
             "throw": {
