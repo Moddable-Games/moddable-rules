@@ -295,7 +295,7 @@ If an improvement says you can upgrade it into another improvement, you can do s
 
 This line gives the cost in BP to build the terrain improvement.
 
-##### Aqueduct*
+##### Aqueduct\*
 
 An Aqueduct brings water from alpine lakes and rivers to lowland cities where water is scarce or insufficient for the local populace. A finished series of Aqueduct hexes must connect to a hill or mountain hex (with a river or lake) on one end and a settlement on the other end; otherwise, you do not gain its benefit.
 
@@ -311,7 +311,7 @@ Loyalty+1, Stability +1, allows settlement to build water-dependent buildings.
 
 As a Road, except the cost is not doubled for hexes with rivers (see the Terrain and Terrain Improvements table).
 
-##### Bridge*
+##### Bridge\*
 
 A Bridge allows your Road hexes to cross rivers.
 
@@ -319,7 +319,7 @@ A Bridge allows your Road hexes to cross rivers.
 
 When you build a Road in a hex that contains a river, the doubled coast of the Road includes the cost of bridges needed to cross the river. You don't need to build a Bridge as a separate unit; it's listed here for reference only.
 
-##### Canal*
+##### Canal\*
 
 A Canal is an artificial waterway that allows barge traffic to haul heavy commodities.
 
@@ -335,7 +335,7 @@ Settlements in a hex with a Canal treat the hex as if it had a river.
 
 Twice the cost of a Road (see the Terrain and Terrain Improvements table).
 
-##### Farm*
+##### Farm\*
 
 A Farm helps feed your kingdom.
 
@@ -351,7 +351,7 @@ Consumption decreases by 2 BP.
 
 See the Terrain and Terrain Improvements table.
 
-##### Fishery*
+##### Fishery\*
 
 A Fishery is like a Farm, except it provides abundant fish rather than planted crops.
 
@@ -367,7 +367,7 @@ Consumption decreases by 1 BP.
 
 4 BP.
 
-##### Fort*
+##### Fort\*
 
 A Fort is a walled encampment for military forces outside a settlement. You can upgrade a Watchtower to a Fort (Unrest decreases when you do so, just as if you had built the Fort from scratch).
 
@@ -383,7 +383,7 @@ Stability +2, Defense +4, increase Consumption by 1 BP; Unrest decreases by 1 wh
 
 24 BP.
 
-##### Highway*
+##### Highway\*
 
 A highway is a paved and well-maintained version of a Road. You may upgrade a Road into a Highway. You must have a kingdom of Size 26 or greater to build a Highway.
 
@@ -431,7 +431,7 @@ Stability +1, earn +1 BP per turn when collecting taxes during the Income phase.
 
 6 BP.
 
-##### Road*
+##### Road\*
 
 A Road speeds travel through your kingdom and promotes trade. You can upgrade a Road to a Highway.
 
@@ -463,7 +463,7 @@ Stability +1, earn +1 BP per turn when collecting taxes during the Income phase.
 
 3 BP.
 
-##### Watchtower*
+##### Watchtower\*
 
 A Watchtower flies your flag, is a safe place for your patrols, and establishes your power on the frontier. A Watchtower cannot share a hex with a Fort or another Watchtower.
 

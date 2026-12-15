@@ -39,29 +39,61 @@ def tidy_inline(text):
     return re.sub(r" {2,}", " ", text).strip()
 
 
-def expand(row, width):
-    """Lay a row of (text, colspan, is_header) cells out over `width` columns."""
-    cells = []
-    for text, span, _ in row:
-        cells.append(text)
-        cells.extend([""] * (span - 1))
-    return (cells + [""] * width)[:width]
+def layout(rows, repeat_spans):
+    """Place cells on a grid, honouring colspan and rowspan.
+
+    Returns full-width rows of text. A cell spanning several rows repeats its
+    text in each when `repeat_spans` (body rows: no value goes missing), and
+    appears only in its first row otherwise (header rows, which are merged
+    column by column and would otherwise read "Level Level").
+    """
+    grid, carried = [], {}   # carried: column -> (text, rows still to fill)
+    for row in rows:
+        line, column, cells = {}, 0, list(row)
+        while cells or any(c >= column for c in carried):
+            if column in carried:
+                text, remaining = carried.pop(column)
+                line[column] = text if repeat_spans else ""
+                if remaining > 1:
+                    carried[column] = (text, remaining - 1)
+                column += 1
+                continue
+            if not cells:
+                column += 1
+                continue
+            text, colspan, _, rowspan = cells.pop(0)
+            for offset in range(colspan):
+                line[column + offset] = text if offset == 0 else ""
+                if rowspan > 1:
+                    carried[column + offset] = (text if offset == 0 else "", rowspan - 1)
+            column += colspan
+        grid.append(line)
+    width = max((max(line) + 1 for line in grid if line), default=0)
+    return [[line.get(i, "") for i in range(width)] for line in grid]
+
+
+def pad(rows, width):
+    return [(row + [""] * width)[:width] for row in rows]
+
+
+def split_table(table):
+    """(header, body rows) for a parsed table, both laid out at one width."""
+    head = layout(table["head"], repeat_spans=False)
+    body = layout(table["body"], repeat_spans=True)
+    width = max([len(r) for r in head + body] or [0])
+    head, body = pad(head, width), pad(body, width)
+    if head:
+        header = [" ".join(h[i] for h in head if h[i]).strip() for i in range(width)]
+    else:
+        header, body = body[0], body[1:]
+    return header, body
 
 
 def render_table(table):
-    rows = table["head"] + table["body"]
-    if not rows:
+    if not (table["head"] or table["body"]):
         return None
-    width = max(sum(span for _, span, _ in row) for row in rows)
-
-    if table["head"]:
-        # Several header rows (a group heading over sub-columns) merge per column.
-        header_rows = [expand(r, width) for r in table["head"]]
-        header = [" ".join(h[i] for h in header_rows if h[i]).strip() for i in range(width)]
-        body = table["body"]
-    else:
-        header = expand(table["body"][0], width)
-        body = table["body"][1:]
+    header, body = split_table(table)
+    width = len(header)
 
     lines = []
     if table["caption"]:
@@ -69,9 +101,9 @@ def render_table(table):
     lines.append("| " + " | ".join(header) + " |")
     lines.append("|" + "---|" * width)
     for row in body:
-        lines.append("| " + " | ".join(expand(row, width)) + " |")
+        lines.append("| " + " | ".join(row) + " |")
     for row in table["foot"]:
-        note = " ".join(text for text, _, _ in row if text)
+        note = " ".join(cell[0] for cell in row if cell[0])
         if note:
             lines += ["", note]
     return "\n".join(lines)
@@ -137,6 +169,7 @@ class Converter(HTMLParser):
         elif tag in ("td", "th") and self.table is not None:
             self.cell = []
             self.cell_span = int(attrs.get("colspan") or 1)
+            self.cell_rows = int(attrs.get("rowspan") or 1)
             self.cell_is_header = tag == "th"
 
     def handle_endtag(self, tag):
@@ -175,7 +208,7 @@ class Converter(HTMLParser):
             self.cell = None
         elif tag in ("td", "th") and self.table is not None and self.cell is not None:
             text = tidy_inline(clean("".join(self.cell))).replace("|", "\\|")
-            self.table["row"].append((text, self.cell_span, self.cell_is_header))
+            self.table["row"].append((text, self.cell_span, self.cell_is_header, self.cell_rows))
             self.cell = None
         elif tag == "tr" and self.table is not None and self.table["row"] is not None:
             row = self.table["row"]
@@ -234,17 +267,10 @@ def parse_tables(fragment):
     converter.close()
     parsed = []
     for table in converter.tables:
-        rows = table["head"] + table["body"]
-        if not rows:
+        if not (table["head"] or table["body"]):
             continue
-        width = max(sum(span for _, span, _ in row) for row in rows)
-        if table["head"]:
-            header = [" ".join(h[i] for h in (expand(r, width) for r in table["head"]) if h[i]).strip()
-                      for i in range(width)]
-            body = table["body"]
-        else:
-            header, body = expand(table["body"][0], width), table["body"][1:]
-        notes = [" ".join(text for text, _, _ in row if text) for row in table["foot"]]
+        header, body = split_table(table)
+        notes = [" ".join(cell[0] for cell in row if cell[0]) for row in table["foot"]]
         parsed.append({"caption": table["caption"], "header": header,
-                       "rows": [expand(r, width) for r in body], "notes": [n for n in notes if n]})
+                       "rows": body, "notes": [n for n in notes if n]})
     return parsed

@@ -242,7 +242,7 @@ Your army holds some ranged units in reserve to attack a target enemy army durin
 
 Your army has specialists who can disrupt enemy spellcasting. Increase its DV by 4 against armies with the spellcasting ability.
 
-##### Standard*
+##### Standard\*
 
 Your army's attacks have no additional modifiers to its OM, DV, or damage.
 
@@ -250,7 +250,7 @@ Your army's attacks have no additional modifiers to its OM, DV, or damage.
 
 Your army is skilled at taunting its opponents, provoking stupid mistakes and overconfidence in battle. The target army must attempt a Morale check (DC = 10 + your army's ACR) at the start of each Melee or Ranged phase; failure means it reduces its OM and DV against your army by 2 for that phase. If the target army succeeds at two of these Morale checks, it's immune to this tactic for the remainder of the battle.
 
-##### Withdraw*
+##### Withdraw\*
 
 Your army tries to escape from all armies attacking it. The army attempts an opposed Morale check against each army attacking it to maintain discipline (any army may voluntarily fail this check), but doesn't need to attempt the usual Morale check to change tactics when switching to withdraw. If all of these checks are successful, your army may withdraw from the battlefield or treat the phase as a Ranged phase. If only some are successful, you may withdraw or treat the phase as a Ranged phase, but enemy armies in the battle may attack you as if you were in Melee. Whether or not the checks are successful, reduce your army's OM and DV by 2 for the rest of this phase.
 

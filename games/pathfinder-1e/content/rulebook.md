@@ -51,7 +51,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook, the Bestiary and Ultimate Campaign. Other Paizo books (Advanced Player's Guide, Advanced Race Guide, Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: Ultimate Campaign's religion traits and deity table are omitted, and three worked examples set in a named town say "the town" instead.
+**Scope note:** This hub covers the Core Rulebook, the Bestiary, the Advanced Player's Guide and Ultimate Campaign. Other Paizo books (Advanced Race Guide, Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table and the Advanced Player's Guide's sample campaign traits are omitted, and worked examples set in a named town say "the town" instead.
 
 </div>
 
@@ -134,6 +134,28 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 
 - [Bestiary](rules/bestiary/) — All 336 core monsters: CR, type, and size at a glance
 
+**Advanced Player's Guide**
+
+- [Races: Advanced Player's Guide](rules/apg-races/) — Racial attitudes, alternate racial traits and favored class options for the core races
+- [Alchemist](rules/apg-alchemist/) — Bombs, mutagens, extracts and discoveries
+- [Cavalier](rules/apg-cavalier/) — Orders, challenges and mounted combat
+- [Inquisitor](rules/apg-inquisitor/) — Judgments, bane and inquisitions
+- [Oracle](rules/apg-oracle/) — Mysteries, revelations and curses
+- [Summoner](rules/apg-summoner/) — The eidolon and its evolutions
+- [Witch](rules/apg-witch/) — Hexes, patrons and the witch's familiar
+- [Antipaladin](rules/apg-antipaladin/) — The paladin's evil counterpart, as an alternate class
+- [Prestige Classes: Advanced Player's Guide](rules/apg-prestige-classes/) — Battle herald, holy vindicator, horizon walker, master chymist, master spy, nature warden, rage prophet, stalwart defender
+- [Class Options: Barbarian, Bard and Cleric](rules/apg-class-options-1/) — New options and archetypes for the barbarian, bard and cleric
+- [Class Options: Druid, Fighter and Monk](rules/apg-class-options-2/) — New options and archetypes for the druid, fighter and monk
+- [Class Options: Paladin, Ranger and Rogue](rules/apg-class-options-3/) — New options and archetypes for the paladin, ranger and rogue
+- [Class Options: Sorcerer and Wizard](rules/apg-class-options-4/) — New bloodlines, schools and discoveries for the sorcerer and wizard
+- [Feats: Advanced Player's Guide](rules/apg-feats/) — Every Advanced Player's Guide feat, teamwork feats included
+- [Equipment: Advanced Player's Guide](rules/apg-gear/) — New weapons, armor, goods and services
+- [Magic Items: Advanced Player's Guide](rules/apg-magic-items/) — New armor and weapon abilities, specific arms, rings, rods and staves
+- [Wondrous Items, Cursed Items and Artifacts: Advanced Player's Guide](rules/apg-wondrous-items/) — New wondrous items, cursed items and artifacts
+- [Combat Maneuvers and Hero Points](rules/apg-new-rules/) — New combat maneuvers and the hero point system
+- [Traits: Advanced Player's Guide](rules/apg-traits/) — The trait system with its combat, faith, magic, social, race and regional traits
+
 **Ultimate Campaign**
 
 - [Downtime](rules/downtime/) — Capital, earning and spending it, downtime phases and activities
@@ -173,13 +195,14 @@ Structured JSON, sourced from `devonjones/PSRD-Data` (OGL 1.0a).
 - [skills.json](../../games/pathfinder-1e/data/skills.json) — All 26 skills with key ability and training requirements
 - [classes.json](../../games/pathfinder-1e/data/classes.json) — All 11 core classes with hit die, BAB, saves, and skill ranks
 - [conditions.json](../../games/pathfinder-1e/data/conditions.json) — All 34 standardized conditions
-- [feats.json](../../games/pathfinder-1e/data/feats.json) — All 173 core feats (combat, general, metamagic, critical, item creation)
-- [spells.json](../../games/pathfinder-1e/data/spells.json) — All 623 core spells with school, classes, components, and descriptions
+- [feats.json](../../games/pathfinder-1e/data/feats.json) — Every feat from the Core Rulebook and Advanced Player's Guide, with prerequisites, benefit, normal and special, linked to its entry
+- [spells.json](../../games/pathfinder-1e/data/spells.json) — Every spell from the Core Rulebook and Advanced Player's Guide with school, class levels, components and full description
 - [equipment.json](../../games/pathfinder-1e/data/equipment.json) — All 241 items (weapons, armor, gear, mounts, services)
 - [magic-items.json](../../games/pathfinder-1e/data/magic-items.json) — Every core magic item with aura, caster level, slot, price, construction requirements, full description and a link to its entry
 - [traps.json](../../games/pathfinder-1e/data/traps.json) — Every sample trap with CR, type, DCs, trigger, reset and effect
 - [afflictions.json](../../games/pathfinder-1e/data/afflictions.json) — Every sample curse, disease and poison with save, onset, frequency, effect and cure
-- [traits.json](../../games/pathfinder-1e/data/traits.json) — Ultimate Campaign traits and drawbacks by category
+- [traits.json](../../games/pathfinder-1e/data/traits.json) — Traits and drawbacks by category, from the Advanced Player's Guide and Ultimate Campaign
+- [archetypes.json](../../games/pathfinder-1e/data/archetypes.json) — Class archetypes, with the class each belongs to
 - [kingdom-buildings.json](../../games/pathfinder-1e/data/kingdom-buildings.json) — Every settlement building with BP cost, lots, kingdom and settlement modifiers
 - [armies.json](../../games/pathfinder-1e/data/armies.json) — Every sample army with ACR, DV, OM, hit points, tactics and special abilities
 - [downtime-resources.json](../../games/pathfinder-1e/data/downtime-resources.json) — Downtime buildings, organizations, rooms, teams and managers with earnings, cost and time

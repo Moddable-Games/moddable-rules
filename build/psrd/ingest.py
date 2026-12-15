@@ -25,6 +25,7 @@ import render as render_module  # noqa: E402
 from render import DIE, find, plain_text, render, roll_range  # noqa: E402
 from html_to_md import decode, html_to_md, parse_tables  # noqa: E402
 import jobs  # noqa: E402
+from entities import MAPPERS, load_records  # noqa: E402
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 GAME = os.path.join(ROOT, "games", "pathfinder-1e")
@@ -32,6 +33,16 @@ GAME = os.path.join(ROOT, "games", "pathfinder-1e")
 
 def slugify(name):
     return re.sub(r"[^a-z0-9]+", "_", name.lower()).strip("_")
+
+
+ENTITY = "@entity"      # one record file, rendered as the page itself
+ENTITIES = "@entities"  # every record in a folder, each under its own heading
+
+
+def load_entity(source_root, book, relpath):
+    """One record file, e.g. ("advanced_players_guide", "@entity", "class/base/witch")."""
+    with open(os.path.join(source_root, book, f"{relpath}.json")) as f:
+        return json.load(f)
 
 
 def load_chapter(source_root, book, chapter):
@@ -51,7 +62,7 @@ def heading_anchors(markdown):
         match = re.match(r"^#{1,6} (.+)$", line)
         if not match:
             continue
-        text = re.sub(r"\*", "", match.group(1)).strip()
+        text = match.group(1).replace("\\*", "*").strip()
         slug = re.sub(r"[^\w\s-]", "", text.lower(), flags=re.ASCII)
         slug = re.sub(r"-+", "-", re.sub(r"\s+", "-", slug)).strip("-") or "heading"
         count = seen.get(slug, 0)
@@ -98,6 +109,17 @@ def write_page(page, source_root):
     ]
     with page_excludes(page):
         for book, chapter, path in page["sections"]:
+            if chapter == ENTITIES:
+                # Every record in a book's entity folder, A to Z.
+                for record in load_records(source_root, book, path):
+                    if record["name"].strip() not in render_module.EXCLUDED:
+                        parts += ["", render(record, 3)]
+                continue
+            if chapter == ENTITY:
+                # A whole record (a class, say) whose name is the page title.
+                record = load_entity(source_root, book, path)
+                parts += ["", render(record, 2, skip_names=(record["name"],))]
+                continue
             section = find(load_chapter(source_root, book, chapter), path)
             parts += ["", render(section, 3)]
     text = "\n".join(parts).rstrip() + "\n"
@@ -110,8 +132,9 @@ def write_page(page, source_root):
 
 def records(section, record_type, category=None):
     """Yield (category, record) for every typed record under a section."""
+    parent = (section.get("name") or "").strip()
     for child in section.get("sections") or []:
-        if (child.get("name") or "").strip() in render_module.EXCLUDED:
+        if render_module.excluded(parent, (child.get("name") or "").strip()):
             continue
         if child.get("type") in record_type:
             yield category, child
@@ -163,10 +186,66 @@ def write_data(spec, source_root, pages):
             row["source"] = record.get("source")
             rows.append(row)
     target = os.path.join(GAME, "data", spec["file"])
+    return merge_by_source(target, rows), len(rows)
+
+
+def anchors_on_disk(slug):
+    path = os.path.join(GAME, "content", "rules", f"{slug}.md")
+    if slug in PAGE_ANCHORS:
+        return PAGE_ANCHORS[slug]
+    if os.path.exists(path):
+        return heading_anchors(open(path).read())
+    return {}
+
+
+def write_entities(spec, source_root):
+    """Records from books' entity folders, mapped onto a shared data file.
+
+    Each record links to the first of `link_pages` that has a heading with its
+    name. `replaces_sources` drops records an earlier process wrote under
+    another source label, so a regenerated book does not appear twice.
+    """
+    mapper = MAPPERS[spec["mapper"]]
+    pages = [(slug, {k: list(v) for k, v in anchors_on_disk(slug).items()})
+             for slug in spec.get("link_pages", [])]
+    rows = []
+    for book, folder in spec["entities"]:
+        for record in load_records(source_root, book, folder):
+            if (record.get("name") or "").strip() in render_module.EXCLUDED:
+                continue
+            row = mapper(record)
+            for slug, anchors in pages:
+                ids = anchors.get(record["name"].strip())
+                if ids:
+                    row["page"], row["anchor"] = slug, ids.pop(0)
+                    break
+            rows.append(row)
+    target = os.path.join(GAME, "data", spec["file"])
+    legacy = set(spec.get("replaces_sources", []))
+    if legacy and os.path.exists(target):
+        with open(target) as f:
+            kept = [r for r in json.load(f) if r.get("source") not in legacy]
+        with open(target, "w") as f:
+            json.dump(kept, f)
+    return merge_by_source(target, rows), len(rows)
+
+
+def merge_by_source(target, rows):
+    """Write rows into a data file shared by several books.
+
+    Records from the books these rows come from are replaced; records from
+    every other book are kept, in their original order. Re-running one book's
+    job therefore never disturbs another's.
+    """
+    sources = {row.get("source") for row in rows}
+    kept = []
+    if os.path.exists(target):
+        with open(target) as f:
+            kept = [r for r in json.load(f) if r.get("source") not in sources]
     with open(target, "w") as f:
-        json.dump(rows, f, indent=2, ensure_ascii=False)
+        json.dump(kept + rows, f, indent=2, ensure_ascii=False)
         f.write("\n")
-    return target, len(rows)
+    return target
 
 
 GRADES = ("Minor", "Medium", "Major")
@@ -209,6 +288,8 @@ def roll_tables(section, trail=()):
                 rows = [[row[index]] + row[len(grades):] for row in table["rows"]]
                 yield f"{title} ({grade})", trail, "d%", ["d%"] + rest, rows, table["notes"]
     for child in section.get("sections") or []:
+        if render_module.excluded(name, (child.get("name") or "").strip()):
+            continue
         yield from roll_tables(child, trail)
 
 
@@ -273,6 +354,9 @@ def main():
             print(f"  page {os.path.relpath(target, ROOT)}  {size:,} chars")
         for spec in job.get("data", []):
             target, count = write_data(spec, source_root, job.get("pages", []))
+            print(f"  data {os.path.relpath(target, ROOT)}  {count} records")
+        for spec in job.get("entities", []):
+            target, count = write_entities(spec, source_root)
             print(f"  data {os.path.relpath(target, ROOT)}  {count} records")
         for spec in job.get("oracles", []):
             target, count = write_oracles(spec, source_root, job.get("pages", []))

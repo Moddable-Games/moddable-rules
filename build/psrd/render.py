@@ -13,7 +13,7 @@ from html_to_md import decode, html_to_md
 
 # Fields that are structure, not statistics.
 STRUCTURAL = {"name", "url", "source", "type", "subtype", "body", "sections", "abbrev",
-              "misc", "description", "id"}
+              "misc", "description", "id", "image", "alt"}  # alt text names iconic characters
 
 # How a stat field is labelled in a stat block. Unlisted fields are title-cased.
 LABELS = {
@@ -22,6 +22,7 @@ LABELS = {
     "resource_create": "Create", "resource_limit": "Limit", "magic_items": "Magic Items",
     "cr": "CR", "trap_type": "Type", "disable_device": "Disable Device", "contracted": "Type",
     "initial_effect": "Initial Effect", "secondary_effect": "Secondary Effect",
+    "hit_die": "Hit Die",
 }
 
 # The order fields appear in, per record type. Fields not listed follow, sorted.
@@ -31,6 +32,7 @@ FIELD_ORDER = {
                          "upgrade_to", "magic_items", "settlement", "special", "resource_limit"],
     "army": ["xp", "alignment", "size", "creature_type", "hp", "acr", "dv", "om",
              "tactics", "resources", "special", "speed", "consumption", "note"],
+    "class": ["hit_die", "alignment"],
     "trap": ["cr", "trap_type", "perception", "disable_device", "trigger", "duration",
              "reset", "effect"],
     "affliction": ["contracted", "save", "onset", "frequency", "initial_effect", "effect",
@@ -43,6 +45,11 @@ FIELD_ORDER = {
 # Section names left out of every page, record list and oracle: set per job,
 # for content that is the publisher's Product Identity (OGL Section 7).
 EXCLUDED = set()
+
+
+def excluded(parent_name, child_name):
+    """Excluded by name, or by "Parent > Child" where a name alone is ambiguous."""
+    return child_name in EXCLUDED or f"{parent_name} > {child_name}" in EXCLUDED
 
 
 def label(field):
@@ -76,11 +83,33 @@ def misc_lines(record):
 
 
 def heading(level, text):
-    return f"{'#' * min(level, 6)} {text}"
+    # Some names carry the book's literal "*" marker (e.g. rogue talents that
+    # work with sneak attack); escaped, it shows as printed.
+    return f"{'#' * min(level, 6)} {decode(text).replace('*', chr(92) + '*')}"
+
+
+def render_feat(feat, level):
+    """A feat as the core feat pages print it: name, type, flavour, labelled lines."""
+    out = [heading(level, feat["name"].strip())]
+    feat_type = (feat.get("feat_types") or {}).get("feat_type")
+    if feat_type:
+        out.append(f"*{feat_type}*")
+    if feat.get("description"):
+        out.append(decode(feat["description"].strip()))
+    for part in feat.get("sections") or []:
+        name = (part.get("name") or "").strip()
+        text = html_to_md(part["body"]) if part.get("body") else decode((part.get("description") or "").strip())
+        if name and text:
+            out.append(f"**{name}:** {text}")
+        elif text:
+            out.append(text)
+    return "\n\n".join(out)
 
 
 def render(section, level, skip_names=(), in_record=False):
     """Render one section and everything under it, starting at heading `level`."""
+    if section.get("type") == "feat":
+        return render_feat(section, level)
     out = []
     name = (section.get("name") or "").strip()
     typed = section.get("type") not in (None, "section", "table", "list")
@@ -103,7 +132,8 @@ def render(section, level, skip_names=(), in_record=False):
         out.append(body)
     for child in section.get("sections") or []:
         child_name = (child.get("name") or "").strip()
-        if child_name in EXCLUDED:
+        # "link" sections are empty pointers to other books' material.
+        if excluded(name, child_name) or child.get("type") == "link":
             continue
         # A record's own "Description" heading adds nothing under the record's name.
         inside = in_record or typed

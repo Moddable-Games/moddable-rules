@@ -232,3 +232,99 @@ JOBS["ultimate-campaign"] = {
          "attribution": UC_ATTRIBUTION, "sections": uc_paths(CS)},
     ],
 }
+
+
+# --- Advanced Player's Guide -------------------------------------------------
+
+APG = "advanced_players_guide"
+ENTITY, ENTITIES = "@entity", "@entities"
+CORE_CLASSES = ["Barbarian", "Bard", "Cleric", "Druid", "Fighter", "Monk", "Paladin", "Ranger",
+                "Rogue", "Sorcerer", "Wizard"]
+APG_BASE = {"alchemist": "Alchemist", "cavalier": "Cavalier", "inquisitor": "Inquisitor",
+            "oracle": "Oracle", "summoner": "Summoner", "witch": "Witch"}
+APG_PRESTIGE = ["battle_herald", "holy_vindicator", "horizon_walker", "master_chymist",
+                "master_spy", "nature_warden", "rage_prophet", "stalwart_defender"]
+
+
+def apg_page(slug, title, intro, *sections, exclude=()):
+    page = {"slug": slug, "title": title, "intro": intro, "sections": list(sections)}
+    if exclude:
+        page["exclude"] = list(exclude)
+    return page
+
+
+def class_options_page(slug, classes, intro):
+    return apg_page(slug, f"Class Options: {', '.join(classes[:-1])} and {classes[-1]}", intro,
+                    *[(APG, "core_classes", [c]) for c in classes])
+
+
+APG_PAGES = [
+    apg_page("apg-races", "Races: Advanced Player's Guide",
+             "Racial attitudes, alternate racial traits and favored class options for the seven core races, from the Advanced Player's Guide.",
+             *[(APG, "races", [s]) for s in ("Races", "Racial Attitudes", "Racial Traits", "Racial Favored Classes",
+                                             "Dwarves", "Elves", "Gnomes", "Half-Elves", "Half-Orcs", "Halflings", "Humans")]),
+] + [
+    apg_page(f"apg-{slug}", name,
+             f"The {name.lower()}, a base class from the Advanced Player's Guide: role, class skills, the full level progression and every class feature.",
+             (APG, ENTITY, f"class/base/{slug}"))
+    for slug, name in APG_BASE.items()
+] + [
+    apg_page("apg-antipaladin", "Antipaladin",
+             "The antipaladin, the Advanced Player's Guide's evil counterpart to the paladin, written as an alternate class.",
+             (APG, ENTITY, "class/npc/antipaladin")),
+    apg_page("apg-prestige-classes", "Prestige Classes: Advanced Player's Guide",
+             "The eight prestige classes of the Advanced Player's Guide, each with its requirements, level progression and class features.",
+             (APG, "prestige_classes", ["Prestige Classes"]), (APG, "prestige_classes", ["Definition of Terms"]),
+             *[(APG, ENTITY, f"class/prestige/{p}") for p in APG_PRESTIGE]),
+    class_options_page("apg-class-options-1", ["Barbarian", "Bard", "Cleric"],
+                       "New class features for the core classes from the Advanced Player's Guide (rage powers, bardic performances, domains and subdomains), and the archetypes for each class."),
+    class_options_page("apg-class-options-2", ["Druid", "Fighter", "Monk"],
+                       "New class features and archetypes for the druid, fighter and monk from the Advanced Player's Guide."),
+    class_options_page("apg-class-options-3", ["Paladin", "Ranger", "Rogue"],
+                       "New class features and archetypes for the paladin, ranger and rogue from the Advanced Player's Guide: mercies, combat styles, favored terrains and rogue talents."),
+    class_options_page("apg-class-options-4", ["Sorcerer", "Wizard"],
+                       "New bloodlines for the sorcerer and new arcane schools and discoveries for the wizard, from the Advanced Player's Guide."),
+    apg_page("apg-feats", "Feats: Advanced Player's Guide",
+             "Every feat in the Advanced Player's Guide, including its new teamwork feats, as full entries.",
+             (APG, "feats", ["Types of Feats"]), (APG, ENTITIES, "feat")),
+    apg_page("apg-gear", "Equipment: Advanced Player's Guide",
+             "New weapons, armor and goods and services from the Advanced Player's Guide, with their statistics and descriptions.",
+             *[(APG, "gear", [s]) for s in ("Equipment", "Weapons", "Armor", "Goods and Services")]),
+    apg_page("apg-magic-items", "Magic Items: Advanced Player's Guide",
+             "New magic armor and weapon abilities, specific armor and weapons, rings, rods and staves from the Advanced Player's Guide.",
+             *[(APG, "magic_items", [s]) for s in ("Magic Items", "Armor", "Weapons", "Rings", "Rods", "Staves")]),
+    apg_page("apg-wondrous-items", "Wondrous Items, Cursed Items and Artifacts: Advanced Player's Guide",
+             "New wondrous items, cursed items and minor and major artifacts from the Advanced Player's Guide.",
+             *[(APG, "magic_items", [s]) for s in ("Wondrous Items", "Cursed Items", "Minor Artifacts", "Major Artifacts")]),
+    apg_page("apg-new-rules", "Combat Maneuvers and Hero Points",
+             "The Advanced Player's Guide's new combat maneuvers and the optional hero point system, with its feats, spells and items.",
+             (APG, "new_rules", ["Combat Maneuvers"]), (APG, "new_rules", ["Hero Points"])),
+    apg_page("apg-traits", "Traits: Advanced Player's Guide",
+             "The trait system as the Advanced Player's Guide first presented it, with its combat, faith, magic, social, race and regional traits.",
+             (APG, "new_rules", ["Traits"])),
+]
+
+JOBS["advanced-players-guide"] = {
+    # Deity-bound traits are Product Identity, as in Ultimate Campaign. The
+    # sample campaign traits belong to one Golarion adventure and its town.
+    "exclude": ["Religion Traits", "Traits > Campaign Traits"],
+    "substitute": {"the Golarion campaign world": "a campaign world"},
+    "pages": APG_PAGES,
+    "data": [
+        {"file": "magic-items.json", "record_type": "item", "fields": ["aura", "cl", "slot", "price", "weight"],
+         "sections": [(APG, "magic_items", [s], s.lower().rstrip("s") if s != "Staves" else "staff")
+                      for s in ("Armor", "Weapons", "Rings", "Rods", "Staves")] +
+                     [(APG, "magic_items", ["Wondrous Items"], "wondrous"), (APG, "magic_items", ["Cursed Items"], "cursed"),
+                      (APG, "magic_items", ["Minor Artifacts"], "artifact"), (APG, "magic_items", ["Major Artifacts"], "artifact")]},
+        {"file": "traits.json", "record_type": ("trait", "drawback"), "fields": [],
+         "sections": [(APG, "new_rules", ["Traits"], None)]},
+        {"file": "archetypes.json", "record_type": "class_archetype", "fields": [],
+         "sections": [(APG, "core_classes", [c], c.lower()) for c in CORE_CLASSES]},
+    ],
+    "entities": [
+        {"file": "feats.json", "mapper": "feat", "entities": [("core_rulebook", "feat"), (APG, "feat")],
+         "replaces_sources": ["Pathfinder 1e Core Rulebook (PFSRD)"],
+         "link_pages": ["apg-feats", "feats-combat", "feats-general", "feats-other"]},
+        {"file": "spells.json", "mapper": "spell", "entities": [("core_rulebook", "spell"), (APG, "spell")]},
+    ],
+}

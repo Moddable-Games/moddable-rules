@@ -98,7 +98,7 @@
         ],
         "description": "benefit"
       },
-      "linkPath": null
+      "linkPath": "rules/{page}/#{anchor}"
     },
     {
       "id": "equipment",
@@ -460,6 +460,30 @@
         ]
       },
       "linkPath": null
+    },
+    {
+      "id": "archetypes",
+      "label": "Archetypes",
+      "file": "archetypes.json",
+      "color": "#2471a3",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category} archetype · {source}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
     }
   ],
   "chargen": {

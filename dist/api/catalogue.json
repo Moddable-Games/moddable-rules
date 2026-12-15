@@ -4,9 +4,9 @@
     "totalGames": 46,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 201,
+    "totalPages": 220,
     "totalOracleTables": 612,
-    "totalDataFiles": 57,
+    "totalDataFiles": 58,
     "byType": {
       "standalone": 3,
       "hub": 2,
@@ -4159,6 +4159,101 @@
         },
         {
           "section": "rules",
+          "slug": "apg-alchemist",
+          "title": "Alchemist"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-antipaladin",
+          "title": "Antipaladin"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-cavalier",
+          "title": "Cavalier"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-class-options-1",
+          "title": "Class Options: Barbarian, Bard and Cleric"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-class-options-2",
+          "title": "Class Options: Druid, Fighter and Monk"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-class-options-3",
+          "title": "Class Options: Paladin, Ranger and Rogue"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-class-options-4",
+          "title": "Class Options: Sorcerer and Wizard"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-feats",
+          "title": "Feats: Advanced Player's Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-gear",
+          "title": "Equipment: Advanced Player's Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-inquisitor",
+          "title": "Inquisitor"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-magic-items",
+          "title": "Magic Items: Advanced Player's Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-new-rules",
+          "title": "Combat Maneuvers and Hero Points"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-oracle",
+          "title": "Oracle"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-prestige-classes",
+          "title": "Prestige Classes: Advanced Player's Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-races",
+          "title": "Races: Advanced Player's Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-summoner",
+          "title": "Summoner"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-traits",
+          "title": "Traits: Advanced Player's Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-witch",
+          "title": "Witch"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-wondrous-items",
+          "title": "Wondrous Items, Cursed Items and Artifacts: Advanced Player's Guide"
+        },
+        {
+          "section": "rules",
           "slug": "appendix-ogl",
           "title": "Appendix: Open Game License"
         },
@@ -4466,6 +4561,7 @@
       "data": [
         "ability-scores",
         "afflictions",
+        "archetypes",
         "armies",
         "classes",
         "conditions",
