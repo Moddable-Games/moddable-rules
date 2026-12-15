@@ -135,21 +135,15 @@ Every intelligent magic item begins with the ability to see and hear within 30 f
 
 ##### Empathy
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-Empathy allows the item to encourage or discourage certain actions by communicating emotions and urges. It does not allow for verbal communication.
+(Su) Empathy allows the item to encourage or discourage certain actions by communicating emotions and urges. It does not allow for verbal communication.
 
 ##### Speech
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-An intelligent item with the capability for speech can talk using any of the languages it knows.
+(Su) An intelligent item with the capability for speech can talk using any of the languages it knows.
 
 ##### Telepathy
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-Telepathy allows an intelligent item to communicate with its wielder telepathically, regardless of its known languages. The wielder must be touching the item to communicate in this way.
+(Su) Telepathy allows an intelligent item to communicate with its wielder telepathically, regardless of its known languages. The wielder must be touching the item to communicate in this way.
 
 ##### Senses
 
@@ -157,15 +151,11 @@ Senses allow an intelligent magic item to see and hear out to the listed distanc
 
 ##### Read Languages
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The item can read script in any language, regardless of its known languages.
+(Ex) The item can read script in any language, regardless of its known languages.
 
 ##### Read Magic
 
-**Ability types** {'ability_type': 'Spell-Like'}
-
-An intelligent magic item with this ability can read magical writings and scrolls as if through *read magic*. This ability does not allow the magic item to activate scrolls or other items. An intelligent magic item can suppress and resume this ability as a free action.
+(Sp) An intelligent magic item with this ability can read magical writings and scrolls as if through *read magic*. This ability does not allow the magic item to activate scrolls or other items. An intelligent magic item can suppress and resume this ability as a free action.
 
 #### Intelligent Item Powers
 

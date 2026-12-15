@@ -16,15 +16,11 @@ Some paladins see themselves as the last line of defense between the teeming hor
 
 ###### Shared Defense
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 3rd level, a divine defender can spend one use of her lay on hands ability as a standard action to grant all adjacent allies (including paladins) a bonus. At 3rd level, adjacent allies receive a +1 sacred bonus to their AC and CMD and on their saving throws. These bonuses last for a number of rounds equal to the divine defender's Charisma modifier. At 9th level and 15th level, this bonus increases by +1. At 6th level, these bonuses are granted to all allies within 10 feet, and allies that are at fewer than 0 hit points within this area are automatically stabilized. At 12th level, these bonuses are granted to all allies within 15 feet, and allies within this area are immune to bleed damage. At 18th level, these bonuses are granted to all allies within 20 feet, and allies within this area gain a 25% chance to negate any sneak attack or critical hit scored against them. This ability does not stack with the chance provided from the light, medium, or heavy *fortification* armor special abilities. These bonuses are cumulative with each other. Allies only benefit from these bonuses while in the listed area. This ability replaces mercy.
+(Su) At 3rd level, a divine defender can spend one use of her lay on hands ability as a standard action to grant all adjacent allies (including paladins) a bonus. At 3rd level, adjacent allies receive a +1 sacred bonus to their AC and CMD and on their saving throws. These bonuses last for a number of rounds equal to the divine defender's Charisma modifier. At 9th level and 15th level, this bonus increases by +1. At 6th level, these bonuses are granted to all allies within 10 feet, and allies that are at fewer than 0 hit points within this area are automatically stabilized. At 12th level, these bonuses are granted to all allies within 15 feet, and allies within this area are immune to bleed damage. At 18th level, these bonuses are granted to all allies within 20 feet, and allies within this area gain a 25% chance to negate any sneak attack or critical hit scored against them. This ability does not stack with the chance provided from the light, medium, or heavy *fortification* armor special abilities. These bonuses are cumulative with each other. Allies only benefit from these bonuses while in the listed area. This ability replaces mercy.
 
 ###### Divine Bond
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 5th level, instead of forming a divine bond with her weapon or a mount, a divine defender can form a bond with her armor. As a standard action, a divine defender can enhance her armor by calling upon the aid of a celestial spirit. This bond lasts for 1 minute per paladin level. When called, the spirit causes the armor to shed light like a torch. At 5th level, the spirit grants the armor a +1 enhancement bonus. For every three levels beyond 5th, the armor gains another +1 enhancement bonus, to a maximum of +6 at 20th level. These bonuses can be added to the armor, stacking with existing armor bonuses to a maximum of +3, or they can be used to add any of the following armor properties (asterisks note new armor properties found in Chapter 7): *champion*\*, *ghost touch, heavy fortification, invulnerability, light fortification, moderate fortification, spell resistance* (13, 15, 17, or 19). Adding these properties consumes an amount of bonus equal to the property's cost (see Table 15–4 of the *Core Rulebook*). In addition, the bonuses can be consumed at the listed amount to add any of the following armor properties: *energy resistance* for +3 bonus, *improved energy resistance* for +5 bonus, or *righteous*\* for +4 bonus. These bonuses are added to any properties the armor already has, but duplicate abilities do not stack. If the armor is not magical, at least a +1 enhancement bonus must be added before any other properties can be added. The bonus and properties granted by the spirit are determined when the spirit is called and cannot be changed until the spirit is called again. The celestial spirit imparts no bonuses if the armor is worn by anyone other than the divine defender, but it resumes giving bonuses if the divine defender dons the armor again. A divine defender can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.
+(Su) At 5th level, instead of forming a divine bond with her weapon or a mount, a divine defender can form a bond with her armor. As a standard action, a divine defender can enhance her armor by calling upon the aid of a celestial spirit. This bond lasts for 1 minute per paladin level. When called, the spirit causes the armor to shed light like a torch. At 5th level, the spirit grants the armor a +1 enhancement bonus. For every three levels beyond 5th, the armor gains another +1 enhancement bonus, to a maximum of +6 at 20th level. These bonuses can be added to the armor, stacking with existing armor bonuses to a maximum of +3, or they can be used to add any of the following armor properties (asterisks note new armor properties found in Chapter 7): *champion*\*, *ghost touch, heavy fortification, invulnerability, light fortification, moderate fortification, spell resistance* (13, 15, 17, or 19). Adding these properties consumes an amount of bonus equal to the property's cost (see Table 15–4 of the *Core Rulebook*). In addition, the bonuses can be consumed at the listed amount to add any of the following armor properties: *energy resistance* for +3 bonus, *improved energy resistance* for +5 bonus, or *righteous*\* for +4 bonus. These bonuses are added to any properties the armor already has, but duplicate abilities do not stack. If the armor is not magical, at least a +1 enhancement bonus must be added before any other properties can be added. The bonus and properties granted by the spirit are determined when the spirit is called and cannot be changed until the spirit is called again. The celestial spirit imparts no bonuses if the armor is worn by anyone other than the divine defender, but it resumes giving bonuses if the divine defender dons the armor again. A divine defender can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.
 
 If a suit of armor with a celestial spirit is destroyed, the divine defender loses the use of this ability for 30 days, or until she gains a level, whichever comes first. During this 30-day period, the divine defender takes a –1 penalty on attack and weapon damage rolls.
 
@@ -34,21 +30,15 @@ Paladins are known for their charity and for tending to the sick. The hospitaler
 
 ###### Smite Evil
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-This functions as the paladin ability, but the hospitaler can smite evil one additional time per day at 7th level, and every six levels thereafter (instead of 4th level and every three levels thereafter).
+(Su) This functions as the paladin ability, but the hospitaler can smite evil one additional time per day at 7th level, and every six levels thereafter (instead of 4th level and every three levels thereafter).
 
 ###### Channel Positive Energy
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-When a hospitaler reaches 4th level, she gains the ability to channel positive energy as a cleric equal to her paladin level –3. She can use this ability a number of times per day equal to 3 + her Charisma modifier. Using this ability does not expend uses of lay on hands, as it does with other paladins. This replaces the standard paladin's channel positive energy ability.
+(Su) When a hospitaler reaches 4th level, she gains the ability to channel positive energy as a cleric equal to her paladin level –3. She can use this ability a number of times per day equal to 3 + her Charisma modifier. Using this ability does not expend uses of lay on hands, as it does with other paladins. This replaces the standard paladin's channel positive energy ability.
 
 ###### Aura of Healing
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 11th level, a hospitaler can expend one use of her channel positive energy ability to emit a 30-foot aura of healing for a number of rounds equal to her paladin level. Allies in this aura (including the hospitaler) automatically stabilize if below 0 hit points and are immune to bleed damage. In addition, allies (including the paladin) that spend at least 1 full round inside the aura are healed an amount of damage equal to their total number of Hit Dice and may make a saving throw against any afflictions they are suffering from, such as a curse, disease, or poison. This saving throw only counts toward curing the affliction and does not impose any penalty on a failed save. Allies can only be healed once by a use of this ability and they can only attempt additional saving throws once per day, even if they are exposed to this aura multiple times. This ability replaces aura of justice.
+(Su) At 11th level, a hospitaler can expend one use of her channel positive energy ability to emit a 30-foot aura of healing for a number of rounds equal to her paladin level. Allies in this aura (including the hospitaler) automatically stabilize if below 0 hit points and are immune to bleed damage. In addition, allies (including the paladin) that spend at least 1 full round inside the aura are healed an amount of damage equal to their total number of Hit Dice and may make a saving throw against any afflictions they are suffering from, such as a curse, disease, or poison. This saving throw only counts toward curing the affliction and does not impose any penalty on a failed save. Allies can only be healed once by a use of this ability and they can only attempt additional saving throws once per day, even if they are exposed to this aura multiple times. This ability replaces aura of justice.
 
 ##### Sacred Servant
 
@@ -56,9 +46,7 @@ Paladins as a general rule, venerate the gods of good and purity, but some take 
 
 ###### Smite Evil
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-This functions as the paladin ability, but the sacred servant can smite evil one additional time per day at 7th level, and every six levels thereafter (instead of 4th level and every three levels thereafter). This replaces smite evil.
+(Su) This functions as the paladin ability, but the sacred servant can smite evil one additional time per day at 7th level, and every six levels thereafter (instead of 4th level and every three levels thereafter). This replaces smite evil.
 
 ###### Spells
 
@@ -66,17 +54,13 @@ At 4th level, when a sacred servant gains the ability to cast spells, she also c
 
 ###### Divine Bond
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 5th level, instead of forming a divine bond with her weapon or a mount, a sacred servant forms a bond with her holy symbol. As a standard action, a sacred servant can bind a celestial spirit to her holy symbol for 1 minute per paladin level. When called, the spirit causes the sacred servant's holy symbol to shed light like a torch. At 5th level, the spirit grants one bonus. For every three levels beyond 5th, the spirit grants one additional bonus. These bonuses can be spent in a number of ways to grant the paladin enhanced abilities to channel positive energy and to cast spells. Each bonus can be used to grant one of the following enhancements: +1 caster level to any paladin spell cast, +1 to the DC to halve the damage of channel positive energy when used to harm undead, +1d6 to channel positive energy, +1 use/day of lay on hands. These enhancements stack and can be selected multiple times. The enhancements granted by the spirit are determined when the spirit is called and cannot be changed until the spirit is called again. If the sacred servant increases her number of uses of lay on hands per day in this way, that choice is set for the rest of the day, and once used, these additional uses are not restored (even if the spirit is called again that day). The celestial spirit imparts no enhancements if the holy symbol is held by anyone other than the sacred servant, but resumes giving enhancements if returned to the sacred servant. A sacred servant can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.
+(Su) At 5th level, instead of forming a divine bond with her weapon or a mount, a sacred servant forms a bond with her holy symbol. As a standard action, a sacred servant can bind a celestial spirit to her holy symbol for 1 minute per paladin level. When called, the spirit causes the sacred servant's holy symbol to shed light like a torch. At 5th level, the spirit grants one bonus. For every three levels beyond 5th, the spirit grants one additional bonus. These bonuses can be spent in a number of ways to grant the paladin enhanced abilities to channel positive energy and to cast spells. Each bonus can be used to grant one of the following enhancements: +1 caster level to any paladin spell cast, +1 to the DC to halve the damage of channel positive energy when used to harm undead, +1d6 to channel positive energy, +1 use/day of lay on hands. These enhancements stack and can be selected multiple times. The enhancements granted by the spirit are determined when the spirit is called and cannot be changed until the spirit is called again. If the sacred servant increases her number of uses of lay on hands per day in this way, that choice is set for the rest of the day, and once used, these additional uses are not restored (even if the spirit is called again that day). The celestial spirit imparts no enhancements if the holy symbol is held by anyone other than the sacred servant, but resumes giving enhancements if returned to the sacred servant. A sacred servant can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.
 
 If a holy symbol with a celestial spirit is destroyed, the sacred servant loses the use of this ability for 30 days, or until she gains a level, whichever comes first. During this 30-day period, the sacred servant takes a –1 penalty on attack and weapon damage rolls.
 
 ###### Call Celestial Ally
 
-**Ability types** {'ability_type': 'Spell-Like'}
-
-At 8th level, a sacred servant can call upon her deity for aid, in the form of a powerful servant. This allows the sacred servant to cast *lesser planar ally* once per week as a spell-like ability without having to pay the material component cost or the servant (for reasonable tasks). At 12th level, this improves to *planar ally* and at 16th level, this improves to *greater planar ally*. The sacred servant's caster level for this effect is equal to her paladin level. This ability replaces aura of resolve.
+(Sp) At 8th level, a sacred servant can call upon her deity for aid, in the form of a powerful servant. This allows the sacred servant to cast *lesser planar ally* once per week as a spell-like ability without having to pay the material component cost or the servant (for reasonable tasks). At 12th level, this improves to *planar ally* and at 16th level, this improves to *greater planar ally*. The sacred servant's caster level for this effect is equal to her paladin level. This ability replaces aura of resolve.
 
 ##### Shining Knight
 
@@ -84,21 +68,15 @@ While paladins often are seen mounted atop a loyal steed, the shining knight is 
 
 ###### Skilled Rider
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 3rd level, a shining knight does not take any penalty to her Ride skill due to her armor check penalty. In addition, any mount she is riding gains the benefit of her divine grace class feature, adding her Charisma bonus (if any) to its saving throws. This ability replaces divine health.
+(Su) At 3rd level, a shining knight does not take any penalty to her Ride skill due to her armor check penalty. In addition, any mount she is riding gains the benefit of her divine grace class feature, adding her Charisma bonus (if any) to its saving throws. This ability replaces divine health.
 
 ###### Divine Bond
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-Upon reaching 5th level, a shining knight must form a bond with a mount. This ability otherwise functions as the paladin ability.
+(Su) Upon reaching 5th level, a shining knight must form a bond with a mount. This ability otherwise functions as the paladin ability.
 
 ###### Knight's Charge
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 11th level, whenever a mounted shining knight charges a foe, her movement does not provoke attacks of opportunity, for either her or her mount. In addition, if her target is also the target of her smite evil ability and the charge attack hits, the target must make a Will save or be panicked for a number of rounds equal to 1/2 the shining knight's level. The DC of this save is equal to 10 + 1/2 the shining knight's level + the shining knight's Charisma modifier. This ability replaces aura of justice.
+(Su) At 11th level, whenever a mounted shining knight charges a foe, her movement does not provoke attacks of opportunity, for either her or her mount. In addition, if her target is also the target of her smite evil ability and the charge attack hits, the target must make a Will save or be panicked for a number of rounds equal to 1/2 the shining knight's level. The DC of this save is equal to 10 + 1/2 the shining knight's level + the shining knight's Charisma modifier. This ability replaces aura of justice.
 
 ##### Undead Scourge
 
@@ -106,21 +84,15 @@ Undead are an abomination in the eyes of the just and righteous. It is no surpri
 
 ###### Smite Evil
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-This functions as the paladin ability of the same name, but the undead scourge does not deal 2 points of damage per level on the first successful attack against evil dragons and evil outsiders. She does deal 2 points of damage per level on all smite attacks made against evil undead creatures.
+(Su) This functions as the paladin ability of the same name, but the undead scourge does not deal 2 points of damage per level on the first successful attack against evil dragons and evil outsiders. She does deal 2 points of damage per level on all smite attacks made against evil undead creatures.
 
 ###### Aura of Life
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 8th level, an undead scourge emits a 10-foot aura of life around her that weakens undead creatures. Undead in this aura take a –4 penalty on Will saves made to resist positive energy. In addition, undead in this aura do not regain hit points from channeled negative energy. This ability replaces aura of resolve.
+(Su) At 8th level, an undead scourge emits a 10-foot aura of life around her that weakens undead creatures. Undead in this aura take a –4 penalty on Will saves made to resist positive energy. In addition, undead in this aura do not regain hit points from channeled negative energy. This ability replaces aura of resolve.
 
 ###### Undead Annihilation
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 11th level, an undead scourge can expend one use of her smite evil ability as a standard action and make a single melee attack against an undead creature. If this attack hits, the undead creature must make a Will save or be destroyed. The save DC is equal to 10 + 1/2 the undead scourge's level + the undead scourge's Charisma modifier. Undead with twice as many Hit Dice as the undead scourge are unaffected by this ability. If the attack misses, the smite evil is wasted without effect. This ability replaces aura of justice.
+(Su) At 11th level, an undead scourge can expend one use of her smite evil ability as a standard action and make a single melee attack against an undead creature. If this attack hits, the undead creature must make a Will save or be destroyed. The save DC is equal to 10 + 1/2 the undead scourge's level + the undead scourge's Charisma modifier. Undead with twice as many Hit Dice as the undead scourge are unaffected by this ability. If the attack misses, the smite evil is wasted without effect. This ability replaces aura of justice.
 
 ##### Warrior of the Holy Light
 
@@ -128,9 +100,7 @@ Some paladins use their gifts to focus on the holy light that shines within thei
 
 ###### Power of Faith
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 4th level, a warrior of the holy light learns to use the power of her faith to bolster her defenses and aid her allies. This class feature replaces the paladin's spells class feature. A warrior of the holy light does not gain any spells or spellcasting abilities, does not have a caster level, and cannot use spell trigger or spell completion magic items.
+(Su) At 4th level, a warrior of the holy light learns to use the power of her faith to bolster her defenses and aid her allies. This class feature replaces the paladin's spells class feature. A warrior of the holy light does not gain any spells or spellcasting abilities, does not have a caster level, and cannot use spell trigger or spell completion magic items.
 
 At 4th level, the warrior of the holy light gains one additional use of her lay on hands ability per day. She gains one additional use of lay on hands per day for every four levels she attains beyond 4th. She can spend a use of her lay on hands ability to call upon the power of her faith as a standard action. This causes a nimbus of *light* to emanate from the warrior of the holy light in a 30-foot radius. All allies in this area (including the warrior of the holy light) receive a +1 morale bonus to AC and on attack rolls, damage rolls, and saving throws against fear as long as they remain in the area of light. This power lasts for 1 minute.
 
@@ -144,9 +114,7 @@ At 20th level, the nimbus of light increases in size out to a range of 60 feet. 
 
 ###### Shining Light
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 14th level, a warrior of the holy light can unleash a 30-foot burst of pure, white light as a standard action. Evil creatures within this burst take 1d6 points of damage for every two paladin levels and are blinded for 1 round. Evil dragons, evil outsiders, and evil undead are blinded for 1d4 rounds on a failed save. A Reflex save halves this damage and negates the blindness. The DC of this save is equal to 10 + 1/2 the warrior of the holy light's level + the warrior of the holy light's Charisma modifier. Good creatures within this burst are healed 1d6 points of damage per two paladin levels and receive a +2 sacred bonus on ability checks, attack rolls, saving throws, and skill checks for 1 round. A warrior of the holy light can use this ability once per day at 14th level plus one additional time per day at 17th and 20th levels. This ability replaces aura of faith.
+(Su) At 14th level, a warrior of the holy light can unleash a 30-foot burst of pure, white light as a standard action. Evil creatures within this burst take 1d6 points of damage for every two paladin levels and are blinded for 1 round. Evil dragons, evil outsiders, and evil undead are blinded for 1d4 rounds on a failed save. A Reflex save halves this damage and negates the blindness. The DC of this save is equal to 10 + 1/2 the warrior of the holy light's level + the warrior of the holy light's Charisma modifier. Good creatures within this burst are healed 1d6 points of damage per two paladin levels and receive a +2 sacred bonus on ability checks, attack rolls, saving throws, and skill checks for 1 round. A warrior of the holy light can use this ability once per day at 14th level plus one additional time per day at 17th and 20th levels. This ability replaces aura of faith.
 
 #### Antipaladin
 
@@ -257,21 +225,15 @@ Antipaladins are proficient with all simple and martial weapons, with all types 
 
 ###### Aura of Evil
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The power of an antipaladin's aura of evil (see the *detect evil* spell) is equal to his antipaladin level. A paladin who uses smite evil on an antipaladin deals 2 points of damage per paladin level on his first successful attack.
+(Ex) The power of an antipaladin's aura of evil (see the *detect evil* spell) is equal to his antipaladin level. A paladin who uses smite evil on an antipaladin deals 2 points of damage per paladin level on his first successful attack.
 
 ###### Detect Good
 
-**Ability types** {'ability_type': 'Spell-Like'}
-
-At will, an antipaladin can use *detect good*, as the spell. An antipaladin can, as a move action, concentrate on a single item or individual within 60 feet and determine if it is good, learning the strength of its aura as if having studied it for 3 rounds. While focusing on one individual or object, the antipaladin does not detect good in any other object or individual within range.
+(Sp) At will, an antipaladin can use *detect good*, as the spell. An antipaladin can, as a move action, concentrate on a single item or individual within 60 feet and determine if it is good, learning the strength of its aura as if having studied it for 3 rounds. While focusing on one individual or object, the antipaladin does not detect good in any other object or individual within range.
 
 ###### Smite Good
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-Once per day, an antipaladin can call out to the dark powers to crush the forces of good. As a swift action, the antipaladin chooses one target within sight to smite. If this target is good, the antipaladin adds his Charisma bonus (if any) on his attack rolls and adds his antipaladin level on all damage rolls made against the target of his smite. If the target of smite good is an outsider with the good subtype, a good-aligned dragon, or a good creature with levels of cleric or paladin, the bonus to damage on the first successful attack increases to 2 points of damage per level the antipaladin possesses. Regardless of the target, smite good attacks automatically bypass any DR the creature might possess.
+(Su) Once per day, an antipaladin can call out to the dark powers to crush the forces of good. As a swift action, the antipaladin chooses one target within sight to smite. If this target is good, the antipaladin adds his Charisma bonus (if any) on his attack rolls and adds his antipaladin level on all damage rolls made against the target of his smite. If the target of smite good is an outsider with the good subtype, a good-aligned dragon, or a good creature with levels of cleric or paladin, the bonus to damage on the first successful attack increases to 2 points of damage per level the antipaladin possesses. Regardless of the target, smite good attacks automatically bypass any DR the creature might possess.
 
 In addition, while smite good is in effect, the antipaladin gains a deflection bonus equal to his Charisma modifier (if any) to his AC against attacks made by the target of the smite. If the antipaladin targets a creature that is not good, the smite is wasted with no effect.
 
@@ -279,35 +241,25 @@ The smite good effect remains until the target of the smite is dead or the next 
 
 ###### Unholy Resilience
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 2nd level, an antipaladin gains a bonus equal to his Charisma bonus (if any) on all saving throws.
+(Su) At 2nd level, an antipaladin gains a bonus equal to his Charisma bonus (if any) on all saving throws.
 
 ###### Touch of Corruption
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-Beginning at 2nd level, an antipaladin surrounds his hand with a fiendish flame, causing terrible wounds to open on those he touches. Each day he can use this ability a number of times equal to 1/2 his antipaladin level + his Charisma modifier. As a touch attack, an antipaladin can cause 1d6 points of damage for every two antipaladin levels he possesses. Using this ability is a standard action that does not provoke attacks of opportunity.
+(Su) Beginning at 2nd level, an antipaladin surrounds his hand with a fiendish flame, causing terrible wounds to open on those he touches. Each day he can use this ability a number of times equal to 1/2 his antipaladin level + his Charisma modifier. As a touch attack, an antipaladin can cause 1d6 points of damage for every two antipaladin levels he possesses. Using this ability is a standard action that does not provoke attacks of opportunity.
 
 Alternatively, an antipaladin can use this power to heal undead creatures, restoring 1d6 hit points for every two levels the antipaladin possesses. This ability is modified by any feat, spell, or effect that specifically works with the lay on hands paladin class feature. For example, the Extra Lay On Hands feat grants an antipaladin 2 additional uses of the touch of corruption class feature.
 
 ###### Aura of Cowardice
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 3rd level, an antipaladin radiates a palpably daunting aura that causes all enemies within 10 feet to take a –4 penalty on saving throws against fear effects. Creatures that are normally immune to fear lose that immunity while within 10 feet of an antipaladin with this ability. This ability functions only while the antipaladin remains conscious, not if he is unconscious or dead.
+(Su) At 3rd level, an antipaladin radiates a palpably daunting aura that causes all enemies within 10 feet to take a –4 penalty on saving throws against fear effects. Creatures that are normally immune to fear lose that immunity while within 10 feet of an antipaladin with this ability. This ability functions only while the antipaladin remains conscious, not if he is unconscious or dead.
 
 ###### Plague Bringer
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 3rd level, the powers of darkness make an antipaladin a beacon of corruption and disease. An antipaladin does not take any damage or take any penalty from diseases. He can still contract diseases and spread them to others, but he is otherwise immune to their effects.
+(Ex) At 3rd level, the powers of darkness make an antipaladin a beacon of corruption and disease. An antipaladin does not take any damage or take any penalty from diseases. He can still contract diseases and spread them to others, but he is otherwise immune to their effects.
 
 ###### Cruelty
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 3rd level, and every three levels thereafter, an antipaladin can select one cruelty. Each cruelty adds an effect to the antipaladin's touch of corruption ability. Whenever the antipaladin uses touch of corruption to deal damage to one target, the target also receives the additional effect from one of the cruelties possessed by the antipaladin. This choice is made when the touch is used. The target receives a Fortitude save to avoid this cruelty. If the save is successful, the target takes the damage as normal, but not the effects of the cruelty. The DC of this save is equal to 10 + 1/2 the antipaladin's level + the antipaladin's Charisma modifier. At 3rd level, the antipaladin can select from the following initial cruelties.
+(Su) At 3rd level, and every three levels thereafter, an antipaladin can select one cruelty. Each cruelty adds an effect to the antipaladin's touch of corruption ability. Whenever the antipaladin uses touch of corruption to deal damage to one target, the target also receives the additional effect from one of the cruelties possessed by the antipaladin. This choice is made when the touch is used. The target receives a Fortitude save to avoid this cruelty. If the save is successful, the target takes the damage as normal, but not the effects of the cruelty. The DC of this save is equal to 10 + 1/2 the antipaladin's level + the antipaladin's Charisma modifier. At 3rd level, the antipaladin can select from the following initial cruelties.
 
 ###### • Fatigued
 
@@ -379,9 +331,7 @@ These abilities are not cumulative. For example, a 12th-level antipaladin's touc
 
 ###### Channel Negative Energy
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-When an antipaladin reaches 4th level, he gains the supernatural ability to channel negative energy like a cleric. Using this ability consumes two uses of his touch of corruption ability. An antipaladin uses his level as his effective cleric level when channeling negative energy. This is a Charisma-based ability.
+(Su) When an antipaladin reaches 4th level, he gains the supernatural ability to channel negative energy like a cleric. Using this ability consumes two uses of his touch of corruption ability. An antipaladin uses his level as his effective cleric level when channeling negative energy. This is a Charisma-based ability.
 
 ###### Antipaladin Spells
 
@@ -395,9 +345,7 @@ Through 3rd level, an antipaladin has no caster level. At 4th level and higher, 
 
 ###### Fiendish Boon
 
-**Ability types** {'ability_type': 'Spell-Like'}
-
-Upon reaching 5th level, an antipaladin receives a boon from his dark patrons. This boon can take one of two forms. Once the form is chosen, it cannot be changed.
+(Sp) Upon reaching 5th level, an antipaladin receives a boon from his dark patrons. This boon can take one of two forms. Once the form is chosen, it cannot be changed.
 
 The first type of bond allows the antipaladin to enhance his weapon as a standard action by calling upon the aid of a fiendish spirit for 1 minute per antipaladin level. When called, the spirit causes the weapon to shed unholy light as a torch. At 5th level, this spirit grants the weapon a +1 enhancement bonus. For every three levels beyond 5th, the weapon gains another +1 enhancement bonus, to a maximum of +6 at 20th level. These bonuses can be added to the weapon, stacking with existing weapon bonuses to a maximum of +5, or they can be used to add any of the following weapon properties: *anarchic*, *flaming, flaming burst, keen, speed, unholy, vicious, vorpal*, and *wounding*. Adding these properties consumes an amount of bonus equal to the property's cost (see Table 15–9 in the *Core Rulebook*). These bonuses are added to any properties the weapon already has, but duplicate abilities do not stack. If the weapon is not magical, at least a +1 enhancement bonus must be added before any other properties can be added. The bonus and properties granted by the spirit are determined when the spirit is called and cannot be changed until the spirit is called again. The fiendish spirit imparts no bonuses if the weapon is held by anyone other than the antipaladin but resumes giving bonuses if returned to the antipaladin. These bonuses apply to only one end of a double weapon. An antipaladin can use this ability once per day at 5th level, and one additional time per day for every four levels beyond 5th, to a total of four times per day at 17th level.
 
@@ -413,35 +361,25 @@ Should the antipaladin's fiendish servant die or be banished, the antipaladin ma
 
 ###### Aura of Despair
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 8th level, enemies within 10 feet of an antipaladin take a –2 penalty on all saving throws. This penalty does not stack with the penalty from aura of cowardice.
+(Su) At 8th level, enemies within 10 feet of an antipaladin take a –2 penalty on all saving throws. This penalty does not stack with the penalty from aura of cowardice.
 
 This ability functions only while the antipaladin is conscious, not if he is unconscious or dead.
 
 ###### Aura of Vengeance
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 11th level, an antipaladin can expend two uses of his smite good ability to grant the ability to smite good to all allies within 10 feet, using his bonuses. Allies must use this smite good ability by the start of the antipaladin's next turn and the bonuses last for 1 minute. Using this ability is a free action. Good creatures gain no benefit from this ability.
+(Su) At 11th level, an antipaladin can expend two uses of his smite good ability to grant the ability to smite good to all allies within 10 feet, using his bonuses. Allies must use this smite good ability by the start of the antipaladin's next turn and the bonuses last for 1 minute. Using this ability is a free action. Good creatures gain no benefit from this ability.
 
 ###### Aura of Sin
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 14th level, an antipaladin's weapons are treated as evil-aligned for the purposes of overcoming damage reduction. Any attack made against an enemy within 10 feet of him is treated as evil-aligned for the purposes of overcoming damage reduction. This ability functions only while the antipaladin is conscious, not if he is unconscious or dead.
+(Su) At 14th level, an antipaladin's weapons are treated as evil-aligned for the purposes of overcoming damage reduction. Any attack made against an enemy within 10 feet of him is treated as evil-aligned for the purposes of overcoming damage reduction. This ability functions only while the antipaladin is conscious, not if he is unconscious or dead.
 
 ###### Aura of Depravity
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 17th level, an antipaladin gains DR 5/good. Each enemy within 10 feet takes a –4 penalty on saving throws against compulsion effects. This ability functions only while the antipaladin is conscious, not if he is unconscious or dead.
+(Su) At 17th level, an antipaladin gains DR 5/good. Each enemy within 10 feet takes a –4 penalty on saving throws against compulsion effects. This ability functions only while the antipaladin is conscious, not if he is unconscious or dead.
 
 ###### Unholy Champion
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 20th level, an antipaladin becomes a conduit for the might of the dark powers. His DR increases to 10/good. Whenever he uses smite good and successfully strikes an good outsider, the outsider is also subject to a *banishment*, using his antipaladin level as the caster level (his weapon and unholy symbol automatically count as objects that the subject hates). After the *banishment* effect and the damage from the attack is resolved, the smite immediately ends. In addition, whenever he channels negative energy or uses touch of corruption to damage a creature, he deals the maximum possible amount.
+(Su) At 20th level, an antipaladin becomes a conduit for the might of the dark powers. His DR increases to 10/good. Whenever he uses smite good and successfully strikes an good outsider, the outsider is also subject to a *banishment*, using his antipaladin level as the caster level (his weapon and unholy symbol automatically count as objects that the subject hates). After the *banishment* effect and the damage from the attack is resolved, the smite immediately ends. In addition, whenever he channels negative energy or uses touch of corruption to damage a creature, he deals the maximum possible amount.
 
 ###### Code of Conduct
 
@@ -497,23 +435,17 @@ A beast master's class skills are Acrobatics (Dex), Climb (Str), Craft (Int), Es
 
 ###### Animal Companion
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A beast master forms a close bond with an animal companion. This ability functions like the druid animal companion ability except that the ranger's effective druid level is equal to his ranger level – 3. The ranger gains a +2 bonus on wild empathy and Handle Animal checks made regarding his animal companion. Unlike a normal ranger, a beast master's choice of animal companion is not limited to a subset of all possibile animal companion choices—he may choose freely among all animal companion choices, just as a druid can.
+(Ex) A beast master forms a close bond with an animal companion. This ability functions like the druid animal companion ability except that the ranger's effective druid level is equal to his ranger level – 3. The ranger gains a +2 bonus on wild empathy and Handle Animal checks made regarding his animal companion. Unlike a normal ranger, a beast master's choice of animal companion is not limited to a subset of all possibile animal companion choices—he may choose freely among all animal companion choices, just as a druid can.
 
 The beast master may have more than one animal companion, but he must divide up his effective druid level between his companions to determine the abilities of each companion. For example, a beast master with an effective druid level of 4 can have one 4th-level companion, two 2nd-level companions, or one 1st-level and one 3rd-level companion. Each time a beast master's effective druid level increases, he must decide how to allocate the increase among his animal companions (including the option of adding a new 1st-level companion). Once an effective druid level is allocated to a particular companion, it cannot be redistributed while that companion is in the ranger's service (he must release a companion or wait until a companion dies to allocate its levels to another companion). The share spells animal companion ability does not give the ranger the ability to cast a single spell so that it affects all of his animal companions. This ability replaces hunter's bond.
 
 ###### Improved Empathic Link
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-The beast master gains an empathic link with all of his animal companions. This functions like an empathic link with a familiar, except the ranger can also see through a companion's eyes as a swift action, maintaining this connection as long as he likes (as long as the companion is within 1 mile) and ending it as a free action. The ranger can only see through the eyes of one companion at a time, and is blinded while maintaining this connection. This replaces the 6th-level combat style feat.
+(Su) The beast master gains an empathic link with all of his animal companions. This functions like an empathic link with a familiar, except the ranger can also see through a companion's eyes as a swift action, maintaining this connection as long as he likes (as long as the companion is within 1 mile) and ending it as a free action. The ranger can only see through the eyes of one companion at a time, and is blinded while maintaining this connection. This replaces the 6th-level combat style feat.
 
 ###### Strong Bond
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 12th level, the ranger strengthens his bond with his animal companions. The ranger's effective druid level for his animal companions is now equal to his ranger level; he may immediately allocate these additional levels to his companions as he sees fit. This ability replaces camouflage.
+(Ex) At 12th level, the ranger strengthens his bond with his animal companions. The ranger's effective druid level for his animal companions is now equal to his ranger level; he may immediately allocate these additional levels to his companions as he sees fit. This ability replaces camouflage.
 
 ##### Guide
 
@@ -521,35 +453,25 @@ Many rangers are loners, but some choose to use their familiarity with the land 
 
 ###### Ranger's Focus
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 1st level, once per day, the guide can focus on a single enemy within line of sight as a swift action. That creature remains the ranger's focus until it is reduced to 0 or fewer hit points or surrenders, or until the ranger designates a new focus, whichever occurs first. The ranger gains a +2 bonus on attack and damage rolls against the target of his focus. At 5th level, and every five levels thereafter, this bonus increases by +2.
+(Ex) At 1st level, once per day, the guide can focus on a single enemy within line of sight as a swift action. That creature remains the ranger's focus until it is reduced to 0 or fewer hit points or surrenders, or until the ranger designates a new focus, whichever occurs first. The ranger gains a +2 bonus on attack and damage rolls against the target of his focus. At 5th level, and every five levels thereafter, this bonus increases by +2.
 
 At 4th level, and every 3 levels thereafter, the ranger can use this ability one additional time per day. This ability replaces favored enemy.
 
 ###### Terrain Bond
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 4th level, the guide forms a bond with the land itself, enabling him to direct others in such terrain. When in his favored terrain, the ranger grants all allies within line of sight and that can hear him a +2 bonus on initiative checks and Perception, Stealth, and Survival skill checks. Also, as long as they travel with him, the ranger's allies leave no trail and can't be tracked. The ranger can choose for the group to leave a trail, or even specific members of the group to leave a trail if he so desires. This ability replaces hunter's bond.
+(Ex) At 4th level, the guide forms a bond with the land itself, enabling him to direct others in such terrain. When in his favored terrain, the ranger grants all allies within line of sight and that can hear him a +2 bonus on initiative checks and Perception, Stealth, and Survival skill checks. Also, as long as they travel with him, the ranger's allies leave no trail and can't be tracked. The ranger can choose for the group to leave a trail, or even specific members of the group to leave a trail if he so desires. This ability replaces hunter's bond.
 
 ###### Ranger's Luck
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Upon reaching 9th level, once per day the guide can either reroll one of his attack rolls or force an enemy who just hit him with an attack to reroll the attack roll. The ranger must take the result of the second roll even if it is worse. A ranger can use this ability once per day at 9th level, plus one additional time per day at 14th and 19th levels. This ability replaces evasion.
+(Ex) Upon reaching 9th level, once per day the guide can either reroll one of his attack rolls or force an enemy who just hit him with an attack to reroll the attack roll. The ranger must take the result of the second roll even if it is worse. A ranger can use this ability once per day at 9th level, plus one additional time per day at 14th and 19th levels. This ability replaces evasion.
 
 ###### Inspired Moment
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 11th level, the guide can have an inspired moment once per day as a free action. The ranger gains the following benefits until the end of his next turn. His speed increases by 10 feet. He can take an extra move or swift action on his turn. He gains a +4 bonus to AC and on attack rolls, skill checks, or ability checks. Finally, he automatically confirms any critical threat he scores. He can use this ability one additional time per day at 19th level. This ability replaces quarry and improved quarry.
+(Ex) At 11th level, the guide can have an inspired moment once per day as a free action. The ranger gains the following benefits until the end of his next turn. His speed increases by 10 feet. He can take an extra move or swift action on his turn. He gains a +4 bonus to AC and on attack rolls, skill checks, or ability checks. Finally, he automatically confirms any critical threat he scores. He can use this ability one additional time per day at 19th level. This ability replaces quarry and improved quarry.
 
 ###### Improved Ranger's Luck
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Upon reaching 16th level, the ranger's luck increases. He gains a +4 bonus on his rerolls made with the ranger's luck ability, or if he forces an enemy to reroll an attack, that enemy takes a –4 penalty on the roll. This bonus or penalty is also applied on any roll to confirm critical hits. This ability replaces improved evasion.
+(Ex) Upon reaching 16th level, the ranger's luck increases. He gains a +4 bonus on his rerolls made with the ranger's luck ability, or if he forces an enemy to reroll an attack, that enemy takes a –4 penalty on the roll. This bonus or penalty is also applied on any roll to confirm critical hits. This ability replaces improved evasion.
 
 ##### Horse Lord
 
@@ -557,27 +479,19 @@ Rangers of the plains use horses or other riding beasts to hunt their lands, for
 
 ###### Combat Style Feat
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 2nd level, a horse lord must choose the mounted combat style.
+(Ex) At 2nd level, a horse lord must choose the mounted combat style.
 
 ###### Mounted Bond
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 4th level, the horse lord forms a bond with an animal he can use as a mount, which becomes his animal companion. A Medium ranger can select a camel or a horse. A small ranger can select a pony or wolf, but can also select a boar or dog if he is at least 7th level. This ability functions like the druid animal companion ability except that the ranger's effective druid level is equal to his ranger level – 3. The ranger gains a +2 bonus on Handle Animal and Ride checks with his animal companion mount. This ability replaces hunter's bond.
+(Ex) At 4th level, the horse lord forms a bond with an animal he can use as a mount, which becomes his animal companion. A Medium ranger can select a camel or a horse. A small ranger can select a pony or wolf, but can also select a boar or dog if he is at least 7th level. This ability functions like the druid animal companion ability except that the ranger's effective druid level is equal to his ranger level – 3. The ranger gains a +2 bonus on Handle Animal and Ride checks with his animal companion mount. This ability replaces hunter's bond.
 
 ###### Strong Bond
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 12th level, the horse lord strengthens his bond with his mount. The ranger's effective druid level for his mount is now equal to his ranger level. This ability replaces camouflage.
+(Ex) At 12th level, the horse lord strengthens his bond with his mount. The ranger's effective druid level for his mount is now equal to his ranger level. This ability replaces camouflage.
 
 ###### Spiritual Bond
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 17th level, the horse lord can grant his animal companion temporary hit points equal to his ranger level once per day. While these temporary hit points last, when his mount is within 30 feet of the him, he can choose to share the damage taken by his mount as if using *shield other*. This ability replaces hide in plain sight.
+(Su) At 17th level, the horse lord can grant his animal companion temporary hit points equal to his ranger level once per day. While these temporary hit points last, when his mount is within 30 feet of the him, he can choose to share the damage taken by his mount as if using *shield other*. This ability replaces hide in plain sight.
 
 ##### Infiltrator
 
@@ -585,9 +499,7 @@ Some rangers study their favored enemies and learn their ways, applying this kno
 
 ###### Adaptation
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 3rd level, an infiltrator learns how to copy the unusual abilities of his prey. He chooses one type of creature he has selected as a favored enemy, such as “aberrations.” The ranger selects one ability or feat from the adaptation list for that type (see below). A ranger can use adaptations for 10 minutes per day per ranger level he possesses. This duration does not need to be consecutive, but it must be used in 10-minute increments. If the adaptation requires the ranger to make a more specific choice (such as what skill to use with Skill Focus), this choice is permanent and cannot be changed.
+(Ex) At 3rd level, an infiltrator learns how to copy the unusual abilities of his prey. He chooses one type of creature he has selected as a favored enemy, such as “aberrations.” The ranger selects one ability or feat from the adaptation list for that type (see below). A ranger can use adaptations for 10 minutes per day per ranger level he possesses. This duration does not need to be consecutive, but it must be used in 10-minute increments. If the adaptation requires the ranger to make a more specific choice (such as what skill to use with Skill Focus), this choice is permanent and cannot be changed.
 
 At 8th, 13th, and 15th-level, the ranger chooses another one of his favored enemy types and selects one adaptation from that type's list, as well as an additional adaptation from any one list of a creature type he's selected (including the one just chosen, if so desired). The infiltrator can only use one adaptation at a time. This class ability replaces favored terrain.
 
@@ -689,15 +601,11 @@ Most rangers venture into the wilderness, but there are some who let the wildern
 
 ###### Combat Style Feat
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 2nd level, a shapeshifter ranger must choose the natural weapon combat style.
+(Ex) At 2nd level, a shapeshifter ranger must choose the natural weapon combat style.
 
 ###### Shifter's Blessing
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 3rd level, the shapeshifter can take on the aspects of a wild creature once per day as a swift action. He can remain in this form for a number of rounds equal to his ranger level + his Wisdom modifier. While in one of his shifter's blessing forms, the ranger gains the shapeshifter subtype.
+(Su) At 3rd level, the shapeshifter can take on the aspects of a wild creature once per day as a swift action. He can remain in this form for a number of rounds equal to his ranger level + his Wisdom modifier. While in one of his shifter's blessing forms, the ranger gains the shapeshifter subtype.
 
 The shapeshifter must choose one of the following forms. Once this choice is made, it cannot be changed.
 
@@ -729,15 +637,11 @@ At 8th level and again every five levels thereafter, the ranger may select an ad
 
 ###### Dual Form Shifter
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 12th level, when the shapeshifter takes on a shifter's blessing form, he can take on a hybrid of two of his forms. He gains the bonuses for both forms. This ability replaces camouflage.
+(Ex) At 12th level, when the shapeshifter takes on a shifter's blessing form, he can take on a hybrid of two of his forms. He gains the bonuses for both forms. This ability replaces camouflage.
 
 ###### Master Shifter
 
-**Ability types** {'ability_type': 'Supernatural'}
-
-At 20th level, the ranger's shifter's blessing forms improve, and he can take on true forms of beasts. The ranger can use dual form shifter with this ability, although he cannot use more than one polymorph effect at any one time. This ability replaces master hunter. The ranger's forms from shifter's blessing improve to the following:
+(Su) At 20th level, the ranger's shifter's blessing forms improve, and he can take on true forms of beasts. The ranger can use dual form shifter with this ability, although he cannot use more than one polymorph effect at any one time. This ability replaces master hunter. The ranger's forms from shifter's blessing improve to the following:
 
 ###### Form of the Bear
 
@@ -775,159 +679,107 @@ The following is a list of hunter tricks and their effects.
 
 ###### Aiding Attack
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as a free action when he hits a creature with an attack. The next ally who makes an attack against the target creature before the start of the ranger's next turn gains a +2 circumstance bonus on that attack roll.
+(Ex) The ranger can use this trick as a free action when he hits a creature with an attack. The next ally who makes an attack against the target creature before the start of the ranger's next turn gains a +2 circumstance bonus on that attack roll.
 
 ###### Bolster Companion
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as an immediate action when his animal companion is hit with an attack or a combat maneuver. The companion's AC and combat maneuver defense increase by +4 for the purposes of that attack. If the attack still hits, the animal companion only takes half damage (if any). The animal companion must be able to see and hear the ranger to benefit from this trick.
+(Ex) The ranger can use this trick as an immediate action when his animal companion is hit with an attack or a combat maneuver. The companion's AC and combat maneuver defense increase by +4 for the purposes of that attack. If the attack still hits, the animal companion only takes half damage (if any). The animal companion must be able to see and hear the ranger to benefit from this trick.
 
 ###### Catfall
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as an immediate action when he falls 20 or more feet, ignoring the first 20 feet of the fall when calculating the falling damage. If the ranger takes no damage from the fall, he does not fall prone.
+(Ex) The ranger can use this trick as an immediate action when he falls 20 or more feet, ignoring the first 20 feet of the fall when calculating the falling damage. If the ranger takes no damage from the fall, he does not fall prone.
 
 ###### Chameleon Step
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can move up to twice his speed as a move action. The ranger does not take any penalty on Stealth checks for movement during this move. This move provokes attacks of opportunity as normal.
+(Ex) The ranger can move up to twice his speed as a move action. The ranger does not take any penalty on Stealth checks for movement during this move. This move provokes attacks of opportunity as normal.
 
 ###### Cunning Pantomime
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-As a standard action, the ranger can communicate with a single creature as if using the *tongues* spell for 10 minutes. Because the communication is slow and lacks subtlety, the ranger suffers a –4 penalty on all Bluff and Diplomacy checks relating to the creature he is communicating with when using this trick.
+(Ex) As a standard action, the ranger can communicate with a single creature as if using the *tongues* spell for 10 minutes. Because the communication is slow and lacks subtlety, the ranger suffers a –4 penalty on all Bluff and Diplomacy checks relating to the creature he is communicating with when using this trick.
 
 ###### Defensive Bow Stance
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as a swift action. Until the start of his next turn, his ranged attacks do not provoke attacks of opportunity.
+(Ex) The ranger can use this trick as a swift action. Until the start of his next turn, his ranged attacks do not provoke attacks of opportunity.
 
 ###### Deft Stand
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can spend a move action to stand up without provoking attacks of opportunity.
+(Ex) The ranger can spend a move action to stand up without provoking attacks of opportunity.
 
 ###### Distracting Attack
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as a free action before he makes an attack. If the attack hits, the target takes a –2 penalty on all attack rolls for 1 round.
+(Ex) The ranger can use this trick as a free action before he makes an attack. If the attack hits, the target takes a –2 penalty on all attack rolls for 1 round.
 
 ###### Hateful Attack
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as a free action when he makes an attack against one of his favored enemies. The ranger doubles the threat range of his weapon for this attack. This does not stack with other abilities that increase a weapon's threat range.
+(Ex) The ranger can use this trick as a free action when he makes an attack against one of his favored enemies. The ranger doubles the threat range of his weapon for this attack. This does not stack with other abilities that increase a weapon's threat range.
 
 ###### Heel
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as an immediate action when his animal companion moves. When the companion moves, the square it starts out in is not considered threatened by any opponent it can see, and therefore visible enemies do not get attacks of opportunity against it when it moves from that square. The companion must end this movement in a square adjacent to the ranger. The animal companion must be able to see and hear the ranger to take this movement.
+(Ex) The ranger can use this trick as an immediate action when his animal companion moves. When the companion moves, the square it starts out in is not considered threatened by any opponent it can see, and therefore visible enemies do not get attacks of opportunity against it when it moves from that square. The companion must end this movement in a square adjacent to the ranger. The animal companion must be able to see and hear the ranger to take this movement.
 
 ###### Hobbling Attack
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as a free action when he hits with an attack. The target of the attack's land speed is reduced by 1/2 for 1d4 rounds.
+(Ex) The ranger can use this trick as a free action when he hits with an attack. The target of the attack's land speed is reduced by 1/2 for 1d4 rounds.
 
 ###### Quick Climb
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can climb at his full speed as a move action without penalty.
+(Ex) The ranger can climb at his full speed as a move action without penalty.
 
 ###### Quick Healing
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-As a swift action, the ranger can make a Heal check to administer first aid on an adjacent dying character. Alternatively, the ranger can administer a potion to an unconscious character as a move action.
+(Ex) As a swift action, the ranger can make a Heal check to administer first aid on an adjacent dying character. Alternatively, the ranger can administer a potion to an unconscious character as a move action.
 
 ###### Quick Swim
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can swim at his full speed as a move action without penalty.
+(Ex) The ranger can swim at his full speed as a move action without penalty.
 
 ###### Ranger's Counsel
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-As a swift action, the ranger can grant all allies within 30 feet that are within line of sight and can hear him a +2 bonus on skill checks with a single skill of his choice. The ranger must have at least one rank in the chosen skill. This bonus lasts for 1 round.
+(Ex) As a swift action, the ranger can grant all allies within 30 feet that are within line of sight and can hear him a +2 bonus on skill checks with a single skill of his choice. The ranger must have at least one rank in the chosen skill. This bonus lasts for 1 round.
 
 ###### Rattling Strike
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as a free action before he makes a melee attack. If the attack hits, the target is shaken for 1d4 rounds.
+(Ex) The ranger can use this trick as a free action before he makes a melee attack. If the attack hits, the target is shaken for 1d4 rounds.
 
 ###### Second Chance Strike
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When he misses with a melee attack, the ranger may reroll his attack at a –5 penalty. Using this ability is an immediate action.
+(Ex) When he misses with a melee attack, the ranger may reroll his attack at a –5 penalty. Using this ability is an immediate action.
 
 ###### Sic 'Em
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as a swift action. His animal companion makes one melee attack against an adjacent creature. The animal companion must be able to see and hear the ranger to make this attack.
+(Ex) The ranger can use this trick as a swift action. His animal companion makes one melee attack against an adjacent creature. The animal companion must be able to see and hear the ranger to make this attack.
 
 ###### Skill Sage
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-As a free action, the ranger can roll twice on any one skill check and take the better result. He must have at least 1 rank in that skill to use this ability.
+(Ex) As a free action, the ranger can roll twice on any one skill check and take the better result. He must have at least 1 rank in that skill to use this ability.
 
 ###### Stag's Leap
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-As a free action, the ranger can attempt a running jump without moving 10 feet before the jump.
+(Ex) As a free action, the ranger can attempt a running jump without moving 10 feet before the jump.
 
 ###### Surprise Shift
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can move 5 feet as a swift action. This movement does not provoke attacks of opportunity and does not count as a 5-foot step.
+(Ex) The ranger can move 5 feet as a swift action. This movement does not provoke attacks of opportunity and does not count as a 5-foot step.
 
 ###### Tangling Attack
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this attack as a free action when he makes an attack. If the attack hits, the target is entangled for 1 round.
+(Ex) The ranger can use this attack as a free action when he makes an attack. If the attack hits, the target is entangled for 1 round.
 
 ###### Trick Shot
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-As a standard action, the ranger can make a ranged attack that ignores concealment (but not total concealment), soft cover, and partial cover.
+(Ex) As a standard action, the ranger can make a ranged attack that ignores concealment (but not total concealment), soft cover, and partial cover.
 
 ###### Uncanny Senses
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-As an immediate action, the ranger gains a +10 insight bonus on Perception checks for 1 round.
+(Ex) As an immediate action, the ranger gains a +10 insight bonus on Perception checks for 1 round.
 
 ###### Upending Strike
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as a free action just before he makes a melee attack. If the attack hits, he may make a free trip combat maneuver against the target.
+(Ex) The ranger can use this trick as a free action just before he makes a melee attack. If the attack hits, he may make a free trip combat maneuver against the target.
 
 ###### Vengeance Strike
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-The ranger can use this trick as an immediate action when an enemy adjacent to him hits an ally with a melee or ranged attack. The ranger can make a single melee attack at his highest base attack bonus against the creature who attacked his ally.
+(Ex) The ranger can use this trick as an immediate action when an enemy adjacent to him hits an ally with a melee or ranged attack. The ranger can make a single melee attack at his highest base attack bonus against the creature who attacked his ally.
 
 ##### Spirit Ranger
 
@@ -935,15 +787,11 @@ Some rangers nurture a connection with the spirits that reside in all things. By
 
 ###### Spirit Bond
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 4th level, instead of forming a bond with his hunting companions or an animal companion, the spirit ranger forms a bond with the spirits of nature themselves. Each day, as long as he is within one of his favored terrains, the ranger can cast *augury* as a spell-like ability with a caster level equal to his ranger level. In addition, he can call upon these spirits to cast any one ranger spell that he is capable of casting, without having to prepare the spell. At 8th level, and every four levels thereafter, he can cast an additional spell in this way. This replaces hunter's bond.
+(Ex) At 4th level, instead of forming a bond with his hunting companions or an animal companion, the spirit ranger forms a bond with the spirits of nature themselves. Each day, as long as he is within one of his favored terrains, the ranger can cast *augury* as a spell-like ability with a caster level equal to his ranger level. In addition, he can call upon these spirits to cast any one ranger spell that he is capable of casting, without having to prepare the spell. At 8th level, and every four levels thereafter, he can cast an additional spell in this way. This replaces hunter's bond.
 
 ###### Wisdom of the Spirits
 
-**Ability types** {'ability_type': 'Spell-Like'}
-
-At 12th level, the spirit ranger can use his *augury* spell-like ability even when he is not in one of his favored terrains. If he is within one of his favored terrains, the ranger can cast *divination* instead. Like *augury*, the caster level of the *divination* is equal to the ranger's level. This ability replaces camouflage.
+(Sp) At 12th level, the spirit ranger can use his *augury* spell-like ability even when he is not in one of his favored terrains. If he is within one of his favored terrains, the ranger can cast *divination* instead. Like *augury*, the caster level of the *divination* is equal to the ranger's level. This ability replaces camouflage.
 
 ##### Urban Ranger
 
@@ -955,9 +803,7 @@ At 1st level, an urban ranger adds Disable Device and Knowledge (local) to his l
 
 ###### Favored Community
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 3rd level, the urban ranger forms a bond with a community. While inside the limits of this community, he gains a +2 bonus on initiative checks and Knowledge (local), Perception, Stealth, and Survival skill checks. An urban ranger traveling through his favored community leaves no trail and cannot be tracked (although he may leave a trail if he so desires).
+(Ex) At 3rd level, the urban ranger forms a bond with a community. While inside the limits of this community, he gains a +2 bonus on initiative checks and Knowledge (local), Perception, Stealth, and Survival skill checks. An urban ranger traveling through his favored community leaves no trail and cannot be tracked (although he may leave a trail if he so desires).
 
 At 8th level, and every five levels thereafter, an urban ranger may select an additional favored community. In addition, at each such interval, the skill bonus and initiative bonus in any one favored community (including the one just selected, if so desired) increases by +2.
 
@@ -965,27 +811,19 @@ For the purposes of this ability, a community is any settlement consisting of 10
 
 ###### Trapfinding
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 3rd level, an urban ranger can find and disable traps, as the rogue class feature of the same name. This ability replaces endurance.
+(Ex) At 3rd level, an urban ranger can find and disable traps, as the rogue class feature of the same name. This ability replaces endurance.
 
 ###### Push Through
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 7th level, an urban ranger is never slowed by difficult terrain in his favored communities. In addition, he can move through the space occupied by local citizens as if they were allies. This does not apply to creatures intent on harming the ranger. Areas that are enchanted or magically manipulated to impede motion, however, still affect him. This replaces woodland stride.
+(Ex) At 7th level, an urban ranger is never slowed by difficult terrain in his favored communities. In addition, he can move through the space occupied by local citizens as if they were allies. This does not apply to creatures intent on harming the ranger. Areas that are enchanted or magically manipulated to impede motion, however, still affect him. This replaces woodland stride.
 
 ###### Blend In
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-An urban ranger of 12th level or higher can use his Stealth bonus in place of a Disguise skill check in any of his favored communities. This disguise does not take an action to don. He must make a check whenever someone attempts to pick him out from the local citizens. If his check is successful, he blends into the crowd. While not invisible, enemies do not notice his presence and take no actions against him unless they are taking actions against the local citizens in general. This replaces camouflage.
+(Ex) An urban ranger of 12th level or higher can use his Stealth bonus in place of a Disguise skill check in any of his favored communities. This disguise does not take an action to don. He must make a check whenever someone attempts to pick him out from the local citizens. If his check is successful, he blends into the crowd. While not invisible, enemies do not notice his presence and take no actions against him unless they are taking actions against the local citizens in general. This replaces camouflage.
 
 ###### Invisibility Trick
 
-**Ability types** {'ability_type': 'Spell-Like'}
-
-At 17th level, the urban ranger can cast *greater invisibility* on himself as a wizard of his ranger level as a swift action. He can use this spell-like ability a number of times per day equal to his Wisdom modifier (minimum 1). This ability replaces hide in plain sight.
+(Sp) At 17th level, the urban ranger can cast *greater invisibility* on himself as a wizard of his ranger level as a swift action. He can use this spell-like ability a number of times per day equal to his Wisdom modifier (minimum 1). This ability replaces hide in plain sight.
 
 ### Rogue
 
@@ -999,39 +837,27 @@ The following new rogue talents can be taken by any rogue who meets the prerequi
 
 ##### Assault Leader
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, when the rogue misses with an attack on a flanked opponent, she can designate a single ally who is also flanking the target that her attack missed. That ally can make a single melee attack against the opponent as an immediate action.
+(Ex) Once per day, when the rogue misses with an attack on a flanked opponent, she can designate a single ally who is also flanking the target that her attack missed. That ally can make a single melee attack against the opponent as an immediate action.
 
 ##### Befuddling Strike\*\*
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When the rogue deals sneak attack damage against an opponent, that opponent takes a –2 penalty on attack rolls against the rogue for 1d4 rounds.
+(Ex) When the rogue deals sneak attack damage against an opponent, that opponent takes a –2 penalty on attack rolls against the rogue for 1d4 rounds.
 
 ##### Camouflage
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, a rogue with this talent can craft simple but effective camouflage from the surrounding foliage. The rogue needs 1 minute to prepare the camouflage, but once she does, it is good for the rest of the day or until the rogue fails a saving throw against an area effect spell that deals fire, cold, or acid damage, whichever comes first. The rogue gains a +4 bonus on Stealth checks while within terrain that matches the foliage used to make the camouflage. This ability cannot be used in areas without natural foliage.
+(Ex) Once per day, a rogue with this talent can craft simple but effective camouflage from the surrounding foliage. The rogue needs 1 minute to prepare the camouflage, but once she does, it is good for the rest of the day or until the rogue fails a saving throw against an area effect spell that deals fire, cold, or acid damage, whichever comes first. The rogue gains a +4 bonus on Stealth checks while within terrain that matches the foliage used to make the camouflage. This ability cannot be used in areas without natural foliage.
 
 ##### Canny Observer
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When a rogue with this talent makes a Perception check to hear the details of a conversation or to find concealed or secret objects (including doors and traps), she gains a +4 bonus.
+(Ex) When a rogue with this talent makes a Perception check to hear the details of a conversation or to find concealed or secret objects (including doors and traps), she gains a +4 bonus.
 
 ##### Charmer
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, the rogue can roll two dice while making a Diplomacy check, and take the better result. She must choose to use this talent before making the Diplomacy check. A rogue can use this ability one additional time per day for every 5 rogue levels she possesses.
+(Ex) Once per day, the rogue can roll two dice while making a Diplomacy check, and take the better result. She must choose to use this talent before making the Diplomacy check. A rogue can use this ability one additional time per day for every 5 rogue levels she possesses.
 
 ##### Coax Information
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent can use Bluff or Diplomacy in place of Intimidate to force an opponent to act friendly toward her.
+(Ex) A rogue with this talent can use Bluff or Diplomacy in place of Intimidate to force an opponent to act friendly toward her.
 
 ##### Combat Swipe
 
@@ -1039,105 +865,71 @@ A rogue who selects this talent gains Improved Steal as a bonus feat.
 
 ##### Cunning Trigger
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent can use a swift action to set off any trap within 30 feet that she constructed.
+(Ex) A rogue with this talent can use a swift action to set off any trap within 30 feet that she constructed.
 
 ##### Distracting Attack\*\*
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent can make sneak attacks with subtle flourishes that disorient and distract her enemy. When she hits a creature with a melee attack that deals sneak attack damage, she can forgo the additional damage to cause the creature to become flat-footed against one target of her choosing until the beginning of her next turn. The rogue cannot designate herself as the creature gaining the benefit of this talent. Creatures with uncanny dodge are immune to distracting attack.
+(Ex) A rogue with this talent can make sneak attacks with subtle flourishes that disorient and distract her enemy. When she hits a creature with a melee attack that deals sneak attack damage, she can forgo the additional damage to cause the creature to become flat-footed against one target of her choosing until the beginning of her next turn. The rogue cannot designate herself as the creature gaining the benefit of this talent. Creatures with uncanny dodge are immune to distracting attack.
 
 ##### Expert Leaper
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When making jump checks, the rogue is always considered to have a running start. Also, when the rogue deliberately falls, a DC 15 Acrobatics check allows her to ignore the first 20 feet fallen, instead of the first 10 feet.
+(Ex) When making jump checks, the rogue is always considered to have a running start. Also, when the rogue deliberately falls, a DC 15 Acrobatics check allows her to ignore the first 20 feet fallen, instead of the first 10 feet.
 
 ##### Fast Fingers
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, a rogue with this talent can roll two dice while making a Sleight of Hand check and take the better result. She must choose to use this talent before making the Sleight of Hand check. A rogue can use this ability one additional time per day for every 5 rogue levels she possesses.
+(Ex) Once per day, a rogue with this talent can roll two dice while making a Sleight of Hand check and take the better result. She must choose to use this talent before making the Sleight of Hand check. A rogue can use this ability one additional time per day for every 5 rogue levels she possesses.
 
 ##### Fast Getaway
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-After successfully making a sneak attack or Sleight of Hand check, a rogue with this talent can spend a move action to take the withdraw action. She can move no more than her speed during this movement.
+(Ex) After successfully making a sneak attack or Sleight of Hand check, a rogue with this talent can spend a move action to take the withdraw action. She can move no more than her speed during this movement.
 
 ##### Fast Picks
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent can use the Disable Device skill to attempt to open a lock as a standard action instead of a full-round action.
+(Ex) A rogue with this talent can use the Disable Device skill to attempt to open a lock as a standard action instead of a full-round action.
 
 ##### Follow Clues
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent can use Perception to follow tracks as per the Survival skill.
+(Ex) A rogue with this talent can use Perception to follow tracks as per the Survival skill.
 
 ##### Guileful Polyglot
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent who has at least one rank in Linguistics gains four additional languages. A rogue with this talent who does not have any ranks in Linguistics gains two additional languages. If the rogue later gains ranks in Linguistics, she gains two additional languages, to a total of four additional languages above those granted by the Linguistics skill itself.
+(Ex) A rogue with this talent who has at least one rank in Linguistics gains four additional languages. A rogue with this talent who does not have any ranks in Linguistics gains two additional languages. If the rogue later gains ranks in Linguistics, she gains two additional languages, to a total of four additional languages above those granted by the Linguistics skill itself.
 
 ##### Hard to Fool
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, a rogue with this talent can roll two dice while making a Sense Motive check, and take the better result. She must choose to use this talent before making the Sense Motive check. A rogue can use this ability one additional time per day for every 5 rogue levels she possesses.
+(Ex) Once per day, a rogue with this talent can roll two dice while making a Sense Motive check, and take the better result. She must choose to use this talent before making the Sense Motive check. A rogue can use this ability one additional time per day for every 5 rogue levels she possesses.
 
 ##### Honeyed Words
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, the rogue can roll two dice while making a Bluff check, and take the better result. She must choose to use this talent before making the Bluff check. A rogue can use this ability one additional time per day for every five rogue levels she possesses.
+(Ex) Once per day, the rogue can roll two dice while making a Bluff check, and take the better result. She must choose to use this talent before making the Bluff check. A rogue can use this ability one additional time per day for every five rogue levels she possesses.
 
 ##### Lasting Poison
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent can apply poison to a weapon in such a way that it is effective for two successful attacks instead of one. The poison has a reduced effect, however, and saves made against the poison receive a +2 circumstance bonus. Applying poison in this way requires a full-round action, or a standard action if the rogue has the swift poison talent.
+(Ex) A rogue with this talent can apply poison to a weapon in such a way that it is effective for two successful attacks instead of one. The poison has a reduced effect, however, and saves made against the poison receive a +2 circumstance bonus. Applying poison in this way requires a full-round action, or a standard action if the rogue has the swift poison talent.
 
 ##### Nimble Climber
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When a rogue with this talent fails a Climb check by 5 or more, she can immediately make another Climb check at the surface's base DC +10. If successful, she stops her fall by clinging onto the surface. The rogue does not take falling damage when she stops her fall in this manner.
+(Ex) When a rogue with this talent fails a Climb check by 5 or more, she can immediately make another Climb check at the surface's base DC +10. If successful, she stops her fall by clinging onto the surface. The rogue does not take falling damage when she stops her fall in this manner.
 
 ##### Offensive Defense\*\*
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, the rogue gains a +1 dodge bonus to AC for each sneak attack die rolled for 1 round.
+(Ex) When a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, the rogue gains a +1 dodge bonus to AC for each sneak attack die rolled for 1 round.
 
 ##### Peerless Maneuver
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, a rogue with this talent can roll two dice while making an Acrobatics check, and take the better result. She must choose to use this talent before making the Acrobatics check. A rogue can use this ability one additional time per day for every 5 rogue levels she possesses.
+(Ex) Once per day, a rogue with this talent can roll two dice while making an Acrobatics check, and take the better result. She must choose to use this talent before making the Acrobatics check. A rogue can use this ability one additional time per day for every 5 rogue levels she possesses.
 
 ##### Positioning Attack
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, when a rogue with this talent hits a creature with a melee attack, she can move up to 30 feet without provoking attacks of opportunity. The movement must end in a space adjacent to the creature hit with the melee attack.
+(Ex) Once per day, when a rogue with this talent hits a creature with a melee attack, she can move up to 30 feet without provoking attacks of opportunity. The movement must end in a space adjacent to the creature hit with the melee attack.
 
 ##### Powerful Sneak\*\*
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Whenever a rogue with this talent takes a full attack action, she can elect to take a –2 penalty on all attack rolls until the start of her next turn. If an attack during this time is a sneak attack, she treats all 1s on the sneak attack damage dice as 2s.
+(Ex) Whenever a rogue with this talent takes a full attack action, she can elect to take a –2 penalty on all attack rolls until the start of her next turn. If an attack during this time is a sneak attack, she treats all 1s on the sneak attack damage dice as 2s.
 
 ##### Quick Disguise
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent can use the items at hand and seemingly innocuous material hidden on her person to create startlingly effective disguises, reducing the amount of time it takes to create a disguise using the Disguise skill.
+(Ex) A rogue with this talent can use the items at hand and seemingly innocuous material hidden on her person to create startlingly effective disguises, reducing the amount of time it takes to create a disguise using the Disguise skill.
 
 The time needed for the rogue to alter her appearance in this manner is based on the complexity of the disguise, as noted on the following table. The times are cumulative, so if a female rogue wants to disguise herself as a male of a different race, that takes 2 minutes.
 
@@ -1153,21 +945,15 @@ The time needed for the rogue to alter her appearance in this manner is based on
 
 ##### Quick Trapsmith
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-As a full-round action, a rogue with this talent can set a simple trap with a CR no greater than 1/2 her rogue level. To do this, she must purchase the components, spend the required time constructing the trap in advance, and have its components at hand. The type of trap that can be constructed in this way is subject to GM discretion.
+(Ex) As a full-round action, a rogue with this talent can set a simple trap with a CR no greater than 1/2 her rogue level. To do this, she must purchase the components, spend the required time constructing the trap in advance, and have its components at hand. The type of trap that can be constructed in this way is subject to GM discretion.
 
 ##### Snap Shot
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent may treat her intitiative roll as a 20 for a surprise round, regardless of her initiative, but she may only take an attack action with a ranged weapon. Her normal initiative roll is used in subsequent rounds. If two or more rogues possess this talent, their initiative determines the order in which they act, but they all go before any other creature. If a rogue is prevented from acting in the surprise round, this talent has no effect.
+(Ex) A rogue with this talent may treat her intitiative roll as a 20 for a surprise round, regardless of her initiative, but she may only take an attack action with a ranged weapon. Her normal initiative roll is used in subsequent rounds. If two or more rogues possess this talent, their initiative determines the order in which they act, but they all go before any other creature. If a rogue is prevented from acting in the surprise round, this talent has no effect.
 
 ##### Sniper's Eye
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent can apply her sneak attack damage on ranged attacks targeting foes within 30 feet that benefit from concealment. Foes with total concealment are still immune.
+(Ex) A rogue with this talent can apply her sneak attack damage on ranged attacks targeting foes within 30 feet that benefit from concealment. Foes with total concealment are still immune.
 
 ##### Strong Impression
 
@@ -1179,9 +965,7 @@ A rogue with this talent adds Heal and Survival to her list of class skills.
 
 ##### Swift Poison
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent can apply poison to a weapon as a move action, instead of a standard action.
+(Ex) A rogue with this talent can apply poison to a weapon as a move action, instead of a standard action.
 
 #### Advanced Rogue Talents
 
@@ -1189,75 +973,51 @@ The following new advanced rogue talents can be selected by any rogue of 10th le
 
 ##### Another Day
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, when the rogue would be reduced to 0 or fewer hit points by a melee attack, she can take a 5-foot step as an immediate action. If the movement takes her out of the reach of the attack, she takes no damage from the attack. The rogue is staggered for 1 round on her next turn.
+(Ex) Once per day, when the rogue would be reduced to 0 or fewer hit points by a melee attack, she can take a 5-foot step as an immediate action. If the movement takes her out of the reach of the attack, she takes no damage from the attack. The rogue is staggered for 1 round on her next turn.
 
 ##### Deadly Cocktail
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A rogue with this talent can apply two doses of poison to a weapon at once. These can be separate poisons, in which case they both affect the target individually, or two doses of the same toxin, in which case the poisons' frequency is extended by 50% and the save DC increases by +2. This talent is an exception to the rule that injury poisons can only be delivered one dose at a time.
+(Ex) A rogue with this talent can apply two doses of poison to a weapon at once. These can be separate poisons, in which case they both affect the target individually, or two doses of the same toxin, in which case the poisons' frequency is extended by 50% and the save DC increases by +2. This talent is an exception to the rule that injury poisons can only be delivered one dose at a time.
 
 ##### Deadly Sneak\*\*
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Whenever a rogue with this talent uses the powerful sneak rogue talent, she treats all 1s and 2s on the sneak attack damage dice as 3s. A rogue must have the powerful sneak rogue talent before choosing this talent.
+(Ex) Whenever a rogue with this talent uses the powerful sneak rogue talent, she treats all 1s and 2s on the sneak attack damage dice as 3s. A rogue must have the powerful sneak rogue talent before choosing this talent.
 
 ##### Entanglement of Blades\*\*
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, the target cannot take a 5-foot step until the beginning of the rogue's next turn.
+(Ex) When a rogue with this talent hits a creature with a melee attack that deals sneak attack damage, the target cannot take a 5-foot step until the beginning of the rogue's next turn.
 
 ##### Fast Tumble
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When a rogue with this talent uses Acrobatics to move at full speed through a threatened square without provoking an attack of opportunity, the DC of the Acrobatics check does not increase by 10.
+(Ex) When a rogue with this talent uses Acrobatics to move at full speed through a threatened square without provoking an attack of opportunity, the DC of the Acrobatics check does not increase by 10.
 
 ##### Frugal Trapsmith
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When a rogue with this talent constructs a mechanical trap, she only pays 75% of the normal cost.
+(Ex) When a rogue with this talent constructs a mechanical trap, she only pays 75% of the normal cost.
 
 ##### Hunter's Surprise
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, a rogue with this talent can designate a single enemy she is adjacent to as her prey. Until the end of her next turn, she can add her sneak attack damage to all attacks made against her prey, even if she is not flanking it or it is not flat-footed.
+(Ex) Once per day, a rogue with this talent can designate a single enemy she is adjacent to as her prey. Until the end of her next turn, she can add her sneak attack damage to all attacks made against her prey, even if she is not flanking it or it is not flat-footed.
 
 ##### Knock-Out Blow
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, the rogue can forgo her sneak attack damage to attempt to knock out an opponent. She must declare the use of knock-out blow before she makes the attack. If the attack hits, it does normal damage, but instead of dealing sneak attack damage (and instead of any effect that triggers when the rogue deals sneak attack damage), the target falls unconscious for 1d4 rounds. A successful Fortitude save reduces this effect to staggered for 1 round. The DC of this save is equal to 10 + 1/2 the rogue's level + the rogue's Intelligence modifier.
+(Ex) Once per day, the rogue can forgo her sneak attack damage to attempt to knock out an opponent. She must declare the use of knock-out blow before she makes the attack. If the attack hits, it does normal damage, but instead of dealing sneak attack damage (and instead of any effect that triggers when the rogue deals sneak attack damage), the target falls unconscious for 1d4 rounds. A successful Fortitude save reduces this effect to staggered for 1 round. The DC of this save is equal to 10 + 1/2 the rogue's level + the rogue's Intelligence modifier.
 
 ##### Master of Disguise
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, a rogue with this talent gains a +10 bonus on a single Disguise check.
+(Ex) Once per day, a rogue with this talent gains a +10 bonus on a single Disguise check.
 
 ##### Redirect Attack
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, when a rogue with this talent is hit with a melee attack, she can redirect the attack to strike at an adjacent creature with a free action. The creature targeted must be within melee reach of the attack that hit the rogue, and the creature that made the attack against the rogue must make a new attack roll against the new target.
+(Ex) Once per day, when a rogue with this talent is hit with a melee attack, she can redirect the attack to strike at an adjacent creature with a free action. The creature targeted must be within melee reach of the attack that hit the rogue, and the creature that made the attack against the rogue must make a new attack roll against the new target.
 
 ##### Stealthy Sniper
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When a rogue with this talent uses the Stealth skill to snipe, she only suffers a –10 penalty on the Stealth check, instead of –20.
+(Ex) When a rogue with this talent uses the Stealth skill to snipe, she only suffers a –10 penalty on the Stealth check, instead of –20.
 
 ##### Thoughtful Reexamining
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Once per day, a rogue with this talent can reroll a Knowledge, Sense Motive, or Perception skill check to try to gain new or better information from the roll. This reroll can be made any time during the same day as the original check.
+(Ex) Once per day, a rogue with this talent can reroll a Knowledge, Sense Motive, or Perception skill check to try to gain new or better information from the roll. This reroll can be made any time during the same day as the original check.
 
 #### Rogue Archetypes
 
@@ -1267,15 +1027,11 @@ Agility and daring are both excellent rogue traits, and their confluence can cre
 
 ###### Expert Acrobat
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 1st level, an acrobat does not suffer any armor check penalties on Acrobatics, Climb, Fly, Sleight of Hand, or Stealth skill checks while wearing light armor. When she is not wearing armor, she gains a +2 competency bonus on Acrobatics and Fly skill checks. This ability replaces trapfinding.
+(Ex) At 1st level, an acrobat does not suffer any armor check penalties on Acrobatics, Climb, Fly, Sleight of Hand, or Stealth skill checks while wearing light armor. When she is not wearing armor, she gains a +2 competency bonus on Acrobatics and Fly skill checks. This ability replaces trapfinding.
 
 ###### Second Chance
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 3rd level, an acrobat can reroll any Acrobatics, Climb, or Fly skill check she has just made. This reroll is made at a –5 penalty. She must take the second result, even if it is worse. An acrobat can use this ability only once on any given skill check. She can use this ability once per day at 3rd level, plus one additional time per day for every 3 levels beyond 3rd. This ability replaces trap sense.
+(Ex) At 3rd level, an acrobat can reroll any Acrobatics, Climb, or Fly skill check she has just made. This reroll is made at a –5 penalty. She must take the second result, even if it is worse. An acrobat can use this ability only once on any given skill check. She can use this ability once per day at 3rd level, plus one additional time per day for every 3 levels beyond 3rd. This ability replaces trap sense.
 
 ###### Rogue Talents
 
@@ -1291,15 +1047,11 @@ Adept at infiltration, trap removal, and lock picking, burglars prey on the home
 
 ###### Careful Disarm
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 4th level, whenever a burglar attempts to disarm a trap using Disable Device, she does not spring the trap unless she fails by 10 or more. If she does set off a trap she was attempting to disarm, she adds double her trap sense bonus to avoid the trap. This ability replaces uncanny dodge.
+(Ex) At 4th level, whenever a burglar attempts to disarm a trap using Disable Device, she does not spring the trap unless she fails by 10 or more. If she does set off a trap she was attempting to disarm, she adds double her trap sense bonus to avoid the trap. This ability replaces uncanny dodge.
 
 ###### Distraction
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 8th level, whenever a burglar is detected while using Stealth, she can immediately attempt a Bluff skill check opposed by the Sense Motive skill of the creature that spotted her. If this check succeeds, the target assumes that the noise was something innocent and disregards the detection. This only functions if the creature cannot see the rogue. This ability can only be used once during a given Stealth attempt. If the same creature detects the rogue's presence again, the ability has no effect. This ability replaces improved uncanny dodge.
+(Ex) At 8th level, whenever a burglar is detected while using Stealth, she can immediately attempt a Bluff skill check opposed by the Sense Motive skill of the creature that spotted her. If this check succeeds, the target assumes that the noise was something innocent and disregards the detection. This only functions if the creature cannot see the rogue. This ability can only be used once during a given Stealth attempt. If the same creature detects the rogue's presence again, the ability has no effect. This ability replaces improved uncanny dodge.
 
 ###### Rogue Talents
 
@@ -1315,15 +1067,11 @@ Everyone who lives in the city understands that a wealthy man stays wealthy by g
 
 ###### Measure the Mark
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When a cutpurse makes a Sleight of Hand check to take something from a creature, the target makes its Perception check before the rogue makes her Sleight of Hand check, and the rogue knows the Perception check result. She can decide whether or not to make the check based on the results of the target's Perception check. If the rogue elects not to make the check, she can make a Bluff check, opposed by the target's Sense Motive, to prevent the target from noticing the attempt. This ability replaces trapfinding.
+(Ex) When a cutpurse makes a Sleight of Hand check to take something from a creature, the target makes its Perception check before the rogue makes her Sleight of Hand check, and the rogue knows the Perception check result. She can decide whether or not to make the check based on the results of the target's Perception check. If the rogue elects not to make the check, she can make a Bluff check, opposed by the target's Sense Motive, to prevent the target from noticing the attempt. This ability replaces trapfinding.
 
 ###### Stab and Grab
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 3rd level, as a full-round action, a cutpurse can make an attack and also make a Sleight of Hand check to steal something from the target of the attack. If the attack deals sneak attack damage, the rogue can use Sleight of Hand to take an item from the creature during combat; otherwise this ability can only be used in a surprise round before the target has acted. If the attack is successful, the target takes a –5 penalty on the Perception check to notice the theft. This ability replaces trap sense.
+(Ex) At 3rd level, as a full-round action, a cutpurse can make an attack and also make a Sleight of Hand check to steal something from the target of the attack. If the attack deals sneak attack damage, the rogue can use Sleight of Hand to take an item from the creature during combat; otherwise this ability can only be used in a surprise round before the target has acted. If the attack is successful, the target takes a –5 penalty on the Perception check to notice the theft. This ability replaces trap sense.
 
 ###### Rogue Talents
 
@@ -1339,9 +1087,7 @@ Not all rogues work against the law. Investigators use their skills to serve the
 
 ###### Follow Up
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-An investigator can roll twice on any Diplomacy check made to gather information, and receives the information for both results. This takes the same amount of time as one check. If the lesser of the two checks reveals false information, the rogue is aware of it. False information is not revealed in this way if the people she questioned do not know it to be false. This ability replaces trapfinding.
+(Ex) An investigator can roll twice on any Diplomacy check made to gather information, and receives the information for both results. This takes the same amount of time as one check. If the lesser of the two checks reveals false information, the rogue is aware of it. False information is not revealed in this way if the people she questioned do not know it to be false. This ability replaces trapfinding.
 
 ###### Rogue Talents
 
@@ -1357,15 +1103,11 @@ Some consider poisoning an evil act. The poisoner knows poison is just a tool to
 
 ###### Poison Use
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 1st level, a poisoner is trained in the use of poison and cannot accidentally poison herself when applying poison to a blade. This ability replaces trapfinding.
+(Ex) At 1st level, a poisoner is trained in the use of poison and cannot accidentally poison herself when applying poison to a blade. This ability replaces trapfinding.
 
 ###### Master Poisoner
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 3rd level, a poisoner can use Craft (alchemy) to change the type of a poison. This requires 1 hour of work with an alchemist's lab and a Craft (alchemy) skill check with a DC equal to the poison's DC. If successful, the poison's type changes to contact, ingested, inhaled, or injury. If the check fails, the poison is ruined. The poisoner also receives a bonus on Craft (alchemy) skill checks when working with poison equal to 1/2 her rogue level. This ability replaces trap sense.
+(Ex) At 3rd level, a poisoner can use Craft (alchemy) to change the type of a poison. This requires 1 hour of work with an alchemist's lab and a Craft (alchemy) skill check with a DC equal to the poison's DC. If successful, the poison's type changes to contact, ingested, inhaled, or injury. If the check fails, the poison is ruined. The poisoner also receives a bonus on Craft (alchemy) skill checks when working with poison equal to 1/2 her rogue level. This ability replaces trap sense.
 
 ###### Rogue Talents
 
@@ -1381,15 +1123,11 @@ The rake is a rogue who is open about her skills and talents, often to the point
 
 ###### Bravado's Blade
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-When a rake hits an opponent and deals sneak attack damage, she can forgo 1d6 points of that damage and make a free Intimidate check to demoralize the foe. For every additional 1d6 points of sneak attack damage she forgoes, she receives a +5 circumstance bonus on this check. This ability replaces trapfinding.
+(Ex) When a rake hits an opponent and deals sneak attack damage, she can forgo 1d6 points of that damage and make a free Intimidate check to demoralize the foe. For every additional 1d6 points of sneak attack damage she forgoes, she receives a +5 circumstance bonus on this check. This ability replaces trapfinding.
 
 ###### Rake's Smile
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 3rd level, a rake gains a +1 morale bonus on Bluff and Diplomacy checks. This bonus increases by +1 for every 3 levels beyond 3rd. This ability replaces trap sense.
+(Ex) At 3rd level, a rake gains a +1 morale bonus on Bluff and Diplomacy checks. This bonus increases by +1 for every 3 levels beyond 3rd. This ability replaces trap sense.
 
 ###### Rogue Talents
 
@@ -1405,15 +1143,11 @@ Not all rogues live in the city. Scouts frequently roam the wilderness, often ba
 
 ###### Scout's Charge
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 4th level, whenever a scout makes a charge, her attack deals sneak attack damage as if the target were flat-footed. Foes with uncanny dodge are immune to this ability. This ability replaces uncanny dodge.
+(Ex) At 4th level, whenever a scout makes a charge, her attack deals sneak attack damage as if the target were flat-footed. Foes with uncanny dodge are immune to this ability. This ability replaces uncanny dodge.
 
 ###### Skirmisher
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 8th level, whenever a scout moves more than 10 feet in a round and makes an attack action, the attack deals sneak attack damage as if the target was flat-footed. If the scout makes more than one attack this turn, this ability only applies to the first attack. Foes with uncanny dodge are immune to this ability. This ability replaces improved uncanny dodge.
+(Ex) At 8th level, whenever a scout moves more than 10 feet in a round and makes an attack action, the attack deals sneak attack damage as if the target was flat-footed. If the scout makes more than one attack this turn, this ability only applies to the first attack. Foes with uncanny dodge are immune to this ability. This ability replaces improved uncanny dodge.
 
 ###### Rogue Talents
 
@@ -1429,15 +1163,11 @@ Some say that the sniper is the worst kind of assassin: a killer who waits silen
 
 ###### Accuracy
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 1st level, a sniper halves all range increment penalties when making ranged attacks with a bow or crossbow. This ability replaces trapfinding.
+(Ex) At 1st level, a sniper halves all range increment penalties when making ranged attacks with a bow or crossbow. This ability replaces trapfinding.
 
 ###### Deadly Range
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 3rd level, a sniper increases the range at which she can apply her sneak attack damage by 10 feet. This range increases by 10 feet for every 3 levels after 3rd. This ability replaces trap sense.
+(Ex) At 3rd level, a sniper increases the range at which she can apply her sneak attack damage by 10 feet. This range increases by 10 feet for every 3 levels after 3rd. This ability replaces trap sense.
 
 ###### Rogue Talents
 
@@ -1453,15 +1183,11 @@ The best spies are like chameleons, but not only can they change their appearanc
 
 ###### Skilled Liar
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Whenever a spy uses Bluff to attempt to deceive someone, she gains a bonus on the opposed roll equal to 1/2 her rogue level (minimum +1). This bonus does not apply to feint attempts or attempts to pass secret messages. This ability replaces trapfinding.
+(Ex) Whenever a spy uses Bluff to attempt to deceive someone, she gains a bonus on the opposed roll equal to 1/2 her rogue level (minimum +1). This bonus does not apply to feint attempts or attempts to pass secret messages. This ability replaces trapfinding.
 
 ###### Poison Use
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-A 3rd level, a spy is trained in the use of poison and cannot accidentally poison herself when applying poison to a blade. This ability replaces trap sense.
+(Ex) A 3rd level, a spy is trained in the use of poison and cannot accidentally poison herself when applying poison to a blade. This ability replaces trap sense.
 
 ###### Rogue Talents
 
@@ -1477,15 +1203,11 @@ A paragon of mobile swordplay, the swashbuckler is a rogue who focuses almost ex
 
 ###### Martial Training
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 1st level, the swashbuckler may select one martial weapon to add to her list of weapon proficiencies. In addition, she may take the combat trick rogue talent up to two times. This ability replaces trapfinding.
+(Ex) At 1st level, the swashbuckler may select one martial weapon to add to her list of weapon proficiencies. In addition, she may take the combat trick rogue talent up to two times. This ability replaces trapfinding.
 
 ###### Daring
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 3rd level, a swashbuckler gains a +1 morale bonus on Acrobatics checks and saving throws against fear. This bonus increases by +1 for every 3 levels beyond 3rd. This ability replaces trap sense.
+(Ex) At 3rd level, a swashbuckler gains a +1 morale bonus on Acrobatics checks and saving throws against fear. This bonus increases by +1 for every 3 levels beyond 3rd. This ability replaces trap sense.
 
 ###### Rogue Talents
 
@@ -1501,15 +1223,11 @@ Some criminals steal with finesse, their victims only discovering the crime when
 
 ###### Frightening
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-Whenever a thug successfully uses Intimidate to demoralize a creature, the duration of the shaken condition is increased by 1 round. In addition, if the target is shaken for 4 or more rounds, the thug can instead decide to make the target frightened for 1 round. This ability replaces trapfinding.
+(Ex) Whenever a thug successfully uses Intimidate to demoralize a creature, the duration of the shaken condition is increased by 1 round. In addition, if the target is shaken for 4 or more rounds, the thug can instead decide to make the target frightened for 1 round. This ability replaces trapfinding.
 
 ###### Brutal Beating
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 3rd level, whenever a thug deals sneak attack damage, she can choose to forgo 1d6 points of sneak attack damage to make the target sickened for a number of rounds equal to 1/2 her rogue level. This ability does not stack with itself—only the most recent duration applies. This ability replaces trap sense.
+(Ex) At 3rd level, whenever a thug deals sneak attack damage, she can choose to forgo 1d6 points of sneak attack damage to make the target sickened for a number of rounds equal to 1/2 her rogue level. This ability does not stack with itself—only the most recent duration applies. This ability replaces trap sense.
 
 ###### Rogue Talents
 
@@ -1525,15 +1243,11 @@ Some rogues are not content with just disabling traps—they love to build them,
 
 ###### Careful Disarm
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 4th level, whenever a trapsmith attempts to disarm a trap using Disable Device, she does not spring the trap unless she fails by 10 or more. If she does set off a trap she was attempting to disarm, she adds double her trap sense bonus to avoid the trap. This ability replaces uncanny dodge.
+(Ex) At 4th level, whenever a trapsmith attempts to disarm a trap using Disable Device, she does not spring the trap unless she fails by 10 or more. If she does set off a trap she was attempting to disarm, she adds double her trap sense bonus to avoid the trap. This ability replaces uncanny dodge.
 
 ###### Trap Master
 
-**Ability types** {'ability_type': 'Extraordinary'}
-
-At 8th level, whenever a trapsmith disarms a trap using Disable Device, she can bypass it even if her check did not exceed the DC by 10 or more. If it is a magic trap that allows specific creatures to pass it without danger, she can modify which creatures it allows to pass, adding her allies and restricting enemies if she desires. This ability replaces improved uncanny dodge.
+(Ex) At 8th level, whenever a trapsmith disarms a trap using Disable Device, she can bypass it even if her check did not exceed the DC by 10 or more. If it is a magic trap that allows specific creatures to pass it without danger, she can modify which creatures it allows to pass, adding her allies and restricting enemies if she desires. This ability replaces improved uncanny dodge.
 
 ###### Rogue Talents
 

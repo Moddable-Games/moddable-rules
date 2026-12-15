@@ -144,3 +144,69 @@ def racial_trait_row(record, page_prefix="arg-"):
 
 
 MAPPERS.update({"race": race_row, "racial_trait": racial_trait_row})
+
+
+ABILITY_KEYS = (("strength", "str"), ("dexterity", "dex"), ("constitution", "con"),
+                ("intelligence", "int"), ("wisdom", "wis"), ("charisma", "cha"))
+# PSRD field -> monsters.json field, for plain text fields copied as they are.
+CREATURE_FIELDS = {
+    "creature_type": "creature_type", "creature_subtype": "creature_subtype", "cr": "cr", "xp": "xp",
+    "mr": "mr", "alignment": "alignment", "size": "size", "init": "init", "senses": "senses",
+    "aura": "aura", "languages": "languages", "ac": "ac", "hp": "hp", "defensive_abilities": "defensive_abilities",
+    "dr": "dr", "immune": "immune", "resist": "resist", "sr": "sr", "weaknesses": "weaknesses",
+    "speed": "speed", "melee": "melee", "ranged": "ranged", "space": "space", "reach": "reach",
+    "special_attacks": "special_attacks", "base_attack": "base_attack", "cmb": "cmb", "cmd": "cmd",
+    "feats": "feats", "skills": "skills", "racial_modifiers": "racial_modifiers",
+    "special_qualities": "special_qualities", "super_race": "npc_class_levels", "combat_gear": "combat_gear",
+    "other_gear": "other_gear", "gear": "gear", "boon": "boon", "environment": "environment",
+    "organization": "organization", "treasure": "treasure",
+}
+
+
+def score(value):
+    """An ability score as an int; "-" for none, as the Bestiary rows write it."""
+    value = (value or "").strip()
+    return int(value) if re.fullmatch(r"-?\d+", value) else "-"
+
+
+def plain_marks(text):
+    """Superscript marks (a cleric's domain spells' D) as "(D)", for data."""
+    return re.sub(r"\s*<sup>([^<]+)</sup>", r" (\1)", text)
+
+
+def creature_row(record):
+    """A creature in the shape of the Bestiary records already in monsters.json."""
+    from render import creature_spells, field_text
+    if not record.get("hp"):
+        return None   # a family's lead-in (age table, shared abilities), not a creature
+    row = {"name": record["name"]}
+    for source_key, key in CREATURE_FIELDS.items():
+        if record.get(source_key):
+            row[key] = underscores(field_text(record[source_key]))
+    row["saving_throws"] = {"fort": record.get("fortitude"), "ref": record.get("reflex"), "will": record.get("will")}
+    row["ability_scores"] = {short: score(record.get(long)) for long, short in ABILITY_KEYS}
+    spells = creature_spells(record)
+    if spells:
+        row["spellcasting"] = [{"type": label.lower(), "text": plain_marks(underscores(text)).replace("  \n", "\n")}
+                               for label, text in spells]
+    if record.get("description"):
+        row["description"] = decode(record["description"].strip())
+    abilities, ecology = [], []
+    for section in record.get("sections") or []:
+        if section.get("subtype") == "special_abilities":
+            for ability in section.get("sections") or []:
+                kinds = (ability.get("ability_types") or {}).get("ability_type")
+                abilities.append({"name": decode(ability["name"].strip()),
+                                  "type": kinds if isinstance(kinds, str) else ", ".join(kinds or []) or None,
+                                  "description": underscores(html_to_md(ability.get("body") or ""))})
+        elif not section.get("name") and section.get("body"):
+            ecology.append(underscores(html_to_md(section["body"])))
+    if abilities:
+        row["special_abilities"] = abilities
+    if ecology:
+        row["ecology"] = "\n\n".join(ecology)
+    row["source"] = record.get("source")
+    return row
+
+
+MAPPERS["creature"] = creature_row

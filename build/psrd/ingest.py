@@ -95,6 +95,11 @@ def page_named(pages, slug):
     return next((p for p in pages if p["slug"] == slug), None)
 
 
+def in_range(name, first, last):
+    """Whether a name falls between two prefixes: "c-dem" holds "cyclops" and "demon, balor"."""
+    return first <= name[:len(first)] and name[:len(last)] <= last
+
+
 def write_page(page, source_root):
     parts = [
         "---",
@@ -117,7 +122,7 @@ def write_page(page, source_root):
                 first, _, last = letters.partition("-")
                 for record in load_records(source_root, book, folder):
                     name = record["name"].strip()
-                    if letters and not (first <= name[0].lower() <= (last or first)):
+                    if letters and not in_range(name.lower(), first, last or first):
                         continue
                     if name not in render_module.EXCLUDED:
                         parts += ["", render(record, 3)]
@@ -174,7 +179,8 @@ def page_for(pages, book, chapter, path):
 def write_data(spec, source_root, pages):
     rows = []
     for book, chapter, path, category_or_subtype in spec["sections"]:
-        section = find(load_chapter(source_root, book, chapter), path)
+        chapter_root = load_chapter(source_root, book, chapter)
+        section = chapter_root if path == ALL else find(chapter_root, path)
         page = page_for(pages, book, chapter, path)
         types = spec["record_type"] if isinstance(spec["record_type"], (list, tuple)) else (spec["record_type"],)
         with page_excludes(page_named(pages, page)):
@@ -231,34 +237,25 @@ def anchors_on_disk(slug):
 def write_entities(spec, source_root):
     """Records from books' entity folders, mapped onto a shared data file.
 
-    Each record links to the first of `link_pages` that has a heading with its
-    name. `replaces_sources` drops records an earlier process wrote under
-    another source label, so a regenerated book does not appear twice.
+    Each record links to its heading on the first of `link_pages` that has
+    one; a name with no heading of its own ("Mephit, Air") falls back to its
+    family's ("Mephit"), and `link_aliases` names any other. A mapper may set
+    the page itself (a racial trait, its race's page). `replaces_sources`
+    drops records an earlier process wrote under another source label.
     """
     mapper = item_mapper(spec) if spec["mapper"] == "item" else MAPPERS[spec["mapper"]]
-    pages = [(slug, {k: list(v) for k, v in anchors_on_disk(slug).items()})
-             for slug in spec.get("link_pages", [])]
     rows = []
     for book, folder in spec["entities"]:
         for record in load_records(source_root, book, folder):
             if (record.get("name") or "").strip() in render_module.EXCLUDED:
                 continue
             row = mapper(record)
-            if row is None:
-                continue
-            if row.get("page"):
-                # The mapper knows the page (a racial trait, its race's page).
-                ids = anchors_on_disk(row["page"]).get(record["name"].strip(), [])
-                row["anchor"] = ids[0] if ids else None
+            if row is not None:
                 rows.append(row)
-                continue
-            for slug, anchors in pages:
-                ids = anchors.get(record["name"].strip())
-                if ids:
-                    row["page"], row["anchor"] = slug, ids.pop(0)
-                    break
-            rows.append(row)
     target = os.path.join(GAME, "data", spec["file"])
+    if spec.get("keep_previous") and os.path.exists(target):
+        rows = keep_previous(target, rows)
+    link(rows, spec)
     legacy = set(spec.get("replaces_sources", []))
     if legacy and os.path.exists(target):
         with open(target) as f:
@@ -266,6 +263,49 @@ def write_entities(spec, source_root):
         with open(target, "w") as f:
             json.dump(kept, f)
     return merge_by_source(target, rows), len(rows)
+
+
+def link(rows, spec):
+    pages = [(slug, {k: list(v) for k, v in anchors_on_disk(slug).items()})
+             for slug in spec.get("link_pages", [])]
+    aliases = spec.get("link_aliases", {})
+    for row in rows:
+        name = row["name"].strip()
+        if row.get("page") and row["page"] not in spec.get("link_pages", []):
+            # The mapper chose the page (a racial trait, its race's page).
+            ids = anchors_on_disk(row["page"]).get(name, [])
+            row["anchor"] = ids[0] if ids else None
+            continue
+        candidates = [name, aliases.get(name), name.rsplit(", ", 1)[0] if ", " in name else None]
+        for candidate in filter(None, candidates):
+            found = next(((slug, anchors) for slug, anchors in pages if anchors.get(candidate)), None)
+            if found:
+                slug, anchors = found
+                ids = anchors[candidate]
+                # Repeated names take ids in order; a fallback shares its family's.
+                row["page"], row["anchor"] = slug, (ids.pop(0) if candidate == name and len(ids) > 1 else ids[0])
+                break
+        else:
+            if "page" in row or pages:
+                row["page"], row["anchor"] = None, None
+
+
+def keep_previous(target, rows):
+    """Regenerate rows an earlier process wrote, without losing what it added.
+
+    The source's values win. Fields only the earlier row has (tables,
+    variants...) are kept, and earlier rows with no source record (entries
+    composed from a family's variants) stay as they were.
+    """
+    with open(target) as f:
+        previous = [r for r in json.load(f) if r.get("source") in {row.get("source") for row in rows}]
+    by_name = {r["name"]: r for r in previous}
+    names = {row["name"] for row in rows}
+    for row in rows:
+        for key, value in by_name.get(row["name"], {}).items():
+            if row.get(key) in (None, "", [], {}) and value not in (None, "", [], {}):
+                row[key] = value
+    return rows + [r for r in previous if r["name"] not in names]
 
 
 def merge_by_source(target, rows):

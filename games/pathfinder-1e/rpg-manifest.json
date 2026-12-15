@@ -52,9 +52,9 @@
           "{size} {creature_type}, {alignment}",
           "AC {ac} · HP {hp} · CR {cr}"
         ],
-        "description": null
+        "description": "description"
       },
-      "linkPath": "rules/bestiary/"
+      "linkPath": "rules/{page}/#{anchor}"
     },
     {
       "id": "classes",
@@ -509,6 +509,57 @@
           "{category} archetype · {source}"
         ],
         "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "settlements",
+      "label": "Settlements",
+      "file": "settlements.json",
+      "color": "#7d6608",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "settlement_type",
+        "qualities"
+      ],
+      "tag": {
+        "field": "settlement_type"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{alignment} {settlement_type} · {government}",
+          "Population {population}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "haunts",
+      "label": "Haunts",
+      "file": "haunts.json",
+      "color": "#5b2c6f",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name"
+      ],
+      "tag": {
+        "field": "cr",
+        "prefix": "CR "
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "CR {cr} · {alignment}",
+          "{trigger} · {reset}"
+        ],
+        "description": "effect"
       },
       "linkPath": "rules/{page}/#{anchor}"
     }

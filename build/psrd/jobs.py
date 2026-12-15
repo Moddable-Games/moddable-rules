@@ -418,3 +418,80 @@ JOBS["advanced-race-guide"] = {
          "fields": ["price", "weight"], "link_pages": ["arg-equipment"]},
     ],
 }
+
+
+# --- Bestiary stat blocks ----------------------------------------------------------
+
+def creature_pages(book, prefix, label, ranges):
+    """Full stat block pages for one book, split by name: (first, last, title)."""
+    return [apg_page(f"{prefix}-{first}-{last}" if first != last else f"{prefix}-{first}",
+                     f"{label}: {title}",
+                     f"{label} stat blocks for {title.lower().replace(' to ', ' to ')}, each in full: defense, offense, statistics, ecology, special abilities and description.",
+                     (book, ENTITIES, f"creature:{first}-{last}"))
+            for first, last, title in ranges]
+
+
+BESTIARY_PAGES = creature_pages("bestiary", "bestiary", "Bestiary", [
+    ("a", "b", "A to B"), ("c", "dem", "C to Demons"), ("der", "dq", "Derro to Dolphins"),
+    ("dr", "dr", "Dragons and Dr"), ("du", "f", "Duergar to F"), ("g", "g", "G"), ("h", "l", "H to L"),
+    ("m", "o", "M to O"), ("p", "r", "P to R"), ("s", "s", "S"), ("t", "z", "T to Z"),
+])
+
+JOBS["core-bestiary"] = {
+    "pages": BESTIARY_PAGES,
+    "entities": [{"file": "monsters.json", "mapper": "creature", "entities": [("bestiary", "creature")],
+                  "keep_previous": True, "link_pages": [p["slug"] for p in BESTIARY_PAGES],
+                  "link_aliases": {"Wererat": "Wererat (Human Form)"}}],
+}
+
+
+# --- Game Mastery Guide ------------------------------------------------------------
+
+GMG = "game_mastery_guide"
+GMG_PAGES = [
+    apg_page("gmg-chases", "Chases", "Running a chase as a sequence of obstacle cards, from the Game Mastery Guide.",
+             (GMG, "chases", ALL)),
+    apg_page("gmg-disasters", "Disasters", "Volcanoes, tsunamis and undead uprisings as adventure hazards, from the Game Mastery Guide.",
+             (GMG, "disasters", ALL)),
+    apg_page("gmg-drugs-addiction", "Drugs and Addiction", "Drugs, addiction as a disease, and the Game Mastery Guide's sample drugs.",
+             (GMG, "drugs_and_addiction", ALL)),
+    apg_page("gmg-ship-combat", "Aquatic Adventures and Fast-Play Ship Combat", "Water adventures and the Game Mastery Guide's quick rules for battles between ships.",
+             (GMG, "fast_play_ship_combat", ALL)),
+    apg_page("gmg-haunts", "Haunts", "Haunt rules, the elements of a haunt and how to build one, with a sample haunt.",
+             (GMG, "haunts", ALL)),
+    apg_page("gmg-hazards", "Hazards", "Environmental hazards such as infestations and natural poisons, from the Game Mastery Guide.",
+             (GMG, "hazards", ALL)),
+    apg_page("gmg-npcs", "NPC Boons and Naming NPCs", "Boons that NPCs can grant, and advice on naming them, from the Game Mastery Guide.",
+             (GMG, "npcs", ALL)),
+    *[apg_page(f"gmg-npc-gallery-{a}-{b}", f"NPC Gallery: {a.upper()} to {b.upper()}",
+               f"The Game Mastery Guide's ready-made NPCs from {a.upper()} to {b.upper()}, each as a full stat block with the boon it can grant.",
+               (GMG, ENTITIES, f"creature:{a}-{b}")) for a, b in (("a", "k"), ("l", "z"))],
+    apg_page("gmg-planar-adventures", "Planar Adventures", "What a plane is, the planar traits that define one, and a tour of the planes of the Great Beyond.",
+             (GMG, "planar_adventures", ALL)),
+    apg_page("gmg-sanity-madness", "Sanity and Madness", "Going insane, curing insanity, and the types of insanity as afflictions.",
+             (GMG, "sanity_and_madness", ALL)),
+    apg_page("gmg-settlements", "Settlements", "Settlement statistics, qualities and the sample settlements, from the Game Mastery Guide.",
+             (GMG, "settlements", ALL)),
+]
+AFFLICTION_FIELDS = ["contracted", "save", "onset", "frequency", "initial_effect", "effect",
+                     "secondary_effect", "cure", "cost"]
+
+JOBS["game-mastery-guide"] = {
+    "pages": GMG_PAGES,
+    "data": [
+        {"file": "afflictions.json", "record_type": "affliction", "fields": AFFLICTION_FIELDS,
+         "sections": [(GMG, c, ALL, None) for c in ("drugs_and_addiction", "hazards", "sanity_and_madness")]},
+        {"file": "settlements.json", "record_type": "settlement",
+         "fields": ["alignment", "settlement_type", "corruption", "crime", "economy",
+                                                          "law", "lore", "society", "qualities", "danger", "government",
+                                                          "population", "base_value", "purchase_limit", "spellcasting",
+                                                          "minor_items", "medium_items", "major_items"],
+         "sections": [(GMG, "settlements", ALL, None)]},
+        {"file": "haunts.json", "record_type": "haunt",
+         "fields": ["cr", "xp", "alignment", "caster_level", "area", "notice", "hp", "weakness", "trigger",
+                    "reset", "effect", "destruction"],
+         "sections": [(GMG, "haunts", ALL, None)]},
+    ],
+    "entities": [{"file": "monsters.json", "mapper": "creature", "entities": [(GMG, "creature")],
+                  "link_pages": ["gmg-npc-gallery-a-k", "gmg-npc-gallery-l-z"]}],
+}

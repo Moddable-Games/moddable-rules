@@ -7,7 +7,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook, the Bestiary, the Advanced Player's Guide, the Advanced Race Guide and Ultimate Campaign. Other Paizo books (Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", and the setting's underworld is called "the lands deep underground".
+**Scope note:** This hub covers the Core Rulebook, the Bestiary, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide and Ultimate Campaign. Other Paizo books (Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", and the setting's underworld is called "the lands deep underground".
 
 </div>
 
@@ -89,7 +89,8 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 
 **Bestiary**
 
-- [Bestiary](rules/bestiary/) — All 336 core monsters: CR, type, and size at a glance
+- [Bestiary](rules/bestiary/) — The core monsters by CR, type and size at a glance
+- Full stat blocks: [A to B](rules/bestiary-a-b/) · [C to Demons](rules/bestiary-c-dem/) · [Derro to Dolphins](rules/bestiary-der-dq/) · [Dragons and Dr](rules/bestiary-dr/) · [Duergar to F](rules/bestiary-du-f/) · [G](rules/bestiary-g/) · [H to L](rules/bestiary-h-l/) · [M to O](rules/bestiary-m-o/) · [P to R](rules/bestiary-p-r/) · [S](rules/bestiary-s/) · [T to Z](rules/bestiary-t-z/)
 
 **Advanced Player's Guide**
 
@@ -125,6 +126,21 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Feats: Advanced Race Guide](rules/arg-feats/) — Every feat in the book, most tied to a race
 - [Spells: Advanced Race Guide](rules/arg-spells/) — Every spell in the book, with stat block and description
 - [Equipment and Magic Items: Advanced Race Guide](rules/arg-equipment/) — Racial equipment and magic items
+
+**Game Mastery Guide**
+
+- [Chases](rules/gmg-chases/) — Chases as a sequence of obstacles
+- [Disasters](rules/gmg-disasters/) — Volcanoes, tsunamis and undead uprisings
+- [Drugs and Addiction](rules/gmg-drugs-addiction/) — Drugs, addiction and sample drugs
+- [Aquatic Adventures and Fast-Play Ship Combat](rules/gmg-ship-combat/) — Aquatic adventures and quick ship battles
+- [Haunts](rules/gmg-haunts/) — Haunt rules and building a haunt
+- [Hazards](rules/gmg-hazards/) — Infestations, natural poisons and other hazards
+- [NPC Boons and Naming NPCs](rules/gmg-npcs/) — Boons NPCs can grant, and naming them
+- [NPC Gallery: A to K](rules/gmg-npc-gallery-a-k/) — Ready-made NPC stat blocks, A to K
+- [NPC Gallery: L to Z](rules/gmg-npc-gallery-l-z/) — Ready-made NPC stat blocks, L to Z
+- [Planar Adventures](rules/gmg-planar-adventures/) — Planar traits and the planes of the Great Beyond
+- [Sanity and Madness](rules/gmg-sanity-madness/) — Insanity and its cures
+- [Settlements](rules/gmg-settlements/) — Settlement statistics, qualities and sample settlements
 
 **Ultimate Campaign**
 
@@ -170,14 +186,16 @@ Structured JSON, sourced from `devonjones/PSRD-Data` (OGL 1.0a).
 - [equipment.json](../../games/pathfinder-1e/data/equipment.json) — Weapons, armor, gear, mounts and services, with the Advanced Race Guide's racial equipment
 - [magic-items.json](../../games/pathfinder-1e/data/magic-items.json) — Every magic item from the Core Rulebook, Advanced Player's Guide and Advanced Race Guide with aura, caster level, slot, price, construction requirements, full description and a link to its entry
 - [traps.json](../../games/pathfinder-1e/data/traps.json) — Every sample trap with CR, type, DCs, trigger, reset and effect
-- [afflictions.json](../../games/pathfinder-1e/data/afflictions.json) — Every sample curse, disease and poison with save, onset, frequency, effect and cure
+- [afflictions.json](../../games/pathfinder-1e/data/afflictions.json) — Every sample curse, disease and poison, plus the Game Mastery Guide's drugs, hazards and insanities, with save, onset, frequency, effect and cure
 - [traits.json](../../games/pathfinder-1e/data/traits.json) — Traits and drawbacks by category, from the Advanced Player's Guide and Ultimate Campaign
 - [racial-traits.json](../../games/pathfinder-1e/data/racial-traits.json) — Alternate racial traits from the Advanced Race Guide, with the race each belongs to
 - [archetypes.json](../../games/pathfinder-1e/data/archetypes.json) — Class archetypes, with the class each belongs to
 - [kingdom-buildings.json](../../games/pathfinder-1e/data/kingdom-buildings.json) — Every settlement building with BP cost, lots, kingdom and settlement modifiers
 - [armies.json](../../games/pathfinder-1e/data/armies.json) — Every sample army with ACR, DV, OM, hit points, tactics and special abilities
 - [downtime-resources.json](../../games/pathfinder-1e/data/downtime-resources.json) — Downtime buildings, organizations, rooms, teams and managers with earnings, cost and time
-- [monsters.json](../../games/pathfinder-1e/data/monsters.json) — Every Bestiary creature with a complete stat block
+- [monsters.json](../../games/pathfinder-1e/data/monsters.json) — Every Bestiary creature and Game Mastery Guide NPC with a complete stat block, linked to it
+- [settlements.json](../../games/pathfinder-1e/data/settlements.json) — The Game Mastery Guide's sample settlements with their statistics and qualities
+- [haunts.json](../../games/pathfinder-1e/data/haunts.json) — Sample haunts with CR, notice, trigger, reset, effect and destruction
 
 **Roll tables** (oracle format: each entry has a `min`–`max` range and a `result`)
 
