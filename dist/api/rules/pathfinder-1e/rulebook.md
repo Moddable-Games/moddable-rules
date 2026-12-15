@@ -63,6 +63,14 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Adventuring Gear, Substances & Tools](rules/equipment-goods-1/) — Adventuring gear, alchemical items, special substances, tools, kits
 - [Clothing, Mounts & Services](rules/equipment-goods-2/) — Clothing, food and lodging, mounts, transport, and hirelings
 
+**Magic Items**
+
+- [Magic Items](rules/magic-items/) — Using, identifying, wearing and buying magic items, and the full item creation rules
+- [Magic Armor and Weapons](rules/magic-items-armor-weapons/) — Enhancement bonuses, special abilities, specific armor, shields and weapons
+- [Potions, Rings, Rods, Scrolls, Staves and Wands](rules/magic-items-potions-rings-rods/) — Spell-storing and charged items, every specific ring, rod and staff
+- [Wondrous Items](rules/magic-items-wondrous/) — Every core wondrous item with the minor, medium and major generation tables
+- [Intelligent Items, Cursed Items and Artifacts](rules/magic-items-cursed-artifacts/) — Intelligent item generation, curses, cursed items, minor and major artifacts
+
 **Environment & Gamemastering**
 
 - [Additional Rules](rules/additional-rules/) — Alignment, aging, carrying capacity, movement, vision and light, breaking objects
@@ -85,7 +93,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Character Sheet](rules/character-sheet/) — Blank character sheet (printable) with interactive generator
 - [Open Game License](rules/appendix-ogl/) — The full OGL 1.0a text, Paizo's Product Identity declaration and every Section 15 notice
 
-The Core Rulebook is fully covered: all 11 classes, 175 feats, Combat, Magic, Equipment, Environment, Gamemastering, Glossary, and Bestiary chapters complete. 623 spells, 241 equipment items, and 336 monsters available as structured data below.
+Every chapter of the Core Rulebook is covered, Magic Items included, along with the full Bestiary. Spells, magic items, equipment and monsters are also available as structured data below.
 
 </div>
 
@@ -103,6 +111,7 @@ Structured JSON, sourced from `devonjones/PSRD-Data` (OGL 1.0a).
 - [feats.json](../../games/pathfinder-1e/data/feats.json) — All 173 core feats (combat, general, metamagic, critical, item creation)
 - [spells.json](../../games/pathfinder-1e/data/spells.json) — All 623 core spells with school, classes, components, and descriptions
 - [equipment.json](../../games/pathfinder-1e/data/equipment.json) — All 241 items (weapons, armor, gear, mounts, services)
+- [magic-items.json](../../games/pathfinder-1e/data/magic-items.json) — Every core magic item with aura, caster level, slot, price, construction requirements, full description and a link to its entry
 - [monsters.json](../../games/pathfinder-1e/data/monsters.json) — All 336 core Bestiary creatures with complete stat blocks
 
 </div>
