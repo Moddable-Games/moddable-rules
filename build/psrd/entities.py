@@ -196,7 +196,7 @@ def creature_row(record):
         if section.get("subtype") == "special_abilities":
             for ability in section.get("sections") or []:
                 kinds = (ability.get("ability_types") or {}).get("ability_type")
-                abilities.append({"name": decode(ability["name"].strip()),
+                abilities.append({"name": decode(ability["name"].strip()) if ability.get("name") else None,
                                   "type": kinds if isinstance(kinds, str) else ", ".join(kinds or []) or None,
                                   "description": underscores(html_to_md(ability.get("body") or ""))})
         elif not section.get("name") and section.get("body"):

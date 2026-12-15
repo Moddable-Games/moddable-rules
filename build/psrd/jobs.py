@@ -635,3 +635,75 @@ JOBS["monster-codex"] = {
          "fields": ["price", "weight"], "link_pages": MC_LINKS},
     ],
 }
+
+
+# --- Bestiary 2, 3 and 4 -------------------------------------------------------------
+
+BESTIARY_RANGES = {
+    'bestiary_2': [
+        ('ac', 'ax', 'Achaierai to Axiomite'),
+        ('az', "d'", "Azata to D'ziriak"),
+        ('da', 'di', 'Daemon to Dinosaur'),
+        ('dr', 'fr', 'Dragon Horse to Frost Worm'),
+        ('fu', 'if', 'Fungal Crawler to Ifrit'),
+        ('in', 'mu', 'Inevitable to Mu Spore'),
+        ('ne', 'ql', 'Necrophidius to Qlippoth'),
+        ('qu', 'sp', 'Quickling to Spriggan'),
+        ('sw', 'zo', 'Swarm to Zombie'),
+    ],
+    'bestiary_3': [
+        ('ad', 'ba', 'Adaro to Baykok'),
+        ('be', 'da', 'Behemoth to Daemon'),
+        ('de', 'di', 'Deathtrap Ooze to Div'),
+        ('dr', 'fo', 'Dragon to Foo Lion'),
+        ('ga', 'ja', 'Garden Ooze to Jackalwere'),
+        ('je', 'lu', 'Jellyfish to Lukwata'),
+        ('ma', 'pl', 'Maftet to Plasma Ooze'),
+        ('po', 'sl', 'Popobala to Sleipnir'),
+        ('sp', 'tz', 'Sphinx to Tzitzimitl'),
+        ('va', 'zu', 'Valkyrie to Zuvembie'),
+    ],
+    'bestiary_4': [
+        ('ab', 'cl', 'Abaia to Clockwork Steed'),
+        ('co', 'do', 'Colour Out of Space to Dossenus'),
+        ('dr', 'fe', 'Dragon to Festering Spirit'),
+        ('fl', 'gi', 'Flesh Colossus to Giant'),
+        ('go', 'ji', 'Golem to Jinmenju'),
+        ('ju', 'ma', 'Juggernaut to Manitou'),
+        ('mi', 'po', 'Mi-Go to Pooka'),
+        ('ps', 'sn', 'Psychopomp to Snallygaster'),
+        ('so', 'wa', 'Soulbound Mannequin to Wayang'),
+        ('we', 'zo', 'Weasel to Zomok'),
+    ],
+}
+
+
+def later_bestiary(book):
+    number = book.rsplit("_", 1)[1]
+    label, prefix = f"Bestiary {number}", f"bestiary-{number}"
+    creature = [apg_page(f"{prefix}-{a.replace(chr(39), '')}-{b.replace(chr(39), '')}", f"{label}: {title}",
+                         f"{label} stat blocks from {title.replace(' to ', ' to the ')}, each in full: defense, offense, statistics, ecology, special abilities and description.",
+                         (book, ENTITIES, f"creature:{a}-{b}"))
+                for a, b, title in BESTIARY_RANGES[book]]
+    construction = apg_page(f"{prefix}-construction", f"{label}: Construction",
+                            f"How to build the {label} constructs: price, caster level and construction requirements for each.",
+                            (book, ENTITIES, "item"))
+    afflictions = apg_page(f"{prefix}-afflictions", f"{label}: Poisons and Diseases",
+                           f"Every poison and disease from the {label} monsters, as a full affliction entry.",
+                           (book, ENTITIES, "affliction"))
+    has_afflictions = book != "bestiary_4"   # Bestiary 4 has no affliction records
+    pages = creature + [construction] + ([afflictions] if has_afflictions else [])
+    entities = [
+        {"file": "monsters.json", "mapper": "creature", "entities": [(book, "creature")],
+         "link_pages": [p["slug"] for p in creature]},
+        {"file": "magic-items.json", "mapper": "record", "category": "construct", "entities": [(book, "item")],
+         "fields": ["aura", "cl", "slot", "price", "weight"], "link_pages": [construction["slug"]]},
+    ]
+    if has_afflictions:
+        entities.append({"file": "afflictions.json", "mapper": "record", "entities": [(book, "affliction")],
+                         "fields": AFFLICTION_FIELDS, "link_pages": [afflictions["slug"]]})
+    return {"pages": pages, "entities": entities}
+
+
+for _book in BESTIARY_RANGES:
+    JOBS[_book.replace("_", "-")] = later_bestiary(_book)

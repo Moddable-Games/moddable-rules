@@ -219,9 +219,10 @@ def record_row(record, fields, category, page=None, anchor=None):
 def item_mapper(spec):
     """Items from an entity folder, split magic (has an aura) from mundane."""
     def mapper(record):
-        if spec["where"] == "magic" and not record.get("aura"):
+        where = spec.get("where")
+        if where == "magic" and not record.get("aura"):
             return None
-        if spec["where"] == "mundane" and record.get("aura"):
+        if where == "mundane" and record.get("aura"):
             return None
         return record_row(record, spec["fields"], spec.get("category") or record.get("subtype") or "item")
     return mapper
@@ -245,7 +246,9 @@ def write_entities(spec, source_root):
     the page itself (a racial trait, its race's page). `replaces_sources`
     drops records an earlier process wrote under another source label.
     """
-    mapper = item_mapper(spec) if spec["mapper"] == "item" else MAPPERS[spec["mapper"]]
+    # "record": any typed record (item, affliction) as a data row; "where" may
+    # keep only magic items (with an aura) or mundane ones.
+    mapper = item_mapper(spec) if spec["mapper"] in ("item", "record") else MAPPERS[spec["mapper"]]
     rows = []
     for book, folder in spec["entities"]:
         for record in load_records(source_root, book, folder):

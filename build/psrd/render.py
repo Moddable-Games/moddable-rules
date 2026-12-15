@@ -264,7 +264,10 @@ def creature_sections(creature, level):
         if child.get("subtype") == "special_abilities":
             entries = []
             for ability in child.get("sections") or []:
-                entries.append(ability_entry(ability))
+                if ability.get("name") and ability.get("type") in ("ability", "section", None):
+                    entries.append(ability_entry(ability))
+                else:
+                    entries.append(render(ability, level + 1))   # an unnamed note, a table
             if entries:
                 out.append("**Special Abilities**")
                 out += entries
@@ -302,7 +305,10 @@ def render(section, level, skip_names=(), in_record=False):
     body = html_to_md(section.get("body"))
     tag = ability_tag(section)
     if tag and body:
-        body = f"({tag}) {body}"   # the book prints "Blight (Su): ..."; the heading keeps the name
+        # The book prints "Blight (Su): ..."; the heading keeps the name. A body
+        # opening with a table or list keeps the tag in a paragraph of its own.
+        opens_block = body.lstrip().startswith(("|", "#", ">", "- ", "1. ", "*Table"))
+        body = f"({tag})\n\n{body}" if opens_block else f"({tag}) {body}"
     if is_table and name:
         # The table's own caption repeats the heading just written.
         body = re.sub(rf"^\*{re.escape(name)}\*\n\n", "", body)
