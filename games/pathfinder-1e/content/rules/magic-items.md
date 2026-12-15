@@ -202,9 +202,9 @@ Nonmagical items and gear are generally available in a community of any size unl
 | Large town | 2,000 gp | 3d4 items | 2d4 items | 1d4 items |
 | Small city | 4,000 gp | 4d4 items | 3d4 items | 1d6 items |
 | Large city | 8,000 gp | 4d4 items | 3d4 items | 2d4 items |
-| Metropolis | 16,000 gp | * | 4d4 items | 3d4 items |
+| Metropolis | 16,000 gp | \* | 4d4 items | 3d4 items |
 
-* in a metropolis, nearly all minor magic items are available.
+\* in a metropolis, nearly all minor magic items are available.
 
 #### Magic Item Descriptions
 
@@ -408,14 +408,14 @@ Material components are consumed when he begins working, but a focus is not. (A 
 
 ##### Potion Base Costs (By Brewer's Class)
 
-| Spell Level | Cleric, Druid, Wizard | Sorcerer | Bard | Paladin, Ranger* |
+| Spell Level | Cleric, Druid, Wizard | Sorcerer | Bard | Paladin, Ranger\* |
 |---|---|---|---|---|
 | 0 | 25 gp | 25 gp | 25 gp | — |
 | 1st | 50 gp | 50 gp | 50 gp | 50 gp |
 | 2nd | 300 gp | 400 gp | 400 gp | 400 gp |
 | 3rd | 750 gp | 900 gp | 1,050 gp | 1,050 gp |
 
-* Caster level is equal to class level –3.
+\* Caster level is equal to class level –3.
 
 Prices assume that the potion was made at the minimum caster level. The cost to create a potion is half the base price.
 
@@ -463,7 +463,7 @@ Scribing a scroll requires 1 day per 1,000 gp of the base price. Although an ind
 
 ##### Scroll Base Costs (By Scriber's Class)
 
-| Spell Level | Cleric, Druid, Wizard | Sorcerer | Bard | Paladin, Ranger* |
+| Spell Level | Cleric, Druid, Wizard | Sorcerer | Bard | Paladin, Ranger\* |
 |---|---|---|---|---|
 | 0 | 12 gp 5 sp | 12 gp 5 sp | 12 gp 5 sp | — |
 | 1st | 25 gp | 25 gp | 25 gp | 25 gp |
@@ -476,7 +476,7 @@ Scribing a scroll requires 1 day per 1,000 gp of the base price. Although an ind
 | 8th | 3,000 gp | 3,200 gp | — | — |
 | 9th | 3,825 gp | 4,050 gp | — | — |
 
-* Caster level is equal to class level –3.
+\* Caster level is equal to class level –3.
 
 Prices assume that the scroll was made at the minimum caster level. The cost to create a scroll is half the base price.
 
@@ -512,7 +512,7 @@ Skill Used in Creation**: Spellcraft, Craft (jewelry), Craft (sculptures), or Pr
 
 ##### Wand Base Costs (By Crafter's Class)
 
-| Spell Level | Cleric, Druid, Wizard | Sorcerer | Bard | Paladin, Ranger* |
+| Spell Level | Cleric, Druid, Wizard | Sorcerer | Bard | Paladin, Ranger\* |
 |---|---|---|---|---|
 | 0 | 375 gp | 375 gp | 375 gp | — |
 | 1st | 750 gp | 750 gp | 750 gp | 750 gp |
@@ -520,7 +520,7 @@ Skill Used in Creation**: Spellcraft, Craft (jewelry), Craft (sculptures), or Pr
 | 3rd | 11,250 gp | 13,500 gp | 15,750 gp | 15,750 gp |
 | 4th | 21,000 gp | 24,000 gp | 30,000 gp | 30,000 gp |
 
-* Caster level is equal to class level –3.
+\* Caster level is equal to class level –3.
 
 Prices assume that the wand was made at the minimum caster level. The cost to create a wand is half the base price.
 

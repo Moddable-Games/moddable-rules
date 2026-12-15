@@ -8,7 +8,7 @@
   "type": "rpg",
   "status": "live",
   "updated": "2026-12-15",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "mechanics": [
     "character-building",
     "dice-rolling",
@@ -44,6 +44,21 @@
     },
     {
       "section": "rules",
+      "slug": "background-generator-conflicts",
+      "title": "Background Generator: Conflicts, Relationships and Drawbacks"
+    },
+    {
+      "section": "rules",
+      "slug": "background-generator-training",
+      "title": "Background Generator: Adolescence and Training"
+    },
+    {
+      "section": "rules",
+      "slug": "background-generator",
+      "title": "Background Generator: Homeland, Family and Childhood"
+    },
+    {
+      "section": "rules",
       "slug": "barbarian",
       "title": "Barbarian"
     },
@@ -56,6 +71,36 @@
       "section": "rules",
       "slug": "bestiary",
       "title": "Bestiary"
+    },
+    {
+      "section": "rules",
+      "slug": "campaign-alignment-companions",
+      "title": "Campaign Systems: Alignment, Bargaining and Companions"
+    },
+    {
+      "section": "rules",
+      "slug": "campaign-contacts-exploration",
+      "title": "Campaign Systems: Contacts, Exploration and Honor"
+    },
+    {
+      "section": "rules",
+      "slug": "campaign-investment-lineage",
+      "title": "Campaign Systems: Investment, Lineage and Magic Item Creation"
+    },
+    {
+      "section": "rules",
+      "slug": "campaign-relationships-reputation",
+      "title": "Campaign Systems: Relationships, Reputation and Retirement"
+    },
+    {
+      "section": "rules",
+      "slug": "campaign-retraining-taxation",
+      "title": "Campaign Systems: Retraining, Taxation and Young Characters"
+    },
+    {
+      "section": "rules",
+      "slug": "character-background",
+      "title": "Character Background"
     },
     {
       "section": "rules",
@@ -86,6 +131,21 @@
       "section": "rules",
       "slug": "combat",
       "title": "Combat"
+    },
+    {
+      "section": "rules",
+      "slug": "downtime-buildings",
+      "title": "Downtime: Buildings, Organizations, Rooms and Teams"
+    },
+    {
+      "section": "rules",
+      "slug": "downtime-events",
+      "title": "Downtime Events"
+    },
+    {
+      "section": "rules",
+      "slug": "downtime",
+      "title": "Downtime"
     },
     {
       "section": "rules",
@@ -174,6 +234,16 @@
     },
     {
       "section": "rules",
+      "slug": "kingdom-building",
+      "title": "Kingdom Building"
+    },
+    {
+      "section": "rules",
+      "slug": "kingdom-turn",
+      "title": "Kingdom Turn Sequence"
+    },
+    {
+      "section": "rules",
       "slug": "magic-items-armor-weapons",
       "title": "Magic Armor and Weapons"
     },
@@ -206,6 +276,11 @@
       "section": "rules",
       "slug": "magic",
       "title": "Magic"
+    },
+    {
+      "section": "rules",
+      "slug": "mass-combat",
+      "title": "Mass Combat"
     },
     {
       "section": "rules",
@@ -259,6 +334,11 @@
     },
     {
       "section": "rules",
+      "slug": "traits",
+      "title": "Traits and Drawbacks"
+    },
+    {
+      "section": "rules",
       "slug": "wizard",
       "title": "Wizard"
     }
@@ -266,18 +346,22 @@
   "data": [
     "ability-scores",
     "afflictions",
+    "armies",
     "classes",
     "conditions",
+    "downtime-resources",
     "equipment",
     "feats",
+    "kingdom-buildings",
     "magic-items",
     "monsters",
     "races",
     "skills",
     "spells",
+    "traits",
     "traps"
   ],
-  "oracleCount": 62,
+  "oracleCount": 154,
   "sections": [
     "Pathfinder 1st Edition"
   ],

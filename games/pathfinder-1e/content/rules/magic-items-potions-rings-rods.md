@@ -378,7 +378,7 @@ During the night, under the open sky or in areas of shadow or darkness, the *rin
 - Ball lightning (special, once per night)
 - Shooting stars (special, three per week)
 
-The first special function, ball lightning**, releases one to four balls of lightning (ring wearer's choice). These glowing globes resemble *dancing lights*, and the ring wearer controls them similarly (see the *dancing lights* spell description). The spheres have a 120-foot range and a duration of 4 rounds. They can be moved at 120 feet per round. Each sphere is about 3 feet in diameter, and any creature who comes within 5 feet of one causes its charge to dissipate, taking electricity damage in the process according to the number of balls created.
+The first special function, ball lightning, releases one to four balls of lightning (ring wearer's choice). These glowing globes resemble *dancing lights*, and the ring wearer controls them similarly (see the *dancing lights* spell description). The spheres have a 120-foot range and a duration of 4 rounds. They can be moved at 120 feet per round. Each sphere is about 3 feet in diameter, and any creature who comes within 5 feet of one causes its charge to dissipate, taking electricity damage in the process according to the number of balls created.
 
 **Number of Balls**
 

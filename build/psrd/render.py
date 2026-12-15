@@ -128,7 +128,8 @@ def find(section, path):
 
 def plain_text(markdown):
     """Strip emphasis for data fields that are read as plain prose."""
-    return re.sub(r"\*{1,2}([^*]+)\*{1,2}", r"\1", markdown)
+    text = re.sub(r"(?<!\\)\*{1,2}([^*]+?)(?<!\\)\*{1,2}", r"\1", markdown)
+    return text.replace("\\*", "*")
 
 
 DIE = re.compile(r"^(d%|%|d\d+)$")

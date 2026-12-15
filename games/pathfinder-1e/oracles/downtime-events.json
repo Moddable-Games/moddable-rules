@@ -1,0 +1,1233 @@
+{
+  "name": "Pathfinder 1e: Downtime Events",
+  "usage_note": "Roll during the downtime event phase: the generic building table, then the table for the building or organization type where the event happens.",
+  "game": "pathfinder-1e",
+  "licence": "OGL 1.0a",
+  "attribution": "Pathfinder Roleplaying Game Ultimate Campaign, copyright 2013, Paizo Publishing, LLC. Open Game Content under OGL 1.0a; see the hub's Open Game License appendix.",
+  "tables": [
+    {
+      "id": "generic-building-events",
+      "name": "Generic Building Events",
+      "section": "Downtime Events > Generic Building Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 2,
+          "result": "Good fortune"
+        },
+        {
+          "min": 3,
+          "max": 8,
+          "result": "Day of rest"
+        },
+        {
+          "min": 9,
+          "max": 12,
+          "result": "Good weather"
+        },
+        {
+          "min": 13,
+          "max": 15,
+          "result": "Famous visitor"
+        },
+        {
+          "min": 16,
+          "max": 65,
+          "result": "Building-specific event"
+        },
+        {
+          "min": 66,
+          "max": 73,
+          "result": "Rumormongering"
+        },
+        {
+          "min": 74,
+          "max": 77,
+          "result": "Bad weather"
+        },
+        {
+          "min": 78,
+          "max": 80,
+          "result": "Fire"
+        },
+        {
+          "min": 81,
+          "max": 82,
+          "result": "Deadly accident"
+        },
+        {
+          "min": 83,
+          "max": 84,
+          "result": "Infestation"
+        },
+        {
+          "min": 85,
+          "max": 88,
+          "result": "Rivalry"
+        },
+        {
+          "min": 89,
+          "max": 90,
+          "result": "Sickness"
+        },
+        {
+          "min": 91,
+          "max": 94,
+          "result": "Taxes"
+        },
+        {
+          "min": 95,
+          "max": 98,
+          "result": "Criminal activity"
+        },
+        {
+          "min": 99,
+          "max": 100,
+          "result": "Roll twice"
+        }
+      ]
+    },
+    {
+      "id": "alchemist-events",
+      "name": "Alchemist Events",
+      "section": "Downtime Events > Alchemist Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Discovery"
+        },
+        {
+          "min": 11,
+          "max": 30,
+          "result": "Cold remedy"
+        },
+        {
+          "min": 31,
+          "max": 40,
+          "result": "Healing potion demand"
+        },
+        {
+          "min": 41,
+          "max": 45,
+          "result": "Embarrassing affliction"
+        },
+        {
+          "min": 46,
+          "max": 55,
+          "result": "Cosmetic problem"
+        },
+        {
+          "min": 56,
+          "max": 70,
+          "result": "Accidental poisoning"
+        },
+        {
+          "min": 71,
+          "max": 80,
+          "result": "Contamination"
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "result": "Unstable mutation"
+        },
+        {
+          "min": 86,
+          "max": 95,
+          "result": "Explosion"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Outbreak"
+        }
+      ]
+    },
+    {
+      "id": "bardic-college-events",
+      "name": "Bardic College Events",
+      "section": "Downtime Events > Bardic College Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Visiting master"
+        },
+        {
+          "min": 11,
+          "max": 25,
+          "result": "Prodigy"
+        },
+        {
+          "min": 26,
+          "max": 30,
+          "result": "Roll on the Magical Academy Events table"
+        },
+        {
+          "min": 31,
+          "max": 50,
+          "result": "Supply shortage"
+        },
+        {
+          "min": 51,
+          "max": 60,
+          "result": "Hazardous stage"
+        },
+        {
+          "min": 61,
+          "max": 70,
+          "result": "Stolen instrument"
+        },
+        {
+          "min": 71,
+          "max": 75,
+          "result": "Failing adept"
+        },
+        {
+          "min": 76,
+          "max": 85,
+          "result": "Vandalism"
+        },
+        {
+          "min": 86,
+          "max": 95,
+          "result": "Adept student"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Hazing gone wrong"
+        }
+      ]
+    },
+    {
+      "id": "caster-s-tower-events",
+      "name": "Caster's Tower Events",
+      "section": "Downtime Events > Caster's Tower Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "Arcane breakthrough"
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "result": "Mysterious item"
+        },
+        {
+          "min": 11,
+          "max": 40,
+          "result": "Desperate visitor"
+        },
+        {
+          "min": 41,
+          "max": 65,
+          "result": "Roll on the Magic Shop Events table"
+        },
+        {
+          "min": 66,
+          "max": 95,
+          "result": "Catastrophic mishap"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Dangerous surge"
+        }
+      ]
+    },
+    {
+      "id": "castle-events",
+      "name": "Castle Events",
+      "section": "Downtime Events > Castle Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 20,
+          "result": "Grand feast"
+        },
+        {
+          "min": 21,
+          "max": 35,
+          "result": "New servant"
+        },
+        {
+          "min": 36,
+          "max": 55,
+          "result": "Inadequate defenses"
+        },
+        {
+          "min": 56,
+          "max": 75,
+          "result": "Training drill"
+        },
+        {
+          "min": 76,
+          "max": 85,
+          "result": "Offensive jester"
+        },
+        {
+          "min": 86,
+          "max": 100,
+          "result": "Uprising"
+        }
+      ]
+    },
+    {
+      "id": "dance-hall-events",
+      "name": "Dance Hall Events",
+      "section": "Downtime Events > Dance Hall Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 25,
+          "result": "Famous dancer"
+        },
+        {
+          "min": 26,
+          "max": 35,
+          "result": "Heart's desire"
+        },
+        {
+          "min": 36,
+          "max": 55,
+          "result": "Ballroom magic"
+        },
+        {
+          "min": 56,
+          "max": 70,
+          "result": "Sweaty pox"
+        },
+        {
+          "min": 71,
+          "max": 85,
+          "result": "Fiendish skill"
+        },
+        {
+          "min": 86,
+          "max": 95,
+          "result": "Accursed lounge"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Wild night"
+        }
+      ]
+    },
+    {
+      "id": "guildhall-events",
+      "name": "Guildhall Events",
+      "section": "Downtime Events > Guildhall Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 25,
+          "result": "Prosperity"
+        },
+        {
+          "min": 26,
+          "max": 35,
+          "result": "Renovations"
+        },
+        {
+          "min": 36,
+          "max": 55,
+          "result": "Increased taxes"
+        },
+        {
+          "min": 56,
+          "max": 70,
+          "result": "Infighting"
+        },
+        {
+          "min": 71,
+          "max": 85,
+          "result": "Rival guild"
+        },
+        {
+          "min": 86,
+          "max": 100,
+          "result": "Unfair practices"
+        }
+      ]
+    },
+    {
+      "id": "herbalist-events",
+      "name": "Herbalist Events",
+      "section": "Downtime Events > Herbalist Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Dangerous discovery"
+        },
+        {
+          "min": 11,
+          "max": 30,
+          "result": "Roll on the Alchemist Events table"
+        },
+        {
+          "min": 31,
+          "max": 55,
+          "result": "Snake oil"
+        },
+        {
+          "min": 56,
+          "max": 70,
+          "result": "Exhausting concoction"
+        },
+        {
+          "min": 71,
+          "max": 80,
+          "result": "New intoxicant"
+        },
+        {
+          "min": 81,
+          "max": 100,
+          "result": "Noxious fumes"
+        }
+      ]
+    },
+    {
+      "id": "house-events",
+      "name": "House Events",
+      "section": "Downtime Events > House Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Buried relic"
+        },
+        {
+          "min": 11,
+          "max": 35,
+          "result": "Roll on the Inn Events table"
+        },
+        {
+          "min": 36,
+          "max": 55,
+          "result": "Neighbor rivalry"
+        },
+        {
+          "min": 56,
+          "max": 65,
+          "result": "Haunting"
+        },
+        {
+          "min": 66,
+          "max": 80,
+          "result": "Fussy neighbor"
+        },
+        {
+          "min": 81,
+          "max": 95,
+          "result": "Unstable foundation"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Arson"
+        }
+      ]
+    },
+    {
+      "id": "inn-events",
+      "name": "Inn Events",
+      "section": "Downtime Events > Inn Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 15,
+          "result": "Talk of the town"
+        },
+        {
+          "min": 16,
+          "max": 30,
+          "result": "Food shortage"
+        },
+        {
+          "min": 31,
+          "max": 55,
+          "result": "Roll on the Tavern Events table"
+        },
+        {
+          "min": 56,
+          "max": 75,
+          "result": "Strange guest"
+        },
+        {
+          "min": 76,
+          "max": 95,
+          "result": "Theft"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Violence"
+        }
+      ]
+    },
+    {
+      "id": "library-events",
+      "name": "Library Events",
+      "section": "Downtime Events > Library Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 30,
+          "result": "Pile of books"
+        },
+        {
+          "min": 31,
+          "max": 45,
+          "result": "Famous writer"
+        },
+        {
+          "min": 46,
+          "max": 50,
+          "result": "Strange visitor"
+        },
+        {
+          "min": 51,
+          "max": 55,
+          "result": "Rare find"
+        },
+        {
+          "min": 56,
+          "max": 70,
+          "result": "Fire"
+        },
+        {
+          "min": 71,
+          "max": 75,
+          "result": "Bookworm infestation"
+        },
+        {
+          "min": 76,
+          "max": 100,
+          "result": "Stolen books"
+        }
+      ]
+    },
+    {
+      "id": "magic-shop-events",
+      "name": "Magic Shop Events",
+      "section": "Downtime Events > Magic Shop Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 25,
+          "result": "Clueless adventurer"
+        },
+        {
+          "min": 26,
+          "max": 30,
+          "result": "Roll on the Shop Events table"
+        },
+        {
+          "min": 31,
+          "max": 35,
+          "result": "Roll on the Magical Academy Events table"
+        },
+        {
+          "min": 36,
+          "max": 50,
+          "result": "Unexpected magic"
+        },
+        {
+          "min": 51,
+          "max": 70,
+          "result": "Burglary"
+        },
+        {
+          "min": 71,
+          "max": 100,
+          "result": "Concerned citizens"
+        }
+      ]
+    },
+    {
+      "id": "magical-academy-events",
+      "name": "Magical Academy Events",
+      "section": "Downtime Events > Magical Academy Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Unexpected grant"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "result": "Student discovery"
+        },
+        {
+          "min": 21,
+          "max": 40,
+          "result": "Roll on the Military Academy Events table"
+        },
+        {
+          "min": 41,
+          "max": 45,
+          "result": "Bitter student"
+        },
+        {
+          "min": 46,
+          "max": 70,
+          "result": "Magical waste"
+        },
+        {
+          "min": 71,
+          "max": 80,
+          "result": "Experiment amok"
+        },
+        {
+          "min": 81,
+          "max": 90,
+          "result": "Explosion"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Hazing gone wrong"
+        }
+      ]
+    },
+    {
+      "id": "menagerie-events",
+      "name": "Menagerie Events",
+      "section": "Downtime Events > Menagerie Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 20,
+          "result": "Exotic donation"
+        },
+        {
+          "min": 21,
+          "max": 55,
+          "result": "Festival"
+        },
+        {
+          "min": 56,
+          "max": 60,
+          "result": "Contagion"
+        },
+        {
+          "min": 61,
+          "max": 75,
+          "result": "Escaped animal"
+        },
+        {
+          "min": 76,
+          "max": 90,
+          "result": "Lost visitor"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Unruly druid"
+        }
+      ]
+    },
+    {
+      "id": "military-academy-events",
+      "name": "Military Academy Events",
+      "section": "Downtime Events > Military Academy Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Famous alumnus"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "result": "Unexpected grant"
+        },
+        {
+          "min": 21,
+          "max": 45,
+          "result": "Competition"
+        },
+        {
+          "min": 46,
+          "max": 60,
+          "result": "Scandal"
+        },
+        {
+          "min": 61,
+          "max": 65,
+          "result": "Roll on the Magical Academy Events table"
+        },
+        {
+          "min": 66,
+          "max": 80,
+          "result": "Spoiled student"
+        },
+        {
+          "min": 81,
+          "max": 100,
+          "result": "Duel"
+        }
+      ]
+    },
+    {
+      "id": "monastery-events",
+      "name": "Monastery Events",
+      "section": "Downtime Events > Monastery Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "Visiting relic"
+        },
+        {
+          "min": 6,
+          "max": 25,
+          "result": "Productive day"
+        },
+        {
+          "min": 26,
+          "max": 35,
+          "result": "Traveling priest"
+        },
+        {
+          "min": 36,
+          "max": 60,
+          "result": "Holy day"
+        },
+        {
+          "min": 61,
+          "max": 75,
+          "result": "Inquisitor"
+        },
+        {
+          "min": 76,
+          "max": 85,
+          "result": "Monster attack"
+        },
+        {
+          "min": 86,
+          "max": 95,
+          "result": "Scandal"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Roll on the Temple Events table"
+        }
+      ]
+    },
+    {
+      "id": "shop-events",
+      "name": "Shop Events",
+      "section": "Downtime Events > Shop Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 30,
+          "result": "Busy day"
+        },
+        {
+          "min": 31,
+          "max": 45,
+          "result": "Slow day"
+        },
+        {
+          "min": 46,
+          "max": 60,
+          "result": "Shoplifter"
+        },
+        {
+          "min": 61,
+          "max": 75,
+          "result": "Embezzler"
+        },
+        {
+          "min": 76,
+          "max": 90,
+          "result": "Burglary"
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "result": "Protection racket"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Robbery"
+        }
+      ]
+    },
+    {
+      "id": "smithy-events",
+      "name": "Smithy Events",
+      "section": "Downtime Events > Smithy Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 15,
+          "result": "Special request"
+        },
+        {
+          "min": 16,
+          "max": 20,
+          "result": "Unforeseen masterwork"
+        },
+        {
+          "min": 21,
+          "max": 25,
+          "result": "Exotic metal"
+        },
+        {
+          "min": 26,
+          "max": 30,
+          "result": "Valuable ore"
+        },
+        {
+          "min": 31,
+          "max": 35,
+          "result": "Roll on the Shop Events table"
+        },
+        {
+          "min": 36,
+          "max": 50,
+          "result": "Forge waste"
+        },
+        {
+          "min": 51,
+          "max": 65,
+          "result": "Supply problems"
+        },
+        {
+          "min": 66,
+          "max": 80,
+          "result": "Forced commission"
+        },
+        {
+          "min": 81,
+          "max": 100,
+          "result": "Deadly accident"
+        }
+      ]
+    },
+    {
+      "id": "stable-events",
+      "name": "Stable Events",
+      "section": "Downtime Events > Stable Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 15,
+          "result": "Famous visitor"
+        },
+        {
+          "min": 16,
+          "max": 30,
+          "result": "Emergency request"
+        },
+        {
+          "min": 31,
+          "max": 45,
+          "result": "Crazed horse"
+        },
+        {
+          "min": 46,
+          "max": 65,
+          "result": "Predators"
+        },
+        {
+          "min": 66,
+          "max": 80,
+          "result": "Runaway"
+        },
+        {
+          "min": 81,
+          "max": 95,
+          "result": "Horse thieves"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Stable fire"
+        }
+      ]
+    },
+    {
+      "id": "tavern-events",
+      "name": "Tavern Events",
+      "section": "Downtime Events > Tavern Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 15,
+          "result": "Drinking contest"
+        },
+        {
+          "min": 16,
+          "max": 30,
+          "result": "Shenanigans"
+        },
+        {
+          "min": 31,
+          "max": 50,
+          "result": "Bar brawl"
+        },
+        {
+          "min": 51,
+          "max": 65,
+          "result": "Rousing performance"
+        },
+        {
+          "min": 66,
+          "max": 75,
+          "result": "Protection racket"
+        },
+        {
+          "min": 76,
+          "max": 85,
+          "result": "Notorious visitor"
+        },
+        {
+          "min": 86,
+          "max": 100,
+          "result": "Taproom trouble"
+        }
+      ]
+    },
+    {
+      "id": "temple-events",
+      "name": "Temple Events",
+      "section": "Downtime Events > Temple Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 1,
+          "result": "Major miracle"
+        },
+        {
+          "min": 2,
+          "max": 5,
+          "result": "Sacred ritual"
+        },
+        {
+          "min": 6,
+          "max": 25,
+          "result": "Ceremony request"
+        },
+        {
+          "min": 26,
+          "max": 35,
+          "result": "Important visitor"
+        },
+        {
+          "min": 36,
+          "max": 75,
+          "result": "Healing request"
+        },
+        {
+          "min": 76,
+          "max": 80,
+          "result": "Minor miracle"
+        },
+        {
+          "min": 81,
+          "max": 95,
+          "result": "Scandal"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Roll on the Monastery Events table"
+        }
+      ]
+    },
+    {
+      "id": "theater-events",
+      "name": "Theater Events",
+      "section": "Downtime Events > Theater Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Rave reviews"
+        },
+        {
+          "min": 11,
+          "max": 25,
+          "result": "Full house"
+        },
+        {
+          "min": 26,
+          "max": 35,
+          "result": "Visiting troupe"
+        },
+        {
+          "min": 36,
+          "max": 55,
+          "result": "Shenanigans"
+        },
+        {
+          "min": 56,
+          "max": 70,
+          "result": "Poor performance"
+        },
+        {
+          "min": 71,
+          "max": 90,
+          "result": "Prima donna"
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "result": "Cursed play"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "House fire"
+        }
+      ]
+    },
+    {
+      "id": "cabal-events",
+      "name": "Cabal Events",
+      "section": "Downtime Events > Organization Events > Cabal Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "Discovery"
+        },
+        {
+          "min": 6,
+          "max": 20,
+          "result": "Arcane flux"
+        },
+        {
+          "min": 21,
+          "max": 30,
+          "result": "Work opportunity"
+        },
+        {
+          "min": 31,
+          "max": 50,
+          "result": "Portent"
+        },
+        {
+          "min": 51,
+          "max": 60,
+          "result": "Roll on the Caster's Tower Events table"
+        },
+        {
+          "min": 61,
+          "max": 75,
+          "result": "Roll on the Magical Academy Events table"
+        },
+        {
+          "min": 76,
+          "max": 90,
+          "result": "Familiar scraps"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Image problem"
+        }
+      ]
+    },
+    {
+      "id": "cult-events",
+      "name": "Cult Events",
+      "section": "Downtime Events > Organization Events > Cult Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "Divine flux"
+        },
+        {
+          "min": 6,
+          "max": 20,
+          "result": "Portent"
+        },
+        {
+          "min": 21,
+          "max": 45,
+          "result": "Popular ritual"
+        },
+        {
+          "min": 46,
+          "max": 60,
+          "result": "Roll on the Temple Events table"
+        },
+        {
+          "min": 61,
+          "max": 75,
+          "result": "Image problem"
+        },
+        {
+          "min": 76,
+          "max": 90,
+          "result": "Apostate"
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "result": "Blasphemy"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Schism"
+        }
+      ]
+    },
+    {
+      "id": "mercenary-company-events",
+      "name": "Mercenary Company Events",
+      "section": "Downtime Events > Organization Events > Mercenary Company Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 15,
+          "result": "Impressive results"
+        },
+        {
+          "min": 16,
+          "max": 25,
+          "result": "Windfall"
+        },
+        {
+          "min": 26,
+          "max": 50,
+          "result": "Brawl"
+        },
+        {
+          "min": 51,
+          "max": 70,
+          "result": "Rivalry"
+        },
+        {
+          "min": 71,
+          "max": 80,
+          "result": "Scandal"
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "result": "Duel"
+        },
+        {
+          "min": 86,
+          "max": 95,
+          "result": "Schism"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Mutiny"
+        }
+      ]
+    },
+    {
+      "id": "thieves-guild-events",
+      "name": "Thieves' Guild Events",
+      "section": "Downtime Events > Organization Events > Thieves' Guild Events",
+      "roll_type": "d%",
+      "page": "downtime-events",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Big Heist"
+        },
+        {
+          "min": 11,
+          "max": 30,
+          "result": "Crime Spree"
+        },
+        {
+          "min": 31,
+          "max": 45,
+          "result": "Rivalry"
+        },
+        {
+          "min": 46,
+          "max": 60,
+          "result": "Crackdown"
+        },
+        {
+          "min": 61,
+          "max": 70,
+          "result": "Entrapment"
+        },
+        {
+          "min": 71,
+          "max": 90,
+          "result": "Meddling Adventurers"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Mutiny"
+        }
+      ]
+    }
+  ]
+}

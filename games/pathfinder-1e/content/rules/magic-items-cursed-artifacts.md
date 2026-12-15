@@ -16,16 +16,16 @@ Rules for generating intelligent items, common curses and how to remove them, th
 | d% | Alignment of Item |
 |---|---|
 | 01–10 | Chaotic good |
-| 11–20 | Chaotic neutral* |
+| 11–20 | Chaotic neutral\* |
 | 21–35 | Chaotic evil |
-| 36–45 | Neutral evil* |
+| 36–45 | Neutral evil\* |
 | 46–55 | Lawful evil |
 | 56–70 | Lawful good |
-| 71–80 | Lawful neutral* |
-| 81–90 | Neutral good* |
+| 71–80 | Lawful neutral\* |
+| 81–90 | Neutral good\* |
 | 91–100 | Neutral |
 
-* The item can also be used by any character whose alignment corresponds to the non-neutral portion of the item's alignment.
+\* The item can also be used by any character whose alignment corresponds to the non-neutral portion of the item's alignment.
 
 #### Table: Intelligent Item Ability Scores
 
@@ -66,11 +66,11 @@ Rules for generating intelligent items, common curses and how to remove them, th
 | 11–20 | Item can cast a 1st-level spell 3/day | +1,200 gp | +1 |
 | 21–25 | Item can use *magic aura* on itself at will | +2,000 gp | +1 |
 | 26–35 | Item can cast a 2nd-level spell 1/day | +2,400 gp | +1 |
-| 36–45 | Item has 5 ranks in one skill* | +2,500 gp | +1 |
+| 36–45 | Item has 5 ranks in one skill\* | +2,500 gp | +1 |
 | 46–50 | Item can sprout limbs and move with a speed of 10 feet | +5,000 gp | +1 |
 | 51–55 | Item can cast a 3rd-level spell 1/day | +6,000 gp | +1 |
 | 56–60 | Item can cast a 2nd-level spell 3/day | +7,200 gp | +1 |
-| 61–70 | Item has 10 ranks in one skill* | +10,000 gp | +2 |
+| 61–70 | Item has 10 ranks in one skill\* | +10,000 gp | +2 |
 | 71–75 | Item can change shape into one other form of the same size | +10,000 gp | +2 |
 | 76–80 | Item can *fly*, as per the spell, at a speed of 30 feet | +10,000 gp | +2 |
 | 81–85 | Item can cast a 4th-level spell 1/day | +11,200 gp | +2 |
@@ -78,13 +78,13 @@ Rules for generating intelligent items, common curses and how to remove them, th
 | 91–95 | Item can cast a 3rd-level spell 3/day | +18,000 gp | +2 |
 | 96–100 | Item can cast a 4th-level spell 3/day | +33,600 gp | +2 |
 
-* Intelligent items can only possess Intelligence-, Wisdom-, or Charisma-based skills, unless they also possess some form of ability to move.
+\* Intelligent items can only possess Intelligence-, Wisdom-, or Charisma-based skills, unless they also possess some form of ability to move.
 
 #### Table: Intelligent Item Purpose
 
 | d% | Purpose | Ego Modifier |
 |---|---|---|
-| 01–20 | Defeat/slay diametrically opposed alignment* | +2 |
+| 01–20 | Defeat/slay diametrically opposed alignment\* | +2 |
 | 21–30 | Defeat/slay arcane spellcasters (including spellcasting monsters and those that use spell-like abilities) | +2 |
 | 31–40 | Defeat/slay divine spellcasters (including divine entities and servitors) | +2 |
 | 41–50 | Defeat/slay non-spellcasters | +2 |
@@ -96,7 +96,7 @@ Rules for generating intelligent items, common curses and how to remove them, th
 | 91–95 | Defeat/slay all (other than the item and the wielder) | +2 |
 | 96–100 | Choose one | +2 |
 
-* The purpose of the neutral (N) version of this item is to preserve the balance by defeating/slaying powerful beings of the extreme alignments (LG, LE, CG, CE).
+\* The purpose of the neutral (N) version of this item is to preserve the balance by defeating/slaying powerful beings of the extreme alignments (LG, LE, CG, CE).
 
 #### Table: Special Purpose Item Dedicated Powers
 

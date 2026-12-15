@@ -26,14 +26,16 @@ def tidy_inline(text):
     """
     def fix(match):
         mark, inner = match.group(1), match.group(2)
-        if not inner.strip():
+        # Emphasis around nothing, or around punctuation alone (a bold dash),
+        # carries no meaning and markdown cannot render it beside a word.
+        if not re.search(r"\w", inner):
             return inner
         lead = " " if inner[0].isspace() else ""
         trail = " " if inner[-1].isspace() else ""
         return f"{lead}{mark}{inner.strip()}{mark}{trail}"
 
-    text = re.sub(r"(\*\*)(.+?)\*\*", fix, text)
-    text = re.sub(r"(?<!\*)(\*)([^*]+?)\*(?!\*)", fix, text)
+    text = re.sub(r"(?<!\\)(\*\*)(.+?)(?<!\\)\*\*", fix, text)
+    text = re.sub(r"(?<![*\\])(\*)([^*]+?)(?<!\\)\*(?!\*)", fix, text)
     return re.sub(r" {2,}", " ", text).strip()
 
 
@@ -139,7 +141,12 @@ class Converter(HTMLParser):
 
     def handle_endtag(self, tag):
         if tag in INLINE:
-            self.emit(INLINE[tag])
+            target = self.cell if self.cell is not None else self.buffer
+            # An empty <b></b> in the source would leave a stray "****".
+            if target and target[-1] == INLINE[tag]:
+                target.pop()
+            else:
+                self.emit(INLINE[tag])
         elif tag == "sup":
             self.in_sup = False
             self.emit("</sup>")
@@ -184,8 +191,9 @@ class Converter(HTMLParser):
             self.table = None
 
     def handle_data(self, data):
-        # Entities are already decoded; a literal "<" must not read as a tag.
-        self.emit(data.replace("<", "&lt;"))
+        # Entities are already decoded; a literal "<" must not read as a tag, and
+        # a literal "*" (the source uses them as footnote marks) not as emphasis.
+        self.emit(data.replace("<", "&lt;").replace("*", "\\*"))
 
     def result(self):
         self.flush()
@@ -196,16 +204,27 @@ class Converter(HTMLParser):
         return text.strip()
 
 
+# Whole-word replacements set per job: a publisher's place name in a worked
+# example becomes a neutral one (OGL Section 7), the rule itself unchanged.
+SUBSTITUTIONS = {}
+
+
+def substitute(text):
+    for name, neutral in SUBSTITUTIONS.items():
+        text = re.sub(rf"\b{re.escape(name)}\b", neutral, text)
+    return text
+
+
 def decode(text):
     """Decode entities, including PSRD's '&mdash' written without its semicolon."""
-    return html.unescape(re.sub(r"&(mdash|ndash|times|frac12|frac14|frac34)(?![;a-z])", r"&\1;", text))
+    return substitute(html.unescape(re.sub(r"&(mdash|ndash|times|frac12|frac14|frac34)(?![;a-z])", r"&\1;", text)))
 
 
 def html_to_md(fragment):
     converter = Converter()
     converter.feed(re.sub(r"&(mdash|ndash|times|frac12|frac14|frac34)(?![;a-z])", r"&\1;", fragment or ""))
     converter.close()
-    return converter.result()
+    return substitute(converter.result())
 
 
 def parse_tables(fragment):

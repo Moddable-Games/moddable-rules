@@ -1,0 +1,332 @@
+{
+  "name": "Pathfinder 1e: Kingdom and Mass Combat Tables",
+  "usage_note": "Kingdom event tables for the event phase of the kingdom turn, with the other roll tables from Ultimate Campaign's kingdom building and mass combat rules.",
+  "game": "pathfinder-1e",
+  "licence": "OGL 1.0a",
+  "attribution": "Pathfinder Roleplaying Game Ultimate Campaign, copyright 2013, Paizo Publishing, LLC. Open Game Content under OGL 1.0a; see the hub's Open Game License appendix.",
+  "tables": [
+    {
+      "id": "event-type-and-danger-level",
+      "name": "Event Type and Danger Level",
+      "section": "Kingdom Turn Sequence > Events > Hiring Adventurers > Event Type and Danger Level",
+      "roll_type": "d%",
+      "page": "kingdom-turn",
+      "entries": [
+        {
+          "min": 1,
+          "max": 2,
+          "result": "Natural blessing and roll again<sup>1</sup>"
+        },
+        {
+          "min": 3,
+          "max": 4,
+          "result": "Good weather and roll again<sup>1</sup>"
+        },
+        {
+          "min": 5,
+          "max": 25,
+          "result": "Beneficial kingdom event (Table 4—8)"
+        },
+        {
+          "min": 26,
+          "max": 50,
+          "result": "Dangerous kingdom event (Table 4—9)"
+        },
+        {
+          "min": 51,
+          "max": 75,
+          "result": "Beneficial settlement event (Table 4—10)"
+        },
+        {
+          "min": 76,
+          "max": 96,
+          "result": "Dangerous settlement event (Table 4—11)"
+        },
+        {
+          "min": 97,
+          "max": 97,
+          "result": "Bandit activity and roll again<sup>2</sup>"
+        },
+        {
+          "min": 98,
+          "max": 98,
+          "result": "Squatters and roll again<sup>2</sup>"
+        },
+        {
+          "min": 99,
+          "max": 99,
+          "result": "Monster attack and roll again<sup>2</sup>"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Vandals and roll again<sup>2</sup>"
+        }
+      ],
+      "notes": [
+        "<sup>1</sup> If the reroll indicates the same event, ignore the duplicate event and do not reroll again.<sup>2</sup> If the reroll indicates the same event, the second event occurs elsewhere in the kingdom."
+      ]
+    },
+    {
+      "id": "beneficial-kingdom-events",
+      "name": "Beneficial Kingdom Events",
+      "section": "Kingdom Turn Sequence > Events > Hiring Adventurers > Beneficial Kingdom Events",
+      "roll_type": "d%",
+      "page": "kingdom-turn",
+      "entries": [
+        {
+          "min": 1,
+          "max": 7,
+          "result": "Archaeological find"
+        },
+        {
+          "min": 8,
+          "max": 12,
+          "result": "Diplomatic overture"
+        },
+        {
+          "min": 13,
+          "max": 20,
+          "result": "Discovery"
+        },
+        {
+          "min": 21,
+          "max": 31,
+          "result": "Economic boom"
+        },
+        {
+          "min": 32,
+          "max": 39,
+          "result": "Festive invitation"
+        },
+        {
+          "min": 40,
+          "max": 53,
+          "result": "Food surplus"
+        },
+        {
+          "min": 54,
+          "max": 66,
+          "result": "Good weather"
+        },
+        {
+          "min": 67,
+          "max": 75,
+          "result": "Land rush"
+        },
+        {
+          "min": 76,
+          "max": 85,
+          "result": "Natural blessing"
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "result": "New subjects"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Political calm"
+        }
+      ]
+    },
+    {
+      "id": "dangerous-kingdom-events",
+      "name": "Dangerous Kingdom Events",
+      "section": "Kingdom Turn Sequence > Events > Hiring Adventurers > Dangerous Kingdom Events",
+      "roll_type": "d%",
+      "page": "kingdom-turn",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "Assassination attempt"
+        },
+        {
+          "min": 6,
+          "max": 18,
+          "result": "Bandit activity"
+        },
+        {
+          "min": 19,
+          "max": 28,
+          "result": "Feud"
+        },
+        {
+          "min": 29,
+          "max": 41,
+          "result": "Food shortage"
+        },
+        {
+          "min": 42,
+          "max": 51,
+          "result": "Improvement demand"
+        },
+        {
+          "min": 52,
+          "max": 59,
+          "result": "Inquisition"
+        },
+        {
+          "min": 60,
+          "max": 64,
+          "result": "Large disaster"
+        },
+        {
+          "min": 65,
+          "max": 76,
+          "result": "Monster attack"
+        },
+        {
+          "min": 77,
+          "max": 84,
+          "result": "Plague"
+        },
+        {
+          "min": 85,
+          "max": 92,
+          "result": "Public scandal"
+        },
+        {
+          "min": 93,
+          "max": 100,
+          "result": "Smugglers"
+        }
+      ]
+    },
+    {
+      "id": "beneficial-settlement-events",
+      "name": "Beneficial Settlement Events",
+      "section": "Kingdom Turn Sequence > Events > Hiring Adventurers > Beneficial Settlement Events",
+      "roll_type": "d%",
+      "page": "kingdom-turn",
+      "entries": [
+        {
+          "min": 1,
+          "max": 14,
+          "result": "Boomtown"
+        },
+        {
+          "min": 15,
+          "max": 26,
+          "result": "Discovery"
+        },
+        {
+          "min": 27,
+          "max": 40,
+          "result": "Justice prevails"
+        },
+        {
+          "min": 41,
+          "max": 46,
+          "result": "Noblesse oblige"
+        },
+        {
+          "min": 47,
+          "max": 58,
+          "result": "Outstanding success"
+        },
+        {
+          "min": 59,
+          "max": 66,
+          "result": "Pilgrimage"
+        },
+        {
+          "min": 67,
+          "max": 72,
+          "result": "Remarkable treasure"
+        },
+        {
+          "min": 73,
+          "max": 81,
+          "result": "Unexpected find"
+        },
+        {
+          "min": 82,
+          "max": 93,
+          "result": "Visiting celebrity"
+        },
+        {
+          "min": 94,
+          "max": 100,
+          "result": "Wealthy immigrant"
+        }
+      ]
+    },
+    {
+      "id": "dangerous-settlement-events",
+      "name": "Dangerous Settlement Events",
+      "section": "Kingdom Turn Sequence > Events > Hiring Adventurers > Dangerous Settlement Events",
+      "roll_type": "d%",
+      "page": "kingdom-turn",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Building demand"
+        },
+        {
+          "min": 11,
+          "max": 17,
+          "result": "Crop failure"
+        },
+        {
+          "min": 18,
+          "max": 25,
+          "result": "Cult activity"
+        },
+        {
+          "min": 26,
+          "max": 33,
+          "result": "Drug den"
+        },
+        {
+          "min": 34,
+          "max": 41,
+          "result": "Feud"
+        },
+        {
+          "min": 42,
+          "max": 49,
+          "result": "Inquisition"
+        },
+        {
+          "min": 50,
+          "max": 54,
+          "result": "Localized disaster"
+        },
+        {
+          "min": 55,
+          "max": 61,
+          "result": "Monster attack"
+        },
+        {
+          "min": 62,
+          "max": 66,
+          "result": "Plague"
+        },
+        {
+          "min": 67,
+          "max": 74,
+          "result": "Sensational crime"
+        },
+        {
+          "min": 75,
+          "max": 80,
+          "result": "Slavers"
+        },
+        {
+          "min": 81,
+          "max": 90,
+          "result": "Squatters"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Vandals"
+        }
+      ]
+    }
+  ]
+}

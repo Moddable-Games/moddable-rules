@@ -812,11 +812,11 @@ Certain *crystal balls* have additional powers that can be used through the *cry
 |---|---|
 | *Crystal ball* | 42,000 gp |
 | *Crystal ball* with *see invisibility* | 50,000 gp |
-| *Crystal ball* with *telepathy** | 70,000 gp |
+| *Crystal ball* with *telepathy*\* | 70,000 gp |
 | *Crystal ball* with *true seeing* | 80,000 gp |
-| *Crystal ball* with *detect thoughts (Will DC 13 negates)* | 51,000 gp** |
+| *Crystal ball* with *detect thoughts (Will DC 13 negates)* | 51,000 gp |
 
-*The viewer is able to send and receive silent mental messages with the person appearing in the crystal ball. Once per day, the character may attempt to implant a* suggestion *(as the spell, Will DC 14 negates) as well.
+\* The viewer is able to send and receive silent mental messages with the person appearing in the crystal ball. Once per day, the character may attempt to implant a *suggestion* (as the spell, Will DC 14 negates) as well.
 
 **Construction:** **Cost** 21,000 gp (standard), 25,000 (with see invisibility), 25,500 gp (with detect thoughts), 35,000 gp (with telepathy), 40,000 gp (with true seeing); **Requirements** Craft Wondrous Item, scrying (plus any additional spells put into item)
 
@@ -857,7 +857,7 @@ When the *cube of force* is active, attacks dealing more than 30 points of damag
 
 **Aura** faint abjuration; **CL** 5th; **Slot** none; **Price** 27,000 gp; **Weight** 2 lbs.
 
-This cube is activated or deactivated by pressing one side. When activated, it creates a cube-shaped area 10 feet on a side centered on the possessor (or on the cube itself, if the item is later placed on a surface)*.* The temperature within this area is always at least 65° F. The field absorbs all cold-based attacks. However, if the field is subjected to more than 50 points of cold damage in 1 round (from one or multiple attacks), it collapses and cannot be reactivated for 1 hour. If the field absorbs more than 100 points of cold damage in a 10-round period, the cube is destroyed.
+This cube is activated or deactivated by pressing one side. When activated, it creates a cube-shaped area 10 feet on a side centered on the possessor (or on the cube itself, if the item is later placed on a surface). The temperature within this area is always at least 65° F. The field absorbs all cold-based attacks. However, if the field is subjected to more than 50 points of cold damage in 1 round (from one or multiple attacks), it collapses and cannot be reactivated for 1 hour. If the field absorbs more than 100 points of cold damage in a 10-round period, the cube is destroyed.
 
 **Construction:** **Cost** 13,500 gp; **Requirements** Craft Wondrous Item, protection from energy
 
@@ -1558,16 +1558,16 @@ These crystalline stones always float in the air and must be within 3 feet of th
 | Scarlet and blue | Sphere | +2 enhancement bonus to Intelligence | 8,000 gp |
 | Dark blue | Rhomboid | Alertness (as the feat) | 10,000 gp |
 | Iridescent | Spindle | Sustains creature without air | 18,000 gp |
-| Pale lavender | Ellipsoid | Absorbs spells of 4th level or lower* | 20,000 gp |
+| Pale lavender | Ellipsoid | Absorbs spells of 4th level or lower\* | 20,000 gp |
 | Pearly white | Spindle | Regenerate 1 point of damage per 10 minutes | 20,000 gp |
 | Pale green | Prism | +1 competence bonus on attack rolls, saves, skill checks, and ability checks | 30,000 gp |
 | Orange | Prism | +1 caster level | 30,000 gp |
 | Vibrant purple | Prism | Stores three levels of spells, as a *ring of spell storing* | 36,000 gp |
-| Lavender and green | Ellipsoid | Absorbs spells of 8th level or lower** | 40,000 gp |
+| Lavender and green | Ellipsoid | Absorbs spells of 8th level or lower\*\* | 40,000 gp |
 
-*After absorbing 20 spell levels, the stone burns out and turns to dull gray, forever useless.
+\*After absorbing 20 spell levels, the stone burns out and turns to dull gray, forever useless.
 
-**After absorbing 50 spell levels, the stone burns out and turns dull gray, forever useless.
+\*\*After absorbing 50 spell levels, the stone burns out and turns dull gray, forever useless.
 
 Regeneration from the pearly white *ioun stone* works like a *ring of regeneration.* It only cures damage taken while the character is using the stone. The pale lavender and lavender-and-green stones work like a *rod of absorption,* but absorbing a spell requires a readied action, and these stones cannot be used to empower spells. Stored spells in the vibrant purple stone must be placed by a spellcaster but can be used by anyone (see *ring of minor spell storing*).
 

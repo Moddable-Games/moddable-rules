@@ -20,6 +20,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(__file__))
 
+import html_to_md as html_to_md_module  # noqa: E402
 import render as render_module  # noqa: E402
 from render import DIE, find, plain_text, render, roll_range  # noqa: E402
 from html_to_md import decode, html_to_md, parse_tables  # noqa: E402
@@ -62,6 +63,26 @@ def heading_anchors(markdown):
 PAGE_ANCHORS = {}
 
 
+class page_excludes:
+    """Leave a page's own excluded sections out while rendering it or reading its tables.
+
+    Used to split one long source section over several pages.
+    """
+    def __init__(self, page):
+        self.extra = set((page or {}).get("exclude", []))
+
+    def __enter__(self):
+        self.saved = set(render_module.EXCLUDED)
+        render_module.EXCLUDED |= self.extra
+
+    def __exit__(self, *_):
+        render_module.EXCLUDED = self.saved
+
+
+def page_named(pages, slug):
+    return next((p for p in pages if p["slug"] == slug), None)
+
+
 def write_page(page, source_root):
     parts = [
         "---",
@@ -75,9 +96,10 @@ def write_page(page, source_root):
         "",
         page["intro"],
     ]
-    for book, chapter, path in page["sections"]:
-        section = find(load_chapter(source_root, book, chapter), path)
-        parts += ["", render(section, 3)]
+    with page_excludes(page):
+        for book, chapter, path in page["sections"]:
+            section = find(load_chapter(source_root, book, chapter), path)
+            parts += ["", render(section, 3)]
     text = "\n".join(parts).rstrip() + "\n"
     PAGE_ANCHORS[page["slug"]] = heading_anchors(text)
     target = os.path.join(GAME, "content", "rules", f"{page['slug']}.md")
@@ -91,7 +113,7 @@ def records(section, record_type, category=None):
     for child in section.get("sections") or []:
         if (child.get("name") or "").strip() in render_module.EXCLUDED:
             continue
-        if child.get("type") == record_type:
+        if child.get("type") in record_type:
             yield category, child
         else:
             yield from records(child, record_type, category)
@@ -116,10 +138,14 @@ def page_for(pages, book, chapter, path):
 
 def write_data(spec, source_root, pages):
     rows = []
-    for book, chapter, path, category in spec["sections"]:
+    for book, chapter, path, category_or_subtype in spec["sections"]:
         section = find(load_chapter(source_root, book, chapter), path)
         page = page_for(pages, book, chapter, path)
-        for _, record in records(section, spec["record_type"]):
+        types = spec["record_type"] if isinstance(spec["record_type"], (list, tuple)) else (spec["record_type"],)
+        with page_excludes(page_named(pages, page)):
+            found = list(records(section, types))
+        for _, record in found:
+            category = category_or_subtype or record.get("subtype") or record.get("type")
             # Each record links to its own heading; repeated names take ids in order.
             ids = PAGE_ANCHORS.get(page, {}).get(record["name"].strip(), [])
             row = {"index": slugify(record["name"]), "name": record["name"], "category": category,
@@ -191,7 +217,9 @@ def write_oracles(spec, source_root, pages):
     for book, chapter, path in spec["sections"]:
         section = find(load_chapter(source_root, book, chapter), path)
         page = page_for(pages, book, chapter, path)
-        for title, trail, roll_type, header, rows, notes in roll_tables(section):
+        with page_excludes(page_named(pages, page)):
+            found = list(roll_tables(section))
+        for title, trail, roll_type, header, rows, notes in found:
             entries = []
             for row in rows:
                 span = roll_range(row[0])
@@ -239,6 +267,7 @@ def main():
     for job_name in sys.argv[2:]:
         job = jobs.JOBS[job_name]
         render_module.EXCLUDED = set(job.get("exclude", []))
+        html_to_md_module.SUBSTITUTIONS = dict(job.get("substitute", {}))
         for page in job.get("pages", []):
             target, size = write_page(page, source_root)
             print(f"  page {os.path.relpath(target, ROOT)}  {size:,} chars")

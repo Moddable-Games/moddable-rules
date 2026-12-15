@@ -1,0 +1,1955 @@
+[
+  {
+    "index": "anatomist",
+    "name": "Anatomist",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "anatomist",
+    "description": "You have studied the workings of anatomy, either as a student at university or as an apprentice mortician or necromancer. You know where to aim your blows to strike vital organs. You gain a +1 trait bonus on all rolls made to confirm critical hits.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "armor_expert",
+    "name": "Armor Expert",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "armor-expert",
+    "description": "You have worn armor as long as you can remember, either as part of your training to become a knight's squire or simply because you were seeking to emulate a hero. Your childhood armor wasn't the real thing as far as protection, but it did encumber you as much as real armor would have, and you've grown used to moving in such suits with relative grace. When you wear armor of any sort, reduce that suit's armor check penalty by 1, to a minimum check penalty of 0.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "axe_to_grind",
+    "name": "Axe to Grind",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "axe-to-grind",
+    "description": "There is a fire in your heart that can't be quenched. You gain a +1 trait bonus on damage against foes who are threatened by only you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "battlefield_disciple",
+    "name": "Battlefield Disciple",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "battlefield-disciple",
+    "description": "You are skilled at supporting your allies in the heat of battle. You gain a +2 trait bonus on Heal checks made to stabilize a dying creature. In addition, when you successfully use the aid another action in combat to grant an ally a bonus on her next attack roll, the bonus you grant increases by 1.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "black_powder_bravado",
+    "name": "Black Powder Bravado",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "black-powder-bravado",
+    "description": "You are particularly successful when using deeds. Once per day, when you perform a deed that requires an attack roll and you miss with that roll, you can reroll it. You must take the second result even if it is worse.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "black_powder_fortune",
+    "name": "Black Powder Fortune",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "black-powder-fortune",
+    "description": "You have little to fear when there's a gun in your hand. As long as you are wielding a firearm, you gain a +2 trait bonus on all saving throws against curse, fear, and emotion effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "black_powder_interjection",
+    "name": "Black Powder Interjection",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "black-powder-interjection",
+    "description": "Your confidence rises when you foil spellcasting. Once per day, when you interrupt the casting of a spell with a firearm attack, you may regain 1 grit point.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "bloodthirsty",
+    "name": "Bloodthirsty",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "bloodthirsty",
+    "description": "You have a vicious streak, and nothing satisfies you more than warm blood on your hands and blade. Whenever you make an attack that reduces a foe to 0 hit points or fewer or you confirm a critical hit, your attack deals 1 additional point of damage. The additional damage is a trait bonus, and is multiplied by your weapon's critical hit multiplier.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "bullied",
+    "name": "Bullied",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "bullied",
+    "description": "You were bullied often as a child, and you are now constantly ready to defend yourself with your fists when an enemy comes near. You gain a +1 trait bonus on attack of opportunity attack rolls made with unarmed strikes. Note that this trait does not grant the ability to make attacks of opportunity with your unarmed strikes—you must have a level in monk, the Improved Unarmed Strike feat, or some other similar power to gain the use of this character trait. However, that doesn't prevent you from selecting this trait. You simply cannot make use of it until a later point if you do.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "cold_and_calculating",
+    "name": "Cold and Calculating",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "cold-and-calculating",
+    "description": "You are adept at tricking favored enemies of your race or those related to your race. You gain a +1 trait bonus on all Bluff checks against favored enemies that share one of your subtypes. You also gain a +1 trait bonus on attack rolls made against such favored enemies during the surprise round.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "courageous",
+    "name": "Courageous",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "courageous",
+    "description": "Your childhood was brutal, but you persevered through force of will and faith. No matter how hard things got, you knew you'd make it through as long as you kept a level head. You gain a +2 trait bonus on saving throws against fear effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "dedicated_defender",
+    "name": "Dedicated Defender",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "dedicated-defender",
+    "description": "When a companion is down, you fight harder. You gain a +1 trait bonus on attack rolls and on checks made to overcome spell resistance while you are adjacent to a dying or disabled ally, animal companion, eidolon, familiar, or mount.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "deft_dodger",
+    "name": "Deft Dodger",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "deft-dodger",
+    "description": "Growing up in a rough neighborhood or a dangerous environment has honed your senses. You gain a +1 trait bonus on Reflex saves.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "dirty_fighter",
+    "name": "Dirty Fighter",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "dirty-fighter",
+    "description": "You wouldn't have lived to make it out of childhood without the aid of a sibling, friend, or companion you could always count on to distract your enemies long enough for you to do a little bit more damage than normal. That companion may be another PC or an NPC (who may even be recently departed from your side). When you hit a foe you are flanking, you deal 1 additional point of damage (this damage is added to your base damage, and is multiplied on a critical hit). This additional damage is a trait bonus.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "dispelled_battler",
+    "name": "Dispelled Battler",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "dispelled-battler",
+    "description": "When deprived of magic, you fight harder. You gain a +1 trait bonus on weapon attack and damage rolls while within an area of antimagic such as that created by an *antimagic field*. You also gain this bonus for 1 round after you are subject to an area or targeted *dispel magic* spell, regardless of the effect's success or failure in dispelling your spells and magical effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "easy_way_or_the_hard_way",
+    "name": "Easy Way or the Hard Way",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "easy-way-or-the-hard-way",
+    "description": "You are skilled at subduing your enemies. Whenever you attack one of your favored enemies with a weapon that deals lethal damage and choose to deal nonlethal damage, you take only a —2 penalty on the attack roll instead of the normal —4.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "evasive_sting",
+    "name": "Evasive Sting",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "evasive-sting",
+    "description": "Larger enemies have a hard time striking you. You gain a +1 dodge bonus to AC against enemies that are both your favored enemy and at least two size categories larger than you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "faith_s_hunter",
+    "name": "Faith's Hunter",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "faiths-hunter",
+    "description": "Divine powers smile upon you each time you grievously wound a favored enemy. When you confirm a critical hit against a favored enemy, you may extend the duration of any divine spell affecting you by 1 round. The benefits from multiple critical hits stack. Divine spells with an instantaneous duration can't be extended in this manner.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "fencer",
+    "name": "Fencer",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "fencer",
+    "description": "You trained with blades for long hours as a youth, either taking lessons in the genteel art of fencing from tutors paid for by your parents or being taken under the wing of a disenfranchised fencer who may have turned to a life of crime. You gain a +1 trait bonus on attack of opportunity attack rolls made with daggers, swords, and similar bladed weapons.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "hidden_hand",
+    "name": "Hidden Hand",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "hidden-hand",
+    "description": "Your concealed weapons strike fast and true. You gain a +1 trait bonus on Sleight of Hand checks made to conceal light weapons and a +1 trait bonus on attack rolls when making an attack with a light weapon during a surprise round.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "hunter_s_knack",
+    "name": "Hunter's Knack",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "hunters-knack",
+    "description": "When you watch and wait before attacking, your strike is true. You gain a +1 trait bonus on attack rolls against your favored enemies when you make such attacks as part of a readied action.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "indelible_ire",
+    "name": "Indelible Ire",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "indelible-ire",
+    "description": "When you are gravely wounded, you're stirred to greater combat focus. Each time a critical hit is confirmed against you, you gain a +1 trait bonus on attack rolls for 1 round.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "just_like_new",
+    "name": "Just Like New",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "just-like-new",
+    "description": "Broken firearms are not problems—they are challenges. Your first attempt to remove the broken condition from your starting firearm and to upgrade it to a masterwork weapon costs 150 gp instead of 300 gp. In addition, when wielding a firearm that has the broken condition or is treated as if it had the broken condition, you take a —1 penalty on attack rolls made with it instead of the normal —2.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "killer",
+    "name": "Killer",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "killer",
+    "description": "You made your first kill at a very young age and found the task of war or murder to your liking. You either take particular pride in a well-placed blow, or find vile pleasure in twisting the blade to maximize your target's pain. You deal an amount of additional damage equal to your weapon's critical hit modifier when you score a successful critical hit with a weapon; this additional damage is added to the final total, and is not multiplied by the critical hit multiple itself. This extra damage is a trait bonus.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "kin_guardian",
+    "name": "Kin Guardian",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "kin-guardian",
+    "description": "You are dedicated to defending members of your family. When you use the aid another action to give a member of your family a bonus to AC, increase the bonus by 2. This increase is a trait bonus (and therefore doesn't stack with increases granted by other family members using this trait). This trait has no effect when using the aid another action to increase a family member's next attack roll.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "larger_than_life",
+    "name": "Larger Than Life",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "larger-than-life",
+    "description": "You wield firearms with truly terrifying menace. When you use the Intimidate skill on a creature while wielding a firearm, you are considered one size category larger than your actual size.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "martial_performer",
+    "name": "Martial Performer",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "martial-performer",
+    "description": "Your training has made you a martial performer. When you gain a monk bonus feat, you may instead take a performance feat for which you meet the prerequisites.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "nature_s_mimic",
+    "name": "Nature's Mimic",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "natures-mimic",
+    "description": "Your knowledge of nature informs your fighting style, and that style gives you insight into related aspects of the natural world. You gain a +1 trait bonus on all Knowledge (nature) checks, and Knowledge (nature) is always a class skill for you. You can make Knowledge (nature) checks pertaining to animals that correspond to your style feats untrained.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "never_stop_shooting",
+    "name": "Never Stop Shooting",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "never-stop-shooting",
+    "description": "Even when the chips are down, you keep on shooting. If your hit point total drops to 0 or lower but you are not dead, you may act as if disabled rather than dying (as if you possessed the Diehard feat). However, you can use your actions only to draw a firearm, reload a firearm, or attack with a firearm. If you have the Diehard feat, this trait also allows you to substitute your Wisdom score for your Constitution score for the purpose of determining the negative hit point total at which you die.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "reactionary",
+    "name": "Reactionary",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "reactionary",
+    "description": "You were bullied often as a child, but never quite developed an offensive response. Instead, you became adept at anticipating sudden attacks and reacting to danger quickly. You gain a +2 trait bonus on initiative checks.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "reckless",
+    "name": "Reckless",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "reckless",
+    "description": "You have a tendency for rash behavior, often disregarding your own safety as you move across the battlefield. You gain a +1 bonus on Acrobatics checks, and Acrobatics is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "reckless_contempt",
+    "name": "Reckless Contempt",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "reckless-contempt",
+    "description": "You do not fear the threat of lesser weapons. Whenever you provoke an attack of opportunity by firing a firearm, you gain a +1 trait bonus on the attack roll that provoked the attack of opportunity.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "resilient",
+    "name": "Resilient",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "resilient",
+    "description": "Growing up in a poor neighborhood or in the unforgiving wilds often forced you to subsist on food and water from doubtful sources. You've built up your constitution as a result, and gain a +1 trait bonus on Fortitude saves.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "resolve_of_the_rejected",
+    "name": "Resolve of the Rejected",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "resolve-of-the-rejected",
+    "description": "Some disagree with your choice to wield a firearm, and their scorn has only hardened your resolve in battle. You gain a +1 trait bonus on all saving throws against charm and compulsion effects. Also, once per day when you succeed at a saving throw against such an effect, you regain 1 grit point.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "scarred_descendant",
+    "name": "Scarred Descendant",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "scarred-descendant",
+    "description": "Your own people are your favored enemy. You gain a +1 trait bonus on rolls to confirm critical hits against favored enemies of your own subtype and on Survival checks made to track such creatures.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "startling_report",
+    "name": "Startling Report",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "startling-report",
+    "description": "Through either perfect timing or the determination of your action, the sound of your firearm going off sets your enemies on edge. When you shoot a firearm, you gain a +2 trait bonus on Intimidate checks for 1 round against those who heard the shot.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "surprise_weapon",
+    "name": "Surprise Weapon",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "surprise-weapon",
+    "description": "You are skilled at fighting with objects not traditionally considered weapons. You gain a +2 trait bonus on attack rolls with improvised weapons.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "tactician",
+    "name": "Tactician",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "tactician",
+    "description": "You know how to take advantage of enemies who are unprepared for your assault. You gain a +1 trait bonus on initiative checks. In addition, once per day when you make an attack of opportunity, you gain a +2 trait bonus on the attack roll.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "unblemished_barrel",
+    "name": "Unblemished Barrel",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "unblemished-barrel",
+    "description": "Your skill with firearms speeds your repair of such weapons. You gain a +1 trait bonus on Craft (alchemy) and Craft (weapons) checks, and it takes you only 30 minutes to remove the broken condition from a firearm.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "vigilant_battler",
+    "name": "Vigilant Battler",
+    "category": "combat",
+    "page": "traits",
+    "anchor": "vigilant-battler",
+    "description": "You are hard to fool and harder to trick with a feint. You gain a +1 trait bonus on all Sense Motive checks. This trait bonus increases to +2 when used to counter a feint in combat.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "beacon_of_faith",
+    "name": "Beacon of Faith",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "beacon-of-faith",
+    "description": "You wield the might of your faith with power and clarity. Once per day as a free action, you may treat your caster level as if it were 2 levels higher when using one of the granted powers of your domain or inquisition, or when casting one of your domain spells.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "birthmark",
+    "name": "Birthmark",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "birthmark",
+    "description": "You were born with a strange birthmark that looks very similar to the holy symbol of the god you chose to worship later in life. This birthmark can serve you as a divine focus for casting spells, and as a physical manifestation of your faith, and it increases your devotion to your god. You gain a +2 trait bonus on all saving throws against charm and compulsion effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "blessed",
+    "name": "Blessed",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "blessed",
+    "description": "Some divine agent watches over you and heeds your call. Once per day as a swift action, you gain a +1 trait bonus on all saving throws for 1 round.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "caretaker",
+    "name": "Caretaker",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "caretaker",
+    "description": "As the child of an herbalist or an assistant in a temple infirmary, you often had to assist in tending to the sick and wounded. You gain a +1 trait bonus on Heal checks, and Heal is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "child_of_the_temple",
+    "name": "Child of the Temple",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "child-of-the-temple",
+    "description": "You have long served at a temple in a city, where you picked up on many of the nobility's customs in addition to spending much time in the temple libraries studying your faith. You gain a +1 trait bonus on Knowledge (nobility) and Knowledge (religion) checks, and one of these skills (your choice) is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "devotee_of_the_green",
+    "name": "Devotee of the Green",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "devotee-of-the-green",
+    "description": "Your faith in the natural world or one of the gods of nature makes it easy for you to pick up on related concepts. You gain a +1 trait bonus on Knowledge (geography) and Knowledge (nature) checks, and one of these skills (your choice) is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "disdainful_defender",
+    "name": "Disdainful Defender",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "disdainful-defender",
+    "description": "You are resistant to the magic of other faiths. You gain a +2 trait bonus on all Will saves you attempt against divine spells. This bonus does not apply against divine spells cast by a caster who worships the same deity you do.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "ease_of_faith",
+    "name": "Ease of Faith",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "ease-of-faith",
+    "description": "Your mentor, the person who invested your faith in you from an early age, took steps to ensure you understood that what powers your divine magic is no different from that which powers the magic of other religions. This philosophy makes it easier for you to interact with others who may not share your views. You gain a +1 bonus on Diplomacy checks, and Diplomacy is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "fate_s_favored",
+    "name": "Fate's Favored",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "fates-favored",
+    "description": "The fates watch over you. Whenever you are under the effect of a luck bonus of any kind, that bonus increases by 1.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "fearless_defiance",
+    "name": "Fearless Defiance",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "fearless-defiance",
+    "description": "Upon overcoming your fear, you become a scourge to your enemies. You gain a +1 trait bonus on all saving throws against fear effects. In addition, if you successfully save against such an effect, you receive a +1 trait bonus on attack rolls against your favored enemies for 1 round.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "focused_disciple",
+    "name": "Focused Disciple",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "focused-disciple",
+    "description": "When weaker wills falter, you keep a clear mind. You gain a +2 trait bonus on saving throws against charm and compulsion effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "history_of_heresy",
+    "name": "History of Heresy",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "history-of-heresy",
+    "description": "You were raised with heretical views that have made it difficult for you to accept most religious beliefs and often caused you or those you love to be treated as pariahs. As a result, you have turned your back on religious teachings. As long as you do not possess any levels in a class that grants divine spellcasting power, you gain a +1 trait bonus on all saving throws against divine spells.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "indomitable_faith",
+    "name": "Indomitable Faith",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "indomitable-faith",
+    "description": "You were born in a region where your faith was not popular, but you still have never abandoned it. Your constant struggle to maintain your own faith has bolstered your drive. You gain a +1 trait bonus on Will saves.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "inspired",
+    "name": "Inspired",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "inspired",
+    "description": "A positive force, philosophy, or divine presence fills you with hope, and is a guiding force of inspiration. Once per day as a free action, roll twice and take the better result on a skill check or ability check.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "loyalty_across_lifetimes",
+    "name": "Loyalty across Lifetimes",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "loyalty-across-lifetimes",
+    "description": "You and your eidolon share a link that seems to span multiple lifetimes. Your eidolon treats its Constitution score as if it were 2 points higher for the purposes of determining when its negative hit point total sends it back to its home plane. In addition, your eidolon gains a +1 trait bonus on Will saves against enchantment spells and effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "martial_manuscript",
+    "name": "Martial Manuscript",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "martial-manuscript",
+    "description": "You either carry or have memorized a sacred text from your school, temple, or monastery, and its wisdom gives you insight that makes your attacks more devastating. You gain a +2 trait bonus on rolls to confirm critical hits when you're using an unarmed strike or monk weapon.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "oathbound",
+    "name": "Oathbound",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "oathbound",
+    "description": "You have made a solemn oath, and you pursue that oath with headstrong determination. Once per day, you may reroll a saving throw against a charm or compulsion effect. You must take the second result even if it is worse.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "omen",
+    "name": "Omen",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "omen",
+    "description": "You are the harbinger of some future event. Whether this event bodes good or ill, you exude an ominous presence. You gain a +1 trait bonus on Intimidate checks, and Intimidate is always a class skill for you. Once per day, you may attempt to demoralize an opponent as a swift action.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "perpetual_companion",
+    "name": "Perpetual Companion",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "perpetual-companion",
+    "description": "You are bolstered against fear when your eidolon is near. You gain a +2 trait bonus on all saving throws against fear effects whenever your eidolon is within 30 feet.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "planar_savant",
+    "name": "Planar Savant",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "planar-savant",
+    "description": "You have always had an innate sense of the workings of the planes and their denizens. You may use your Charisma modifier when making Knowledge (planes) checks instead of your Intelligence modifier.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "principled",
+    "name": "Principled",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "principled",
+    "description": "You hold yourself to a strict code of behavior that guides all of your decisions and actions. You take a —2 penalty on Bluff checks and gain a +2 trait bonus on saving throws against charm, compulsion, and emotion effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "prophesied",
+    "name": "Prophesied",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "prophesied",
+    "description": "Your coming was foretold in prophecy, and people familiar with your legend regard you with awe and fear. You gain a +1 trait bonus on Diplomacy checks and Intimidate checks when interacting with anyone familiar with you or your reputation.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "reincarnated",
+    "name": "Reincarnated",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "reincarnated",
+    "description": "You lived a previous life as someone—or something—else. For you, life and death are a cycle, and you have no fear of death. You gain a +2 trait bonus on saving throws against fear and death effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "sacred_conduit",
+    "name": "Sacred Conduit",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "sacred-conduit",
+    "description": "Your birth was particularly painful and difficult for your mother, who needed potent divine magic to ensure that you survived (your mother may or may not have survived). In any event, that magic infused you from an early age, and you now channel divine energy with greater ease than most. Whenever you channel energy, you gain a +1 trait bonus to the save DC of your channeled energy.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "sacred_touch",
+    "name": "Sacred Touch",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "sacred-touch",
+    "description": "You were exposed to a potent source of positive energy as a child, perhaps by being born under the right cosmic sign, or maybe because one of your parents was a gifted healer. As a standard action, you may automatically stabilize a dying creature merely by touching it.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "scholar_of_the_great_beyond",
+    "name": "Scholar of the Great Beyond",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "scholar-of-the-great-beyond",
+    "description": "Your greatest interests as a child did not lie with current events or the mundane—you have always felt out of place, as if you were born in the wrong era. You take to philosophical discussions of the Great Beyond and of historical events with ease. You gain a +1 trait bonus on Knowledge (history) and Knowledge (planes) checks, and one of these skills (your choice) is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "schooled_inquisitor",
+    "name": "Schooled Inquisitor",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "schooled-inquisitor",
+    "description": "Your additional training aids in identifying the wiles of your faith's enemies. You gain a +2 trait bonus on all Knowledge (planes) and Knowledge (religion) checks made to identify the abilities and weaknesses of creatures.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "spirit_sense",
+    "name": "Spirit Sense",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "spirit-sense",
+    "description": "You are so attuned to the spiritual world that it is hard to get the jump on you. You gain a +2 trait bonus on Perception checks to avoid being surprised and to detect invisible or incorporeal creatures.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "tireless_avenger",
+    "name": "Tireless Avenger",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "tireless-avenger",
+    "description": "You restlessly pursue your enemies. When you're in pursuit of one of your favored enemies, the DC for the Constitution check to avoid taking lethal damage during a forced march is 10 + 1 per extra hour, instead of 10 + 2 per extra hour.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "wanderer_s_shroud",
+    "name": "Wanderer's Shroud",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "wanderers-shroud",
+    "description": "Your wanderings often go unnoticed. Efforts to use the Diplomacy skill to gather information about you take a —1 penalty, and you gain a +1 trait bonus on all saving throws against scrying and mind-reading effects that allow saving throws.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "zealous_striker",
+    "name": "Zealous Striker",
+    "category": "faith",
+    "page": "traits",
+    "anchor": "zealous-striker",
+    "description": "Your zeal is a danger to those of \"lesser\" faiths. While you have the destruction judgment active, you gain a +1 trait bonus on damage rolls when attacking a foe who can cast divine spells and worships a different deity than you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "air_touched",
+    "name": "Air-Touched",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "air-touched",
+    "description": "You share an affinity with elemental air. You gain DR 1/— against creatures and attacks with the air type.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "alchemical_adept",
+    "name": "Alchemical Adept",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "alchemical-adept",
+    "description": "You are skilled in creating alchemical items. You gain a +2 trait bonus on all Craft (alchemy) checks made to craft alchemical items. Furthermore, when you fail a Craft (alchemy) check by 5 or more but don't roll a natural 1, you don't ruin any raw materials or have to pay that cost again.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "alchemical_intuition",
+    "name": "Alchemical Intuition",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "alchemical-intuition",
+    "description": "You are often struck with epiphanies about alchemical processes and substances. Once per day as a free action, you may gain a trait bonus equal to your Charisma modifier (minimum 0) on a Craft (alchemy) check you make. You can apply this bonus after you roll the check, possibly turning a failure into a success.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "arcane_revitalization",
+    "name": "Arcane Revitalization",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "arcane-revitalization",
+    "description": "Your martial prowess can feed your arcane power. Once per day, when you confirm a critical hit with a weapon attack, you regain 1 arcane pool point. You can't exceed your maximum number of arcane pool points.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "arcane_temper",
+    "name": "Arcane Temper",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "arcane-temper",
+    "description": "You have quick reactions and fierce concentration. You gain a +1 trait bonus on concentration and initiative checks.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "ascendant_recollection",
+    "name": "Ascendant Recollection",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "ascendant-recollection",
+    "description": "Your first bloodline power is particularly strong. Your sorcerer level is considered to be 1 level higher when determining the effects of your 1st-level bloodline power.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "bladed_magic",
+    "name": "Bladed Magic",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "bladed-magic",
+    "description": "You have an innate talent for using magical weaponry and those weapons capable of becoming magical. You gain a +1 trait bonus on Craft checks made to craft magic or masterwork weapons. In addition, when you use your arcane pool class ability to grant a weapon an enhancement bonus, that bonus lasts for 2 minutes instead of 1.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "classically_schooled",
+    "name": "Classically Schooled",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "classically-schooled",
+    "description": "Your apprenticeship or early education was particularly focused on the direct application of magic. You gain a +1 trait bonus on Spellcraft checks, and Spellcraft is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "cross_disciplined",
+    "name": "Cross-Disciplined",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "cross-disciplined",
+    "description": "Your dabbling has granted you greater insight into the proper casting of certain spells. Once per day, you may cast a spell you have prepared that appears on both the magus and wizard spell lists as if your caster level were 1 level higher.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "cross_knowledge",
+    "name": "Cross-Knowledge",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "cross-knowledge",
+    "description": "Once per day, you may treat an extract you drink as if your caster level were 1 level higher as long as that extract appears on the wizard spell list and the alchemist list of formulae.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "dangerously_curious",
+    "name": "Dangerously Curious",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "dangerously-curious",
+    "description": "You have always been intrigued by magic, possibly because you were the child of a magician or priest. You often snuck into your parent's laboratory or shrine to tinker with spell components and magic devices, and frequently caused quite a bit of damage and headaches for your parent as a result. You gain a +1 bonus on Use Magic Device checks, and Use Magic Device is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "desperate_resolve",
+    "name": "Desperate Resolve",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "desperate-resolve",
+    "description": "You are adept at casting spells even in the most precarious situations. You gain a +1 trait bonus on concentration checks. This trait bonus increases to +4 when you are grappled, pinned, in violent weather, or entangled.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "desperate_speed",
+    "name": "Desperate Speed",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "desperate-speed",
+    "description": "Your eidolon excels at a movement type you do not possess. Your eidolon receives a +5-foot enhancement bonus to one type of speed it has that you do not, such as a climb or swim speed. If your eidolon doesn't already possess such a mode of movement, you may apply this trait bonus later if it gains an evolution that grants it such a mode. Once this bonus is applied to a mode of movement, it can't be switched to another mode.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "earth_touched",
+    "name": "Earth-Touched",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "earth-touched",
+    "description": "You share an affinity with elemental earth. You gain DR 1/— against creatures and attacks with the earth type.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "eldritch_delver",
+    "name": "Eldritch Delver",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "eldritch-delver",
+    "description": "You have an unquenchable thirst for knowledge about the world and desire to obtain it firsthand. You gain a +1 trait bonus on all Knowledge (dungeoneering) and Knowledge (history) checks, and you may treat your caster level as 1 level higher for all conjuration spells of the teleportation subschool.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "enduring_mutagen",
+    "name": "Enduring Mutagen",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "enduring-mutagen",
+    "description": "Because of special training, your unique body chemistry, or the uncovering of an alchemical secret, your mutagens last longer. The bonuses and penalties granted by your mutagens last for 1 additional minute per alchemist level.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "flame_touched",
+    "name": "Flame-Touched",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "flame-touched",
+    "description": "You share an affinity with elemental fire. You gain DR 1/— against creatures and attacks with the fire type.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "focused_burn",
+    "name": "Focused Burn",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "focused-burn",
+    "description": "You know the secret of making punishing fire bombs. Any bombs you have that deal fire damage deal 1 additional point of fire damage on a direct hit per 2d6 of fire damage normally dealt (minimum 1 point). This additional damage does not apply to the bomb's splash damage.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "focused_mind",
+    "name": "Focused Mind",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "focused-mind",
+    "description": "Your childhood was dominated either by lessons of some sort (whether musical, academic, or other) or by a horrible home life that encouraged your ability to block out distractions and focus on the immediate task at hand. You gain a +2 trait bonus on concentration checks.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "gifted_adept",
+    "name": "Gifted Adept",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "gifted-adept",
+    "description": "Your interest in magic was inspired by witnessing a spell being cast in a particularly dramatic method, perhaps even one that affected you physically or spiritually. This early exposure to magic has made it easier for you to work similar magic on your own. Pick one spell when you choose this trait—from this point on, whenever you cast that spell, its effects manifest at +1 caster level.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "greater_link",
+    "name": "Greater Link",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "greater-link",
+    "description": "The link between you and your eidolon is stronger than most. Your eidolon's current and maximum hit point totals are not reduced by 50% until you are separated by 110 feet or more. Your eidolon's current and maximum hit point totals are not reduced by 75% until you are separated by 1,100 feet or more. All other aspects of your life link class feature are unaffected.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "greater_purpose",
+    "name": "Greater Purpose",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "greater-purpose",
+    "description": "You are convinced you're alive to achieve a great purpose. You gain a +1 trait bonus on all saving throws to resist death effects and a +1 trait bonus on Constitution checks made to stabilize while dying.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "hedge_magician",
+    "name": "Hedge Magician",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "hedge-magician",
+    "description": "You apprenticed for a time to an artisan who often built magic items, and he taught you many handy shortcuts and cost-saving techniques. Whenever you craft a magic item, you reduce the required gp cost to make the item by 5%.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "kin_bond",
+    "name": "Kin Bond",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "kin-bond",
+    "description": "The bond between you and a close sibling is nearly mystical. Choose a single sibling with whom to share this bond. Once per day when you fail a saving throw while your sibling is within 30 feet, you may reroll that saving throw using your sibling's saving throw modifier. If you and the sibling are twins or otherwise part of a multiple birth, you gain a +2 trait bonus on the rerolled saving throw. Your sibling must be willing to grant you the reroll. If you fail the saving throw, you and your sibling are dazed for 1 round.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "knowledgeable_caster",
+    "name": "Knowledgeable Caster",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "knowledgeable-caster",
+    "description": "Once per day when you cast a divination spell, you can cast that spell as if your caster level were 1 level higher in the appropriate class. You also gain a +1 trait bonus on any Knowledge checks associated with your sorcerer bloodline, if any.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "linked_surge",
+    "name": "Linked Surge",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "linked-surge",
+    "description": "Once per day, you may make a Strength- or Constitution-based ability check or skill check using you eidolon's ability score in place of your own. Your eidolon must be summoned and with 30 feet for you to use this trait.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "magic_crafter",
+    "name": "Magic Crafter",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "magic-crafter",
+    "description": "Your early magical training involved study of the properties and creation of magic items. You gain a +1 trait bonus on Appraise checks and a +1 bonus on any Craft checks attempted while making magic items.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "magical_knack",
+    "name": "Magical Knack",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "magical-knack",
+    "description": "You were raised, either wholly or in part, by a magical creature, either after it found you abandoned in the woods or because your parents often left you in the care of a magical minion. This constant exposure to magic has made its mysteries easy for you to understand, even when you turn your mind to other devotions and tasks. Pick a class when you gain this trait—your caster level in that class gains a +2 trait bonus as long as this bonus doesn't raise your caster level above your current Hit Dice.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "magical_lineage",
+    "name": "Magical Lineage",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "magical-lineage",
+    "description": "One of your parents was a gifted spellcaster who not only used metamagic often, but also developed many magical items and perhaps even a new spell or two—and you have inherited a fragment of this greatness. Pick one spell when you choose this trait. When you apply metamagic feats to this spell that add at least 1 level to the spell, treat its actual level as 1 lower for determining the spell's final adjusted level.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "magical_talent",
+    "name": "Magical Talent",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "magical-talent",
+    "description": "Either from inborn talent, the whimsy of the gods, or obsessive study of strange tomes, you have mastered the use of a cantrip. Choose a 0-level spell. You may cast that spell once per day as a spell-like ability. This spell-like ability is cast at your highest caster level gained; if you have no caster level, it functions at CL 1st. The spell-like ability's save DC is Charisma-based.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "malleable_magic",
+    "name": "Malleable Magic",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "malleable-magic",
+    "description": "Once per day as a swift action, you can lose a single 1st-, 2nd- or 3rd-level magus spell to regain 1 arcane pool point. You can't exceed the maximum number of arcane pool points in your arcane pool by using this trait.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "mathematical_prodigy",
+    "name": "Mathematical Prodigy",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "mathematical-prodigy",
+    "description": "Mathematics has always come easily for you, and you have always been able to \"see the math\" in the physical and magical world. You gain a +1 bonus on Knowledge (arcana) and Knowledge (engineering) checks, and one of these skills (your choice) is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "meticulous_concoction",
+    "name": "Meticulous Concoction",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "meticulous-concoction",
+    "description": "Your meticulous carefulness makes your bombs and extracts more potent. Once per day, you can either add a +2 trait bonus to the save DC for one bomb you throw or extend the duration of one extract you imbibe by 2 rounds. Extracts with an instantaneous duration are not affected by this trait.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "outcast_s_intuition",
+    "name": "Outcast's Intuition",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "outcasts-intuition",
+    "description": "You are able to sense the motives of others and use that sense to bolster your magic against dispelling. You gain a +1 trait bonus on Sense Motive checks, and Sense Motive is always a class skill for you. In addition, your caster level is treated as 1 level higher for the purposes of any attempts to dispel your magic.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "partial_protege",
+    "name": "Partial Protege",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "partial-protege",
+    "description": "You are adept at disguising your true talents. You gain a +1 trait bonus on Bluff checks and on Use Magic Device checks made to emulate a class feature.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "perfectionist_s_brew",
+    "name": "Perfectionist's Brew",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "perfectionists-brew",
+    "description": "You know that potion recipes should be followed with exact precision. You gain a +2 trait bonus on all Craft (alchemy) checks and on Spellcraft checks made to brew potions.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "possessed",
+    "name": "Possessed",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "possessed",
+    "description": "You were, or are, possessed in some way by another entity that grants you occasional access to its knowledge. Once per day, you can attempt a Knowledge check of your choice even if you are not trained in that skill and it is not usually possible to use that skill untrained. If you can normally use that skill untrained, you gain a +2 trait bonus on the check.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "pragmatic_activator",
+    "name": "Pragmatic Activator",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "pragmatic-activator",
+    "description": "While some figure out how to use magical devices with stubborn resolve, your approach is more pragmatic. You may use your Intelligence modifier when making Use Magic Device checks instead of your Charisma modifier.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "precise_treatment",
+    "name": "Precise Treatment",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "precise-treatment",
+    "description": "You treat others with a clear and calculating intellect. You gain a +1 trait bonus on all Heal checks, and you may use your Intelligence modifier when making Heal checks instead of your Wisdom modifier.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "reluctant_apprentice",
+    "name": "Reluctant Apprentice",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "reluctant-apprentice",
+    "description": "Your early training grants you knowledge of the arcane. You gain a +1 trait bonus on Knowledge (arcana) checks, and are considered trained in that skill even if you have no ranks in it.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "resilient_caster",
+    "name": "Resilient Caster",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "resilient-caster",
+    "description": "Your great force of will makes your magic harder to dispel. Your caster level is treated as 1 level higher whenever someone attempts to dispel one of your spells.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "self_taught_scholar",
+    "name": "Self-Taught Scholar",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "self-taught-scholar",
+    "description": "Being self-taught has made it necessary for you to scour all documentation you can get your hands on. You gain a +1 trait bonus on Linguistics checks to decipher unfamiliar languages, and Linguistics is always a class skill for you. In addition, you gain a +1 trait bonus on Spellcraft checks made to decipher the writing on a scroll.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "shrouded_casting",
+    "name": "Shrouded Casting",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "shrouded-casting",
+    "description": "You have learned the secret to casting some spells without lesser material components. Choose one school of magic when you pick this trait. You can cast spells from that school as if you had the Eschew Materials feat.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "skeptic",
+    "name": "Skeptic",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "skeptic",
+    "description": "Growing up, you were always around magical effects to the extent that you realized much of it was mere smoke and mirrors. You gain a +2 trait bonus on all saving throws against illusions.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "storm_touched",
+    "name": "Storm-Touched",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "storm-touched",
+    "description": "You share an affinity with elemental lightning. You gain DR 1/— against creatures and attacks with the electricity type.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "strength_foretold",
+    "name": "Strength Foretold",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "strength-foretold",
+    "description": "You can channel extra power into one of your bloodline spells. Once per day as a free action, you gain a +1 trait bonus to the DC of the saving throw of one of your bonus bloodline spells.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "tenacious_shifting",
+    "name": "Tenacious Shifting",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "tenacious-shifting",
+    "description": "You've discovered the secret of stable transmutations. Any transmutation spell you cast upon yourself has its duration increased by 2 rounds. Transmutation spells with an instantaneous duration are not affected by this trait.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "twinned_presence",
+    "name": "Twinned Presence",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "twinned-presence",
+    "description": "Your eidolon—and your connection to it—makes others ill at ease. You gain a +1 trait bonus on Intimidate checks, and Intimidate is always a class skill for you. In addition, if your eidolon is summoned and within 30 feet, and its size exceeds your own, use its size modifier on any Intimidate checks you make.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "unscathed",
+    "name": "Unscathed",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "unscathed",
+    "description": "You are amazingly resistant to energy attacks because of either your upbringing or magical experimentation. Each type of energy resistance you have (if any) increases by 2 points.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "unseen_but_not_undone",
+    "name": "Unseen but Not Undone",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "unseen-but-not-undone",
+    "description": "Without a single gesture, you can unleash a bloodline spell. Once per day, you can cast a bloodline spell as if you had the Still Spell feat. Using this trait does not modify the spell's level.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "unstable_mutagen",
+    "name": "Unstable Mutagen",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "unstable-mutagen",
+    "description": "You discovered or were given a secret to make your mutagens more unstable—but also more potent. Once per day, you can create an unstable mutagen. It is like a normal mutagen in most ways, but also gains a single benefit or hindrance due to its instability. Roll 1d6 to determine the result of the instability.\n\n**d6**\n\n| d6 | Result |\n|---|---|\n| 1 | The unstable mutagen lasts for 5 minutes per alchemist level. |\n| 2 | The unstable mutagen lasts for 20 minutes per alchemist level. |\n| 3 | The unstable mutagen does not grant a natural armor bonus. |\n| 4 | The natural armor bonus granted by the mutagen increases by 2. |\n| 5 | The penalty that the mutagen applies to the corresponding mental ability score increases by 2. |\n| 6 | The unstable mutagen does not apply a penalty to the corresponding mental ability score. |",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "volatile_conduit",
+    "name": "Volatile Conduit",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "volatile-conduit",
+    "description": "You discovered a secret that enhances the energy of some spells. Once per day as a free action, when you cast a spell that deals acid, cold, electricity, or fire damage, you can enhance that spell with volatile energy. When you do, it deals 1d4 points of extra damage of the same energy type.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "water_touched",
+    "name": "Water-Touched",
+    "category": "magic",
+    "page": "traits",
+    "anchor": "water-touched",
+    "description": "You share an affinity with elemental water. You gain DR 1/— against creatures and attacks with the water type.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "acrobat",
+    "name": "Acrobat",
+    "category": "social",
+    "page": "traits",
+    "anchor": "acrobat",
+    "description": "Having trained from a young age, you're capable of amazing feats of daring. You gain a +1 bonus on Acrobatics checks, and you take only a —2 penalty instead of the normal —5 penalty when using the Climb skill to attempt an accelerated climb.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "adopted",
+    "name": "Adopted",
+    "category": "social",
+    "page": "traits",
+    "anchor": "adopted",
+    "description": "You were adopted and raised by someone not of your race, and raised in a society not your own. As a result, you picked up a race trait from your adoptive parents and society, and may immediately select a race trait from your adoptive parents' race.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "ambitious",
+    "name": "Ambitious",
+    "category": "social",
+    "page": "traits",
+    "anchor": "ambitious",
+    "description": "You exude confidence in the presence of those more powerful than you—sometimes unreasonably so. You gain a +4 trait bonus on Diplomacy checks made to influence creatures with at least 5 Hit Dice more than you possess.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "artisan",
+    "name": "Artisan",
+    "category": "social",
+    "page": "traits",
+    "anchor": "artisan",
+    "description": "You spent time working under artisans, or your parents were artisans who were particularly skilled at their trade. You gain a +2 trait bonus on a single Craft skill (your choice).",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "bastard",
+    "name": "Bastard",
+    "category": "social",
+    "page": "traits",
+    "anchor": "bastard",
+    "description": "You were born out of wedlock. You have always been an outsider in society, and in your own family. This perspective has sharpened your insight. You gain a +1 trait bonus on Sense Motive checks, and Sense Motive is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "beast_bond",
+    "name": "Beast Bond",
+    "category": "social",
+    "page": "traits",
+    "anchor": "beast-bond",
+    "description": "You share a close bond with animals. You gain a +1 bonus on Handle Animal checks and Ride checks. One of these skills (your choice) is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "bruising_intellect",
+    "name": "Bruising Intellect",
+    "category": "social",
+    "page": "traits",
+    "anchor": "bruising-intellect",
+    "description": "Your sharp intellect and rapier-like wit bruise egos. Intimidate is always a class skill for you, and you may use your Intelligence modifier when making Intimidate checks instead of your Charisma modifier.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "bully",
+    "name": "Bully",
+    "category": "social",
+    "page": "traits",
+    "anchor": "bully",
+    "description": "You grew up in an environment where the meek were ignored and you often had to resort to threats or violence to be heard. You gain a +1 trait bonus on Intimidate checks, and Intimidate is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "canter",
+    "name": "Canter",
+    "category": "social",
+    "page": "traits",
+    "anchor": "canter",
+    "description": "You grew up among thieves and scoundrels, and their unusual speech patterns and turns of phrase don't faze you in the slightest. Anyone who attempts to use Bluff to deliver a secret message to you gains a +5 bonus on her Bluff check. When you attempt to intercept a secret message using Sense Motive, you gain a +5 trait bonus on the attempt.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "charming",
+    "name": "Charming",
+    "category": "social",
+    "page": "traits",
+    "anchor": "charming",
+    "description": "Blessed with good looks, you've come to depend on the fact that others find you attractive. You gain a +1 trait bonus when you use Bluff or Diplomacy on a character that is (or could be) sexually attracted to you, and a +1 trait bonus to the save DC of any language-dependent spell you cast on such characters or creatures.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "child_of_the_streets",
+    "name": "Child of the Streets",
+    "category": "social",
+    "page": "traits",
+    "anchor": "child-of-the-streets",
+    "description": "You grew up on the streets of a large city, and as a result you have developed a knack for picking pockets and hiding small objects on your person. You gain a +1 trait bonus on Sleight of Hand checks, and Sleight of Hand is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "civilized",
+    "name": "Civilized",
+    "category": "social",
+    "page": "traits",
+    "anchor": "civilized",
+    "description": "You are well versed in the local laws, customs, and politics. You gain a +1 trait bonus on Knowledge (nobility) checks and Knowledge (local) checks. Knowledge (local) is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "criminal",
+    "name": "Criminal",
+    "category": "social",
+    "page": "traits",
+    "anchor": "criminal",
+    "description": "You spent your early life robbing and stealing to get by. Select one of the following skills: Disable Device, Intimidate, or Sleight of Hand. You gain a +1 trait bonus on that skill, and it is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "destined_diplomat",
+    "name": "Destined Diplomat",
+    "category": "social",
+    "page": "traits",
+    "anchor": "destined-diplomat",
+    "description": "Your relationship with your eidolon gives you some clout with other outsiders. You gain a +2 trait bonus on Diplomacy checks toward outsiders, and Diplomacy is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "fast_talker",
+    "name": "Fast Talker",
+    "category": "social",
+    "page": "traits",
+    "anchor": "fast-talker",
+    "description": "You had a knack for getting yourself into trouble as a child, and as a result developed a silver tongue at an early age. You gain a +1 trait bonus on Bluff checks, and Bluff is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "friend_in_every_town",
+    "name": "Friend in Every Town",
+    "category": "social",
+    "page": "traits",
+    "anchor": "friend-in-every-town",
+    "description": "You have no problem making friends and learning information from them wherever you go. You gain a +1 trait bonus on all Knowledge (local) checks and Diplomacy checks. One of these skills (your choice) is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "grief_filled",
+    "name": "Grief-Filled",
+    "category": "social",
+    "page": "traits",
+    "anchor": "grief-filled",
+    "description": "You are no stranger to loss and intense emotions. You gain a +2 trait bonus on all saving throws against emotion spells and effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "harvester",
+    "name": "Harvester",
+    "category": "social",
+    "page": "traits",
+    "anchor": "harvester",
+    "description": "You were trained to harvest all parts of an animal with care and precision. You gain a +1 trait bonus on Profession (tanner) or Profession (trapper) checks, and you may make these checks as if you were trained in the skill even if you have no ranks. Additionally, you do not risk poisoning yourself whenever you handle or apply poison taken from a venomous creature.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "imposing_scion",
+    "name": "Imposing Scion",
+    "category": "social",
+    "page": "traits",
+    "anchor": "imposing-scion",
+    "description": "The reputation of your bloodline grants you a degree of fearful respect. You gain a +1 trait bonus on Intimidate checks. If your bloodline is keyed to a specific creature type, your trait bonus increases to +2 when interacting with creatures of that type.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "influence",
+    "name": "Influence",
+    "category": "social",
+    "page": "traits",
+    "anchor": "influence",
+    "description": "Your position in society grants you special insight into others, and special consideration or outright awe from others. Choose one of the following skills: Diplomacy, Intimidate, or Sense Motive. You gain a +1 trait bonus on that skill, and it is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "knowing_the_enemy",
+    "name": "Knowing the Enemy",
+    "category": "social",
+    "page": "traits",
+    "anchor": "knowing-the-enemy",
+    "description": "You know a good deal about your most dire enemies. You gain a +1 trait bonus on checks with the Knowledge skill corresponding to your first favored enemy choice, and that Knowledge skill is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "life_of_toil",
+    "name": "Life of Toil",
+    "category": "social",
+    "page": "traits",
+    "anchor": "life-of-toil",
+    "description": "You have lived a physically taxing life, working long hours for a master or to support a trade. Hard physical labor has toughened your body and mind. You gain a +1 trait bonus on Fortitude saves.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "mentored",
+    "name": "Mentored",
+    "category": "social",
+    "page": "traits",
+    "anchor": "mentored",
+    "description": "A tutor or private instructor guided you in learning your art, profession, or trade, and through your education, you became capable of teaching and guiding others. Choose a single Craft, Perform, or Profession skill. You gain a +1 trait bonus on checks with that skill. You also gain a +1 trait bonus when you aid another's skill check with any skill.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "mercenary",
+    "name": "Mercenary",
+    "category": "social",
+    "page": "traits",
+    "anchor": "mercenary",
+    "description": "For everything there is a price, and you are a negotiator at heart. You gain a +2 trait bonus on Diplomacy, Intimidate, and Sense Motive checks made while negotiating payment for a quest or a service that you provide.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "merchant",
+    "name": "Merchant",
+    "category": "social",
+    "page": "traits",
+    "anchor": "merchant",
+    "description": "You lived your life as a merchant, buying and selling goods. You gain a +1 trait bonus on any Appraise and Sense Motive checks you attempt while bargaining for the price of goods. Appraise is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "natural_born_leader",
+    "name": "Natural-Born Leader",
+    "category": "social",
+    "page": "traits",
+    "anchor": "natural-born-leader",
+    "description": "You've always found yourself in positions where others look up to you as a leader, and you can distinctly remember an event from your early childhood where you led several other children to accomplish a goal that each of you individually could not. All cohorts, followers, or summoned creatures under your leadership gain a +1 morale bonus on Will saves to avoid mind-affecting effects. If you ever take the Leadership feat, you gain a +1 trait bonus to your Leadership score.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "ordinary",
+    "name": "Ordinary",
+    "category": "social",
+    "page": "traits",
+    "anchor": "ordinary",
+    "description": "The only thing extraordinary about your appearance is its ordinariness. You carry yourself in an understated way, and many people who see your face soon forget it. You gain a +4 trait bonus on Stealth checks whenever you attempt to hide in a crowd.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "orphaned",
+    "name": "Orphaned",
+    "category": "social",
+    "page": "traits",
+    "anchor": "orphaned",
+    "description": "You grew up separated from your birth parents, and had to learn to watch out for yourself. You gain a +1 trait bonus on Survival checks, and Survival is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "poverty_stricken",
+    "name": "Poverty-Stricken",
+    "category": "social",
+    "page": "traits",
+    "anchor": "poverty-stricken",
+    "description": "Your childhood was tough, and your parents always had to make every copper piece count. Hunger was your constant companion, and you often had to live off the land or sleep in the wild. You gain a +1 bonus on Survival checks, and Survival is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "rich_parents",
+    "name": "Rich Parents",
+    "category": "social",
+    "page": "traits",
+    "anchor": "rich-parents",
+    "description": "You were born into a rich family, perhaps even the nobility, and even though you turned to a life of adventure, you enjoy a one-time benefit to your initial finances—your starting wealth increases to 900 gp.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "savage",
+    "name": "Savage",
+    "category": "social",
+    "page": "traits",
+    "anchor": "savage",
+    "description": "You were born and raised in untamed lands far from civilization. You learned to survive in the elements among brutal humanoids and beasts. You gain a +1 trait bonus on Knowledge (nature) checks and a +1 trait bonus on Survival checks to get along in the wild. Knowledge (nature) is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "seeker",
+    "name": "Seeker",
+    "category": "social",
+    "page": "traits",
+    "anchor": "seeker",
+    "description": "You are always on the lookout for reward and danger. You gain a +1 trait bonus on Perception checks, and Perception is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "simple_disciple",
+    "name": "Simple Disciple",
+    "category": "social",
+    "page": "traits",
+    "anchor": "simple-disciple",
+    "description": "You picked up skill in a craft or a profession during your time at a monastery. You gain a +1 trait bonus on checks with a Profession or Craft skill of your choice.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "style_sage",
+    "name": "Style Sage",
+    "category": "social",
+    "page": "traits",
+    "anchor": "style-sage",
+    "description": "You have a passion for history and news concerning monastic disciplines. You gain a +1 trait bonus on checks with your choice of either Knowledge (local) or Knowledge (history), and the one you choose is always a class skill for you. In addition, you gain a +1 trait bonus on Diplomacy checks made to gather information about any person with levels in monk.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "suspicious",
+    "name": "Suspicious",
+    "category": "social",
+    "page": "traits",
+    "anchor": "suspicious",
+    "description": "You discovered at an early age that someone you trusted, perhaps an older sibling or a parent, had lied to you, and lied often, about something you had taken for granted, leaving you quick to question the claims of others. You gain a +1 trait bonus on Sense Motive checks, and Sense Motive is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "talented",
+    "name": "Talented",
+    "category": "social",
+    "page": "traits",
+    "anchor": "talented",
+    "description": "You are a virtuoso musician, actor, or storyteller. You gain a +1 trait bonus on checks with a single Perform skill (your choice), and all Perform skills are always class skills for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "tireless_logic",
+    "name": "Tireless Logic",
+    "category": "social",
+    "page": "traits",
+    "anchor": "tireless-logic",
+    "description": "Your curious mind figures out even the most complex problems. Once per day when you make an Intelligence-based skill check or ability check, you can roll twice and take the better result.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "trustworthy",
+    "name": "Trustworthy",
+    "category": "social",
+    "page": "traits",
+    "anchor": "trustworthy",
+    "description": "People find it easy to put their faith in you. You gain a +1 trait bonus on Bluff checks made to fool someone. You also gain a +1 trait bonus on Diplomacy checks, and Diplomacy is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "truth_s_agent",
+    "name": "Truth's Agent",
+    "category": "social",
+    "page": "traits",
+    "anchor": "truths-agent",
+    "description": "You are skilled at weeding out information. You gain a +1 trait bonus on all Diplomacy checks made to gather information and all Knowledge (local) checks. Knowledge (local) is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "unintentional_linguist",
+    "name": "Unintentional Linguist",
+    "category": "social",
+    "page": "traits",
+    "anchor": "unintentional-linguist",
+    "description": "You can speak with outsiders. You gain a +1 trait bonus on all Linguistics checks, and you begin play knowing one of the following languages (in addition to those granted by your race and Intelligence modifier): Abyssal, Aquan, Celestial, Ignan, Infernal, Protean, or Terran.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "unnatural_revenge",
+    "name": "Unnatural Revenge",
+    "category": "social",
+    "page": "traits",
+    "anchor": "unnatural-revenge",
+    "description": "You gain a +2 trait bonus on all Intimidate checks against creatures of the animal, fey, or plant type, and Intimidate is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "unpredictable",
+    "name": "Unpredictable",
+    "category": "social",
+    "page": "traits",
+    "anchor": "unpredictable",
+    "description": "Your actions often seem random and chaotic to others, but there is a method to your madness. You gain a +1 trait bonus on Bluff checks, and Bluff is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "veiled_disciple",
+    "name": "Veiled Disciple",
+    "category": "social",
+    "page": "traits",
+    "anchor": "veiled-disciple",
+    "description": "Trained in espionage, you're skilled at passing messages and staying on task. You gain a +1 trait bonus on Bluff checks made to pass secret messages and a +1 trait bonus on saving throws against charm and compulsion effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "weathered_emissary",
+    "name": "Weathered Emissary",
+    "category": "social",
+    "page": "traits",
+    "anchor": "weathered-emissary",
+    "description": "Your travels in the wildlands gave you insight into how to survive their dangers and communicate with their inhabitants. You gain a +1 trait bonus on all Linguistics and Survival checks, and Linguistics is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "worldly",
+    "name": "Worldly",
+    "category": "social",
+    "page": "traits",
+    "anchor": "worldly",
+    "description": "You have acquired an unusual breadth of life experience—more than others of your age, race, or culture. Once per day when attempting a skill check for a skill you're untrained in, you can roll twice and take the better result.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "brewmaster",
+    "name": "Brewmaster",
+    "category": "racial_dwarf",
+    "page": "traits",
+    "anchor": "brewmaster",
+    "description": "Your family brought the secrets of dwarven brewing to non-dwarven lands. Though this has given you skill in the brewer's craft, it's also earned you distrust among dwarven purists. You gain a +1 trait bonus on Profession (brewer) and Craft (alchemy) checks, but you take a —1 penalty on Diplomacy checks made to change the attitude of dwarves who know that your family has shared brewing secrets with non-dwarves.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "goldsniffer",
+    "name": "Goldsniffer",
+    "category": "racial_dwarf",
+    "page": "traits",
+    "anchor": "goldsniffer",
+    "description": "Your keen senses lead you to hidden treasures. You gain a +2 trait bonus on Perception checks related to metals, jewels, and gemstones.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "tunnel_fighter",
+    "name": "Tunnel Fighter",
+    "category": "racial_dwarf",
+    "page": "traits",
+    "anchor": "tunnel-fighter",
+    "description": "Caves and tunnels are a second home to you. While underground, you receive a +2 trait bonus on initiative checks and a +1 trait bonus on weapon damage rolls for critical hits (this damage is multiplied on a critical hit).",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "forlorn",
+    "name": "Forlorn",
+    "category": "racial_elf",
+    "page": "traits",
+    "anchor": "forlorn",
+    "description": "Having lived outside of traditional elf society for much or all of your life, you know the world can be cruel, dangerous, and unforgiving of the weak. You gain a +1 trait bonus on Fortitude saving throws.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "warrior_of_old",
+    "name": "Warrior of Old",
+    "category": "racial_elf",
+    "page": "traits",
+    "anchor": "warrior-of-old",
+    "description": "As a child, you put in long hours on combat drills, and though time has made this training a dim memory, you still have a knack for quickly responding to trouble. You gain a +2 trait bonus on initiative checks.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "animal_friend",
+    "name": "Animal Friend",
+    "category": "racial_gnome",
+    "page": "traits",
+    "anchor": "animal-friend",
+    "description": "You've long been a friend to animals, and feel safer when animals are nearby. You gain a +1 trait bonus on Will saving throws as long as an animal (Tiny or larger, must be at least indifferent toward you) is within 30 feet, and Handle Animal is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "rapscallion",
+    "name": "Rapscallion",
+    "category": "racial_gnome",
+    "page": "traits",
+    "anchor": "rapscallion",
+    "description": "You've spent your entire life thumbing your nose at the establishment and take pride in your run-ins with the law. Somehow, despite all your mischievous behavior, you've never been caught. You gain a +1 trait bonus on Escape Artist checks and a +1 trait bonus on initiative checks.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "elven_reflexes",
+    "name": "Elven Reflexes",
+    "category": "racial_half_elf",
+    "page": "traits",
+    "anchor": "elven-reflexes",
+    "description": "One of your parents was a member of a wild elven tribe, and you've inherited a portion of your elven parent's quick reflexes. You gain a +2 trait bonus on initiative checks.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "failed_apprentice",
+    "name": "Failed Apprentice",
+    "category": "racial_half_elf",
+    "page": "traits",
+    "anchor": "failed-apprentice",
+    "description": "As a child, your parents sent you to a distant wizard's tower as an apprentice so that you could learn the arcane arts. Unfortunately, you had no arcane talent whatsoever, though you did learn a great deal about the workings of spells and how to resist them. You gain a +1 trait bonus on saves against arcane spells.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "freedom_fighter",
+    "name": "Freedom Fighter",
+    "category": "racial_halfling",
+    "page": "traits",
+    "anchor": "freedom-fighter",
+    "description": "Your parents allowed escaping slaves to hide in your home, and the stories you've heard from them instilled into you a deep loathing of slavery. You gain a +1 trait bonus on any skill check or attack roll made during the process of escaping capture or in helping a slave escape bondage, and Escape Artist is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "well_informed",
+    "name": "Well-Informed",
+    "category": "racial_halfling",
+    "page": "traits",
+    "anchor": "well-informed",
+    "description": "You make it a point to know everyone and to be connected to everything around you. You frequent the best taverns, attend all of the right events, and graciously help anyone who needs it. Because of this, you gain a +1 trait bonus on Diplomacy checks to gather information and Knowledge (local) checks. One of these skills (your choice) is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "almost_human",
+    "name": "Almost Human",
+    "category": "racial_orc",
+    "page": "traits",
+    "anchor": "almost-human",
+    "description": "You have enough human features that it's easy for you to pass for a pureblooded human. You gain a +4 trait bonus on Disguise checks to pass as human, and Disguise is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "brute",
+    "name": "Brute",
+    "category": "racial_orc",
+    "page": "traits",
+    "anchor": "brute",
+    "description": "You have worked for a crime lord, either as a low-level enforcer or as a guard, and are adept at frightening away people. You gain a +1 trait bonus on Intimidate checks, and Intimidate is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "outcast",
+    "name": "Outcast",
+    "category": "racial_orc",
+    "page": "traits",
+    "anchor": "outcast",
+    "description": "Driven from town after town because of your heritage, you have become adept at living apart from others. You gain a +1 trait bonus on Survival skill checks, and Survival is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "scrapper",
+    "name": "Scrapper",
+    "category": "racial_orc",
+    "page": "traits",
+    "anchor": "scrapper",
+    "description": "A childhood spent scrabbling for every possession and scrap of food has made you fierce and wary. You receive a +1 trait bonus on all Intimidate checks made to demoralize opponents and a +1 trait bonus on all Perception checks to avoid being surprised.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "scholar_of_ruins",
+    "name": "Scholar of Ruins",
+    "category": "racial_human",
+    "page": "traits",
+    "anchor": "scholar-of-ruins",
+    "description": "From the moment you could walk and talk, the ruins of ancient civilizations have fascinated you. Because of this, you have special insight into geography as well as expertise in exploring lost places. You gain a +1 trait bonus on Knowledge (geography) and Knowledge (dungeoneering) checks. One of these skills (your choice) is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "world_traveler",
+    "name": "World Traveler",
+    "category": "racial_human",
+    "page": "traits",
+    "anchor": "world-traveler",
+    "description": "Your family has taken the love of travel to an extreme, roaming the world extensively. You've seen dozens of cultures and have learned to appreciate the diversity of what the world has to offer. Select one of the following skills: Diplomacy, Knowledge (local), or Sense Motive. You gain a +1 trait bonus on checks with that skill, and it is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "blood_of_dragons",
+    "name": "Blood of Dragons",
+    "category": "bloodline",
+    "page": "traits",
+    "anchor": "blood-of-dragons",
+    "description": "Long ago, your ancestors' blood mixed with that of dragons. Choose one of the following: gain a +1 trait bonus on Perception checks, gain low-light vision, or gain a +2 trait bonus on saving throws against effects that cause sleep or paralysis.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "deathtouched",
+    "name": "Deathtouched",
+    "category": "bloodline",
+    "page": "traits",
+    "anchor": "deathtouched",
+    "description": "At some point you were tainted with the corruption of the undead, and you have gained some of their defenses. You gain either a +1 trait bonus on Fortitude saving throws or a +2 trait bonus on saving throws against mind-affecting effects (your choice).",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "fiend_blood",
+    "name": "Fiend Blood",
+    "category": "bloodline",
+    "page": "traits",
+    "anchor": "fiend-blood",
+    "description": "The blood of fiends taints your line, manifesting physically, though it may be barely noticeable. Choose one of the following skills: Bluff, Intimidate, or Knowledge (planes). You gain a +1 trait bonus on checks with that skill, and it is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "desert_child",
+    "name": "Desert Child",
+    "category": "region",
+    "page": "traits",
+    "anchor": "desert-child",
+    "description": "You were born and raised in rocky deserts, and are accustomed to high temperatures. You gain a +4 trait bonus on saving throws made to resist the effects of being in hot conditions and a +1 trait bonus on saving throws against fire effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "frontier_forged",
+    "name": "Frontier-Forged",
+    "category": "region",
+    "page": "traits",
+    "anchor": "frontier-forged",
+    "description": "A hard life on the edge of civilization has made you resourceful but has also given you a streak of self-preservation bordering on paranoia. You receive a +1 trait bonus on Perception checks and a +1 bonus on Survival checks made to get along in the wild.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "highlander",
+    "name": "Highlander",
+    "category": "region",
+    "page": "traits",
+    "anchor": "highlander",
+    "description": "You were born and raised in rugged badlands or hills, and you've become something of an expert at evading the predators, monsters, and worse that haunt the highlands. You gain a +1 trait bonus on Stealth checks, and Stealth is always a class skill for you. This trait bonus increases to +2 in hilly or rocky areas.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "log_roller",
+    "name": "Log Roller",
+    "category": "region",
+    "page": "traits",
+    "anchor": "log-roller",
+    "description": "The time you spent leaping between slippery logs as they whirled down the river to market taught you how to keep your footing. You gain a +1 trait bonus on Acrobatics checks and a +1 trait bonus to your CMB when attempting to resist trip attacks.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "militia_veteran",
+    "name": "Militia Veteran",
+    "category": "region",
+    "page": "traits",
+    "anchor": "militia-veteran",
+    "description": "Your first job was serving in a civilian militia in your hometown. The skills you learned through daily drilling and protecting your fellow townsfolk gave you special insight into military life. Select one of the following skills: Profession (soldier), Ride, or Survival. You gain a +1 trait bonus on checks with that skill, and it is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "river_rat",
+    "name": "River Rat",
+    "category": "region",
+    "page": "traits",
+    "anchor": "river-rat",
+    "description": "You learned to swim right after you learned to walk. When you were a youth, a gang of river pirates put you to work swimming in nighttime rivers and canals with a dagger between your teeth so you could sever the anchor ropes of merchant vessels. You gain a +1 trait bonus on damage rolls with a dagger and a +1 trait bonus on Swim checks. Swim is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "savanna_child",
+    "name": "Savanna Child",
+    "category": "region",
+    "page": "traits",
+    "anchor": "savanna-child",
+    "description": "You were born and raised on the rolling plains or savannas. You spent much of your youth exploring these vast reaches and know many of the region's secrets. Pick one of the following skills: Handle Animal, Knowledge (nature), or Ride. You gain a +1 trait bonus on checks with that skill, and it is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "sea_souled",
+    "name": "Sea-Souled",
+    "category": "region",
+    "page": "traits",
+    "anchor": "sea-souled",
+    "description": "You are at home at sea. You receive a +1 trait bonus on Swim checks, and you can always take 10 while Swimming.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "surface_stranger",
+    "name": "Surface Stranger",
+    "category": "region",
+    "page": "traits",
+    "anchor": "surface-stranger",
+    "description": "You were born and raised in a subterranean home with little or no bright light. Your miss chance for concealment or total concealment due to either mundane or magical darkness decreases by 10%. You are dazzled for 1 round when you are suddenly exposed to bright light.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "tundra_child",
+    "name": "Tundra Child",
+    "category": "region",
+    "page": "traits",
+    "anchor": "tundra-child",
+    "description": "You were born and raised in the cold wastes of the far north or far south, and are accustomed to low temperatures. You gain a +4 trait bonus on saving throws made to resist the effects of being in cold conditions and a +1 trait bonus on saving throws against cold effects.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "vagabond_child",
+    "name": "Vagabond Child",
+    "category": "region",
+    "page": "traits",
+    "anchor": "vagabond-child",
+    "description": "You grew up among the outcasts and outlaws of your society, learning to forage and survive in an urban environment. Select one of the following skills: Disable Device, Escape Artist, or Sleight of Hand. You gain a +1 trait bonus on checks with that skill, and it is always a class skill for you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "attached",
+    "name": "Attached",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "attached",
+    "description": "You have a strong emotional attachment to a person or object that you're terrified of losing. The GM chooses the object of your attachment. Whenever the object of your attachment is either threatened, in danger, or in someone else's possession, you take a —1 penalty on Will saves and a —2 penalty on saves against fear effects. If the person or object to which you're attached is ever lost, killed, or destroyed, exchange this drawback for the Doubt drawback.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "avarice",
+    "name": "Avarice",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "avarice",
+    "description": "Deep, compulsive greed gnaws at you. Whenever monetary treasure is divided, you must end up with a greater share of that treasure than your companions or you're wracked with feelings of jealousy and ill will. When treasure is divided, if you do not end up with at least 10% more treasure than any other individual companion does, you have a hard time being helpful to your allies. You become irritable, and can't take the aid another action for the next week.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "dependent",
+    "name": "Dependent",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "dependent",
+    "description": "You are dependent upon the acceptance of others. Whenever you fail a Diplomacy check, you become shaken for 1 hour.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "doubt",
+    "name": "Doubt",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "doubt",
+    "description": "You lack confidence in your abilities or confidence in the universe at large. Whenever you fail a skill or ability check, you take a —4 penalty on that type of skill or ability check for the next hour.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "family_ties",
+    "name": "Family Ties",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "family-ties",
+    "description": "Your family is extremely important to you, and you feel disheartened when you can't do what they ask. When a family member makes a request of you, you must fulfill that request or take a —2 penalty on all Wisdom- and Charisma-based ability checks and skill checks until you either do what was requested or succeed at a DC 20 Will saving throw, which you can attempt once per day at the start of each day. You can't take this drawback if you have no family. If you ever lose your family or lose contact with your family, exchange this drawback for the Doubt drawback.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "headstrong",
+    "name": "Headstrong",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "headstrong",
+    "description": "You feel compelled to correct every action and argument that contradicts your worldview. Whenever you witness an action or hear an argument that contradicts your alignment, you must attempt to stop or correct that action or argument. If you either don't try to stop it or fail in your attempt to stop it (as adjudicated by the GM), you are shaken for 1 hour.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "hedonistic",
+    "name": "Hedonistic",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "hedonistic",
+    "description": "You are a creature of pleasure and comfort. Whenever you spend a day without gaining reward or treasure (at least 10 or more gold pieces) or spending an hour on entertainment or pleasure, attempt a DC 20 Fortitude save at the end of that day. If you fail, you begin the next day fatigued. This fatigue lasts 4 hours, or until you receive a reward or sufficient entertainment or pleasure.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "lovesick",
+    "name": "Lovesick",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "lovesick",
+    "description": "Your love for another occupies your every thought, and you become despondent when you are away from that person. The person is chosen by your GM (with consideration to your roll on Table 1—56: Romantic Relationships if you used the background generator). At the start of each day, if you are away from this person you take a —2 penalty on initiative checks and Perception checks. If you ever lose or fall out of love with this person, exchange this drawback for the Doubt drawback.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "meticulous",
+    "name": "Meticulous",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "meticulous",
+    "description": "You plan and prepare everything in detail, and aren't good at improvising when things don't go as planned. You take a —2 penalty on skill checks for skills with which you're untrained.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "paranoid",
+    "name": "Paranoid",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "paranoid",
+    "description": "You believe that someone or something is always out to get you, so you have a hard time truly trusting anyone. Anyone who attempts an aid another action of any type to assist you must succeed at a DC 15 check instead of the normal DC 10 check.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "power_hungry",
+    "name": "Power-Hungry",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "power-hungry",
+    "description": "You're addicted to power. You take a —2 penalty on Will saving throws against charm and compulsion effects if the creature creating the effect promises wealth or power.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "pride",
+    "name": "Pride",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "pride",
+    "description": "You can't abide challenges to your dignity, authority, or honor. When someone threatens, accuses, or challenges you, you take a —2 penalty on Diplomacy checks and Sense Motive checks involving that creature until the creature apologizes to you.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "provincial",
+    "name": "Provincial",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "provincial",
+    "description": "You have only one way of looking at things: the right way. You take a —2 penalty on Diplomacy checks and Sense Motive checks made against all creatures whose religion or alignment differs from your own.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "sentimental",
+    "name": "Sentimental",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "sentimental",
+    "description": "You are sentimental, and your thoughts often stray to the past at inappropriate times. You take a —2 penalty on Perception checks to avoid being surprised and on Reflex saving throws to avoid traps or hazards.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "vain",
+    "name": "Vain",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "vain",
+    "description": "You are sensitive about the way others perceive you. Whenever you fail an opposed Charisma-based check, you take a —2 penalty on all Charisma-based checks for the next 24 hours.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "xenophobic",
+    "name": "Xenophobic",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "xenophobic",
+    "description": "You have a hard time understanding and trusting those with unfamiliar ways and appearances. You take a —2 penalty on Diplomacy and Sense Motive checks made against creatures of a different race or from a different culture.",
+    "source": "Ultimate Campaign"
+  },
+  {
+    "index": "zealous",
+    "name": "Zealous",
+    "category": "drawback",
+    "page": "traits",
+    "anchor": "zealous",
+    "description": "You are fanatical in your beliefs, ruled by emotion over reason. When you attack a creature that you know worships a different religion than you do, you take a —5 penalty on the attack roll and a +2 trait bonus on the damage roll with your first attack.",
+    "source": "Ultimate Campaign"
+  }
+]

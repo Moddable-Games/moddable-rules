@@ -7,7 +7,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook only, the same scope the "5e SRD" label implies for D&D 5e. Later Paizo splatbooks (Advanced Player's Guide, Advanced Race Guide, Bestiary 2-4, Ultimate Combat/Magic/Equipment/Campaign) are out of scope and would be tracked separately if pursued.
+**Scope note:** This hub covers the Core Rulebook, the Bestiary and Ultimate Campaign. Other Paizo books (Advanced Player's Guide, Advanced Race Guide, Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: Ultimate Campaign's religion traits and deity table are omitted, and three worked examples set in a named town say "the town" instead.
 
 </div>
 
@@ -90,6 +90,25 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 
 - [Bestiary](rules/bestiary/) — All 336 core monsters: CR, type, and size at a glance
 
+**Ultimate Campaign**
+
+- [Downtime](rules/downtime/) — Capital, earning and spending it, downtime phases and activities
+- [Downtime: Buildings, Organizations, Rooms and Teams](rules/downtime-buildings/) — Buildings and organizations to own, the rooms and teams they're made of, managers
+- [Downtime Events](rules/downtime-events/) — Event tables for every building and organization type
+- [Kingdom Building](rules/kingdom-building/) — Founding a kingdom, leadership roles, build points, optional diplomacy, trade and government rules
+- [Kingdom Turn Sequence](rules/kingdom-turn/) — The monthly turn, edicts, terrain, settlements, every settlement building, kingdom events
+- [Mass Combat](rules/mass-combat/) — Army statistics, tactics, commanders, special abilities, every sample army
+- [Character Background](rules/character-background/) — Building a history: concept, early life, family, adolescence, adulthood
+- [Background Generator: Homeland, Family and Childhood](rules/background-generator/) — Random generator overview and step 1: homeland, family, childhood
+- [Background Generator: Adolescence and Training](rules/background-generator-training/) — Step 2: class training and influential associates
+- [Background Generator: Conflicts, Relationships and Drawbacks](rules/background-generator-conflicts/) — Step 3: moral conflicts, crime and punishment, relationships, drawbacks
+- [Traits and Drawbacks](rules/traits/) — Combat, faith, magic, social, race and regional traits, and drawbacks
+- [Alignment, Bargaining and Companions](rules/campaign-alignment-companions/) — Alignment change, bargaining, companions
+- [Contacts, Exploration and Honor](rules/campaign-contacts-exploration/) — Contacts, hex exploration and terrain, honor
+- [Investment, Lineage and Magic Item Creation](rules/campaign-investment-lineage/) — Investment, family lineage, upgrading and crafting magic items
+- [Relationships, Reputation and Retirement](rules/campaign-relationships-reputation/) — Relationships, reputation and fame, retirement
+- [Retraining, Taxation and Young Characters](rules/campaign-retraining-taxation/) — Retraining, taxation and service, young characters
+
 **Reference**
 
 - [Character Sheet](rules/character-sheet/) — Blank character sheet (printable) with interactive generator
@@ -116,6 +135,18 @@ Structured JSON, sourced from `devonjones/PSRD-Data` (OGL 1.0a).
 - [magic-items.json](../../games/pathfinder-1e/data/magic-items.json) — Every core magic item with aura, caster level, slot, price, construction requirements, full description and a link to its entry
 - [traps.json](../../games/pathfinder-1e/data/traps.json) — Every sample trap with CR, type, DCs, trigger, reset and effect
 - [afflictions.json](../../games/pathfinder-1e/data/afflictions.json) — Every sample curse, disease and poison with save, onset, frequency, effect and cure
+- [traits.json](../../games/pathfinder-1e/data/traits.json) — Ultimate Campaign traits and drawbacks by category
+- [kingdom-buildings.json](../../games/pathfinder-1e/data/kingdom-buildings.json) — Every settlement building with BP cost, lots, kingdom and settlement modifiers
+- [armies.json](../../games/pathfinder-1e/data/armies.json) — Every sample army with ACR, DV, OM, hit points, tactics and special abilities
+- [downtime-resources.json](../../games/pathfinder-1e/data/downtime-resources.json) — Downtime buildings, organizations, rooms, teams and managers with earnings, cost and time
 - [monsters.json](../../games/pathfinder-1e/data/monsters.json) — All 336 core Bestiary creatures with complete stat blocks
+
+**Roll tables** (oracle format: each entry has a `min`–`max` range and a `result`)
+
+- [magic-item-generation.json](../../games/pathfinder-1e/oracles/magic-item-generation.json) — The Core Rulebook's d% treasure tables, split by minor, medium and major grade
+- [background-generator.json](../../games/pathfinder-1e/oracles/background-generator.json) — Ultimate Campaign's three-step background generator
+- [downtime-events.json](../../games/pathfinder-1e/oracles/downtime-events.json) — Downtime event tables by building and organization
+- [kingdoms-and-war.json](../../games/pathfinder-1e/oracles/kingdoms-and-war.json) — Kingdom event and mass combat tables
+- [campaign-systems.json](../../games/pathfinder-1e/oracles/campaign-systems.json) — Roll tables from the campaign systems
 
 </div>

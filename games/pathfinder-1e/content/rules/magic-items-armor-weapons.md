@@ -59,7 +59,7 @@ Enhancement bonuses, special abilities and specific named items for magic armor,
 | — | 95–99 | 43 | *Wild* | +3 bonus<sup>1</sup> |
 | — | — | 44–48 | *Slick, greater* | +33,750 gp |
 | — | — | 49–58 | *Shadow, greater* | +33,750 gp |
-| — | — | 59–83 | *Energy resistance, improved* | +42,000 gp ** |
+| — | — | 59–83 | *Energy resistance, improved* | +42,000 gp |
 | — | — | 84–88 | *Spell resistance (17)* | +4 bonus<sup>1</sup> |
 | — | — | 89 | *Etherealness* | +49,000 gp |
 | — | — | 90 | *Undead controlling* | +49,000 gp |
@@ -826,13 +826,13 @@ Strong evocation (plus aura of stored spell); CL 12th; Craft Magic Arms and Armo
 
 This ability can only be placed on a melee weapon. A melee weapon crafted with this ability gains a range increment of 10 feet and can be thrown by a wielder proficient in its normal use.
 
-Faint transmutation*;* CL 5th; Craft Magic Arms and Armor, *magic stone;* Price +1 bonus.
+Faint transmutation; CL 5th; Craft Magic Arms and Armor, *magic stone;* Price +1 bonus.
 
 ##### Thundering
 
 A *thundering weapon* creates a cacophonous roar like thunder upon striking a successful critical hit. The sonic energy does not harm the wielder. A *thundering weapon* deals an extra 1d8 points of sonic damage on a successful critical hit. If the weapon's critical multiplier is ×3, add an extra 2d8 points of sonic damage instead, and if the multiplier is ×4, add an extra 3d8 points of sonic damage. Subjects dealt critical hits by a *thundering weapon* must make a DC 14 Fortitude save or be deafened permanently.
 
-Faint necromancy*;* CL 5th; Craft Magic Arms and Armor, *blindness/deafness;* Price +1 bonus.
+Faint necromancy; CL 5th; Craft Magic Arms and Armor, *blindness/deafness;* Price +1 bonus.
 
 ##### Unholy
 

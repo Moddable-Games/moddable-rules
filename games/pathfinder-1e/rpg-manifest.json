@@ -284,6 +284,182 @@
         ]
       },
       "linkPath": null
+    },
+    {
+      "id": "traits",
+      "label": "Traits",
+      "file": "traits.json",
+      "color": "#a04000",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "kingdom-buildings",
+      "label": "Kingdom Buildings",
+      "file": "kingdom-buildings.json",
+      "color": "#1e8449",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name"
+      ],
+      "tag": {
+        "field": "bp",
+        "prefix": "BP "
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{lot} lot(s) · {kingdom}",
+          "{settlement}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "armies",
+      "label": "Armies",
+      "file": "armies.json",
+      "color": "#922b21",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "creature_type"
+      ],
+      "tag": {
+        "field": "acr",
+        "prefix": "ACR "
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{size} {creature_type} · {alignment}",
+          "HP {hp} · DV {dv} · OM {om}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "downtime-resources",
+      "label": "Downtime Resources",
+      "file": "downtime-resources.json",
+      "color": "#7d6608",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{earnings}",
+          "{create} · {time}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "background-generator",
+      "label": "Background Generator",
+      "file": "../oracles/background-generator.json",
+      "color": "#a04000",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
+    },
+    {
+      "id": "downtime-events",
+      "label": "Downtime Events",
+      "file": "../oracles/downtime-events.json",
+      "color": "#7d6608",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
+    },
+    {
+      "id": "kingdoms-and-war",
+      "label": "Kingdom and Mass Combat Tables",
+      "file": "../oracles/kingdoms-and-war.json",
+      "color": "#1e8449",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
+    },
+    {
+      "id": "campaign-systems",
+      "label": "Campaign System Tables",
+      "file": "../oracles/campaign-systems.json",
+      "color": "#5b2c6f",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
     }
   ],
   "chargen": {

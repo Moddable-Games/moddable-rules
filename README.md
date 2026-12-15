@@ -222,6 +222,15 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 ## Changelog
 
+#### 2026-12-15
+- Pathfinder 1e gains the Core Rulebook's Magic Items chapter (five pages, every item as a stat block), the sample traps, and the sample curses, diseases and poisons, all of which were missing
+- Pathfinder 1e gains Ultimate Campaign: downtime, kingdom building, mass combat, character backgrounds and the background generator, traits and drawbacks, and the campaign systems, over sixteen pages
+- New Pathfinder data: magic items, traps, afflictions, traits, kingdom buildings, armies and downtime resources, each record linked to its entry on the page. New roll tables in oracle format: magic item generation, the background generator, downtime events, kingdom and campaign tables, each checked to cover its die with no gaps
+- Pathfinder pages and data are transcribed by a script from the PSRD-Data source, not retyped
+- Open Game License compliance: Pathfinder 1e carries the full licence, Paizo's Product Identity declaration and every Section 15 notice; LICENSE.md no longer claims OGL content is CC BY-SA; a CI check keeps Paizo's deities and places out of the content
+- Links into the RPG rulebooks from the engine's compendium used a /dist/ path that no longer exists, as did every game page's og:url
+- bump.sh no longer overwrites each game card's version on the homepage with the site version
+
 #### 2026-12-07
 - PDFs publish only the games changed since the release was last brought up to date, one file at a time with retries. Uploading all 584 on every push hit GitHub's rate limit, and the failed runs had left 16 families' PDFs missing from the downloads
 - Every game for three or more seats, and the two-player stars, says which way round each seat sees the board (`render.seatTurns`): quarter turns round the four-player boards, thirds round Yalta, sixths round the Stern-Halma star, half turns between teams
