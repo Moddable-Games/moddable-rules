@@ -46,12 +46,12 @@ engine:
 
 ## Pathfinder 1st Edition
 
-Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first released in 2009. This hub covers the Pathfinder Roleplaying Game Reference Document: the open-licensed core rules covering character creation, classes, races, feats, spells, equipment, combat, and the Bestiary.
+Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first released in 2009. This hub covers the Pathfinder Roleplaying Game Reference Document: the open-licensed rules for character creation, classes, races, feats, spells, equipment, combat and monsters, from the Core Rulebook and the books listed in the scope note.
 
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook, Bestiary 1 to 4, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Monster Codex, the NPC Codex, the Technology Guide, Ultimate Combat, Ultimate Magic, Ultimate Equipment and Ultimate Campaign. Other Paizo books (Mythic Adventures) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
+**Scope note:** This hub covers the Core Rulebook, Bestiary 1 to 4, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Monster Codex, the NPC Codex, the Technology Guide, Ultimate Combat, Ultimate Magic, Ultimate Equipment, Ultimate Campaign and Mythic Adventures. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists. Three items named after setting places or deities are renamed: Deepdark goggles, the Bow of the Hunter and the Reveler's Cup.
 
 </div>
 
@@ -251,6 +251,15 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Artifacts](rules/ue-artifacts/) · [Cursed items](rules/ue-cursed-items/) · [Intelligent items](rules/ue-intelligent-items/)
 - [Treasure Generator](rules/ue-treasure-generator/) — Budget, treasure types and the tables for generating each
 
+**Mythic Adventures**
+
+- [Mythic Heroes](rules/myth-heroes/) — Mythic terms, creating a mythic character, tiers and universal path abilities
+- Mythic paths: [Archmage and champion](rules/myth-archmage-champion/) · [Guardian and hierophant](rules/myth-guardian-hierophant/) · [Marshal and trickster](rules/myth-marshal-trickster/)
+- Mythic feats: [A to H](rules/myth-feats-a-h/) · [I to Z](rules/myth-feats-i-z/); mythic spells: [A to D](rules/myth-spells-a-d/) · [E to M](rules/myth-spells-e-m/) · [N to Z](rules/myth-spells-n-z/)
+- [Running a Mythic Game](rules/myth-game-1/) · [Trials, boons, flaws and adventure ideas](rules/myth-game-2/)
+- [Mythic Monsters](rules/myth-monsters/) — Building mythic creatures; mythic bestiary: [A to D](rules/myth-bestiary-a-d/) · [E to L](rules/myth-bestiary-e-l/) · [M to Z](rules/myth-bestiary-m-z/)
+- [Mythic Magic Items](rules/myth-items/) · [Mythic Artifacts and Legendary Items](rules/myth-artifacts-legendary/)
+
 **Ultimate Campaign**
 
 - [Downtime](rules/downtime/) — Capital, earning and spending it, downtime phases and activities
@@ -305,6 +314,8 @@ Structured JSON, sourced from `devonjones/PSRD-Data` (OGL 1.0a).
 - [monsters.json](../../games/pathfinder-1e/data/monsters.json) — Every creature, NPC and AI stat block on this hub, complete and linked to it
 - [technology.json](../../games/pathfinder-1e/data/technology.json) — Technological weapons, armor, pharmaceuticals, cybertech, gear and artifacts with price, weight, slot and construction
 - [vehicles.json](../../games/pathfinder-1e/data/vehicles.json) — Ultimate Combat's land, water and air vehicles with size, AC, hardness, hit points, speed, propulsion and crew
+- [mythic-path-abilities.json](../../games/pathfinder-1e/data/mythic-path-abilities.json) — Every universal and path ability from Mythic Adventures, by path
+- [mythic-spells.json](../../games/pathfinder-1e/data/mythic-spells.json) — The mythic version of each spell, with the spell it augments
 - [settlements.json](../../games/pathfinder-1e/data/settlements.json) — The Game Mastery Guide's sample settlements with their statistics and qualities
 - [haunts.json](../../games/pathfinder-1e/data/haunts.json) — Sample haunts with CR, notice, trigger, reset, effect and destruction
 

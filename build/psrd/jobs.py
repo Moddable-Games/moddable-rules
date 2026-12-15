@@ -986,3 +986,85 @@ JOBS["ultimate-equipment"] = {
         },
     ],
 }
+
+
+# --- Mythic Adventures -------------------------------------------------------------------
+
+MA = "mythic_adventures"
+MYTHIC_PATHS = ["Archmage", "Champion", "Guardian", "Hierophant", "Marshal", "Trickster"]
+
+
+def ma_page(slug, title, intro, *sections):
+    return apg_page(slug, title, intro, *sections)
+
+
+MA_PAGES = [
+    ma_page("myth-heroes", "Mythic Heroes",
+            "Mythic terms, creating a mythic character, mythic paths, base mythic abilities, gaining tiers and the universal path abilities.",
+            (MA, "glossary", ALL), (MA, "mythic_heroes", ["Mythic Heroes"])),
+] + [
+    ma_page(f"myth-{a.lower()}-{b.lower()}", f"Mythic Paths: {a} and {b}",
+            f"The {a.lower()} and {b.lower()} mythic paths: role, classes, bonus hit points, path features, every path ability by tier, and sample builds.",
+            (MA, "mythic_heroes", [a]), (MA, "mythic_heroes", [b]))
+    for a, b in zip(MYTHIC_PATHS[::2], MYTHIC_PATHS[1::2])
+] + [
+    ma_page("myth-feats-a-h", "Mythic Feats A to H", "How mythic feats work, then every mythic feat from A to H.",
+            *chapter_sections(MA, "mythic_feats", ["Types of Feats", "Feat Descriptions"]), (MA, ENTITIES, "feat:a-h")),
+    ma_page("myth-feats-i-z", "Mythic Feats I to Z", "Every mythic feat from I to Z.", (MA, ENTITIES, "feat:i-z")),
+    ma_page("myth-spells-a-d", "Mythic Spells A to D",
+            "Learning, casting and augmenting mythic spells, the new spells Mythic Adventures adds, then the mythic version of every spell from A to D.",
+            (MA, "mythic_spells", ALL), (MA, ENTITIES, "spell"), (MA, ENTITIES, "mythic_spell:a-d")),
+    ma_page("myth-spells-e-m", "Mythic Spells E to M", "The mythic version of every spell from E to M.",
+            (MA, ENTITIES, "mythic_spell:e-m")),
+    ma_page("myth-spells-n-z", "Mythic Spells N to Z", "The mythic version of every spell from N to Z.",
+            (MA, ENTITIES, "mythic_spell:n-z")),
+    ma_page("myth-game-1", "Running a Mythic Game",
+            "Mythic atmosphere and scale, mythic story structure, mythic themes, and designing and rewarding mythic encounters.",
+            *chapter_sections(MA, "mythic_game", ["Running a Mythic Game", "Mythic Story Structure", "Mythic Themes",
+                                                  "Designing Encounters"])),
+    ma_page("myth-game-2", "Mythic Trials, Boons, Flaws and Adventure Ideas",
+            "Mythic trials, boons, recurring villains, mythic flaws, and ideas for mythic adventures.",
+            *chapter_sections(MA, "mythic_game", ["Mythic Trials", "Mythic Boons", "Recurring Mythic Villains",
+                                                  "Mythic Flaws", "Ideas for Mythic Adventures"])),
+    ma_page("myth-monsters", "Mythic Monsters",
+            "Mythic monster origins and rank, reading a mythic stat block, mythic simple templates, building a mythic creature and new universal monster rules.",
+            (MA, "mythic_monsters", ALL)),
+] + [
+    ma_page(f"myth-bestiary-{a}-{b}", f"Mythic Bestiary: {a.upper()} to {b.upper()}",
+            f"Full stat blocks for the mythic monsters from {a.upper()} to {b.upper()}.", (MA, ENTITIES, f"creature:{a}-{b}"))
+    for a, b in (("a", "d"), ("e", "l"), ("m", "z"))
+] + [
+    ma_page("myth-items", "Mythic Magic Items",
+            "Mythic magic items: armor and weapon special abilities, specific armor, shields and weapons, and other magic items.",
+            *chapter_sections(MA, "mythic_items", ["Mythic Items", "Magic Items"])),
+    ma_page("myth-artifacts-legendary", "Mythic Artifacts and Legendary Items",
+            "Minor and major mythic artifacts, then legendary items: becoming legendary, legendary abilities and legendary surge.",
+            *chapter_sections(MA, "mythic_items", ["Artifacts", "Legendary Items"])),
+]
+MA_LINKS = [p["slug"] for p in MA_PAGES]
+
+JOBS["mythic-adventures"] = {
+    "substitute": {
+        "If your game is set on Golarion (or some other established world),": "If your game is set in an established world,",
+        "Bow of Erastil": "Bow of the Hunter",
+        "Cayden's Cup": "Reveler's Cup",
+    },
+    "pages": MA_PAGES,
+    "data": [
+        {"file": "mythic-path-abilities.json", "record_type": "ability", "fields": [],
+         "sections": [(MA, "mythic_heroes", ["Mythic Heroes"], "universal")]
+                     + [(MA, "mythic_heroes", [p], p.lower()) for p in MYTHIC_PATHS]},
+    ],
+    "entities": [
+        {"file": "feats.json", "mapper": "feat", "entities": [(MA, "feat")], "link_pages": ["myth-feats-a-h", "myth-feats-i-z"]},
+        {"file": "spells.json", "mapper": "spell", "entities": [(MA, "spell")], "link_pages": ["myth-spells-a-d"]},
+        {"file": "mythic-spells.json", "mapper": "record", "entities": [(MA, "mythic_spell")], "fields": ["spell_source"],
+         "category": "mythic spell", "link_pages": ["myth-spells-a-d", "myth-spells-e-m", "myth-spells-n-z"]},
+        {"file": "magic-items.json", "mapper": "item", "where": "magic", "entities": [(MA, "item")],
+         "fields": ["aura", "cl", "slot", "price", "weight"], "link_pages": MA_LINKS},
+        {"file": "equipment.json", "mapper": "item", "where": "mundane", "entities": [(MA, "item")],
+         "fields": ["price", "weight"], "link_pages": MA_LINKS},
+        {"file": "monsters.json", "mapper": "creature", "entities": [(MA, "creature")],
+         "link_pages": [s for s in MA_LINKS if s.startswith("myth-bestiary-")]},
+    ],
+}

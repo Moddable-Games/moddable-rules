@@ -633,6 +633,53 @@
         "description": "description"
       },
       "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "mythic-path-abilities",
+      "label": "Mythic Path Abilities",
+      "file": "mythic-path-abilities.json",
+      "color": "#7d3c98",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category",
+        "description"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category} path ability"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "mythic-spells",
+      "label": "Mythic Spells",
+      "file": "mythic-spells.json",
+      "color": "#5b2c6f",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "spell_source",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "Augments {spell_source}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
     }
   ],
   "chargen": {

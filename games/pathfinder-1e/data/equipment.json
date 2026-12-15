@@ -19755,5 +19755,39 @@
     "gear_type": "Item",
     "description": "This thick, fermented milk has a tangier taste than unprocessed milk. It may be sweetened with fruit, honey, or jam; blended with chopped herbs and oil to create a sauce; or mixed with water and salt, sugar, fruit, or mint as a drink.",
     "source": "Ultimate Equipment"
+  },
+  {
+    "index": "cloak_of_quick_reflexes",
+    "name": "Cloak of Quick Reflexes",
+    "category": "item",
+    "page": "myth-items",
+    "anchor": "cloak-of-quick-reflexes",
+    "price": "Varies",
+    "weight": null,
+    "construction_requirements_2_bonus_3_reflex": "3,000 gp",
+    "construction_requirements_5_bonus_6_reflex": "18,750 gp",
+    "construction_requirements_cost": "Varies",
+    "construction_requirements_3_bonus_4_reflex": "6,750 gp",
+    "construction_requirements_4_bonus_5_reflex": "12,000 gp",
+    "construction_requirements_1_bonus_2_reflex": "750 gp",
+    "construction_requirements_requirements": "Craft Wondrous Item, Mythic Crafter, resistance, the creator must have the mythic saves ability",
+    "description": "; +1 bonus/+2 Reflex 1,500 gp; **+2 bonus/+3 Reflex** 6,000 gp; +3 bonus/+4 Reflex 13,500 gp; **+4 bonus/+5 Reflex** 24,000 gp; +5 bonus/+6 Reflex 37,500 gp; **Slot** shoulders; **CL** 7th; **Weight** 1 lb.; **Aura** moderate abjuration\n\nThe wearer of this light, short cloak gains a bonus on all saving throws, as with a *cloak of resistance*, but the resistance bonus on Reflex saves is one greater. Furthermore, if the wearer fails a Reflex saving throw, she can expend one use of mythic power as an immediate action to reroll that saving throw. If the wearer fails the saving throw on the reroll, she can't use this ability again for 24 hours.",
+    "source": "Mythic Adventures"
+  },
+  {
+    "index": "root_of_the_world_tree",
+    "name": "Root of the World Tree",
+    "category": "item",
+    "page": "myth-items",
+    "anchor": "root-of-the-world-tree",
+    "price": "Varies",
+    "weight": null,
+    "construction_requirements_lesser": "150 gp",
+    "construction_requirements_cost": "Varies",
+    "construction_requirements_greater": "1,250 gp",
+    "construction_requirements_normal": "500 gp",
+    "construction_requirements_requirements": "Craft Wondrous Item, Mythic Crafter, Augment Summoning, heroism",
+    "description": "; **CL 17th;** **Weight** —; **Aura** strong conjuration\n\n###### Lesser\n\n300 gp; **Normal** 1,000 gp ; Greater 2,500 gp; **Slot** none\n\nThis fibrous powder is ground from bark harvested from the roots of trees growing across planar boundaries. When thrown in the air as part of casting a conjuration (summoning) spell, it grants the creatures summoned the advanced simple template. If the caster also expends one use of mythic power, the summoned creatures gain DR 5/epic, or DR 10/epic if they have at least 11 HD. Lesser root affects conjuration (summoning) spells up to 3rd level, normal root conjuration (summoning) spells up to 6th level, and greater root any conjuration (summoning) spell.",
+    "source": "Mythic Adventures"
   }
 ]

@@ -106296,5 +106296,3204 @@
     "source": "Ultimate Magic",
     "page": "um-familiars",
     "anchor": "familiar-turtle"
+  },
+  {
+    "name": "Aboleth, Mythic",
+    "creature_type": "Aberration",
+    "creature_subtype": "aquatic, mythic",
+    "cr": "9",
+    "xp": "6,400",
+    "mr": "3",
+    "alignment": "LE",
+    "size": "Huge",
+    "init": "+8M",
+    "senses": "darkvision 60 ft.; Perception +15",
+    "aura": "mucus cloud (5 feet)",
+    "languages": "Aboleth, Aklo, Aquan, Undercommon",
+    "ac": "23, touch 9, flat-footed 22 (+1 Dex, +14 natural, -2 size)",
+    "hp": "118 (9d8+78)",
+    "dr": "5/epic",
+    "speed": "10 ft., swim 60 ft.",
+    "melee": "4 tentacles +11 (1d8+5 plus slime)",
+    "space": "15 ft.",
+    "reach": "15 ft.",
+    "special_attacks": "mucus mist, mythic power (3/day, surge +1d6)",
+    "base_attack": "+6",
+    "cmb": "+13",
+    "cmd": "24",
+    "feats": "Combat Casting, Improved InitiativeM, Iron WillM, Lightning Reflexes, Weapon Focus (tentacle)",
+    "skills": "Bluff +13, Intimidate +16, Knowledge (any one) +14, Perception +15, Spellcraft +14, Swim +25",
+    "special_qualities": "slime armor",
+    "environment": "any aquatic",
+    "organization": "solitary, pair, brood (3-6), or shoal (7-19)",
+    "treasure": "double",
+    "saving_throws": {
+      "fort": "+9",
+      "ref": "+6",
+      "will": "+11"
+    },
+    "ability_scores": {
+      "str": 20,
+      "dex": 12,
+      "con": 22,
+      "int": 15,
+      "wis": 17,
+      "cha": 19
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 16th; concentration +20)\nAt will-_hypnotic pattern_ (DC 16), _illusory wall_ (DC 18), _mirage arcana_ (DC 19), _persistent image_ (DC 19), _programmed image_ (DC 20), _project image_ (DC 21), _veil_ (DC 20)\n3/day-_dominate monster_ (DC 23)"
+      }
+    ],
+    "description": "A foul mist surrounds this huge, three-eyed, tentacled fish creature, and plates of hardened slime guard its body.",
+    "special_abilities": [
+      {
+        "name": "Mucus Cloud",
+        "type": "Extraordinary",
+        "description": "While underwater, an aboleth exudes a cloud of transparent slime. All creatures adjacent to an aboleth must succeed at a DC 20 Fortitude save each round or lose the ability to breathe air (but gain the ability to breathe water) for 3 hours. Renewed contact with an aboleth's mucus cloud and failing another save extends the effect for another 3 hours. The save DC is Constitution-based."
+      },
+      {
+        "name": "Mucus Mist",
+        "type": "Extraordinary",
+        "description": "When exposed to the air, a mythic aboleth can release its mucus as a fine mist. This obscures vision like obscuring mist and has the same properties as its mucus cloud. Creatures that breathe water are able to breathe normally while within the cloud. The mist moves with the aboleth."
+      },
+      {
+        "name": "Slime",
+        "type": "Extraordinary",
+        "description": "A creature hit by an aboleth's tentacle must succeed at a DC 20 Fortitude save or its skin and flesh transform into a clear, slimy membrane over the course of 1d4 rounds. The creature's new \"flesh\" is soft and tender, reducing its Constitution score by 4 as long as the transformation persists. If the creature's flesh isn't kept moist, it dries quickly and the victim takes 1d12 points of damage every 10 minutes. Remove disease and similar effects can restore an afflicted creature to normal, but immunity to disease offers no protection from this attack. The save DC is Constitution-based."
+      },
+      {
+        "name": "Slime Armor",
+        "type": "Extraordinary",
+        "description": "A mythic aboleth can spend 1 minute to create an armorlike carapace from hardened slime. This gives it a +4 armor bonus, reduces its swim speed to 30 feet, and increases its land speed to 30 feet. The aboleth can dissolve the armor as a full-round action."
+      }
+    ],
+    "ecology": "A mythic aboleth has exceptional magic, usually gained by staying alive long enough to see some of its dark experiments through to fruition. Brooding and brilliant, it seeks to conquer the dry lands.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "aboleth-mythic"
+  },
+  {
+    "name": "Barghest, Greater, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "evil, extraplanar, lawful, mythic, shapechanger",
+    "cr": "8",
+    "xp": "4,800",
+    "mr": "2",
+    "alignment": "LE",
+    "size": "Large",
+    "init": "+8",
+    "senses": "darkvision 60 ft., scent; Perception +16",
+    "languages": "Common, Goblin, Infernal",
+    "ac": "22, touch 11, flat-footed 20 (+2 Dex, +11 natural, -1 size)",
+    "hp": "105 (9d10+56)",
+    "dr": "10/epic and magic",
+    "speed": "40 ft.",
+    "melee": "ghost touch bite +15 (1d8+7/18-20/×3 plus burn and vorpal bite), 2 claws +15 (1d6+7)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "burn (1d6, DC 18), goblin king, improved bite, mythic power (2/day, surge +1d6), vorpal bite",
+    "base_attack": "+9",
+    "cmb": "+17",
+    "cmd": "29 (33 vs. trip)",
+    "feats": "Combat Casting, Combat Reflexes, Great FortitudeM, Improved Initiative, Lightning Reflexes",
+    "skills": "Acrobatics +14 (+18 when jumping), Bluff +16, Climb +16, Diplomacy +16, Intimidate +16, Perception +16, Sense Motive +16, Stealth +10, Survival +16, Swim +16",
+    "special_qualities": "change shape (goblin or wolf, polymorph)",
+    "environment": "any",
+    "organization": "solitary or cult (1 plus goblin tribe)",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+9",
+      "ref": "+10",
+      "will": "+10"
+    },
+    "ability_scores": {
+      "str": 25,
+      "dex": 15,
+      "con": 19,
+      "int": 18,
+      "wis": 18,
+      "cha": 18
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 9th; concentration +13)\nAt will-_blink_, _invisibility sphere_, _levitate_, _misdirection_\n1/day-_charm monster_ (DC 18), _crushing despair_ (DC 18), _dimension door_, _mass bull's strength_, _mass enlarge_"
+      }
+    ],
+    "description": "An eerie green fire emerges from the obscenely large mouth of this strange humanoid combination of bat and wolf.",
+    "special_abilities": [
+      {
+        "name": "Goblin King",
+        "type": "Supernatural",
+        "description": "A mythic barghest has the inspire courage +2 and inspire competence +2 abilities of a 6th-level bard. Goblins, goblin dogs, worgs, hell hounds, and barghests gain double the normal bonuses from this ability."
+      },
+      {
+        "name": "Improved Bite",
+        "type": "Extraordinary",
+        "description": "A mythic barghest's bite has a critical threat range of 18–20 and critical multiplier of ×3."
+      },
+      {
+        "name": "Vorpal Bite",
+        "type": "Supernatural",
+        "description": "If a mythic greater barghest confirms a critical hit against a non-mythic opponent, it can expend one use of mythic power as a free action to bite off the opponent's head, instantly killing it (Fort DC 15 negates). The save DC is Constitution-based."
+      }
+    ],
+    "ecology": "A mythic greater barghest is a near-divine offspring of one of the barghest gods. Infused with the power of foul planes, it leads great tribes of goblins, scaring their minions into something approaching discipline. Its presence is enough for hobgoblins and bugbears to treat goblins almost as equals, having seen the barghest's wrath at disobedience and infighting.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "barghest-greater-mythic"
+  },
+  {
+    "name": "Cockatrice, Mythic",
+    "creature_type": "Magical Beast",
+    "creature_subtype": "mythic",
+    "cr": "4",
+    "xp": "1,200",
+    "mr": "1",
+    "alignment": "N",
+    "size": "Small",
+    "init": "+3",
+    "senses": "darkvision 60 ft., low-light vision; Perception +11",
+    "aura": "petrification (30 feet)",
+    "ac": "17, touch 16, flat-footed 12 (+3 Dex, +2 dodge, +1 natural, +1 size)",
+    "hp": "43 (6d10+10)",
+    "defensive_abilities": "stone plumage",
+    "dr": "5/epic",
+    "speed": "20 ft., fly 60 ft. (poor)",
+    "melee": "bite +10 (1d4-2 plus petrification)",
+    "special_attacks": "mythic power (1/day, surge +1d6)",
+    "base_attack": "+6",
+    "cmb": "+3",
+    "cmd": "17",
+    "feats": "DodgeM, Skill Focus (Perception), Weapon Finesse",
+    "skills": "Fly +6, Perception +11",
+    "environment": "temperate plains",
+    "organization": "solitary, pair, flight (3-5), or flock (6-12)",
+    "treasure": "none",
+    "saving_throws": {
+      "fort": "+5",
+      "ref": "+8",
+      "will": "+3"
+    },
+    "ability_scores": {
+      "str": 6,
+      "dex": 17,
+      "con": 11,
+      "int": 2,
+      "wis": 13,
+      "cha": 8
+    },
+    "description": "This beast is an unsettling combination of chicken and lizard, and its claws, beak, and wattles seem made of stone.",
+    "special_abilities": [
+      {
+        "name": "Petrification",
+        "type": "Supernatural",
+        "description": "A mythic cockatrice's bite causes flesh to calcify and harden—multiple bites can cause a living creature to fossilize into stone. Each time a creature is damaged by a mythic cockatrice's bite attack, it must succeed at a DC 13 Fortitude save or take 1d6 points of Dexterity damage as its flesh and bones stiffen and harden. If a creature's Dexterity score is reduced to 0 by a cockatrice's bite, that creature immediately turns completely to stone, as if petrified by a flesh to stone spell. Every day, a creature petrified by a cockatrice in this manner can attempt a new DC 12 Fortitude save; if it succeeds, the victim recovers from the petrification with a Dexterity score of 1 (and thereafter can be restored to full Dexterity by natural healing or magic as normal). If a petrified creature fails three of these Fortitude saves in a row, the petrified state becomes permanent. A creature restored to flesh via magic has any Dexterity damage caused by cockatrice bites removed, but not any existing Dexterity damage from other sources. A cockatrice is immune to the petrification ability of itself and of other cockatrices, but other petrification attacks affect them normally. The save DC is Constitution-based."
+      },
+      {
+        "name": "Petrification Aura",
+        "type": "Supernatural",
+        "description": "A creature within 30 feet of a mythic cockatrice on its turn must successfully save or be subjected by petrification as if it had been bitten."
+      },
+      {
+        "name": "Stone Plumage",
+        "type": "Supernatural",
+        "description": "Any weapon that strikes a mythic cockatrice takes 1d6 points of damage that bypasses the weapon's hardness. Any creature attacking the cockatrice with natural weapons or unarmed strikes takes 1d6 points of damage."
+      }
+    ],
+    "ecology": "A mythic cockatrice is infused with stone, perhaps because of some aspect of its aging process, or its body has absorbed minerals from countless stony foes, or its incessant grooming has slowly petrified its own flesh. Even more aggressive and territorial than non-mythic kin, a mythic cockatrice recklessly attacks anything that intrudes on its territory.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "cockatrice-mythic"
+  },
+  {
+    "name": "Cyclops, Great, Mythic",
+    "creature_type": "Humanoid",
+    "creature_subtype": "giant, mythic",
+    "cr": "15",
+    "xp": "51,200",
+    "mr": "6",
+    "alignment": "CE",
+    "size": "Huge",
+    "init": "+1",
+    "senses": "low-light vision, see in darkness; Perception +22",
+    "aura": "frightful presence (30 ft., DC 19)",
+    "languages": "Common, Cyclops, Giant",
+    "ac": "32, touch 9, flat-footed 31 (+4 armor, +1 Dex, +19 natural, -2 size)",
+    "hp": "243 (17d8+167)",
+    "dr": "10/epic",
+    "immune": "electricity, fire",
+    "speed": "35 ft. (50 ft. base)",
+    "melee": "mwk greatclub +25/+20/+15 (3d8+21), gore +24 (1d8+14)",
+    "ranged": "rock +12 (2d6+21)",
+    "space": "15 ft.",
+    "reach": "15 ft.",
+    "special_attacks": "contemptuous toss, earthquake, mythic power (6/day, surge +1d8), powerful charge (gore, 4d6+21), rock throwing (120 ft.)",
+    "base_attack": "+12",
+    "cmb": "+28 (+30 bull rush or overrun)",
+    "cmd": "39 (41 vs. bull rush or overrun)",
+    "feats": "Awesome Blow, CleaveM, Critical FocusM, Diehard, Endurance, Improved Bull Rush, Improved Overrun, Iron WillM, Power Attack",
+    "skills": "Perception +22",
+    "special_qualities": "flash of brutality",
+    "environment": "any temperate or tropical",
+    "organization": "solitary, colony (2-5), or tribe (6-14)",
+    "treasure": "standard (mwk greatclub, hide armor, other treasure)",
+    "saving_throws": {
+      "fort": "+12",
+      "ref": "+6",
+      "will": "+14"
+    },
+    "ability_scores": {
+      "str": 38,
+      "dex": 13,
+      "con": 25,
+      "int": 7,
+      "wis": 14,
+      "cha": 12
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 12th; concentration +13)\n1/day-_chain lightning_ (DC 17)"
+      }
+    ],
+    "description": "This enormous one-eyed humanoid has a horn protruding from its forehead and fists the size of tree trunks.",
+    "special_abilities": [
+      {
+        "name": "Contemptuous Toss",
+        "type": "Extraordinary",
+        "description": "When a mythic great cyclops uses Awesome Blow and expends a use of mythic power, its target flies up to 60 additional feet and takes 1d6 points of damage for every additional 20 feet traveled. If the cyclops uses its gore attack for this ability, it can hurl the target up to 60 feet upward instead of sideways."
+      },
+      {
+        "name": "Earthquake",
+        "type": "Supernatural",
+        "description": "A mythic great cyclops can punch the ground and expend two uses of mythic power to cause an earthquake (as the spell). Add the cyclops's rank to the save DCs for the earthquake's effects. Other mythic great cyclopes are not affected by the earthquake."
+      },
+      {
+        "name": "Flash of Brutality",
+        "type": "Supernatural",
+        "description": "Once per day as a swift action, a great cyclops can gain a burst of savage inspiration. When it does, it doubles the threat range of all weapons, natural attacks, and rocks it attacks with until the start of its next turn. Once per day, when the cyclops reaches 0 or fewer hit points and is conscious because of its Diehard feat, this ability recharges, allowing it to use the ability a second time that same day."
+      }
+    ],
+    "ecology": "Mythic great cyclopes are the first and oldest of their kind to succumb to visions of rage and destruction. Said to be the lost offspring of gods of lightning and the forge, they wield power over earth and energy, using it to blast open humanoid defenses so they can pluck out the tasty morsels within.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "cyclops-great-mythic"
+  },
+  {
+    "name": "Demon, Marilith, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "chaotic, demon, evil, extraplanar, mythic",
+    "cr": "21",
+    "xp": "409,600",
+    "mr": "8",
+    "alignment": "CE",
+    "size": "Large",
+    "init": "+4",
+    "senses": "darkvision 60 ft., true seeing; Perception +31",
+    "aura": "unholy aura (DC 26)",
+    "languages": "Abyssal, Celestial, Draconic; telepathy 100 ft.",
+    "ac": "40, touch 17, flat-footed 36 (+4 deflection, +4 Dex, +23 natural, -1 size)",
+    "hp": "344 (16d10+256); fast healing 5",
+    "dr": "10/cold iron and epic and good",
+    "immune": "cold, fire, electricity, poison",
+    "resist": "acid 10",
+    "sr": "32",
+    "speed": "40 ft.",
+    "melee": "+2 longsword +28/+23/+18/+13 (2d6+12/16-20 plus poison), 5 +2 longswords +28 (2d6+7/16-20 plus poison), tail slap +20 (2d6+5 plus grab)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "constrict (tail slap, 2d6+15 plus crushing coils), greater infuse weapon, multiweapon mastery, mythic power (8/day, surge +1d10), poisoned weapons",
+    "base_attack": "+16",
+    "cmb": "+27 (+29 disarm, +31 grapple)",
+    "cmd": "45 (47 vs. disarm, can'tbe tripped)",
+    "feats": "Bleeding CriticalM, Combat ExpertiseM, Combat Reflexes, Critical FocusM, Improved Critical (longsword)M, Improved Disarm, Power Attack, Weapon Focus (longsword)",
+    "skills": "Acrobatics +23, Bluff +27, Diplomacy +27, Fly +18, Intimidate +27, Knowledge (engineering) +20, Perception +31, Sense Motive +23, Stealth +19, Use Magic Device +27",
+    "racial_modifiers": "+8 Perception",
+    "special_qualities": "change shape (any animal, humanoid, or giant; shapechange)",
+    "environment": "any (Abyss)",
+    "organization": "solitary, pair, or platoon (1 marilith, 1-3 glabrezus, and 3-14 babaus)",
+    "treasure": "double (6 mwk longswords, other treasure)",
+    "saving_throws": {
+      "fort": "+25",
+      "ref": "+18",
+      "will": "+13"
+    },
+    "ability_scores": {
+      "str": 31,
+      "dex": 19,
+      "con": 32,
+      "int": 18,
+      "wis": 18,
+      "cha": 27
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 16th; concentration +24)\nConstant-_true seeing_, _unholy aura_ (DC 26)\nAt will-_greater teleport_ (self plus 50 lbs. of objects only), _project image_ (DC 25), _telekinesis_ (DC 23)\n3/day-_blade barrier_ (DC 24), _fly_, _heal_ (self only)\n1/day-summon (level 5, 1 marilith 20%, 1 nalfeshnee 35%, or 1d4 hezrous 60%)"
+      }
+    ],
+    "description": "This snake-bodied woman has six arms, yet her cruel weapons float in the air, glistening with poison.",
+    "special_abilities": [
+      {
+        "name": "Crushing Coils",
+        "type": "Extraordinary",
+        "description": "A constricted creature must succeed at a DC 28 Fortitude save or lose consciousness for 1d8 rounds. The save DC is Strength-based."
+      },
+      {
+        "name": "Greater Infuse Weapon",
+        "type": "Supernatural",
+        "description": "Any weapon a mythic marilith wields gains a +2 enhancement bonus and counts as a chaotic and evil cold iron weapon. She can expend two uses of mythic power as an immediate action to add the dancing special ability to all her manufactured weapons for 4 rounds."
+      },
+      {
+        "name": "Poisoned Weapons",
+        "type": "Extraordinary",
+        "description": "As a swift action, a mythic marilith can lick one of her manufactured weapons to coat it with deathblade poison."
+      }
+    ],
+    "ecology": "A mythic marilith is a queen of chaos and evil, controlling a large territory in the Abyss and commanding a legion of demons.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "demon-marilith-mythic"
+  },
+  {
+    "name": "Demon, Nalfeshnee, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "chaotic, demon, evil, extraplanar, mythic",
+    "cr": "17",
+    "xp": "102,400",
+    "mr": "7",
+    "alignment": "CE",
+    "size": "Huge",
+    "init": "+12M",
+    "senses": "darkvision 60 ft., true seeing; Perception +32",
+    "aura": "unholy aura (DC 25)",
+    "languages": "Abyssal, Celestial, Draconic; telepathy 100 ft.",
+    "ac": "36, touch 13, flat-footed 35 (+4 deflection, +1 Dex, +23 natural, -2 size)",
+    "hp": "287 (15d10+205); fast healing 5",
+    "dr": "10/epic and good",
+    "immune": "fire, electricity, poison",
+    "resist": "acid 10, cold 10",
+    "sr": "28",
+    "speed": "30 ft., fly 40 ft. (poor)",
+    "melee": "bite +28 (3d8+15/18-20), 2 claws +28 (2d6+15/19-20 plus steal)",
+    "space": "15 ft.",
+    "reach": "15 ft.",
+    "special_attacks": "demonic knowledge, mythic power (7/day, surge +1d10), touch of chaos, unholy nimbus",
+    "base_attack": "+15",
+    "cmb": "+32 (+34 bull rush)",
+    "cmd": "47 (49 vs. bull rush)",
+    "feats": "Awesome Blow, Cleave, Improved Bull Rush, Improved Critical (bite)M, Improved Critical (claws), Improved InitiativeM, Iron WillM, Power AttackM",
+    "skills": "Bluff +25, Diplomacy +25, Fly +11, Intimidate +22, Knowledge (arcana) +24, Knowledge (planes) +24, Knowledge (any one other) +21, Perception +32, Sense Motive +24, Spellcraft +24, Stealth +11, Use Magic Device +25",
+    "racial_modifiers": "+8 Perception",
+    "environment": "any (Abyss)",
+    "organization": "solitary or warband (1 nalfeshnee, 1 hezrou, and 2-5 vrocks)",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+22",
+      "ref": "+10",
+      "will": "+21"
+    },
+    "ability_scores": {
+      "str": 40,
+      "dex": 13,
+      "con": 29,
+      "int": 23,
+      "wis": 22,
+      "cha": 24
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 12th; concentration +19)\nConstant-_detect thoughts_ (DC 19), _true seeing_, _unholy aura_ (DC 25)\nAt will-_call lightning_ (DC 20), _feeblemind_ (DC 22), _greater dispel magic_, _greater teleport_ (self plus 50 lbs. of objects only), _move earth_, _slow_ (DC 20), _stone shape_, _stone tell_\n3/day-_scrying_\n1/day-_contact other plane_, summon (level 5, 1 nalfeshnee 20%, 1d4 hezrous 40%, or 1d4 vrocks 50%)"
+      }
+    ],
+    "description": "This porcine demon has huge tusks and tiny wings, and its furred flesh oozes with greasy black-and-purple energy.",
+    "special_abilities": [
+      {
+        "name": "Demonic Knowledge",
+        "type": "Supernatural",
+        "description": "By expending one use of mythic power as a free action, the demon learns one weakness, vulnerability, or special defense of an opponent within reach."
+      },
+      {
+        "name": "Touch of Chaos",
+        "type": "Spell-Like",
+        "description": "This functions like the Chaos domain granted power, except the demon can expend one use of mythic power as a free action to use this ability when it hits with a natural attack."
+      },
+      {
+        "name": "Unholy Nimbus",
+        "type": "Supernatural",
+        "description": "Three times per day as a free action, the demon can create writhing colored lights on its body. One round later, the light bursts in a 60-foot radius. Any non-demon caught within this area must succeed at a DC 24 Will save or be dazed for 1d10 rounds as visions of madness hound it. The save DC is Charisma-based."
+      }
+    ],
+    "ecology": "A mythic nalfeshnee gains its power by tricking or forcing other mythic beings to imbue it. It hoards its many valuable secrets as a dragon hoards gold.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "demon-nalfeshnee-mythic"
+  },
+  {
+    "name": "Demon, Vrock, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "chaotic, demon, evil, extraplanar, mythic",
+    "cr": "11",
+    "xp": "12,800",
+    "mr": "4",
+    "alignment": "CE",
+    "size": "Large",
+    "init": "+7",
+    "senses": "darkvision 60 ft.; Perception +23",
+    "languages": "Abyssal, Celestial, Common; telepathy 100 ft.",
+    "ac": "27, touch 12, flat-footed 24 (+3 Dex, +15 natural, -1 size)",
+    "hp": "152 (9d10+103)",
+    "dr": "10/epic and good",
+    "immune": "electricity, poison",
+    "resist": "acid 10, cold 10, fire 10",
+    "sr": "22",
+    "speed": "30 ft., fly 50 ft. (average)",
+    "melee": "bite +14 (1d8+6 plus bleed), 2 claws +14 (2d6+6 plus bleed), 2 talons +14 (1d6+6 plus bleed)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "bleed (1d6), entrapping vines, greater stunning screech, manic dance of ruin, mythic power (4/day, surge +1d8)",
+    "base_attack": "+9",
+    "cmb": "+16",
+    "cmd": "29",
+    "feats": "CleaveM, Combat ReflexesM, Improved Initiative, Lightning Reflexes, Power Attack, Stand StillB",
+    "skills": "Fly +13, Intimidate +15, Knowledge (planes) +14, Perception +23, Sense Motive +15, Spellcraft +14, Stealth +11, Survival +15",
+    "racial_modifiers": "+8 Perception",
+    "environment": "any (Abyss)",
+    "organization": "solitary, pair, or gang (3-10)",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+13",
+      "ref": "+11",
+      "will": "+6"
+    },
+    "ability_scores": {
+      "str": 23,
+      "dex": 17,
+      "con": 25,
+      "int": 14,
+      "wis": 16,
+      "cha": 16
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 12th; concentration +15)\nAt will-_greater teleport_ (self plus 50 lbs. of objects only), _telekinesis_ (DC 18)\n1/day-_heroism_, _mirror image_, summon (level 3, 1 vrock 35%)"
+      }
+    ],
+    "description": "This vulture-headed demon has great filthy wings, and a beak and claws ready to rip and tear.",
+    "special_abilities": [
+      {
+        "name": "Entrapping Vines",
+        "type": "Extraordinary",
+        "description": "A mythic vrock can expend one use of mythic power as a swift action to release a cloud of spores from its body, affecting all adjacent non-demons. The spores deal 2d8 points of damage on the first round as they grow into ugly vines; for the next 10 rounds, they deal 1d6 points of damage and entrap the affected creatures (DC 21, 10 rounds, hardness 5, hp 10). The vines can be destroyed by casting bless on the creatures or by sprinkling them with holy water. This is a disease effect. The save DC is Constitution-based."
+      },
+      {
+        "name": "Greater Stunning Screech",
+        "type": "Supernatural",
+        "description": "Once per hour, a mythic vrock can emit a shrill screech. All non-demons within a 30-foot-radius spread must succeed at a DC 21 Fortitude save or be stunned for 1 round. If the vrock expends one use of mythic power, any creature that fails its save is staggered for 1d6 rounds after the stun ends. The save DC is Constitution-based."
+      },
+      {
+        "name": "Manic Dance of Ruin",
+        "type": "Supernatural",
+        "description": "A mythic vrock can expend one use of mythic power to dance and chant as a full-round action, after which it releases a crackling wave of energy, dealing 5d6 points of electricity damage to all creatures within 100 feet (Reflex DC 17 for half). Each additional vrock that joins in the dance adds 1 to the DC and an additional 5d6 points of damage, up to a maximum of 20d6. The dance immediately ends and must be started anew if any of the participating vrocks is slain, stunned, or otherwise prevented from dancing. The save DC is Charisma-based."
+      }
+    ],
+    "ecology": "A mythic vrock is a violent creature of unrestrained rage that takes out its anger on anything weaker than itself.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "demon-vrock-mythic"
+  },
+  {
+    "name": "Devil, Bone, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "devil, evil, extraplanar, lawful, mythic",
+    "cr": "11",
+    "xp": "12,800",
+    "mr": "4",
+    "alignment": "LE",
+    "size": "Large",
+    "init": "+13M",
+    "senses": "darkvision 60 ft., see in darkness; Perception +19",
+    "aura": "fear (5 ft., DC 19, 1d6 rounds)",
+    "languages": "Celestial, Common, Draconic, Infernal; telepathy 100 ft.",
+    "ac": "29, touch 14, flat-footed 24 (+5 Dex, +15 natural, -1 size)",
+    "hp": "145 (10d10+90)",
+    "dr": "10/epic and good",
+    "immune": "fire, poison",
+    "resist": "acid 10, cold 10",
+    "sr": "22",
+    "speed": "40 ft., fly 60 ft. (good)",
+    "melee": "bite +16 (1d8+7), 2 claws +16 (1d8+7 plus bleed), sting +16 (3d4+7 plus bleed and poison)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "bleed (1d6), bone eruption, mythic power (4/day, surge +1d8), pain blast, pounce, rend (2 claws, 1d8+10)",
+    "base_attack": "+10",
+    "cmb": "+18",
+    "cmd": "33",
+    "feats": "Alertness, Combat ReflexesM, Improved InitiativeM, Iron Will, Quicken Spell-Like Ability (invisibility)",
+    "skills": "Bluff +17, Diplomacy +17, Fly +20, Intimidate +17, Knowledge (planes) +16, Perception +19, Sense Motive +19, Spellcraft +16, Stealth +14",
+    "environment": "any (Hell)",
+    "organization": "solitary, pair, or inquisition (3-10)",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+12",
+      "ref": "+12",
+      "will": "+7"
+    },
+    "ability_scores": {
+      "str": 25,
+      "dex": 21,
+      "con": 20,
+      "int": 16,
+      "wis": 15,
+      "cha": 18
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 12th; concentration +16)\nConstant-_fly_\nAt will-_dimensional anchor_, _greater teleport_ (self plus 50 lbs. of objects only), _invisibility_ (self only), _major image_ (DC 17), _wall of ice_\n3/day-quickened _invisibility_ (self only)\n1/day-summon (level 4, 1 bone devil 35%)"
+      }
+    ],
+    "description": "Horns crown the skull of this winged, skeletal creature, and its long claws twitch like spider legs.",
+    "special_abilities": [
+      {
+        "name": "Bone Eruption",
+        "type": "Supernatural",
+        "description": "As a standard action, a mythic bone devil can expend two uses of mythic power to call to the bones of all enemies within a 20-foot-radius burst. The bones shudder and twist within each creature, dealing 10d6 points of damage and giving each creature the sickened condition for 1d6 rounds. A successful DC 20 Fortitude save halves the damage and negates the sickened condition. If this damage kills a creature, some of its bones tear free from its body and fuse with the bone devil, healing it for 1d6 points of damage per Hit Die of the slain creature. Creatures immune to critical hits are immune to this ability. The save DC is Constitution-based."
+      },
+      {
+        "name": "Pain Blast",
+        "type": "Supernatural",
+        "description": "Once per round as a free action, a bone devil can stimulate extreme pain in one creature within its reach. The creature takes a –4 penalty on attack rolls, skill checks, and ability checks until the start of the devil's next turn or until it moves at least 60 feet away from the devil."
+      },
+      {
+        "name": "Poison",
+        "type": "Extraordinary",
+        "description": "Sting—injury; save Fort DC 20; frequency 1/round for 6 rounds; effect 1d3 Str damage; cure 2 consecutive saves. The save DC is Constitution-based."
+      }
+    ],
+    "ecology": "Forged from the souls of the first heretics and blasphemers, mythic devils have an ancient legacy of torture and using secrets to lure mortal diabolists into temptation. A mythic bone devil leads Hell's inquisitors in the efforts to root out disobedience among other devils. The authority it wields is even more powerful than its formidable magic, and it commands respect and fear from even pit fiends and dukes of Hell.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "devil-bone-mythic"
+  },
+  {
+    "name": "Devil, Ice, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "devil, evil, extraplanar, lawful, mythic",
+    "cr": "16",
+    "xp": "76,800",
+    "mr": "6",
+    "alignment": "LE",
+    "size": "Large",
+    "init": "+15M",
+    "senses": "all-around vision, darkvision 60 ft., see in darkness; Perception +27",
+    "aura": "fear (10 ft., DC 24)",
+    "languages": "Celestial, Common, Draconic, Infernal; telepathy 100 ft.",
+    "ac": "38, touch 14, flat-footed 33 (+5 Dex, +24 natural, -1 size)",
+    "hp": "221 (14d10+144); regeneration 5 (good spells, good weapons)",
+    "defensive_abilities": "cold logic",
+    "dr": "10/epic and good",
+    "immune": "cold, fire, poison",
+    "resist": "acid 10",
+    "sr": "27",
+    "speed": "40 ft., fly 60 ft. (good), ice burrowing 30 ft.",
+    "melee": "+2 frost spear +23/+18/+13 (2d6+12/×3 plus 1d6 cold plus ice shards plus slow), bite +15 (2d6+3), tail slap +15 (1d8+3 plus slow)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "entrap (DC 23, 1d10 rounds, hardness 5, hp 10), favored enemy +6, mythic power (6/day, surge +1d8), pounce",
+    "base_attack": "+14",
+    "cmb": "+22",
+    "cmd": "37",
+    "feats": "Alertness, Cleave, Combat ReflexesM, Improved InitiativeM, Iron WillM, Power Attack, Weapon Focus (spear)",
+    "skills": "Acrobatics +22, Bluff +24, Diplomacy +24, Fly +13, Intimidate +21, Knowledge (planes) +24, Knowledge (any three others) +21, Perception +27, Sense Motive +27, Spellcraft +21, Stealth +18, Survival +23",
+    "environment": "any (Hell)",
+    "organization": "solitary, team (2-3), council (4-10), or contingent (1-3 ice devils, 2-6 horned devils, and 1-4 bone devils)",
+    "treasure": "standard (+2 frost spear, other treasure)",
+    "saving_throws": {
+      "fort": "+15",
+      "ref": "+14",
+      "will": "+12"
+    },
+    "ability_scores": {
+      "str": 25,
+      "dex": 21,
+      "con": 22,
+      "int": 25,
+      "wis": 22,
+      "cha": 24
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 13th; concentration +20)\nConstant-_fly_\nAt will-_cone of cold_ (DC 22), _ice storm_, _greater teleport_ (self plus 50 lbs. of objects only), _persistent image_ (DC 22), _wall of ice_ (DC 21)\n1/day-summon (level 4, 2 bone devils 50%)"
+      }
+    ],
+    "description": "Frozen barbs cover the almost skeletal form of this mantis-like creature, and its icy eyes shine with fiendish intelligence.",
+    "special_abilities": [
+      {
+        "name": "Cold Logic",
+        "type": "Supernatural",
+        "description": "When a mythic ice devil's spell resistance protects it from a mind-affecting effect, it can expend one use of mythic power as an immediate action to turn that effect upon its source, as if using spell turning."
+      },
+      {
+        "name": "Favored Enemy",
+        "type": "Extraordinary",
+        "description": "A mythic ice devil can expend one use of mythic power to gain a +6 favored enemy bonus against one type of creature for 1 hour, as if it were a 14th-level ranger."
+      },
+      {
+        "name": "Ice Burrowing",
+        "type": "Extraordinary",
+        "description": "This ability works like the burrow ability, but only through ice and snow (including magical ice such as a wall of ice)."
+      },
+      {
+        "name": "Ice Shards",
+        "type": "Supernatural",
+        "description": "A mythic ice devil's ice-tipped spear embeds jagged shards of supernaturally cold ice in its target. This functions as bleed (1d6), except the damage is cold damage. Dealing 5 or more points of fire damage to the target removes all ice shards. Creatures with the fire subtype are immune to this ability."
+      },
+      {
+        "name": "Slow",
+        "type": "Supernatural",
+        "description": "A hit from a mythic ice devil's tail or spear induces numbing cold. The opponent must succeed at a DC 23 Fortitude save or be affected as though by a slow spell for 1d6 rounds. This effect comes from the devil, not its weapon; it is not a quality possessed by the spear itself. The save DC is Constitution-based."
+      }
+    ],
+    "ecology": "A mythic ice devil is a master of strategy, able to adapt to the nature of its opponents and turn its enemy's attacks back at them. Its lean form and upright posture sets it apart from the stockier non-mythic ice devils.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "devil-ice-mythic"
+  },
+  {
+    "name": "Dragon, Black, Mythic",
+    "creature_type": "Dragon",
+    "creature_subtype": "mythic, water",
+    "cr": "15",
+    "xp": "51,200",
+    "mr": "6",
+    "alignment": "CE",
+    "size": "Large",
+    "init": "+11M",
+    "senses": "blindsense 60 ft., darkvision 120 ft., low-light vision, mistsight; Perception +26",
+    "aura": "frightful presence (210 ft., DC 21), stench (DC 24, 10 rounds)",
+    "languages": "Common, Draconic, Giant",
+    "ac": "37, touch 10, flat-footed 36 (+1 Dex, +27 natural, -1 size)",
+    "hp": "260 (16d12+156)",
+    "defensive_abilities": "dragon blood (1d6 acid)",
+    "dr": "10/epic and magic",
+    "immune": "acid, dragon traits, paralysis, sleep",
+    "sr": "26",
+    "speed": "60 ft., fly 200 ft. (poor), swim 60 ft.",
+    "melee": "bite +26 (2d6+13 plus grab), 2 claws +24 (1d8+9 plus bleed), tail slap +19 (1d8+13 plus bleed), 2 wings +19 (1d6+4 plus bleed)",
+    "space": "10 ft.",
+    "reach": "5 ft. (10 ft. with bite)",
+    "special_attacks": "bleed (1d4), breath weapon (80-ft. line, 14d6 acid damage, Reflex DC 24 half, usable every 1d4 rounds), corrupt water, dragon fury (1d6 acid). mythic power (6/day, surge +1d8), lingering breath (2d6 acid, 6 rounds), swallow whole (1d6+9 bludgeoning and 1d6 acid damage, AC 23, 26 hp)",
+    "base_attack": "+16",
+    "cmb": "+26 (+30 grapple)",
+    "cmd": "37 (41 vs. trip)",
+    "feats": "Alertness, Flyby Attack, Improved InitiativeM, Improved Vital Strike, Power AttackM, Skill Focus (Stealth), Vital Strike, Weapon Focus (bite)M",
+    "skills": "Fly +14, Handle Animal +19, Intimidate +22, Knowledge (arcana) +21, Perception +26, Sense Motive +5, Spellcraft +21, Stealth +22, Swim +36",
+    "special_qualities": "dragon cantrips, swamp stride, water breathing",
+    "environment": "warm marshes",
+    "organization": "solitary",
+    "treasure": "triple",
+    "saving_throws": {
+      "fort": "+16",
+      "ref": "+11",
+      "will": "+13"
+    },
+    "ability_scores": {
+      "str": 29,
+      "dex": 12,
+      "con": 23,
+      "int": 14,
+      "wis": 17,
+      "cha": 16
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 16th; concentration +19)\nConstant-_speak with animals_ (reptiles only)\nAt will-_darkness_ (70-ft. radius)"
+      },
+      {
+        "type": "spells known",
+        "text": "(CL 5th; concentration +8)\n2nd (5/day)-_blur_, _invisibility_\n1st (7/day)-_alarm_, _mage armor_, _magic missile_, _obscuring mist_"
+      }
+    ],
+    "description": "This sinuous and stinking dragon is covered in black scales, with massive horns curling up from its head.",
+    "special_abilities": [
+      {
+        "name": "Corrupt Water",
+        "type": "Spell-Like",
+        "description": "Once per day, a black dragon can stagnate 10 cubic feet of still water within 210 feet, making it foul and unable to support water-breathing life. The ability spoils liquids containing water. Liquid-based magic items (such as potions) and items in a creature's possession must succeed at a Will save (DC 21) or become ruined. This ability is the equivalent of a 1st-level spell."
+      },
+      {
+        "name": "Swamp Stride",
+        "type": "Extraordinary",
+        "description": "A black dragon can move through bogs and quicksand without penalty at its normal speed."
+      },
+      {
+        "name": "Water Breathing",
+        "type": "Extraordinary",
+        "description": "A black dragon can breathe underwater indefinitely and can freely use its breath weapon, spells, and other abilities while submerged."
+      }
+    ],
+    "ecology": "A mythic black dragon eyes can pierce fog to find prey. Its very flesh and blood is infused with deadly acid, and like a snake it can gulp down an entire meal without chewing. A mythic black dragon enjoys regurgitating a swallowed opponent to let it rot for a few days before eating it as an actual meal, or repeats this cycle on a living creature as cruel torture.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "dragon-black-mythic"
+  },
+  {
+    "name": "Dragon, Blue, Mythic",
+    "creature_type": "Dragon",
+    "creature_subtype": "earth, mythic",
+    "cr": "17",
+    "xp": "102,400",
+    "mr": "7",
+    "alignment": "LE",
+    "size": "Huge",
+    "init": "+12M",
+    "senses": "blindsense 60 ft., darkvision 120 ft., low-light vision; Perception +24",
+    "aura": "frightful presence (210 ft., DC 22)",
+    "languages": "Auran, Common, Draconic, Ignan",
+    "ac": "39, touch 9, flat-footed 38 (+1 Dex, +30 natural, -2 size)",
+    "hp": "295 (18d12+178)",
+    "defensive_abilities": "dragon blood (1d8 electricity), dust cloud",
+    "dr": "10/epic and magic",
+    "immune": "dragon traits, electricity, fire, paralysis, sleep",
+    "sr": "28",
+    "speed": "40 ft., burrow 20 ft., fly 200 ft. (poor), sand glide",
+    "melee": "bite +26 (2d8+12/19-20), 2 claws +24 (2d6+8), tail slap +22 (2d6+12), 2 wings +22 (1d8+4)",
+    "space": "15 ft.",
+    "reach": "10 ft. (15 ft. with bite)",
+    "special_attacks": "bend bolt, breath weapon (100-ft. line of electricity or 50-ft. cone of sand, 14d8 electricity or 14d8 piercing, Reflex DC 25 half, usable every 1d4 rounds), crush, desert thirst, dragon fury (1d8 electricity), mythic power (7/day, surge +1d10), persuasive whisper, wild arcana",
+    "base_attack": "+18",
+    "cmb": "+28",
+    "cmd": "39 (43 vs. trip)",
+    "feats": "Combat Casting, Dazzling DisplayM, Deadly StrokeM, Hover, Improved Critical (bite), Improved InitiativeM, Multiattack, Shatter Defenses, Weapon Focus (bite)M",
+    "skills": "Bluff +24, Fly +14, Intimidate +24, Knowledge (arcana) +15, Knowledge (geography) +24, Knowledge (history) +15, Knowledge (local) +24, Perception +24, Spellcraft +15, Stealth +14, Survival +15",
+    "special_qualities": "dragon cantrips, sound imitation",
+    "environment": "warm deserts",
+    "organization": "solitary",
+    "treasure": "triple",
+    "saving_throws": {
+      "fort": "+17",
+      "ref": "+12",
+      "will": "+14"
+    },
+    "ability_scores": {
+      "str": 27,
+      "dex": 12,
+      "con": 23,
+      "int": 16,
+      "wis": 17,
+      "cha": 16
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 18th; concentration +10)\nAt will-_ghost sound_, _minor image_"
+      },
+      {
+        "type": "sorcerer spells known",
+        "text": "(CL 5th; concentration +8)\n2nd (5/day)-_invisibility_, _resist energy_\n1st (5/day)-_alarm_, _mage armor_, _shield_, _true strike_"
+      }
+    ],
+    "description": "Miniature bolts of electricity and a cloud of swirling sand surround this dragon's hulking, blue-scaled body.",
+    "special_abilities": [
+      {
+        "name": "Bend Bolt",
+        "type": "Supernatural",
+        "description": "By expending one use of mythic power, a mythic blue dragon can bend the line of its breath weapon once up to 90 degrees, and cause any creature that fails its save against the breath weapon to be stunned for 1 round."
+      },
+      {
+        "name": "Desert Thirst",
+        "type": "Supernatural",
+        "description": "A blue dragon can cast create water at will (CL equals its HD). Alternatively, it can destroy an equal amount of liquid in a 10-foot burst. Unattended liquids are instantly reduced to sand. Liquid-based magic items (such as potions) and items in a creature's possession must succeed at a DC 22 Will save or be destroyed. The save DC is Charisma-based."
+      },
+      {
+        "name": "Dust Cloud",
+        "type": "Extraordinary",
+        "description": "Sand and dust swirls around a mythic blue dragon's body, attracted by its natural electrical charge. This provides the dragon with concealment but doesn't interfere with the dragon's senses or attacks in any way."
+      },
+      {
+        "name": "Persuasive Whisper",
+        "type": "Spell-Like",
+        "description": "A mythic blue dragon can expend one use of mythic power to use charm person or suggestion. Its caster level for these abilities is equal to its Hit Dice."
+      },
+      {
+        "name": "Sound Imitation",
+        "type": "Extraordinary",
+        "description": "A very young or older blue dragon can mimic any voice or sound it has heard by making a successful Bluff check against a listener's Sense Motive check."
+      }
+    ],
+    "ecology": "A mythic blue dragon has powers over weaker minds, allowing it to influence events far from its lair. Its magic also influences sand and dust, giving it mastery over the aspects of its desert home.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "dragon-blue-mythic"
+  },
+  {
+    "name": "Dragon, Green, Mythic",
+    "creature_type": "Dragon",
+    "creature_subtype": "air, mythic",
+    "cr": "20",
+    "xp": "307,200",
+    "mr": "8",
+    "alignment": "LE",
+    "size": "Gargantuan",
+    "init": "-1",
+    "senses": "blindsense 60 ft., darkvision 120 ft., low-light vision, greensight; Perception +32",
+    "aura": "frightful presence (270 ft., DC 26)",
+    "languages": "Common, Draconic, Elven, Giant, Sylvan",
+    "ac": "41, touch 5, flat-footed 41 (-1 Dex, +36 natural, -4 size)",
+    "hp": "342 (21d12+206); fast healing 5",
+    "defensive_abilities": "dragon blood (2d6 acid)",
+    "dr": "15/epic and magic",
+    "immune": "acid, dragon traits, paralysis, poison, sleep",
+    "sr": "31",
+    "speed": "40 ft., fly 250 ft. (clumsy), swim 40 ft.",
+    "melee": "bite +30 (4d6+19/18-20 plus grab), 2 claws +30 (2d8+13/18-20), tail slap +28 (2d8+19), 2 wings +28 (2d6+6)",
+    "space": "20 ft.",
+    "reach": "15 ft. (20 ft. with bite)",
+    "special_attacks": "breath weapon (60-ft. cone, 18d6 acid damage, Reflex DC 26 half, usable every 1d4 rounds), crush, delirious breath, dragon fury (2d6 acid), mythic power (8/day, surge +1d10), swallow whole (2d6 bludgeoning and 2d6 acid damage, AC 24, 34 hp), tail sweep (DC 26, 2d6+19)",
+    "base_attack": "+21",
+    "cmb": "+38 (+42 grapple)",
+    "cmd": "47 (51 vs. trip)",
+    "feats": "Alertness, Blinding Critical, Cleave, Critical FocusM, Flyby Attack, Great Cleave, Improved Critical (bite)M, Improved Critical (claws)M, Iron WillM, Multiattack, Power Attack",
+    "skills": "Fly +9, Knowledge (arcana, local, and naturel) +28, Perception +32, Sense Motive +6, Spellcraft +28, Stealth +11, Survival +28, Swim +45, Use Magic Device +30",
+    "special_qualities": "camouflage, dragon cantrips, trackless step, water breathing, woodland stride",
+    "environment": "temperate forests",
+    "organization": "solitary",
+    "treasure": "triple",
+    "saving_throws": {
+      "fort": "+18",
+      "ref": "+11",
+      "will": "+18"
+    },
+    "ability_scores": {
+      "str": 37,
+      "dex": 8,
+      "con": 23,
+      "int": 18,
+      "wis": 19,
+      "cha": 22
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 21st; concentration +27)\nAt will-_arcane eye_, _charm person_ (DC 17), _entangle_ (DC 17), _plant growth_, _suggestion_ (DC 19)"
+      },
+      {
+        "type": "sorcerer spells known",
+        "text": "(CL 11th; concentration +17)\n5th (5/day)-_polymorph_, _teleport_\n4th (7/day)-_dimension door_, _ice storm_, _scrying_ (DC 20)\n3rd (7/day)-_dispel magic_, _displacement_, _haste_\n2nd (8/day)-_alter self_, _detect thoughts_ (DC 18), _locate object_, _mirror image_, _see invisibility_\n1st (8/day)-_magic missile_, _shield_, _silent image_ (DC 17), _summon monster I_, _ventriloquism_ (DC 17)"
+      }
+    ],
+    "description": "Strange shapes dart about within the acrid fog surrounding this green-scaled dragon, and a large horn rises from its snout.",
+    "special_abilities": [
+      {
+        "name": "Camouflage",
+        "type": "Extraordinary",
+        "description": "The dragon can use Stealth to hide in any sort of natural terrain, even if the terrain does not grant cover or concealment."
+      },
+      {
+        "name": "Delirious Breath",
+        "type": "Supernatural",
+        "description": "Creatures who fail their saves against the dragon's breath weapon are either confused or nauseated for 1 round. The dragon chooses which effect to apply when it uses its breath weapon, and it can use only one effect per breath."
+      },
+      {
+        "name": "Water Breathing",
+        "type": "Extraordinary",
+        "description": "A green dragon can breathe underwater indefinitely and can freely use its breath weapon, spells, and other abilities while submerged."
+      }
+    ],
+    "ecology": "A mythic green dragon embodies the confusion and fear of becoming lost in a strange forest. It stalks its prey with surprising stealth and subterfuge, preferring the taste of terrified, maddened creatures.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "dragon-green-mythic"
+  },
+  {
+    "name": "Dragon, White, Mythic",
+    "creature_type": "Dragon",
+    "creature_subtype": "cold, mythic",
+    "cr": "9",
+    "xp": "6,400",
+    "mr": "3",
+    "alignment": "CE",
+    "size": "Medium",
+    "init": "+6",
+    "senses": "blindsense 60 ft., darkvision 120 ft., low-light vision, snow vision; Perception +15",
+    "languages": "Draconic",
+    "ac": "26, touch 12, flat-footed 24 (+2 Dex, +14 natural)",
+    "hp": "124 (9d12+66)",
+    "defensive_abilities": "dragon blood (1d4 cold)",
+    "dr": "5/epic",
+    "immune": "cold, dragon traits, paralysis, sleep",
+    "weaknesses": "vulnerable to fire",
+    "speed": "60 ft., burrow 30 ft., fly 150 ft. (average), swim 60 ft.",
+    "melee": "bite +15 (1d8+9), 2 claws +15 (1d6+6), 2 wings +10 (1d4+3)",
+    "special_attacks": "breath weapon (30-ft. cone, 8d4 cold damage, Reflex DC 18 half, usable every 1d4 rounds), dragon fury (1d4 cold), ice slick, mythic power (3/day, surge +1d6), power slide, trample (1d6+9, DC 20)",
+    "base_attack": "+9",
+    "cmb": "+15",
+    "cmd": "27 (31 vs. trip)",
+    "feats": "Alertness, Flyby Attack, Improved Initiative, Power AttackM, Vital StrikeM",
+    "skills": "Fly +14, Intimidate +12, Perception +15, Sense Motive +15, Stealth +14, Swim +26",
+    "special_qualities": "ice shape, icewalking",
+    "environment": "cold mountains",
+    "organization": "solitary",
+    "treasure": "triple",
+    "saving_throws": {
+      "fort": "+10",
+      "ref": "+8",
+      "will": "+7"
+    },
+    "ability_scores": {
+      "str": 23,
+      "dex": 14,
+      "con": 19,
+      "int": 10,
+      "wis": 13,
+      "cha": 10
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 9th; concentration +9)\nConstant-_fog cloud_"
+      }
+    ],
+    "description": "This dragon's white, ice-encrusted scales glitter like diamonds as it effortlessly makes its way across the snow.",
+    "special_abilities": [
+      {
+        "name": "Ice Shape",
+        "type": "Supernatural",
+        "description": "A young white dragon can shape ice and snow at will. This ability functions as stone shape, but only targets ice and snow, not stone. A white dragon's caster level for this effect is equal to its Hit Dice."
+      },
+      {
+        "name": "Ice Slick",
+        "type": "Extraordinary",
+        "description": "Ice and slush persists from a mythic juvenile white dragon's breath weapon, coating all surfaces in the area and turning the area into difficult terrain for 1 minute per age category. The dragon can breathe at a location beyond its breath weapon range, coating it in ice and slush, instead of damaging creatures, in a radius equal to half its breath weapon range and at a range of 30 feet per age category (a 15-foot burst up to 120 feet for a mythic juvenile white dragon)."
+      },
+      {
+        "name": "Icewalking",
+        "type": "Extraordinary",
+        "description": "This ability works like the spider climb spell, but the surfaces the dragon climbs must be icy. The dragon can move across icy surfaces without penalty and does not need to make Acrobatics checks to run or charge on ice."
+      },
+      {
+        "name": "Power Slide",
+        "type": "Extraordinary",
+        "description": "If a mythic juvenile white dragon deals trample damage to one or more opponents on ice, snow, frozen tundra, or a similar slippery surface, it can expend one use of mythic power to attempt an awesome blow combat maneuver against each damaged target, as if it had the Awesome Blow monster feat (Bestiary 314)."
+      },
+      {
+        "name": "Snow Vision",
+        "type": "Extraordinary",
+        "description": "A very young white dragon learns to see perfectly well in snowy conditions. A white dragon does not take any penalties on Perception checks while in snow."
+      }
+    ],
+    "ecology": "A mythic white dragon's powers over ice and snow make it a perfect predator for its environment. Its hunger is barely kept in check by its human-level intelligence. It is fond of crashing into enemies and knocking them into ravines so they can be found and eaten later.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-a-d",
+    "anchor": "dragon-white-mythic"
+  },
+  {
+    "name": "Elemental, Air, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "air, elemental, extraplanar, mythic",
+    "cr": "14",
+    "xp": "38,400",
+    "mr": "5",
+    "alignment": "N",
+    "size": "Huge",
+    "init": "+15",
+    "senses": "darkvision 60 ft.; Perception +20",
+    "languages": "Auran",
+    "ac": "33, touch 20, flat-footed 21 (+11 Dex, +1 dodge, +13 natural, -2 size)",
+    "hp": "202 (16d10+114)",
+    "defensive_abilities": "air mastery",
+    "dr": "10/-",
+    "immune": "elemental traits",
+    "speed": "fly 100 ft. (perfect)",
+    "melee": "2 slams +25 (4d8+11 plus grab)",
+    "space": "15 ft.",
+    "reach": "15 ft.",
+    "special_attacks": "create vacuum, elevated ejection, fast swallow, mythic power (5/day, surge +1d8), swallow whole (2d8+9 bludgeoning damage, AC 14, 20 hp, DR 10/-), whirlwind (at will, 10-60 ft. high, 2d8+9 damage, DC 27)",
+    "base_attack": "+16",
+    "cmb": "+27 (+31 grapple)",
+    "cmd": "49",
+    "feats": "Blind-Fight, CleaveM, Combat Reflexes, Dodge, Flyby Attack, Improved InitiativeB, Iron WillM, Mobility, Power Attack, Weapon FinesseB, M",
+    "skills": "Acrobatics +30, Escape Artist +30, Fly +34, Knowledge (planes) +20, Perception +20, Sense Motive +20, Stealth +22",
+    "environment": "any (Plane of Air)",
+    "organization": "solitary, pair, or gang (3-8)",
+    "treasure": "none",
+    "saving_throws": {
+      "fort": "+14",
+      "ref": "+21",
+      "will": "+8"
+    },
+    "ability_scores": {
+      "str": 28,
+      "dex": 33,
+      "con": 18,
+      "int": 12,
+      "wis": 13,
+      "cha": 11
+    },
+    "description": "This living tornado draws in all the air that surrounds it, hurling unrestrained objects as it moves.",
+    "special_abilities": [
+      {
+        "name": "Air Mastery",
+        "type": "Extraordinary",
+        "description": "Airborne creatures take a –1 penalty on attack and damage rolls against a mythic air elemental."
+      },
+      {
+        "name": "Create Vacuum",
+        "type": "Extraordinary",
+        "description": "As a standard action, a mythic elder air elemental can suck the air out of the lungs of creatures it has swallowed or that are trapped in its whirlwind (Fortitude DC 27 negates). Creatures that fail the save take 2d6 points of damage and must attempt Constitution checks each round as if they had run out of breath. An affected character can't speak, use breath weapons, cast spells with verbal components, or do anything else that requires breathing. A trapped creature that succeeds at its save must succeed at a concentration check to cast spells. The air elemental can maintain this vacuum as a move action. If it stops, the trapped or swallowed creatures can breathe again. The save DC is Strength-based."
+      },
+      {
+        "name": "Elevated Ejection",
+        "type": "Extraordinary",
+        "description": "When a mythic air elemental in whirlwind form ejects a trapped creature, it can do so from any point up to the whirlwind's current height, dropping the creature into the whirlwind's space or within the elemental's normal reach. The creature takes falling damage as normal. If the elemental expends one use of mythic power, it can instead throw a trapped creature as if using the uncanny grapple path ability with no grapple check needed."
+      },
+      {
+        "name": "Swallow Whole",
+        "type": "Extraordinary",
+        "description": "A mythic air elemental can use this ability on a creature it has grabbed. If a trapped creature cuts itself free, the hole heals itself closed at the start of the elemental's next turn, allowing it to use swallow whole again."
+      }
+    ],
+    "ecology": "A mythic elder air elemental is pure fury and strength, capable of throwing wooden splinters through stone walls and tearing creatures apart with fists of solid wind. Its greatest speed is within its empty core, able to suffocate enemies in moments.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "elemental-air-mythic"
+  },
+  {
+    "name": "Elemental, Earth, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "earth, elemental, extraplanar, mythic",
+    "cr": "14",
+    "xp": "38,400",
+    "mr": "5",
+    "alignment": "N",
+    "size": "Huge",
+    "init": "-1",
+    "senses": "darkvision 60 ft., tremorsense 60 ft.; Perception +20",
+    "languages": "Terran",
+    "ac": "29, touch 7, flat-footed 29 (-1 Dex, +22 natural, -2 size)",
+    "hp": "218 (16d10+130)",
+    "defensive_abilities": "trap weapon",
+    "dr": "10/-",
+    "immune": "elemental traits",
+    "speed": "20 ft., burrow 20 ft., earth glide",
+    "melee": "2 slams +26 (4d6+18/18-20)",
+    "space": "15 ft.",
+    "reach": "15 ft.",
+    "special_attacks": "earth mastery, mythic power (5/day, surge +1d8), petrify, stun, trample (4d6+18, DC 30)",
+    "base_attack": "+16",
+    "cmb": "+30 (+34 bull rush or overrun, +32 sunder)",
+    "cmd": "41 (43 vs. bull rush, overrun, or sunder)",
+    "feats": "Awesome Blow, CleaveM, Greater Bull Rush, Greater Overrun, Improved Bull RushB, Improved Critical (slam)M, Improved Overrun, Improved Sunder, Power AttackM",
+    "skills": "Appraise +20, Climb +31, Knowledge (dungeoneering) +20, Knowledge (planes) +20, Perception +20, Sense Motive +20, Stealth +10",
+    "special_qualities": "powerful blows (slam)",
+    "environment": "any (Plane of Earth)",
+    "organization": "solitary, pair, or gang (3-8)",
+    "treasure": "none",
+    "saving_throws": {
+      "fort": "+15",
+      "ref": "+4",
+      "will": "+11"
+    },
+    "ability_scores": {
+      "str": 34,
+      "dex": 8,
+      "con": 21,
+      "int": 12,
+      "wis": 13,
+      "cha": 11
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 16th; concentration +16)\nAt will-_stone shape_\n5/day-_transmute mud to rock_ (DC 15)"
+      }
+    ],
+    "description": "This humanoid mountain of stone and earth strides forward on legs like pillars, a vast grove covering its back.",
+    "special_abilities": [
+      {
+        "name": "Earth Mastery",
+        "type": "Extraordinary",
+        "description": "A earth elemental gains a +1 bonus on attack and damage rolls if both it and its foe are touching the ground. If an opponent is airborne or waterborne, the elemental takes a –4 penalty on attack and damage rolls. These modifiers apply to bull rush and overrun maneuvers, whether the elemental is initiating or resisting these kinds of attacks."
+      },
+      {
+        "name": "Petrify",
+        "type": "Supernatural",
+        "description": "If it hits a target with a slam attack, a mythic earth elemental can expend two uses of mythic power to permanently turn that target to stone. If the target succeeds at a DC 23 Fortitude save, it is slowed (as the spell) for 1d6 rounds instead of petrified. The save DC is Constitution-based."
+      },
+      {
+        "name": "Stun",
+        "type": "Extraordinary",
+        "description": "If a mythic earth elemental strikes an opponent with two slams in 1 round, that creature must succeed at a DC 30 Fortitude save or be stunned for 1d6 rounds. The save DC is Strength-based."
+      },
+      {
+        "name": "Trap Weapon",
+        "type": "Extraordinary",
+        "description": "A mythic earth elemental's body traps manufactured weapons that damage it. A manufactured weapon that deals hit point damage to the elemental (after subtracting its DR) is stuck fast unless the wielder succeeds at a DC 30 Reflex save. A creature can spend a standard action to attempt a DC 30 Strength check to remove a stuck weapon. Weapons that deal only bludgeoning damage are immune to this ability. The elemental can release any number of stuck weapons as a free action. The save DC is Strength-based."
+      }
+    ],
+    "ecology": "Infused with the power and wisdom of the deepest, oldest stone, a mythic elder earth elemental is a rocky bulwark against progress and change. They use innate magic and their very bodies to block enemy advances and preserve treasures of the earth.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "elemental-earth-mythic"
+  },
+  {
+    "name": "Elemental, Fire, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "elemental, extraplanar, fire, mythic",
+    "cr": "14",
+    "xp": "38,400",
+    "mr": "5",
+    "alignment": "N",
+    "size": "Huge",
+    "init": "+13",
+    "senses": "darkvision 60 ft.; Perception +20",
+    "aura": "frightful presence (60 ft., DC 18), shroud of flame (15 ft., 2d6 fire, DC 22), smoke cloud (10 ft., DC 22)",
+    "languages": "Ignan",
+    "ac": "32, touch 19, flat-footed 21 (+9 Dex, +2 dodge, +13 natural, -2 size)",
+    "hp": "202 (16d10+114)",
+    "dr": "10/-",
+    "immune": "elemental traits, fire",
+    "weaknesses": "vulnerable to cold",
+    "speed": "60 ft.",
+    "melee": "2 slams +23 (2d8+8 plus burn)",
+    "space": "15 ft.",
+    "reach": "15 ft.",
+    "special_attacks": "blinding blaze, burn (2d10, DC 22), inferno, mythic power (5/day, surge +1d8)",
+    "base_attack": "+16",
+    "cmb": "+26",
+    "cmd": "47",
+    "feats": "Blind-Fight, Combat ReflexesM, DodgeM, Improved InitiativeB, Iron WillM, Lightning Stance, Mobility, Spring Attack, Weapon FinesseB, Wind Stance",
+    "skills": "Acrobatics +28 (+40 when jumping), Climb +27, Escape Artist +28, Intimidate +19, Knowledge (planes) +20, Perception +20, Sense Motive +20",
+    "environment": "any (Plane of Fire)",
+    "organization": "solitary, pair, or gang (3-8)",
+    "treasure": "none",
+    "saving_throws": {
+      "fort": "+14",
+      "ref": "+19",
+      "will": "+8"
+    },
+    "ability_scores": {
+      "str": 26,
+      "dex": 29,
+      "con": 18,
+      "int": 12,
+      "wis": 13,
+      "cha": 11
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 16th; concentration +16)\nAt will-_produce flame_\n5/day-_flame arrow_, _wall of fire_"
+      }
+    ],
+    "description": "This blazing conflagration is vaguely humanoid in shape, its horned visage almost too bright to look upon.",
+    "special_abilities": [
+      {
+        "name": "Blinding Blaze",
+        "type": "Supernatural",
+        "description": "A mythic fire elemental can expend one use of mythic power as a swift action to burn brightly, granting it a blinding gaze attack. This gaze causes permanent blindness and has a range of 60 feet. A creature that succeeds at a DC 22 Fortitude save is instead dazzled for 1 round. Fire elementals are immune to this blindness. The save DC is Constitution-based."
+      },
+      {
+        "name": "Inferno",
+        "type": "Extraordinary",
+        "description": "A mythic fire elemental can expend one use of mythic power as an immediate action to lose its vulnerability to cold for 1 round. During this time, any fire damage it deals ignores fire resistance and fire immunity."
+      },
+      {
+        "name": "Shroud of Flame",
+        "type": "Extraordinary",
+        "description": "Any creature within a mythic fire elemental's reach must succeed at a DC 22 Reflex save at the start of its turn or take 2d6 points of fire damage. The elemental can suppress or reactivate this ability at will as a free action. The save DC is Constitution-based."
+      },
+      {
+        "name": "Smoke Cloud",
+        "type": "Extraordinary",
+        "description": "As a swift action, a mythic fire elemental can create a choking cloud of smoke. This cloud is equivalent to that of pyrotechnics and lasts 1 minute. Fire elementals are immune to the effects of this ability."
+      }
+    ],
+    "ecology": "A mythic elder fire elemental is a living fragment of the original fires at the heart of its home plane. Having learned the patience of a slow burn, it lacks both the recklessness of younger fire elementals and the urge to inspire fear in the hearts of flammable mortals. It enjoys using smoke to scatter opponents so it can chase them down and set them alight.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "elemental-fire-mythic"
+  },
+  {
+    "name": "Elemental, Water, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "elemental, extraplanar, mythic, water",
+    "cr": "14",
+    "xp": "38,400",
+    "mr": "5",
+    "alignment": "N",
+    "size": "Huge",
+    "init": "+6",
+    "senses": "darkvision 60 ft.; Perception +20",
+    "languages": "Aquan",
+    "ac": "30, touch 16, flat-footed 22 (+6 Dex, +2 dodge, +14 natural, -2 size)",
+    "hp": "202 (16d10+114)",
+    "dr": "10/-",
+    "immune": "elemental traits",
+    "speed": "20 ft., swim 90 ft.",
+    "melee": "4 slams +24 (2d10+10/18-20 plus grab)",
+    "space": "15 ft.",
+    "reach": "15 ft.",
+    "special_attacks": "drench, fast swallow, mythic power (5/day, surge +1d8), pressure wave, smother, swallow whole (2d10+10 bludgeoning damage, AC 14, 20 hp, DR 10/-), vortex (at will, 10-60 ft., 2d10+10 damage, DC 28), water mastery",
+    "base_attack": "+16",
+    "cmb": "+28 (+30 bull rush or sunder, +32 grapple)",
+    "cmd": "48 (50 vs. bull rush or sunder)",
+    "feats": "Cleave, DodgeM, Great Cleave, Improved Bull Rush, Improved Critical (slam)M, Improved Sunder, Lightning Reflexes, Power AttackM",
+    "skills": "Acrobatics +25, Escape Artist +25, Knowledge (planes) +20, Perception +20, Sense Motive +20, Stealth +17, Swim +37.",
+    "environment": "any (Plane of Water)",
+    "organization": "solitary, pair, or gang (3-8)",
+    "treasure": "none",
+    "saving_throws": {
+      "fort": "+14",
+      "ref": "+18",
+      "will": "+6"
+    },
+    "ability_scores": {
+      "str": 30,
+      "dex": 22,
+      "con": 19,
+      "int": 12,
+      "wis": 13,
+      "cha": 11
+    },
+    "description": "Thousands of gallons of water rise up to become a tentacled face, a bulbous body, and four long tentacular appendages.",
+    "special_abilities": [
+      {
+        "name": "Drench",
+        "type": "Extraordinary",
+        "description": "The elemental's touch puts out nonmagical flames of Large size or smaller. The creature can dispel magical fire it touches as dispel magic (caster level 16th)."
+      },
+      {
+        "name": "Pressure Wave",
+        "type": "Supernatural",
+        "description": "A mythic water elemental can expend one use of mythic power to create a 60-foot-radius bust of pressurized water. Creatures in the area must attempt a DC 22 Fort save. Success means the creature is sickened for 1d4 rounds; failure means the creature is nauseated for 1d4 rounds and sickened for 1d4 rounds after that. If the elemental expends two uses of mythic power, creatures nauseated by this ability also take slam damage. Creatures with the aquatic or water subtypes are immune to this ability. The save DC is Constitution-based."
+      },
+      {
+        "name": "Swallow Whole",
+        "type": "Extraordinary",
+        "description": "The elemental can use this ability on a creature it has grabbed. If a trapped creature cuts itself free, the hole heals itself closed at the start of the elemental's next turn, allowing it to use swallow whole again."
+      },
+      {
+        "name": "Vortex",
+        "type": "Supernatural",
+        "description": "A water elemental can create a whirlpool as a standard action, at will (as a whirlwind, but only underwater and cannot leave the water)."
+      },
+      {
+        "name": "Water Mastery",
+        "type": "Extraordinary",
+        "description": "If a water elemental and its opponent are touching water, the elemental gains a +1 bonus on attack rolls, damage rolls, and bull rush and overrun combat maneuver checks. If it or the opponent are touching the ground, the elemental takes a –4 penalty on attack rolls, on damage rolls, and to its CMD to resist bull rush and overrun attempts."
+      }
+    ],
+    "ecology": "A mythic water elemental comes from the unknowable depths of its home plane, predating the current civilizations and gods. A witness to ancient and bizarre acts of life-creation, it is unconcerned about the interests of mortal creatures.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "elemental-water-mythic"
+  },
+  {
+    "name": "Ettin, Mythic",
+    "creature_type": "Humanoid",
+    "creature_subtype": "giant, mythic",
+    "cr": "8",
+    "xp": "4,800",
+    "mr": "3",
+    "alignment": "CE",
+    "size": "Large",
+    "init": "+3",
+    "senses": "low-light vision; Perception +12",
+    "aura": "stench (DC 17, 10 rounds)",
+    "languages": "pidgin of Giant, Goblin, and Orc",
+    "ac": "22, touch 8, flat-footed 22 (+3 armor, -1 Dex, +11 natural, -1 size)",
+    "hp": "89 (10d8+44)",
+    "defensive_abilities": "two brains",
+    "dr": "5/epic",
+    "speed": "40 ft.",
+    "melee": "2 flails +13/+13 (2d6+7)",
+    "ranged": "2 javelins +5 (1d8+7)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "mythic power (3/day, surge +1d6), powerful charge (flail, 4d6+10), superior two-weapon fighting",
+    "base_attack": "+7",
+    "cmb": "+15 (+17 overrun)",
+    "cmd": "24",
+    "feats": "CleaveM, Improved Initiative, Improved Overrun, Iron Will, Power AttackM",
+    "skills": "Handle Animal +8, Perception +12",
+    "racial_modifiers": "+4 Perception",
+    "environment": "cold hills",
+    "organization": "solitary, pair, gang (3-6), troupe (1-2 plus 1-2 brown bears), band (3-6 plus 1-2 brown bears), or colony (3-6 plus 1-2 brown bears and 7-12 orcs or 9-16 goblins)",
+    "treasure": "standard (studded leather, 2 flails, 4 javelins, other treasure)",
+    "saving_throws": {
+      "fort": "+9",
+      "ref": "+2",
+      "will": "+5"
+    },
+    "ability_scores": {
+      "str": 25,
+      "dex": 8,
+      "con": 15,
+      "int": 6,
+      "wis": 10,
+      "cha": 11
+    },
+    "description": "Flies buzz around this bestial, two-headed giant, and maggots squirm in the folds of its skin.",
+    "special_abilities": [
+      {
+        "name": "Two Brains",
+        "type": "Extraordinary",
+        "description": "Anytime a mythic ettin attempts a Will saving throw, it rolls twice and uses the better result."
+      }
+    ],
+    "ecology": "A mythic ettin is descended from a sordid lineage of mythic hill giants, mythic stone giants, and at least one mythic orc. Angrier, filthier, and stronger than other ettins, it is a leader of its kind, and is better at keeping a band or colony together for months or years.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "ettin-mythic"
+  },
+  {
+    "name": "Gargoyle, Mythic",
+    "creature_type": "Monstrous Humanoid",
+    "creature_subtype": "earth, mythic",
+    "cr": "5",
+    "xp": "1,600",
+    "mr": "2",
+    "alignment": "CE",
+    "size": "Medium",
+    "init": "+6",
+    "senses": "darkvision 60 ft.; Perception +5",
+    "languages": "Common, Terran",
+    "ac": "18, touch 12, flat-footed 16 (+2 Dex, +6 natural)",
+    "hp": "62 (5d10+35)",
+    "dr": "10/epic and magic",
+    "speed": "40 ft., fly 60 ft. (average)",
+    "melee": "bite +8 (1d4+3), 2 claws +8 (1d6+3), gore +8 (1d4+3)",
+    "special_attacks": "breath weapon (60-ft. line, 6d6 acid damage, Reflex DC 15 half, usable every 1d4 rounds), mythic power (2/day, surge +1d6)",
+    "base_attack": "+5",
+    "cmb": "+8",
+    "cmd": "20",
+    "feats": "Improved Initiative, Iron WillM, Skill Focus (Fly)",
+    "skills": "Fly +12, Perception +5, Stealth +11 (+17 +6 in stony environs)",
+    "racial_modifiers": "+2 Stealth (+8 +6 in stony environs)",
+    "special_qualities": "freeze, opportunistic movement, possess statue",
+    "environment": "any",
+    "organization": "solitary, pair, or wing (3-12)",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+4",
+      "ref": "+6",
+      "will": "+6"
+    },
+    "ability_scores": {
+      "str": 17,
+      "dex": 14,
+      "con": 16,
+      "int": 6,
+      "wis": 11,
+      "cha": 7
+    },
+    "description": "This living stone statue takes the shape of a horned and winged humanoid, and green acid drips from its mouth.",
+    "special_abilities": [
+      {
+        "name": "Freeze",
+        "type": "Extraordinary",
+        "description": "A gargoyle can hold itself so still it appears to be a statue. A gargoyle that uses freeze can take 20 on its Stealth check to hide in plain sight as a stone statue."
+      },
+      {
+        "name": "Opportunistic Movement",
+        "type": "Extraordinary",
+        "description": "A mythic gargoyle can rapidly move to take advantage of an opponent's weakened defenses. When an opponent within 30 feet takes an action that provokes an attack of opportunity, as an immediate action the mythic gargoyle can expend one use of mythic power to move up to 40 feet, ending its movement next to the creature that provoked the attack of opportunity and making an attack of opportunity against that creature. The gargoyle's movement from this ability doesn't provoke attacks of opportunity."
+      },
+      {
+        "name": "Possess Statue",
+        "type": "Supernatural",
+        "description": "A mythic gargoyle can expend one use of mythic power to possess and animate a Medium stone statue within 100 feet. The possessed statue functions as a non-mythic gargoyle and lasts as long as the statue is in range and the gargoyle concentrates. When using this ability, the gargoyle's actual body is immobile (as if using its freeze ability) and helpless. It can stop using this ability as a move action. If the statue is destroyed, the gargoyle's life force returns to its own body."
+      }
+    ],
+    "ecology": "A mythic gargoyle is a king or queen among its kind, usually gaining its power from an earth deity, a mythic gem embedded in its chest, or centuries of exposure to powerful magic. It has a distinct appearance, and other members of its wing slowly shift to match its look.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "gargoyle-mythic"
+  },
+  {
+    "name": "Giant, Fire, Mythic",
+    "creature_type": "Humanoid",
+    "creature_subtype": "fire, giant, mythic",
+    "cr": "12",
+    "xp": "19,200",
+    "mr": "5",
+    "alignment": "LE",
+    "size": "Large",
+    "init": "-1",
+    "senses": "low-light vision; Perception +14",
+    "aura": "choking ash (10 ft., DC 23)",
+    "languages": "Common, Giant",
+    "ac": "29, touch 8, flat-footed 29 (+8 armor, -1 Dex, +13 natural, -1 size)",
+    "hp": "197 (15d8+130)",
+    "defensive_abilities": "backlash, rock catching",
+    "dr": "10/epic",
+    "immune": "fire",
+    "weaknesses": "vulnerable to cold",
+    "speed": "30 ft. (40 ft. base)",
+    "melee": "greatsword +22/+17/+12 (3d6+16/19-20 plus 4d6 fire) or 2 slams +21 (1d6+11 plus 4d6 fire)",
+    "ranged": "rock +10 (1d8+16 plus 4d6 fire)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "fire vortex, lava weapons, precision, mythic power (5/day, surge +1d8), rock throwing (120 ft.)",
+    "base_attack": "+11",
+    "cmb": "+23 (+25 overrun or sunder)",
+    "cmd": "34 (36 vs. overrun or sunder)",
+    "feats": "CleaveM, Great Cleave, Improved Overrun, Improved Sunder, Iron WillM, Martial Weapon Proficiency (greatsword), Power AttackM, Weapon Focus (greatsword)",
+    "skills": "Climb +15, Craft (any one) +8, Intimidate +11, Perception +14",
+    "environment": "warm mountains",
+    "organization": "solitary, gang (2-5), band (6-12 plus 35% noncombatants and 1 adept or cleric of 1st-2nd level), raiding party (6-12 plus 1 adept or sorcerer of 3rd-5th level, 2-5 hell hounds, and 2-3 trolls or ettins), or tribe (20-30 plus 1 adept, cleric, or sorcerer of 6th-7th level; 1 fighter or ranger of 8th-9th level as king; and 17-38 hell hounds, 12-22 trolls, 7-12 ettins, and 1-2 young red dragons)",
+    "treasure": "standard (half-plate, greatsword, other treasure)",
+    "saving_throws": {
+      "fort": "+15",
+      "ref": "+4",
+      "will": "+9"
+    },
+    "ability_scores": {
+      "str": 33,
+      "dex": 9,
+      "con": 23,
+      "int": 10,
+      "wis": 14,
+      "cha": 10
+    },
+    "description": "This giant's hair, beard, and skin are made of lava, and its armor and weapon glow with a dull heat.",
+    "special_abilities": [
+      {
+        "name": "Choking Ash",
+        "type": "Supernatural",
+        "description": "Any creature that starts its turn in the giant's aura is nauseated for 1 round (Fortitude DC 23 negates). The ash provides the giant with 50% concealment against ranged attacks. Strong wind or fire-quenching magic disperse it for 1d4 rounds. The save DC is Constitution-based."
+      },
+      {
+        "name": "Fire Vortex",
+        "type": "Supernatural",
+        "description": "A mythic fire giant can expend one use of mythic power to create a vortex of fire within 30 feet. The vortex is 5 feet wide at its base, 15 feet wide at the top, and 30 feet tall. Any creature starting its turn adjacent to the vortex takes 6d6 points of fire damage, and any creature passing through it takes 15d6 fire damage. A successful DC 23 Reflex saving throw halves this damage. The fire giant can move the vortex up to 20 feet as a move action. If the vortex moves through a creature, that creature must succeed at a saving throw against the vortex to avoid taking damage. The vortex lasts for 5 rounds. The save DC is Constitution-based."
+      },
+      {
+        "name": "Lava Weapons",
+        "type": "Supernatural",
+        "description": "All melee and ranged attacks made by the fire giant deal an additional 4d6 points of fire damage. This ability replaces the heated rock ability of non-mythic fire giants."
+      }
+    ],
+    "ecology": "A mythic fire giant burns like the heart of a volcano. Wielding weapons of flame and ash, it brands enemies with its fury and strength.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "giant-fire-mythic"
+  },
+  {
+    "name": "Giant, Hill, Mythic",
+    "creature_type": "Humanoid",
+    "creature_subtype": "giant, mythic",
+    "cr": "9",
+    "xp": "6,400",
+    "mr": "3",
+    "alignment": "CE",
+    "size": "Large",
+    "init": "-1",
+    "senses": "low-light vision; Perception +6",
+    "languages": "Giant",
+    "ac": "24, touch 8, flat-footed 24 (+4 armor, -1 Dex, +12 natural, -1 size)",
+    "hp": "119 (10d8+74)",
+    "defensive_abilities": "dense mind, rock catching",
+    "dr": "5/epic",
+    "speed": "30 ft. (40 ft. base)",
+    "melee": "greatclub +16/+11 (2d8+12 plus trip) or 2 slams +14 (1d8+8)",
+    "ranged": "rock +6 (1d8+12)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "ground pound, mythic power (3/day, surge +1d6), rock throwing (120 ft.), trip (greatclub)",
+    "base_attack": "+7",
+    "cmb": "+16",
+    "cmd": "25",
+    "feats": "CleaveM, Intimidating Prowess, Martial Weapon Proficiency (greatclub), Power Attack, Weapon Focus (greatclub)M",
+    "skills": "Climb +11, Intimidate +13, Perception +6",
+    "special_qualities": "earth bond",
+    "environment": "temperate hills",
+    "organization": "solitary, gang (2-5), band (6-8), raiding party (9-12 plus 1d4 dire wolves), or tribe (13-30 plus 35% noncombatants plus 1 barbarian or fighter chief of 4th-6th level, 11-16 dire wolves, 1-4 ogres, and 13-20 orc slaves)",
+    "treasure": "standard (hide armor, greatclub, other treasure)",
+    "saving_throws": {
+      "fort": "+12",
+      "ref": "+2",
+      "will": "+3"
+    },
+    "ability_scores": {
+      "str": 27,
+      "dex": 8,
+      "con": 21,
+      "int": 8,
+      "wis": 10,
+      "cha": 7
+    },
+    "description": "Like barnacles made of rock, stone growths encrust the feet of this thick-bodied giant.",
+    "special_abilities": [
+      {
+        "name": "Dense Mind",
+        "type": "Extraordinary",
+        "description": "If a mythic hill giant fails its saving throw against a hostile mind-affecting effect, at the start of its turn it automatically expends one use of mythic power (if it has any) as a free action to reroll its saving throw against the effect. It rerolls for each ongoing mind-affecting effect each turn."
+      },
+      {
+        "name": "Earth Bond",
+        "type": "Extraordinary",
+        "description": "A mythic hill giant gains a +2 bonus on attack rolls, weapon damage rolls, and saves while touching the ground (including a stone or earthen floor in a building). As a standard action, a hill giant touching the ground can expend one use of mythic power to rejuvenate itself, gaining the benefits of cure critical wounds and restoration."
+      },
+      {
+        "name": "Ground Pound",
+        "type": "Extraordinary",
+        "description": "As a standard action, a mythic hill giant can expend one use of mythic power and hit the ground with a bludgeoning weapon. Choose one intersection within reach; creatures touching the ground within a 20-foot burst centered on that intersection take double the damage normally dealt by that bludgeoning weapon (Reflex DC 23 for half). Creatures that fail their saves are knocked prone and moved 5 feet directly away from chosen intersection. This ability has no effect on creatures with the earth bond ability. The save DC is Strength-based."
+      }
+    ],
+    "ecology": "A mythic hill giant is a relic from an earlier age, smarter than its degenerate kin and gifted with magic of stone and earth. Some seek to rule, creating tribes with their non-mythic kin and using smaller beings as serfs. Others prefer lives of solitude, intolerant of all other creatures.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "giant-hill-mythic"
+  },
+  {
+    "name": "Golem, Flesh",
+    "creature_type": "Construct",
+    "creature_subtype": "mythic",
+    "cr": "9",
+    "mr": "3",
+    "alignment": "N",
+    "size": "Large",
+    "init": "-1",
+    "senses": "darkvision 60 ft., low-light vision; Perception +10",
+    "languages": "none",
+    "ac": "23, touch 8, flat-footed 23 (-1 Dex, +15 natural, -1 size)",
+    "hp": "145 (10d10+90); fast healing 5",
+    "dr": "5/adamantine and epic",
+    "immune": "construct traits, magic",
+    "speed": "30 ft.",
+    "melee": "2 slams +16 (2d8+6 plus 1d10 electricity plus sparking slams)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "berserk, greater rage (10 rounds/day), mythic brawler, mythic power (3/day, surge +1d6)",
+    "base_attack": "+10",
+    "cmb": "+17",
+    "cmd": "26",
+    "feats": "Blind-Fight, Cleave, Power AttackM, ToughnessM, Weapon Focus (slam)",
+    "skills": "Perception +10",
+    "npc_class_levels": "xp 6,400",
+    "environment": "any",
+    "organization": "solitary or gang (2-4)",
+    "treasure": "none",
+    "saving_throws": {
+      "fort": "+3",
+      "ref": "+2",
+      "will": "+3"
+    },
+    "ability_scores": {
+      "str": 22,
+      "dex": 9,
+      "con": "-",
+      "int": 6,
+      "wis": 11,
+      "cha": 1
+    },
+    "description": "Electricity constantly arcs between the bolts and rivets that hold this amalgamated creature's flesh together.",
+    "special_abilities": [
+      {
+        "name": "Berserk",
+        "type": "Extraordinary",
+        "description": "When a mythic flesh golem enters combat, there is a cumulative 1% chance each round that the golem goes berserk. A berserk golem attacks the nearest living creature or smashes some object smaller than itself if no creature is within reach, then moves on to spread more destruction. If the golem's creator is within 60 feet and succeeds at a DC 20 Charisma check, she regains control of the golem by speaking firmly and persuasively to it. If the golem is inactive for 1 minute, its berserk chance resets to 0%."
+      },
+      {
+        "name": "Immunity to Magic",
+        "type": "Extraordinary",
+        "description": "A mythic flesh golem is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against the creature, as noted below."
+      }
+    ],
+    "ecology": "- A mythic magical attack that deals cold or fire damage slows a mythic flesh golem (as the _slow_ spell) for 2d6 rounds (no save).\n- A magical attack that deals electricity damage (other than the golem's own sparking slam) ends any slow effect on the golem and heals 1 point of damage for every 3 points of damage the attack would otherwise deal; (the golem gets no save against these attacks). If the amount of healing would cause the golem to exceed its full normal hit points, it gains any excess as temporary hit points.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "golem-flesh"
+  },
+  {
+    "name": "Griffon, Mythic",
+    "creature_type": "Magical Beast",
+    "creature_subtype": "mythic",
+    "cr": "5",
+    "xp": "1,600",
+    "mr": "2",
+    "alignment": "N",
+    "size": "Large",
+    "init": "+2",
+    "senses": "darkvision 60 ft., low-light vision, scent; Perception +12",
+    "languages": "Common (cannot speak)",
+    "ac": "19, touch 11, flat-footed 17 (+2 Dex, +8 natural, -1 size)",
+    "hp": "62 (5d10+35)",
+    "dr": "5/epic",
+    "speed": "30 ft., fly 100 ft. (average)",
+    "melee": "bite +8 (1d6+4 plus grab), 2 talons +10 (1d6+4)",
+    "space": "10 ft.",
+    "reach": "5 ft.",
+    "special_attacks": "mythic power (2/day, surge +1d6), pounce, power dive, rake (2 claws +8, 1d4+4)",
+    "base_attack": "+5",
+    "cmb": "+10 (+14 grapple)",
+    "cmd": "22 (26 vs. trip)",
+    "feats": "Flyby AttackB, Iron Will, Skill Focus (Perception), Weapon Focus (talons)M",
+    "skills": "Acrobatics +10, Fly +6, Perception +12",
+    "racial_modifiers": "+4 Acrobatics, +4 Perception",
+    "environment": "temperate hills",
+    "organization": "solitary, pair, or pride (6-10)",
+    "treasure": "incidental",
+    "saving_throws": {
+      "fort": "+7",
+      "ref": "+6",
+      "will": "+4"
+    },
+    "ability_scores": {
+      "str": 18,
+      "dex": 15,
+      "con": 16,
+      "int": 5,
+      "wis": 13,
+      "cha": 8
+    },
+    "description": "This majestic beast combines the features of a sleek black eagle and the strong, lean musculature of a panther.",
+    "special_abilities": [
+      {
+        "name": "Power Dive",
+        "type": "Extraordinary",
+        "description": "A flying mythic griffon can move up to four times its speed when it charges. If its charge begins 40 or more feet above its target, its first attack deals double damage. It must be flying downward at an angle of 45 degrees or steeper to use this ability."
+      }
+    ],
+    "ecology": "A mythic griffon is a superior specimen—perhaps augmented by magic, blessed by a nature goddess, or the descendant of an exceptional line of mighty griffons dating back to the first of its kind. Stronger and faster than other griffons, it is aware of its superiority (even though it is no more intelligent than a non-mythic griffon) and will only consent to a truly heroic rider who respects it as an equal rather than as a mere steed.\n\nIf approached by a suitable rider, a mythic griffon is no more difficult to train than a non-mythic griffon. The eggs of a mythic griffon usually sell for twice as much as those of a common griffon, though there is no way to tell if a particular hatchling is mythic until it is several weeks or months old. Mythic griffons are extremely protective of their mates, eggs, and offspring, and may spend the rest of their lives in the search for vengeance against thieves or murderers—even working with lesser beings as allies or riders.\n\nA mythic griffon who cannot find a suitable griffon mate may consort with unicorns, awakened horses, or mythic horses or unicorns. The offspring of such unions is usually a hippogriff, but in rare cases is a mythic hippogriff. Because of prejudice against a hippogriff's animal-level intelligence, a mythic griffon usually leaves its offspring once they are grown.\n\nA mythic griffon can carry up to 400 pounds as a light load, 800 pounds as a medium load, and 1,200 pounds as a heavy load.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "griffon-mythic"
+  },
+  {
+    "name": "Hell Hound, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "evil, extraplanar, fire, lawful, mythic",
+    "cr": "4",
+    "xp": "1,200",
+    "mr": "1",
+    "alignment": "LE",
+    "size": "Medium",
+    "init": "+5",
+    "senses": "darkvision 60 ft., scent; Perception +8",
+    "languages": "Infernal (can't speak)",
+    "ac": "17, touch 11, flat-footed 16 (+1 Dex, +6 natural)",
+    "hp": "47 (5d10+20)",
+    "dr": "5/epic",
+    "immune": "fire",
+    "weaknesses": "vulnerable to cold",
+    "speed": "40 ft.",
+    "melee": "bite +9 (2d6+3 plus burn)",
+    "special_attacks": "breath weapon (10-ft. cone, 2d6 fire plus clinging flames, Reflex DC 14 half, usable every 1d4 rounds), burn (1d6, DC 14), mythic power (1/day, surge +1d6)",
+    "base_attack": "+5",
+    "cmb": "+7",
+    "cmd": "18 (22 vs. trip)",
+    "feats": "Improved Initiative, Run, Weapon Focus (bite)M",
+    "skills": "Acrobatics +9 (+13 when jumping), Perception +8, Stealth +14, Survival +8",
+    "racial_modifiers": "+5 Stealth",
+    "environment": "any (Hell)",
+    "organization": "solitary, pair, or pack (3-12)",
+    "treasure": "incidental",
+    "saving_throws": {
+      "fort": "+6",
+      "ref": "+5",
+      "will": "+1"
+    },
+    "ability_scores": {
+      "str": 15,
+      "dex": 13,
+      "con": 15,
+      "int": 6,
+      "wis": 10,
+      "cha": 6
+    },
+    "special_abilities": [
+      {
+        "name": "Clinging Flames",
+        "type": "Extraordinary",
+        "description": "A creature that takes damage from a mythic hell hound's breath weapon also catches on fire (using the save DC for its burn ability)."
+      }
+    ],
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "hell-hound-mythic"
+  },
+  {
+    "name": "Hydra, Mythic",
+    "creature_type": "Magical Beast",
+    "creature_subtype": "mythic",
+    "cr": "9",
+    "xp": "6,400",
+    "mr": "3",
+    "alignment": "N",
+    "size": "Huge",
+    "init": "+1/-19, dual initiative",
+    "senses": "darkvision 60 ft., low-light vision, scent; Perception +12",
+    "ac": "20, touch 9, flat-footed 19 (+1 Dex, +11 natural, -2 size)",
+    "hp": "117 (7d10+79); fast healing 7",
+    "dr": "5/epic",
+    "speed": "40 ft., swim 40 ft.",
+    "melee": "7 bites +8 (1d8+3 plus bleed)",
+    "space": "15 ft.",
+    "reach": "15 ft.",
+    "special_attacks": "bleed (1), mythic power (3/day, surge +1d6), pounce, push (bite, 10 ft.)",
+    "base_attack": "+7",
+    "cmb": "+12",
+    "cmd": "23 (can't be tripped)",
+    "feats": "Combat ReflexesM, Iron Will, Lightning Reflexes, ToughnessM",
+    "skills": "Perception +12, Swim +11",
+    "racial_modifiers": "+2 Perception",
+    "special_qualities": "hydra traits, regenerate head",
+    "environment": "temperate marshes",
+    "organization": "solitary",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+10",
+      "ref": "+8",
+      "will": "+4"
+    },
+    "ability_scores": {
+      "str": 17,
+      "dex": 12,
+      "con": 20,
+      "int": 2,
+      "wis": 11,
+      "cha": 9
+    },
+    "description": "This seven-headed serpent has serrated fangs, and moves with incredible speed despite its massive bulk.",
+    "special_abilities": [
+      {
+        "name": "Fast Healing",
+        "type": "Extraordinary",
+        "description": "A mythic hydra's fast healing ability is equal to its current number of heads (minimum fast healing 5). This fast healing applies only to damage dealt to the hydra's body."
+      },
+      {
+        "name": "Hydra Traits",
+        "type": "Extraordinary",
+        "description": "A mythic hydra can be killed by severing all of its heads or slaying its body. Any attack that is not an attempt to sever a head affects the body, including area attacks or attacks that cause piercing or bludgeoning damage. To sever a head, an opponent must make a sunder attempt with a slashing weapon targeting a head. A head is considered a separate weapon with hardness 0 and hit points equal to the hydra's Hit Dice. To sever a head, an opponent must deal enough damage to reduce the head's hit points to 0 or fewer. Severing a head deals damage to the hydra's body equal to the hydra's current Hit Dice. A hydra can't attack with a severed head, but takes no other penalties."
+      },
+      {
+        "name": "Regenerate Head",
+        "type": "Extraordinary",
+        "description": "When a mythic hydra's head is destroyed, two heads regrow in 1d4 rounds. A mythic hydra can't have more than twice its original number of heads at any one time. To prevent new heads from growing, at least 5 points of acid or fire damage must be dealt to the stump (a touch attack to hit) before they appear. Acid or fire damage from area attacks can affect stumps and the body simultaneously. A hydra doesn't die from losing heads until all its heads are cut off and the stumps are seared by acid or fire."
+      }
+    ],
+    "ecology": "A mythic hydra is a deadly combination of bites, lunges, speed, and durability. Descended from the very first of its kind, it may run wild. Or created whole by some divine agent, it could be placed as a guardian of a sacred site or a portal to the underworld. Some mythic hydras are reputed to have poisonous breath and blood, or to be so toxic that they corrupt the ground they crawl upon.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "hydra-mythic"
+  },
+  {
+    "name": "Lamia, Mythic",
+    "creature_type": "Monstrous Humanoid",
+    "creature_subtype": "mythic, shapechanger",
+    "cr": "7",
+    "xp": "3,200",
+    "mr": "3",
+    "alignment": "CE",
+    "size": "Large",
+    "init": "+3",
+    "senses": "darkvision 60 ft., low-light vision; Perception +15",
+    "aura": "seduction (DC 16)",
+    "languages": "Abyssal, Common",
+    "ac": "24, touch 14, flat-footed 19 (+3 Dex, +2 dodge, +10 natural, -1 size)",
+    "hp": "97 (9d10+48)",
+    "dr": "5/epic",
+    "speed": "60 ft.",
+    "melee": "+1 scimitar +13/+8 (1d6+5/18-20), 2 claws +12 (1d4+2), touch +7 (1d4 Wisdom drain)",
+    "space": "10 ft.",
+    "reach": "5 ft.",
+    "special_attacks": "mythic power (3/day, surge +1d6), pounce, Wisdom drain",
+    "base_attack": "+9",
+    "cmb": "+14",
+    "cmd": "28 (32 vs. trip)",
+    "feats": "DodgeM, Great Fortitude, Iron Will, Mobility, Spring AttackM",
+    "skills": "Bluff +10, Diplomacy +5, Disguise +7, Intimidate +11, Knowledge (religion) +4, Perception +15, Stealth +15, Survival +12",
+    "racial_modifiers": "+4 Bluff, +4 Stealth",
+    "special_qualities": "change shape (giant constrictor snake, lamia matriarch, or lion; polymorph), undersized weapons",
+    "environment": "temperate desert",
+    "organization": "solitary, pair, or cult (3-12)",
+    "treasure": "double (+1 scimitar, other treasure)",
+    "saving_throws": {
+      "fort": "+7",
+      "ref": "+9",
+      "will": "+11"
+    },
+    "ability_scores": {
+      "str": 18,
+      "dex": 16,
+      "con": 14,
+      "int": 13,
+      "wis": 17,
+      "cha": 15
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 9th; concentration +11)\nAt will-_disguise self_, _ventriloquism_\n3/day-_charm monster_ (DC 16), _major image_ (DC 15), _mirror image_, _suggestion_ (DC 15)\n1/day-_deep slumber_ (DC 15)"
+      },
+      {
+        "type": "sorcerer spells known",
+        "text": "(CL 6th; concentration +8)\n3rd (3/day)-_haste_\n2nd (6/day)-_death knell_ (DC 14), _invisibility_\n1st (7/day)-_cure light wounds_, _divine favor_, _mage armor_, _magic missile_\n0 (at will)-_dancing lights_, _daze_ (DC 12), _detect magic_, _ghost sound_ (DC 12), _mage hand_, _mending_, _prestidigitation_"
+      }
+    ],
+    "description": "This creature has the head and upper body of a beautiful woman, the lower body of a lion, and long, serpentine tail.",
+    "special_abilities": [
+      {
+        "name": "Aura of Seduction",
+        "type": "Supernatural",
+        "description": "Any creature within 30 feet of a mythic lamia must succeed at a DC 16 Will save or become fascinated. A creature that succeeds at this save is immune to the lamia's aura for 24 hours. This is a mind-affecting effect. The save DC is Charisma-based."
+      },
+      {
+        "name": "Spells",
+        "type": null,
+        "description": "A mythic lamia casts spells as a 6th-level sorcerer, and can cast spells from the cleric list as well as those normally available to a sorcerer. Cleric spells are considered arcane spells for a mythic lamia."
+      },
+      {
+        "name": "Wisdom Drain",
+        "type": "Supernatural",
+        "description": "A lamia drains 1d4 points of Wisdom each time she hits with her melee touch attack. (Unlike with other kinds of ability drain attacks, a lamia does not heal any damage when she uses her Wisdom drain.) Lamias try to use this power early in an encounter to make foes more susceptible to charm monster and suggestion."
+      }
+    ],
+    "ecology": "A mythic lamia dabbled in dark pacts or strange magic in an attempt to break the ancient curse that gives her a monstrous form, but instead gained the ability to change her shape as well as other magical abilities. Impressed by her progress but angered by her lack of complete success, she continues her research and plotting.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "lamia-mythic"
+  },
+  {
+    "name": "Lich, Mythic",
+    "creature_type": "Undead",
+    "creature_subtype": "augmented humanoid, human, mythic",
+    "cr": "17",
+    "xp": "102,400",
+    "mr": "7",
+    "alignment": "LE",
+    "size": "Medium",
+    "init": "+13M",
+    "senses": "darkvision 60 ft., spell perception; Perception +29",
+    "aura": "fear (60 ft., DC 28)",
+    "languages": "Abyssal, Common",
+    "ac": "36, touch 14, flat-footed 34 (+7 armor, +2 deflection, +2 Dex, +15 natural)",
+    "hp": "209 (13d8+147)",
+    "defensive_abilities": "channel resistance +8, creeping paralysis",
+    "dr": "15/bludgeoning and epic and magic",
+    "immune": "cold, electricity, undead traits",
+    "sr": "32",
+    "speed": "30 ft.",
+    "melee": "+1 heavy mace +9/+4 (1d8), touch +3 (1d8+6 plus paralyzing touch)",
+    "special_attacks": "channel negative energy 10/day (DC 23, 7d6), hand of the acolyte (11/day), inspired spell, mythic power (7/day, surge +1d10), mythic spells 2/day, paralyzing touch (DC 28), scythe of evil (6 rounds, 2/day)",
+    "base_attack": "+9",
+    "cmb": "+8",
+    "cmd": "22",
+    "feats": "Combat Casting, Craft Wondrous Item, Extra Channel, Improved ChannelM, Improved InitiativeM, Iron Will, Mythic Spell LoreB, Spell Focus (necromancy)M, ToughnessM",
+    "skills": "Heal +16, Intimidate +18, Knowledge (arcana, religion) +18, Perception +29, Sense Motive +27, Spellcraft +26, Stealth +9",
+    "racial_modifiers": "+8 Perception, +8 Sense Motive, +8 Spellcraft, +8 Stealth",
+    "special_qualities": "mythic phylactery, rejuvenation",
+    "environment": "any",
+    "organization": "solitary",
+    "treasure": "NPC gear (potions of invisibility [2], +3 chain shirt, +1 heavy mace, amulet of natural armor +3, belt of incredible dexterity +2, cloak of resistance +3, headband of mental prowess +4 [Wis, Cha], ring of protection +2, other treasure)",
+    "saving_throws": {
+      "fort": "+16",
+      "ref": "+9",
+      "will": "+21"
+    },
+    "ability_scores": {
+      "str": 8,
+      "dex": 14,
+      "con": "-",
+      "int": 15,
+      "wis": 26,
+      "cha": 20
+    },
+    "spellcasting": [
+      {
+        "type": "domain spell-like abilities",
+        "text": "(CL 13th; concentration +21)\n11/day-touch of evil (6 rounds)\n2/day-dispelling touch"
+      },
+      {
+        "type": "cleric spells prepared",
+        "text": "(CL 13th; concentration +21)\n7th-_blasphemy_ (D) (DC 25), _destruction_ (DC 27), _ethereal jaunt_\n6th-_antimagic field_ (D), _blade barrier_ (M) (DC 24), _harm_ (M) (2, DC 26)\n5th-_dispel good_ (D), _flame strike_ (M) (DC 23), _greater command_ (DC 23), _slay living_ (2, DC 25)\n4th-_chaos hammer_ (M) (DC 22), _freedom of movement_, _poison_ (DC 24), _spell immunity_, _unholy blight_ (D, M) (2, DC 22)\n3rd-_bestow curse_ (2, DC 23), _contagion_ (DC 23) (M), _dispel magic_ (D), _invisibility purge_, _meld into stone_, _protection from energy_\n2nd-_align weapon_ (D) (evil only), _calm emotions_ (DC 20), _darkness_, _desecrate_, _hold person_ (DC 20), _resist energy_, _spiritual weapon_ (M)\n1st-_bane_ (DC 19), _cause fear_ (DC 21), _deathwatch_, _entropic shield_, _identify_ (D), _obscuring mist_ (2)\n0 (at will)-_bleed_ (DC 20), _detect magic_, _purify food and drink_, _read magic_\n**D** Domain spell; **Domains** Evil, Magic; **M** Mythic spell"
+      }
+    ],
+    "description": "This armored undead human wields a heavy mace and wears the trappings of a devil-worshiper.",
+    "ecology": "A mythic lich is an undead spellcaster who gave up standard mythic path abilities in favor of abilities that preserve her existence and enhance her unnatural power.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-e-l",
+    "anchor": "lich-mythic"
+  },
+  {
+    "name": "Manticore, Mythic",
+    "creature_type": "Magical Beast",
+    "creature_subtype": "mythic",
+    "cr": "6",
+    "xp": "2,400",
+    "mr": "2",
+    "alignment": "LE",
+    "size": "Large",
+    "init": "+2",
+    "senses": "darkvision 60 ft., low-light vision, scent; Perception +9",
+    "languages": "Common",
+    "ac": "19, touch 11, flat-footed 17 (+2 Dex, +8 natural, -1 size)",
+    "hp": "77 (6d10+44)",
+    "dr": "5/epic",
+    "speed": "30 ft., fly 50 ft. (clumsy)",
+    "melee": "bite +11 (1d8+6), 2 claws +11 (2d4+6)",
+    "ranged": "4 spikes +9 (1d6+6 plus poison)",
+    "space": "10 ft.",
+    "reach": "5 ft.",
+    "special_attacks": "mythic power (2/day, surge +1d6), poison, pounce, skewer",
+    "base_attack": "+6",
+    "cmb": "+13",
+    "cmd": "25 (29 vs. trip)",
+    "feats": "Flyby Attack, Hover, Weapon Focus (spikes)M",
+    "skills": "Fly -3, Perception +9, Survival +4 (+8 when tracking)",
+    "racial_modifiers": "+4 Perception, +4 Survival when tracking",
+    "environment": "warm hills and marshes",
+    "organization": "solitary, pair, or pride (3-6)",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+9",
+      "ref": "+7",
+      "will": "+3"
+    },
+    "ability_scores": {
+      "str": 22,
+      "dex": 15,
+      "con": 18,
+      "int": 7,
+      "wis": 12,
+      "cha": 9
+    },
+    "description": "This fearsome creature has the body of a lion, the wings of a dragon, the face of a snarling man, and a tail of dripping spikes.",
+    "special_abilities": [
+      {
+        "name": "Poison",
+        "type": "Extraordinary",
+        "description": "Spike—injury; save Fort DC 17; frequency 1/round for 6 rounds; effect 1d4 Str; cure 2 consecutive saves."
+      },
+      {
+        "name": "Skewer",
+        "type": "Extraordinary",
+        "description": "If a mythic manticore confirms a critical hit with a spike, the spike pins the target to the ground or a nearby surface. If the target is using winged flight, the spike snares its wings. The target is considered grappled by the manticore (though the manticore is not considered to be grappling) and must escape the grapple to move from its square. A flying creature must escape on its turn or plummet to the ground. As a swift action, a mythic manticore can expend one use of mythic power to skewer all targets hit by its spikes that turn, even if the attacks weren't critical hits."
+      },
+      {
+        "name": "Spikes",
+        "type": "Extraordinary",
+        "description": "With a snap of its tail, a mythic manticore can loose a volley of four spikes as a standard action (make an attack roll for each spike). This attack has a range of 180 feet with no range increment. All targets must be within 30 feet of each other. The creature can launch only 24 spikes in any 24-hour period."
+      }
+    ],
+    "ecology": "A mythic manticore is a nightmarish creature, perhaps the result of crossbreeding with poisonous drakes, decadent sphinxes, or aberrant chimeras. A voracious eater, a mythic manticore may devour an entire corpse, as well as its weapons and armor, leaving nothing but a bloody stain on the ground and a few organs it finds unpalatable. Any metal bits it eats are digested and used to grow its deadly spikes. Some are known to dine on giant venomous snakes and spiders with the intent of making their poison even more powerful.\n\nA mythic manticore uses its thrown spikes to hold prey in place from a distance so it can leap upon it and tear it apart. It is especially fond of skewering the wings of a flying creature, forcing it to plummet to the ground where it becomes easy pickings. Its weakness-inducing poison makes it especially dangerous to winged mounts, as the poisoned creature may find itself unable to carry a rider.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "manticore-mythic"
+  },
+  {
+    "name": "Medusa, Mythic",
+    "creature_type": "Monstrous Humanoid",
+    "creature_subtype": "mythic",
+    "cr": "9",
+    "xp": "6,400",
+    "mr": "3",
+    "alignment": "LE",
+    "size": "Medium",
+    "init": "+10M",
+    "senses": "all-around vision, darkvision 60 ft.; Perception +18",
+    "languages": "Common",
+    "ac": "23, touch 13, flat-footed 20 (+3 Dex, +10 natural)",
+    "hp": "115 (9d10+66)",
+    "dr": "5/epic",
+    "speed": "30 ft., fly 60 ft. (good)",
+    "melee": "mwk bastard sword +10/+5 (1d10/19-20 plus poison), 2 snake bites +12 (1d6+3 plus poison)",
+    "ranged": "mwk longbow +13/+8 (1d8/×3 plus poison)",
+    "space": "5 ft.",
+    "reach": "5 ft. (10 ft. with snake bite)",
+    "special_attacks": "mythic power (3/day, surge +1d6), petrifying gaze, poison, poison weapons, summon snake, unpetrify",
+    "base_attack": "+9",
+    "cmb": "+9",
+    "cmd": "22",
+    "feats": "Improved InitiativeM, Lightning Reflexes, Point-Blank Shot, Precise Shot, Weapon FinesseM",
+    "skills": "Bluff +13, Disguise +13, Fly +7, Intimidate +16, Perception +18, Stealth +15",
+    "racial_modifiers": "+4 Perception",
+    "environment": "temperate marshes and underground",
+    "organization": "solitary",
+    "treasure": "double (mwk bastard sword, mwk longbow with 20 arrows, other treasure)",
+    "saving_throws": {
+      "fort": "+7",
+      "ref": "+11",
+      "will": "+8"
+    },
+    "ability_scores": {
+      "str": 10,
+      "dex": 17,
+      "con": 18,
+      "int": 12,
+      "wis": 15,
+      "cha": 19
+    },
+    "description": "This unnatural woman has scaled skin, white bird wings, and long snake-hair that hangs past her feet.",
+    "special_abilities": [
+      {
+        "name": "Petrifying Gaze",
+        "type": "Supernatural",
+        "description": "Turn to stone permanently, 30 feet, Fortitude DC 18 negates. The save DC is Charisma-based."
+      },
+      {
+        "name": "Poison",
+        "type": "Extraordinary",
+        "description": "Snake bite; save Fort DC 18; frequency 1/round for 6 rounds; effect 1d4 Con; cure 2 consecutive saves. The save DC is Constitution-based."
+      },
+      {
+        "name": "Poison Weapons",
+        "type": "Extraordinary",
+        "description": "A mythic medusa can spend a standard action to apply her snake poison to her sword or to two arrows, and normally poisons her weapons in advance."
+      },
+      {
+        "name": "Summon Snake",
+        "type": "Spell-Like",
+        "description": "As a full-round action, a mythic medusa can summon an emperor cobra or 1d3 amphisbaenas as if using a summon monster spell. The summoned snakes are immune to the medusa's gaze attack and remain for 8 rounds before disappearing."
+      },
+      {
+        "name": "Unpetrify",
+        "type": "Supernatural",
+        "description": "A mythic medusa can expend one use of mythic power to return a petrified creature to life (as if using stone to flesh) for 1 minute. The creature is under the medusa's control (as if using dominate monster) and reverts to a statue at the end of this time. If the medusa expends three uses of mythic power, the creature remains unpetrified for 24 hours instead of 1 minute. A typical petrified victim in a mythic medusa's lair is a half-elf fighter 6 or human warrior 6."
+      }
+    ],
+    "ecology": "A mythic medusa is one of the near-immortal progenitors of the medusa race, who mate with humanoids in order to produce weaker (but still deadly) offspring. With deadly poison, power over snakes, and the ability to animate and command those she has turned to stone, a mythic medusa is a dangerous foe who can't be easily overcome by mirrored shields and blindfolds; she waits, strikes, and retreats, allowing her minions and venom to weaken her foes before she is ready to take their lives.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "medusa-mythic"
+  },
+  {
+    "name": "Minotaur, Mythic",
+    "creature_type": "Monstrous Humanoid",
+    "creature_subtype": "mythic",
+    "cr": "6",
+    "xp": "2,400",
+    "mr": "2",
+    "alignment": "CE",
+    "size": "Large",
+    "init": "+0",
+    "senses": "darkvision 60 ft.; Perception +12",
+    "languages": "Giant",
+    "ac": "17, touch 9, flat-footed 17 (+8 natural, -1 size)",
+    "hp": "72 (7d10+34)",
+    "defensive_abilities": "natural cunning",
+    "dr": "5/epic",
+    "sr": "17",
+    "speed": "30 ft.",
+    "melee": "mwk greataxe +12/+7 (3d6+7/×3), gore +11 (1d6+2)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "mythic power (2/day, surge +1d6), oubliette, powerful charge (gore, 2d6+7)",
+    "base_attack": "+7",
+    "cmb": "+13 (+17 bull rush)",
+    "cmd": "23 (25 vs. bull rush)",
+    "feats": "Great Fortitude, Greater Bull Rush, Improved Bull Rush, Power AttackM",
+    "skills": "Intimidate +5, Perception +12, Stealth +2, Survival +10",
+    "racial_modifiers": "+4 Perception, +4 Survival",
+    "special_qualities": "maze mastery",
+    "environment": "temperate ruins or underground",
+    "organization": "solitary, pair, or gang (3-4)",
+    "treasure": "standard (mwk greataxe, other treasure)",
+    "saving_throws": {
+      "fort": "+6",
+      "ref": "+5",
+      "will": "+5"
+    },
+    "ability_scores": {
+      "str": 21,
+      "dex": 10,
+      "con": 15,
+      "int": 7,
+      "wis": 10,
+      "cha": 8
+    },
+    "description": "With eyes blazing red and magical runes glowing on its horns, this mighty beast has the body of a man and the head of a bull.",
+    "special_abilities": [
+      {
+        "name": "Maze Mastery",
+        "type": "Supernatural",
+        "description": "A mythic minotaur can designate an area no greater than 100 feet on a side (typically a maze, underground labyrinth, or other confusing structure) as its personal lair. As a move action, the minotaur can teleport from one point in its lair to any other point in its lair, as if using greater teleport. In addition, whenever the minotaur must make a saving throw while inside its lair, it can roll twice and take the higher result. A mythic minotaur can change its lair once per week. A minotaur can share its lair with other creatures (including other minotaurs or mythic minotaurs) without interfering with this ability."
+      },
+      {
+        "name": "Natural Cunning",
+        "type": "Extraordinary",
+        "description": "Although a mythic minotaur is not especially intelligent, it possesses innate cunning and logical ability. This gives it immunity to maze spells and prevents it from ever becoming lost. Further, it is never caught flat-footed."
+      },
+      {
+        "name": "Oubliette",
+        "type": "Supernatural",
+        "description": "Whenever a mythic minotaur hits a creature with its gore attack as part of a powerful charge, the target must succeed at a DC 15 Will save or be sent into an extradimensional prison, as the maze spell but lasting for 1d4+1 rounds. The save DC is Wisdom-based and includes a +2 racial modifier."
+      }
+    ],
+    "ecology": "A mythic minotaur is but one or two generations removed from the original curse-born minotaurs that founded their race. Once created to punish to those who disobey or circumvent the orders of the gods, they use their innate magic to imprison, stalk, and consume humanoids—especially the descendants of the royal line whose blasphemy inspired the creation of this new race. Some mythic minotaurs are worshiped as demigods by primitive or fear-stricken humanoids, and accept sacrifices of young men and women to sate their hunger. They usually have custom armor and weapons appropriate for their large, inhuman frames, offered as gifts by worshipers or made by enslaved blacksmiths.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "minotaur-mythic"
+  },
+  {
+    "name": "Mummy, Mythic",
+    "creature_type": "Undead",
+    "creature_subtype": "mythic",
+    "cr": "7",
+    "xp": "3,200",
+    "mr": "3",
+    "alignment": "LE",
+    "size": "Medium",
+    "init": "+0",
+    "senses": "darkvision 60 ft.; Perception +16",
+    "aura": "despair (30 ft., paralyzed for 1d4 rounds, Will DC 16 negates)",
+    "languages": "Common",
+    "ac": "23, touch 10, flat-footed 23 (+13 natural)",
+    "hp": "92 (8d8+56); fast healing 5",
+    "dr": "5/-",
+    "immune": "undead traits",
+    "weaknesses": "vulnerable to fire",
+    "speed": "20 ft.",
+    "melee": "slam +15 (1d8+12 plus mummy rot)",
+    "special_attacks": "create spawn, mythic power (3/day, surge +1d6)",
+    "base_attack": "+6",
+    "cmb": "+14",
+    "cmd": "24",
+    "feats": "Power AttackM, Skill Focus (Perception), ToughnessM, Weapon Focus (slam)",
+    "skills": "Perception +16, Stealth +11",
+    "special_qualities": "change shape (any humanoid; alter self), desert mastery",
+    "environment": "any",
+    "organization": "solitary, warden squad (2-6), or guardian detail (7-12)",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+4",
+      "ref": "+2",
+      "will": "+8"
+    },
+    "ability_scores": {
+      "str": 26,
+      "dex": 10,
+      "con": "-",
+      "int": 6,
+      "wis": 15,
+      "cha": 15
+    },
+    "description": "This regal mummy reeks of preservative spices and wears the clothing and jewelry of a wealthy pharaoh.",
+    "special_abilities": [
+      {
+        "name": "Create Spawn",
+        "type": "Supernatural",
+        "description": "As a swift action, a mythic mummy can expend one use of mythic power to transform a slain opponent into a non-mythic mummy with the advanced simple template. The new mummy is under the command of the mummy that created it, and remains enslaved until the mythic mummy's death, at which time it becomes a free-willed creature. The spawn retains none of the abilities it had in life"
+      },
+      {
+        "name": "Desert Mastery",
+        "type": "Supernatural",
+        "description": "A mythic mummy can command earth and sand within 100 feet to create a variety of spell-like effects. As a standard action, a mummy can reduce rock to sand (as transmute rock to mud) or create lifelike shapes made from sand (as major image, though these shapes collapse if disbelieved or attacked). The mummy can expend one use of mythic power to summon a giant advanced sandman. The mummy's caster level equals its Hit Dice for these effects."
+      },
+      {
+        "name": "Despair",
+        "type": "Supernatural",
+        "description": "All creatures within a 30-foot radius that see a mummy must succeed at a DC 18 Will save or be paralyzed by fear for 1d4 rounds. A creature only has to attempt this save against a particular mummy's despair ability once every 24 hours. This is a paralysis and mind-affecting fear effect. The save DC is Charisma-based and includes a +2 racial bonus."
+      },
+      {
+        "name": "Mummy Rot",
+        "type": "Supernatural",
+        "description": "Curse and disease—slam; save Fort DC 18; onset 1 minute; frequency 1/day; effect 1d6 Con and 1d6 Cha; cure —. This otherwise functions like standard mummy rot. The DC is Charisma-based and includes a +2 racial bonus."
+      }
+    ],
+    "ecology": "A mythic mummy is the preserved and animated remains or royalty—the honored dead a common mummy is compelled to protect. Wielding powers over sand and able to create new minions to replace the fallen, a mythic mummy is a formidable opponent. Its used to absolute obedience from living and undead subjects. If awakened from its eternal rest, a mythic mummy uses its magic to appear as it did in life, though if angered or surprised it may reveal its undead form.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "mummy-mythic"
+  },
+  {
+    "name": "Nessian Warhound, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "evil, extraplanar, fire, lawful, mythic",
+    "cr": "11",
+    "xp": "12,800",
+    "mr": "4",
+    "alignment": "LE",
+    "size": "Large",
+    "init": "+6",
+    "senses": "darkvision 60 ft., scent, see in darkness; Perception +14",
+    "languages": "Infernal",
+    "ac": "28, touch 11, flat-footed 26 (+6 armor, +2 Dex, +11 natural, -1 size)",
+    "hp": "166 (12d10+100)",
+    "dr": "10/epic",
+    "immune": "fire",
+    "weaknesses": "vulnerable to cold",
+    "speed": "40 ft.",
+    "melee": "bite +22 (2d8+9/18-20 plus burn plus trip), 2 claws +20 (2d6+9 plus burn)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "breath weapon (30-ft. cone, 10d6 fire plus clinging flames, Reflex DC 21 half, usable every 1d4 rounds), burn (1d6, DC 21), mythic power (4/day, surge +1d8)",
+    "base_attack": "+12",
+    "cmb": "+22",
+    "cmd": "34 (38 vs. trip)",
+    "feats": "Alertness, Improved Critical (bite)M, Improved Initiative, Skill Focus (Stealth), Skill Focus (Survival), Weapon Focus (bite)M",
+    "skills": "Acrobatics +15 (+19 when jumping), Perception +14, Sense Motive +4, Stealth +17, Survival +17",
+    "racial_modifiers": "+5 Stealth",
+    "environment": "any (Hell)",
+    "organization": "solitary, pair, or pack (3-6)",
+    "treasure": "standard (+2 chain shirt barding)",
+    "saving_throws": {
+      "fort": "+13",
+      "ref": "+10",
+      "will": "+6"
+    },
+    "ability_scores": {
+      "str": 29,
+      "dex": 15,
+      "con": 21,
+      "int": 4,
+      "wis": 14,
+      "cha": 6
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 12th; concentration +10)\n3/day-_dimension door, locate creature_"
+      }
+    ],
+    "ecology": "A mythic hell hound is a prince among the wolves of Hell, feral but still subservient to the archdevils. Allowed to run wild, they are the original creatures from which the \"tamer\" common hell hounds were made.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "nessian-warhound-mythic"
+  },
+  {
+    "name": "Ogre, Mythic",
+    "creature_type": "Humanoid",
+    "creature_subtype": "giant, mythic",
+    "cr": "4",
+    "xp": "1,200",
+    "mr": "1",
+    "alignment": "CE",
+    "size": "Large",
+    "init": "-1",
+    "senses": "darkvision 60 ft., low-light vision; Perception +6",
+    "languages": "Giant",
+    "ac": "19, touch 8, flat-footed 19 (+5 armor, -1 Dex, +6 natural, -1 size)",
+    "hp": "50 (5d8+28)",
+    "defensive_abilities": "iron resilience",
+    "dr": "5/epic",
+    "speed": "30 ft. (40 ft. base)",
+    "melee": "mwk greatclub +9 (2d8+7)",
+    "ranged": "javelin +1 (1d8+5)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "mythic power (1/day, surge +1d6), rising fury",
+    "base_attack": "+3",
+    "cmb": "+9",
+    "cmd": "18",
+    "feats": "Iron WillM, Toughness, Weapon Focus (greatclub)",
+    "skills": "Climb +7, Perception +6",
+    "environment": "temperate or cold hills",
+    "organization": "solitary, pair, gang (3-4), or family (5-16)",
+    "treasure": "standard (mwk scale mail, mwk greatclub, 4 javelins, other treasure)",
+    "saving_throws": {
+      "fort": "+7",
+      "ref": "+0",
+      "will": "+3"
+    },
+    "ability_scores": {
+      "str": 21,
+      "dex": 8,
+      "con": 17,
+      "int": 6,
+      "wis": 10,
+      "cha": 7
+    },
+    "description": "This immense, muscular giant wears heavy scale mail and wields a club adorned with a giant claw.",
+    "special_abilities": [
+      {
+        "name": "Iron Resilience",
+        "type": "Extraordinary",
+        "description": "Once per round, a mythic ogre can ignore an attack that would reduce it to negative hit points or kill it. The ogre takes no damage from the attack. As an immediate action, a mythic ogre can expend one use of mythic power to use this ability to ignore all attacks from one creature for 1 round."
+      },
+      {
+        "name": "Rising Fury",
+        "type": "Extraordinary",
+        "description": "Each time a mythic ogre takes damage, it gains a +2 morale bonus on damage rolls until the end of its next turn. This bonus increases by +2 each time the ogre takes damage, up to a maximum of +10. At the end of the ogre's turn, this damage bonus resets to +0."
+      }
+    ],
+    "ecology": "A mythic ogre is an example of inbreeding going exactly right, the perfect combination of hardiness and fast maturity without any significant deformities that would hamper its ability to hunt. Able to evade death like a monstrous cockroach and prone to violent outbursts like a berserk child, a mythic ogre has all the qualities common ogres admire, and easily takes over the family unit by browbeating others into submission. Some even manage to dominate hill giant tribes with sheer numbers, making the next generation taller and stronger.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "ogre-mythic"
+  },
+  {
+    "name": "Owlbear, Mythic",
+    "creature_type": "Magical Beast",
+    "creature_subtype": "mythic",
+    "cr": "5",
+    "xp": "1,600",
+    "mr": "2",
+    "alignment": "N",
+    "size": "Large",
+    "init": "+7M",
+    "senses": "darkvision 60 ft., low-light vision, scent; Perception +12",
+    "ac": "17, touch 10, flat-footed 16 (+1 Dex, +7 natural, -1 size)",
+    "hp": "67 (5d10+40)",
+    "dr": "5/epic",
+    "sr": "16",
+    "speed": "30 ft.",
+    "melee": "bite +9 (1d8+5), 2 claws +9 (1d6+5 plus grab)",
+    "space": "10 ft.",
+    "reach": "5 ft.",
+    "special_attacks": "disorienting pounce, mythic power (2/day, surge +1d6), pounce, rend (2 claws, 1d6+7)",
+    "base_attack": "+5",
+    "cmb": "+11 (+15 grapple)",
+    "cmd": "22 (26 vs. trip)",
+    "feats": "Great Fortitude, Improved InitiativeM, Skill Focus (Perception)",
+    "skills": "Perception +12",
+    "environment": "temperate forests",
+    "organization": "solitary, pair, or pack (3-8)",
+    "treasure": "incidental",
+    "saving_throws": {
+      "fort": "+10",
+      "ref": "+5",
+      "will": "+2"
+    },
+    "ability_scores": {
+      "str": 21,
+      "dex": 12,
+      "con": 18,
+      "int": 2,
+      "wis": 12,
+      "cha": 10
+    },
+    "description": "This beast has the general size and shape of a great bear, yet the head and feathers of an owl.",
+    "special_abilities": [
+      {
+        "name": "Disorienting Pounce",
+        "type": "Extraordinary",
+        "description": "A creature that a mythic owlbear hits when using its pounce ability is automatically staggered for 1 round."
+      }
+    ],
+    "ecology": "A mythic owlbear may have been created by a mythic mage, or adopted as the favored pet of a mythic druid. Though as short-tempered and bloodthirsty as other owlbears, a mythic owlbear has the sense to avoid or flee foes more powerful than itself.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "owlbear-mythic"
+  },
+  {
+    "name": "Owlbear, The First, Mythic",
+    "creature_type": "Magical Beast",
+    "creature_subtype": "mythic",
+    "cr": "10",
+    "xp": "9,600",
+    "mr": "4",
+    "alignment": "N",
+    "size": "Large",
+    "init": "+10M",
+    "senses": "darkvision 60 ft., low-light vision, scent; Perception +16",
+    "ac": "23, touch 11, flat-footed 21 (+2 Dex, +12 natural, -1 size)",
+    "hp": "165 (10d10+110); fast healing 5",
+    "dr": "5/epic",
+    "sr": "21",
+    "speed": "30 ft., fly 60 ft. (average)",
+    "melee": "bite +17 (2d6+8), 2 claws +18 (1d8+8 plus grab)",
+    "space": "10 ft.",
+    "reach": "5 ft.",
+    "special_attacks": "disorienting pounce, mythic power (4/day, surge +1d8), pounce, rend (2 claws, 1d8+12)",
+    "base_attack": "+10",
+    "cmb": "+19 (+23 grapple)",
+    "cmd": "31 (35 vs. trip)",
+    "feats": "Great Fortitude, Improved InitiativeM, Iron WillM, Skill Focus (Perception), Weapon Focus (claws)",
+    "skills": "Fly +5, Perception +16",
+    "special_qualities": "immortal (see page 13)",
+    "npc_class_levels": "advanced mythic owlbear",
+    "environment": "temperate forests",
+    "organization": "solitary, pair, or pack (3-8)",
+    "treasure": "incidental",
+    "saving_throws": {
+      "fort": "+16",
+      "ref": "+9",
+      "will": "+7"
+    },
+    "ability_scores": {
+      "str": 27,
+      "dex": 14,
+      "con": 24,
+      "int": 2,
+      "wis": 14,
+      "cha": 10
+    },
+    "description": "This owlbear seems lean and especially mean, and moves with a spookily silent grace.",
+    "ecology": "Though created long ago, the very first owlbear still lives. Fecund, nomadic and cantankerous, the First Owlbear's offspring are always owlbears, whether the mother is a bear, a giant owl, or an owlbear. He brings his \"harem\" of mates with him when he hunts, driving them off when he tires of their company or food becomes scarce.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "owlbear-the-first-mythic"
+  },
+  {
+    "name": "Phoenix, Mythic",
+    "creature_type": "Magical Beast",
+    "creature_subtype": "fire, mythic",
+    "cr": "18",
+    "xp": "153,600",
+    "mr": "7",
+    "alignment": "NG",
+    "size": "Gargantuan",
+    "init": "+12",
+    "senses": "darkvision 60 ft., detect magic, detect poison, low-light vision, see invisibility, true seeing; Perception +37",
+    "aura": "shroud of flame (20 ft., 4d6 fire, DC 26)",
+    "languages": "Auran, Celestial, Common, Ignan",
+    "ac": "37, touch 16, flat-footed 27 (+8 Dex, +2 dodge, +21 natural, -4 size)",
+    "hp": "280 (20d10+170); regeneration 10 (cold or evil)",
+    "defensive_abilities": "self-resurrection",
+    "dr": "15/epic and evil",
+    "immune": "fire",
+    "sr": "29",
+    "weaknesses": "vulnerable to cold",
+    "speed": "30 ft., fly 90 ft. (good)",
+    "melee": "bite +25 (3d6+9 plus burn), 2 talons +25 (2d8+9/19-20 plus burn plus grab)",
+    "space": "20 ft.",
+    "reach": "20 ft.",
+    "special_attacks": "burn (2d6, DC 25), incinerate, mythic power (7/day, surge +1d10)",
+    "base_attack": "+20",
+    "cmb": "+33 (+37 grapple)",
+    "cmd": "53",
+    "feats": "Blinding Critical, Combat ReflexesM, Critical Focus, DodgeM, Flyby Attack, Improved Critical (talons), Improved Initiative, Iron WillM, MobilityM, Quicken Spell-Like Ability (wall of fire)",
+    "skills": "Acrobatics +31, Diplomacy +26, Fly +29, Intimidate +26, Knowledge (nature) +27, Knowledge (any two others) +27, Perception +37, Sense Motive +26",
+    "racial_modifiers": "+8 Perception",
+    "special_qualities": "death throes, mirror dodge (see page 18), parry spell (see page 30)",
+    "environment": "warm desert and hills",
+    "organization": "solitary",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+17",
+      "ref": "+20",
+      "will": "+14"
+    },
+    "ability_scores": {
+      "str": 29,
+      "dex": 27,
+      "con": 20,
+      "int": 25,
+      "wis": 22,
+      "cha": 22
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 18th; concentration +24)\nConstant-_detect magic_, _detect poison_, _see invisibility_, _true seeing_\nAt will-_continual flame_, _cure critical wounds_, _greater dispel magic_, _remove curse_, _wall of fire_\n3/day-_fire storm_ (DC 24), _greater restoration_, _heal_, _mass cure critical wounds_, _quickened wall of fire_"
+      }
+    ],
+    "description": "This flaming bird burns as brightly as the sun.",
+    "special_abilities": [
+      {
+        "name": "Death Throes",
+        "type": "Supernatural",
+        "description": "When killed, a mythic phoenix explodes in a blinding flash that deals 75 points of damage (half of this is fire damage, the other half is holy damage) to anything within 50 feet (Reflex DC 25 for half). The save DC is Constitution-based."
+      },
+      {
+        "name": "Incinerate",
+        "type": "Supernatural",
+        "description": "Any creature killed by fire damage from a mythic phoenix is entirely destroyed, leaving behind only a trace of fine ash. The creature's magical equipment is unaffected."
+      },
+      {
+        "name": "Self-Resurrection",
+        "type": "Supernatural",
+        "description": "Unless its body is completely destroyed by an effect such as disintegrate, a slain mythic phoenix remains dead for only 1d4 rounds, emerging fully healed from its remains as if brought back to life via resurrection. A phoenix can self-resurrect only once per year. If a phoenix dies a second time before that year passes, its death is permanent. A mythic phoenix that dies within the area of a mythic desecrate spell cannot self-resurrect until the spell ends, at which point the phoenix immediately resurrects. A phoenix brought back to life by other means never gains negative levels as a result."
+      },
+      {
+        "name": "Shroud of Flame",
+        "type": "Supernatural",
+        "description": "A mythic phoenix can cause its feathers to burst into fire as a free action. As long as its feathers are burning, any creature within reach must succeed at a DC 25 Reflex save each round to avoid taking 4d6 points of fire damage at the start of its turn. A creature that attacks the phoenix with natural or non-reach melee weapons takes 1d6 points of fire damage (no save) with each successful hit. The save DC is Constitution-based."
+      }
+    ],
+    "ecology": "A mythic phoenix is appointed by the gods to watch over the birth, death, and renewal of significant things—such as heroes, religions, or even entire worlds. It uses its powers to destroy evils that would interfere with the great cycle.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "phoenix-mythic"
+  },
+  {
+    "name": "Rakshasa, Mythic",
+    "creature_type": "Outsider",
+    "creature_subtype": "mythic, native, shapechanger",
+    "cr": "12",
+    "xp": "19,200",
+    "mr": "5",
+    "alignment": "LE",
+    "size": "Medium",
+    "init": "+14M",
+    "senses": "darkvision 60 ft., scent; Perception +14",
+    "languages": "Common, Infernal, Undercommon",
+    "ac": "35, touch 21, flat-footed 29 (+5 Dex, +1 dodge, +5 insight, +14 natural)",
+    "hp": "165 (10d10+110)",
+    "defensive_abilities": "telepathic dodge",
+    "dr": "15/epic and good and piercing",
+    "sr": "27",
+    "speed": "40 ft.",
+    "melee": "+1 kukri +16/+11 (1d4+6/15-20), bite +5 (1d6+3), claw +10 (1d4+5)",
+    "special_attacks": "detect thoughts, modify memory, mythic power (5/day, surge +1d8), wild arcana (see page 14)",
+    "base_attack": "+10",
+    "cmb": "+13",
+    "cmd": "34",
+    "feats": "Combat ExpertiseM, Dodge, Improved Critical (kukri), Improved InitiativeM, Weapon FinesseM",
+    "skills": "Bluff +22, Diplomacy +18, Disguise +26, Perception +14, Perform (any one) +18, Sense Motive +14, Stealth +18",
+    "racial_modifiers": "+4 Bluff, +8 Disguise",
+    "special_qualities": "change shape (any humanoid; alter self), mythic spellcasting (see page 50)",
+    "environment": "any",
+    "organization": "solitary, pair, or cult (3-12)",
+    "treasure": "double (+1 kukri, other treasure)",
+    "saving_throws": {
+      "fort": "+9",
+      "ref": "+12",
+      "will": "+8"
+    },
+    "ability_scores": {
+      "str": 16,
+      "dex": 20,
+      "con": 22,
+      "int": 13,
+      "wis": 13,
+      "cha": 21
+    },
+    "spellcasting": [
+      {
+        "type": "spells known",
+        "text": "(CL 7th; concentration +12)\n4th (5/day)-_charm monster_ (DC 19), _dimension door_\n3rd (7/day)-_lightning bolt_ (M) (DC 18), _suggestion_ (M) (DC 18), _vampiric touch_\n2nd (7/day)-_acid arrow_, _invisibility_ (M), _minor image_ (DC 17), _mirror image_\n1st (8/day)-_charm person_ (DC 16), _mage armor_, _magic missile_ (M), _shield_, _silent image_ (M) (DC 16)\n0 (at will)-_dancing lights_, _detect magic_, _ghost sound_ (DC 15), _mage hand_, _mending_, _message_, _prestidigitation_\n**M** Mythic spell"
+      }
+    ],
+    "description": "Fine jewelry and clothing accentuate this tiger-headed figure's striped fur and formidable fangs.",
+    "special_abilities": [
+      {
+        "name": "Detect Thoughts",
+        "type": "Supernatural",
+        "description": "A rakshasa can detect thoughts as the spell (CL 18th). It can suppress or resume this ability as a free action. When a rakshasa uses this ability, it always functions as if it had spent 3 rounds concentrating and thus gains the maximum amount of information possible. A creature can resist this effect with a successful DC 20 Will save. The save DC is Charisma-based."
+      },
+      {
+        "name": "Modify Memory",
+        "type": "Spell-Like",
+        "description": "A mythic rakshasa can expend one use of mythic power as a swift action to modify the memory of a creature whose mind it is reading, as the modify memory spell (CL 18th). The creature can resist with a successful DC 20 Will save. The save DC is Charisma-based."
+      },
+      {
+        "name": "Telepathic Dodge",
+        "type": "Supernatural",
+        "description": "A mythic rakshasa gains an insight bonus to its AC against creatures whose minds it can read. It doesn't need to use its detect thoughts ability to gain this bonus. The rakshasa doesn't gain this bonus against creatures that are mindless or whose minds can't be read (such as from a mind blank spell)."
+      }
+    ],
+    "ecology": "A mythic rakshasa is a natural mind reader and uses its abilities to tempt great heroes into failure and ruin—all toward to ultimate goal of seeding an entire civilization's destruction.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "rakshasa-mythic"
+  },
+  {
+    "name": "Red Dragon, Wyrm, Mythic",
+    "creature_type": "Dragon",
+    "creature_subtype": "fire, mythic",
+    "cr": "25",
+    "xp": "1,638,400",
+    "mr": "10",
+    "alignment": "CE",
+    "size": "Gargantuan",
+    "init": "+12M",
+    "senses": "blindsight 60 ft., darkvision 120 ft., low-light vision, smoke vision, x-ray vision; Perception +35",
+    "aura": "fire (10 ft., 2d6 fire), frightful presence (330 ft., DC 30)",
+    "languages": "Abyssal, Common, Draconic, Dwarven, Giant, Orc",
+    "ac": "50, touch 4, flat-footed 50 (-2 Dex, +46 natural, -4 size)",
+    "hp": "518 (27d12+343); fast healing 5",
+    "defensive_abilities": "dragon blood (2d6 fire), fortification (50%)",
+    "dr": "20/epic and magic",
+    "immune": "dragon traits, fire, paralysis, sleep",
+    "sr": "36",
+    "weaknesses": "vulnerable to cold",
+    "speed": "40 ft., fly 250 ft. (clumsy)",
+    "melee": "bite +40 (4d6+25/18-20 plus bleed and grab), 2 claws +40 (2d8+17/19-20 plus bleed and grab), 2 wings +38 (2d6+8), tail slap +38 (2d8+25)",
+    "space": "20 ft.",
+    "reach": "15 ft. (20 ft. with bite)",
+    "special_attacks": "bleed (2d6), breath weapon (60-ft. cone, 22d10 fire damage, Reflex DC 32 half, usable every 1d4 rounds), crush, dragon fury (2d6 fire), lingering breath (4d6 fire, 10 rounds), manipulate flames, melt stone, mythic power (10/day, surge +1d12), sooty flame, swallow whole (2d6 bludgeoning and 2d6 fire damage, AC 28, 51 hp), tail sweep (DC 32, 2d6+25), wild arcana",
+    "base_attack": "+27",
+    "cmb": "+48 (+52 grapple)",
+    "cmd": "56 (60 vs. trip)",
+    "feats": "Cleave, Critical FocusM, Greater Vital Strike, Improved Critical (bite)M, Improved Critical (claws), Improved InitiativeM, Improved Iron Will, Improved Vital Strike, Iron WillM, Multiattack, Power AttackM, Quicken Spell, Staggering Critical, Vital Strike",
+    "skills": "Appraise +35, Bluff +37, Diplomacy +37, Fly +14, Intimidate +37, Knowledge (arcana) +35, Knowledge (history) +35, Perception +35, Sense Motive +35, Spellcraft +35, Stealth +16",
+    "special_qualities": "dragon cantrips, mythic spellcasting",
+    "environment": "warm mountains",
+    "organization": "solitary",
+    "treasure": "triple",
+    "saving_throws": {
+      "fort": "+24",
+      "ref": "+13",
+      "will": "+22"
+    },
+    "ability_scores": {
+      "str": 45,
+      "dex": 6,
+      "con": 29,
+      "int": 20,
+      "wis": 21,
+      "cha": 24
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 27th; concentration +34)\nAt will-_detect magic_, _find the path_, _pyrotechnics_ (DC 19), _suggestion_ (DC 20), _wall of fire_"
+      },
+      {
+        "type": "sorcerer spells known",
+        "text": "(CL 17th; concentration +24)\n8th (4/day)-_discern location_, _iron body_\n7th (7/day)-_insanity_ (DC 24), _limited wish_ (M), _spell turning_\n6th (7/day)-_antimagic field_ (M), _contingency_ (M), _greater dispel magic_\n5th (7/day)-_polymorph_, _telekinesis_, _teleport_, _wall of force_ (M)\n4th (7/day)-_fear_ (DC 21), _fire shield_, _greater invisibility_, _stoneskin_ (M)\n3rd (8/day)-_dispel magic_ (M), _displacement_, _haste_ (M), _tongues_\n2nd (8/day)-_alter self_, _detect thoughts_ (DC 19), _misdirection_, _resist energy_ (M), _see invisibility_\n1st (8/day)-_alarm_, _grease_, _magic missile_ (M), _shield_, _true strike_ (M)\n**M** Mythic spell"
+      }
+    ],
+    "special_abilities": [
+      {
+        "name": "Fire Aura",
+        "type": "Supernatural",
+        "description": "A wyrm red dragon is surrounded by an aura of intense heat. All creatures within 10 feet take 2d6 points of fire damage at the beginning of the dragon's turn."
+      },
+      {
+        "name": "Manipulate Flames",
+        "type": "Supernatural",
+        "description": "A wyrm red dragon can control any fire spell within 110 feet of the dragon as a standard action. This ability allows it to move any fire effect in the area, as if it were the caster. This ability also allows it to reposition a stationary fire effect, although the new placement must be one allowed by the spell. Finally, for 1 round following the use of this ability, the dragon can control any new fire spell cast within its area of control, as if it were the caster. It can make all decisions allowed to the caster, including canceling the spell if it so desires."
+      },
+      {
+        "name": "Melt Stone",
+        "type": "Supernatural",
+        "description": "The dragon can use its breath weapon to melt rock at a range of 100 feet, affecting a 55-foot-radius area. The area becomes lava to a depth of 1 foot. Any creature in contact with the lava takes 20d6 points of fire damage on the first round, 10d6 on the second, and none thereafter as the lava hardens and cools. If used on a wall or ceiling, treat this ability as an avalanche that deals fire damage."
+      }
+    ],
+    "ecology": "Few creatures inspire such dread as the magnificently wrathful red dragons, and the ones with mythic power are even more fearful. They are the embodiments of destruction, hatred, and draconic arrogance. Magnificent and utterly frightening to behold, mythic red dragons possess a fierce beauty that exceeds all other dragons. From their powerful jaws, capable of snapping iron bars and the masts of ships, to their muscular tails, which can crash through stone walls as easily as whips break skin, red dragons reflect predatory superiority and murderous perfection. A mythic red dragon's body has cordlike muscles that allow it to move more quickly and gracefully than a creature of its size should have a right to.\n\nVillains of the worst kind, mythic red dragons are unflinchingly evil in ways rarely matched even by other mythic evil creatures. Their destructive impulses and wrathful fiery rampages surprise and delight the most heinous demons. These legendary dragons demand annual royal sacrifices or tribute in slaves, and think nothing of working their underlings to death.\n\nAn older mythic red dragon spends little time out of its lair, and when it does emerge it prefers to attack humanoid settlements away from the immediate vicinity, burning down buildings, dropping peasants from great heights, and demanding coins and other treasures. This raiding pattern makes it difficult for would-be dragonslayers to find the creature's actual lair.\n\nMythic red dragons use their magic to protect their lairs with a variety of protective spells. A typical lair also contains slave-built mundane traps, environmental hazards such as steam vents poisonous fumes, and (if within an active volcano) molten rock as part of its defenses.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "red-dragon-wyrm-mythic"
+  },
+  {
+    "name": "Red Dragon, Young, Mythic",
+    "creature_type": "Dragon",
+    "creature_subtype": "fire, mythic",
+    "cr": "12",
+    "xp": "19,200",
+    "mr": "5",
+    "alignment": "CE",
+    "size": "Large",
+    "init": "+10M",
+    "senses": "blindsense 60 ft., darkvision 120 ft., low-light vision, smoke vision, x-ray vision; Perception +15",
+    "languages": "Common, Draconic",
+    "ac": "27, touch 10, flat-footed 26 (+1 Dex, +17 natural, -1 size)",
+    "hp": "165 (11d12+94); fast healing 5",
+    "defensive_abilities": "dragon blood (1d6 fire), fortification (50%)",
+    "dr": "10/epic",
+    "immune": "dragon traits, fire, paralysis, sleep",
+    "weaknesses": "vulnerable to cold",
+    "speed": "40 ft., fly 200 ft. (poor)",
+    "melee": "bite +18 (2d6+10 plus grab), 2 claws +18 (1d8+8 plus grab), tail slap +13 (1d8+12), 2 wings +13 (1d6+4)",
+    "space": "10 ft.",
+    "reach": "5 ft. (10 ft. with bite)",
+    "special_attacks": "breath weapon (40-ft. cone, 6d10 fire, Reflex DC 19 half, usable every 1d4 rounds), lingering breath (2d6 fire, 5 rounds), mythic power (5/day, surge +1d8), swallow whole (1d6 bludgeoning and 1d6 fire damage, AC 18, 16 hp)",
+    "base_attack": "+11",
+    "cmb": "+20 (+24 grapple)",
+    "cmd": "31 (35 vs. trip)",
+    "feats": "Cleave, Improved InitiativeM, Improved Vital Strike, Iron WillM, Power AttackM, Vital Strike",
+    "skills": "Appraise +15, Bluff +16, Fly +9, Intimidate +16, Perception +15, Sense Motive +15, Stealth +11",
+    "special_qualities": "dragon cantrips",
+    "environment": "warm mountains",
+    "organization": "solitary",
+    "treasure": "triple",
+    "saving_throws": {
+      "fort": "+11",
+      "ref": "+8",
+      "will": "+10"
+    },
+    "ability_scores": {
+      "str": 27,
+      "dex": 12,
+      "con": 19,
+      "int": 12,
+      "wis": "-",
+      "cha": "-"
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 11th; concentration +13)\nAt will-_detect magic_"
+      },
+      {
+        "type": "sorcerer spells known",
+        "text": "(CL 1st; concentration +3)\n1st (3/day)-_shield_, _true strike_\n0 (at will)-_mage hand_, _message_, _prestidigitation_, _read magic_"
+      }
+    ],
+    "special_abilities": [
+      {
+        "name": "Smoke Vision",
+        "type": "Extraordinary",
+        "description": "A very young red dragon can see perfectly in smoky conditions (such as those created by pyrotechnics)."
+      }
+    ],
+    "ecology": "A young mythic red dragon is the offspring of an older mythic dragon, inheriting its power and rage. It tends to gorge itself on livestock, then sleep for nearly a year, only to repeat this cycle when it awakens again.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "red-dragon-young-mythic"
+  },
+  {
+    "name": "Skeleton, Mythic",
+    "creature_type": "Undead",
+    "creature_subtype": "mythic",
+    "cr": "1",
+    "xp": "400",
+    "mr": "1",
+    "alignment": "NE",
+    "size": "Medium",
+    "init": "+7M",
+    "senses": "darkvision 60 ft.; Perception +0",
+    "ac": "15, touch 12, flat-footed 13 (+2 Dex, +3 natural)",
+    "hp": "17 (2d8+8)",
+    "defensive_abilities": "channel resistance +2",
+    "dr": "5/bludgeoning",
+    "immune": "cold, undead traits",
+    "speed": "30 ft.",
+    "melee": "2 scimitars +3 (1d6+2/18-20) or 2 claws +3 (1d4+2)",
+    "special_attacks": "mythic power (1/day, surge +1d6), relentless, superior two-weapon fighting",
+    "base_attack": "+1",
+    "cmb": "+3",
+    "cmd": "15",
+    "feats": "Improved InitiativeB, M",
+    "environment": "any",
+    "organization": "any",
+    "treasure": "standard (2 scimitars, other treasure)",
+    "saving_throws": {
+      "fort": "+0",
+      "ref": "+2",
+      "will": "+3"
+    },
+    "ability_scores": {
+      "str": 15,
+      "dex": 14,
+      "con": "-",
+      "int": "-",
+      "wis": 10,
+      "cha": 10
+    },
+    "description": "Its eyes glowing like bluish-white flames amid the shadows of its kingly helm, this skeleton wields two fearsome scimitars.",
+    "ecology": "A mythic skeleton is an animated corpse created with mythic magic such as _mythic animate dead_. It has an unnatural cunning that belies its mindless nature and a natural instinct for killing.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "skeleton-mythic"
+  },
+  {
+    "name": "Sphinx, Mythic",
+    "creature_type": "Magical Beast",
+    "creature_subtype": "mythic",
+    "cr": "10",
+    "xp": "9,600",
+    "mr": "4",
+    "alignment": "N",
+    "size": "Large",
+    "init": "+5",
+    "senses": "darkvision 60 ft., detect magic, low-light vision, see invisibility; Perception +21",
+    "languages": "Common, Draconic, Sphinx; comprehend languages, read magic, tongues",
+    "ac": "25, touch 10, flat-footed 24 (+1 Dex, +15 natural, -1 size)",
+    "hp": "142 (12d10+76)",
+    "dr": "10/epic",
+    "resist": "electricity 30, fire 30",
+    "sr": "21",
+    "speed": "40 ft., fly 60 ft. (poor)",
+    "melee": "2 claws +18 (2d8+7/18-20)",
+    "space": "10 ft.",
+    "reach": "5 ft.",
+    "special_attacks": "mythic power (4/day, surge +1d8), pounce, rake (2 claws +18, 2d8+7/18-20), riddle, sphinx's curse",
+    "base_attack": "+12",
+    "cmb": "+20",
+    "cmd": "31 (35 vs. trip)",
+    "feats": "Alertness, Combat Casting, Hover, Improved Critical (claws)M, Improved Initiative, Iron WillM",
+    "skills": "Bluff +15, Diplomacy +15, Fly +7, Intimidate +15, Knowledge (any two) +6, Perception +21, Sense Motive +19, Spellcraft +12",
+    "environment": "warm deserts and hills",
+    "organization": "solitary, pair, or cult (3-6)",
+    "treasure": "double",
+    "saving_throws": {
+      "fort": "+11",
+      "ref": "+9",
+      "will": "+10"
+    },
+    "ability_scores": {
+      "str": 24,
+      "dex": 13,
+      "con": 16,
+      "int": 18,
+      "wis": 19,
+      "cha": 21
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 12th; concentration +17)\nConstant-_comprehend languages_, _detect magic_, _read magic_, _see invisibility_, _tongues_\nAt will-_statue_ (self only)\n3/day-_clairaudience/clairvoyance_, _feeblemind_ (DC 20)\n1/day-_greater dispel magic_, _legend lore_, _locate object_, _remove curse_\n1/week-any one of the following (all symbols last for 1 week maximum): _symbol of fear_ (DC 21), _symbol of pain_ (DC 20), _symbol of persuasion_ (DC 21), _symbol of sleep_ (DC 20), _symbol of stunning_ (DC 22)"
+      }
+    ],
+    "description": "This woman has the upper body of a human queen, the lower body of a lion, a snake-headed tail, and great eagle wings.",
+    "special_abilities": [
+      {
+        "name": "Riddle",
+        "type": "Supernatural",
+        "description": "A mythic sphinx can expend one use of mythic power to ask a riddle of up to 12 creatures within 100 feet. Each creature is compelled (Will DC 21 negates) to give an answer within 1 minute (creatures in combat when the sphinx uses this ability gain a +4 bonus on the saving throw). The sphinx gets a +4 bonus on attack rolls, damage rolls, and saving throws against any creature that refuses to answer (via a successful saving throw), can't answer (including if it's in an area of silence), answers incorrectly, or flees the sphinx instead of answering. The bonuses from failing to solve the riddle last for 24 hours. The need to answer is a compulsion, mind-affecting, language-dependent enchantment effect. The save DC is Charisma-based."
+      },
+      {
+        "name": "Sphinx's Curse",
+        "type": "Supernatural",
+        "description": "A mythic sphinx can expend one use of mythic power when it damages an opponent with a claw attack to curse its opponent with bleeding wounds (Will DC 21 negates). Whenever a cursed target takes piercing or slashing damage, it takes 1d6 points of bleed damage every round for the next 1d6 rounds. This bleed damage stacks with itself and with all other bleed effects. A creature that strikes the killing blow against a mythic sphinx must succeed at a saving throw or become cursed (this requires no uses of mythic power from the sphinx). The save DC is Charisma-based."
+      }
+    ],
+    "ecology": "A mythic sphinx is often given a task by a deity, such as watching over a city, testing a great mortal hero, or guarding an artifact. She is gifted with magic to compel obedience and curse those who would defy her commands or interfere with her task.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "sphinx-mythic"
+  },
+  {
+    "name": "Treant, Mythic",
+    "creature_type": "Plant",
+    "creature_subtype": "mythic",
+    "cr": "10",
+    "xp": "9,600",
+    "mr": "4",
+    "alignment": "NG",
+    "size": "Huge",
+    "init": "-1",
+    "senses": "low-light vision; Perception +17",
+    "languages": "Common, Sylvan, Treant; treespeech",
+    "ac": "25, touch 7, flat-footed 25 (-1 Dex, +18 natural, -2 size)",
+    "hp": "146 (12d8+92)",
+    "dr": "10/epic and slashing",
+    "immune": "plant traits",
+    "weaknesses": "vulnerable to fire",
+    "speed": "30 ft.",
+    "melee": "2 slams +19 (3d6+10/18-20)",
+    "ranged": "rock +7 (2d6+15)",
+    "space": "15 ft.",
+    "reach": "15 ft.",
+    "special_attacks": "mythic power (4/day, surge +1d8), rock throwing (180 ft.), trample (3d6+15, DC 26), druidic magic",
+    "base_attack": "+9",
+    "cmb": "+21 (+23 sunder)",
+    "cmd": "32 (34 vs. sunder)",
+    "feats": "Alertness, Improved Critical M (slam), Improved Sunder, Iron Will, Power Attack, Weapon Focus M (slam)",
+    "skills": "Diplomacy +9, Intimidate +9, Knowledge (nature) +9, Perception +17, Sense Motive +10, Stealth -9 (+7 in forests)",
+    "racial_modifiers": "+16 Stealth in forests",
+    "special_qualities": "animate trees, double damage against objects, drink deep, woodland stride",
+    "environment": "any forest",
+    "organization": "solitary or grove (2-7)",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+13",
+      "ref": "+3",
+      "will": "+10"
+    },
+    "ability_scores": {
+      "str": 31,
+      "dex": 8,
+      "con": 21,
+      "int": 12,
+      "wis": 18,
+      "cha": 13
+    },
+    "spellcasting": [
+      {
+        "type": "spell-like abilities",
+        "text": "(CL 10th; concentration +14; save DCs are Wisdom-based)\n7/day-_animal messenger_, _calm animals_ (DC 15), _create water_, _entangle_ (DC 15), _magic fang_, _neutralize poison_, _quench_ (DC 17), _sleep_ (DC 15), _wind wall_, _wood shape_\n3/day-_cure serious wounds_, _darkness_, _rusting grasp_, _shout_ (DC 18), _summon nature's ally IV_\n1/day-_call lightning storm_ (DC 19)"
+      }
+    ],
+    "description": "Standing upright and powerful, this mighty tree-person channels nature's fury into green energy in its gnarled hands.",
+    "special_abilities": [
+      {
+        "name": "Animate Trees",
+        "type": "Spell-Like",
+        "description": "A mythic treant can animate and control up to two trees within 180 feet at will. It takes 1 full round for a tree to uproot itself, after which it moves at a speed of 10 feet and fights as a non-mythic treant (Bestiary 266). It has only one slam attack, lacks the treant's animation and rock-throwing abilities, and has the treant's vulnerability to fire. If the treant terminates the animation, moves out of range, or is incapacitated, the tree immediately takes root wherever it is and returns to its normal state. If the treant expends one use of mythic power when it animates a tree, the tree remains animated and under the treant's control up to a range of 1 mile, and it doesn't count toward the treant's limit of controlling up to two trees at a time."
+      },
+      {
+        "name": "Double Damage Against Objects",
+        "type": "Extraordinary",
+        "description": "A mythic treant or animated tree that makes a full attack against an object or structure deals double damage."
+      },
+      {
+        "name": "Drink Deep",
+        "type": "Supernatural",
+        "description": "A mythic treant can expend one use of mythic power to lose its vulnerability to fire for 1 hour."
+      },
+      {
+        "name": "Treespeech",
+        "type": "Extraordinary",
+        "description": "A treant has the ability to converse with plants as if subject to a continual speak with plants spell, and most plants greet it with an attitude of friendly or helpful."
+      },
+      {
+        "name": "Druidic Magic",
+        "type": "Supernatural",
+        "description": "A mythic treant can expend one use of mythic power to cast any druid spell of 3rd level or lower, or two uses of mythic power to cast any druid spell of 5th level or lower. Its caster level for this spell is 10th."
+      }
+    ],
+    "ecology": "A mythic treant is an ancient entity granted power by a deity or magical pool. They're the shepherds of forests, and even less likely to converse with short-lived races.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "treant-mythic"
+  },
+  {
+    "name": "Troll, Mythic",
+    "creature_type": "Humanoid",
+    "creature_subtype": "giant, mythic",
+    "cr": "6",
+    "xp": "2,400",
+    "mr": "2",
+    "alignment": "CE",
+    "size": "Large",
+    "init": "+2",
+    "senses": "darkvision 60 ft., low-light vision, scent; Perception +8",
+    "languages": "Giant",
+    "ac": "18, touch 11, flat-footed 16 (+2 Dex, +7 natural, -1 size)",
+    "hp": "79 (6d8+52); regeneration 5 (acid or fire, see primal vigor)",
+    "defensive_abilities": "primal vigor",
+    "dr": "5/epic",
+    "speed": "30 ft.",
+    "melee": "bite +9 (1d8+6), 2 claws +9 (1d6+6)",
+    "space": "10 ft.",
+    "reach": "10 ft.",
+    "special_attacks": "feral savagery (rend), mythic power (2/day, surge +1d6), rend (2 claws, 1d6+9 plus bleed 5 plus feral savagery)",
+    "base_attack": "+4",
+    "cmb": "+11",
+    "cmd": "23",
+    "feats": "Intimidating Prowess, Iron WillM, Skill Focus (Perception)",
+    "skills": "Intimidate +10, Perception +8",
+    "environment": "cold mountains",
+    "organization": "solitary or gang (2-4)",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+11",
+      "ref": "+4",
+      "will": "+3"
+    },
+    "ability_scores": {
+      "str": 23,
+      "dex": 14,
+      "con": 23,
+      "int": 6,
+      "wis": 9,
+      "cha": 6
+    },
+    "description": "This giant humanoid has massive tusks, warty green hide sprouting bone spikes, and forearms thicker than its meaty legs.",
+    "special_abilities": [
+      {
+        "name": "Primal Vigor",
+        "type": "Supernatural",
+        "description": "If a mythic troll takes damage during a round, its regeneration increases by 5 at the start of its next turn, to a maximum of 25. If the troll is at full hit points at the start of its turn, its regeneration decreases by 5, to a minimum of 5. Damaging the troll with acid or fire only partially suppresses its regeneration. On its turn following this damage, the troll regenerates only half the normal number of hit points (for example, a troll with regeneration 15 would heal 7 hit points) and can die normally on that round."
+      }
+    ],
+    "ecology": "A mythic troll's skin is nearly as hard as stone, with bony growths, ornamental head spikes, and oversized teeth adding to its already grotesque visage.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "troll-mythic"
+  },
+  {
+    "name": "Vampire, Mythic",
+    "creature_type": "Undead",
+    "creature_subtype": "augmented humanoid, human, mythic",
+    "cr": "10",
+    "xp": "9,600",
+    "mr": "4",
+    "alignment": "NE",
+    "size": "Medium",
+    "init": "+12M",
+    "senses": "darkvision 60 ft.; Perception +17",
+    "languages": "Common, Draconic, Undercommon",
+    "ac": "29, touch 16, flat-footed 24 (+3 armor, +1 deflection, +4 Dex, +1 dodge, +10 natural)",
+    "hp": "117 (7d10+74); fast healing 5",
+    "defensive_abilities": "bravery +2, channel resistance +8",
+    "dr": "10/epic and magic and silver",
+    "immune": "undead traits",
+    "resist": "cold 10, electricity 10",
+    "weaknesses": "vampire weaknesses",
+    "speed": "30 ft.",
+    "melee": "+1 longsword +19/+14 (1d8+12/19-20 plus energy drain), slam +15 (1d4+4 plus energy drain)",
+    "ranged": "mwk light crossbow +12 (1d8/19-20)",
+    "special_attacks": "blood drain, children of the night (ghouls or shadows), create spawn, dominate (DC 17), energy drain (2 levels, DC 17), mythic power (4/day, surge +1d8), negative energy focus, scabrous claws, weapon training (heavy blades +1)",
+    "base_attack": "+7",
+    "cmb": "+15",
+    "cmd": "31",
+    "feats": "AlertnessB, Combat ReflexesB, Deceitful, DisruptiveM, DodgeB, Greater Weapon Focus (longsword), Improved InitiativeB, M, Lightning ReflexesB, Mobility, Power Attack, Quick Draw, ToughnessB, Vital Strike, Weapon Focus (longsword), Weapon Specialization (longsword)",
+    "skills": "Bluff +21, Climb +14, Disguise +6, Intimidate +14, Perception +17, Ride +8, Sense Motive +17, Stealth +15",
+    "racial_modifiers": "+8 Bluff, +8 Perception, +8 Sense Motive, +8 Stealth",
+    "special_qualities": "armor training 2, change shape (dire bat or wolf, beast shape II), gaseous form, overcome weakness (garlic, sunlight), shadowless, spider climb",
+    "npc_class_levels": "human vampire fighter 7",
+    "environment": "any",
+    "organization": "solitary or family (vampire plus 2-8 spawn)",
+    "treasure": "NPC gear (potion of inflict serious wounds, +1 bolts (10), +1 leather armor, +1 longsword, mwk light crossbow, cloak of resistance +2, ring of protection +1, other treasure)",
+    "saving_throws": {
+      "fort": "+11",
+      "ref": "+10",
+      "will": "+4 (+2 vs. fear)"
+    },
+    "ability_scores": {
+      "str": 26,
+      "dex": 18,
+      "con": "-",
+      "int": 14,
+      "wis": 10,
+      "cha": 19
+    },
+    "description": "This aristocratic figure could easily pass for human if not for the grave-pale skin, red eyes, and long fangs.",
+    "ecology": "A mythic vampire has ties to the earliest of its kind, being either one of the first vampires or the offspring of such ancient creatures.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "vampire-mythic"
+  },
+  {
+    "name": "Worg, Mythic",
+    "creature_type": "Magical Beast",
+    "creature_subtype": "mythic",
+    "cr": "3",
+    "xp": "800",
+    "mr": "1",
+    "alignment": "NE",
+    "size": "Medium",
+    "init": "+2",
+    "senses": "darkvision 60 ft., low-light vision, scent; Perception +11",
+    "aura": "darkness (30 ft., 1 step)",
+    "languages": "Common, Goblin",
+    "ac": "15, touch 12, flat-footed 13 (+2 Dex, +3 natural)",
+    "hp": "36 (4d10+14)",
+    "speed": "50 ft.",
+    "melee": "bite +7 (1d8+4 plus trip)",
+    "special_attacks": "fear cone (30 ft., DC 12), mythic power (1/day, surge +1d6)",
+    "base_attack": "+4",
+    "cmb": "+7",
+    "cmd": "19 (23 vs. trip)",
+    "feats": "Run, Skill Focus (Perception)M",
+    "skills": "Perception +11, Stealth +9, Survival +5",
+    "racial_modifiers": "+2 Perception, +2 Stealth, +2 Survival",
+    "environment": "temperate forests and plains",
+    "organization": "solitary, pair, or pack (3-11)",
+    "treasure": "incidental",
+    "saving_throws": {
+      "fort": "+5",
+      "ref": "+6",
+      "will": "+3"
+    },
+    "ability_scores": {
+      "str": 17,
+      "dex": 15,
+      "con": 13,
+      "int": 6,
+      "wis": 14,
+      "cha": 10
+    },
+    "description": "A terrifying darkness surrounds this giant wolf.",
+    "special_abilities": [
+      {
+        "name": "Darkness Aura",
+        "type": "Supernatural",
+        "description": "As a free action, a mythic worg can activate its darkness aura, which reduces the light level within 30 feet of it by one step. This never reduces the light level to supernatural darkness. Multiple worgs within range can reduce the light level multiple steps. Because a mythic worg has darkvision and low-light vision, this ability never interferes with its own vision. It can end this ability as a free action."
+      }
+    ],
+    "ecology": "A mythic worg is a creature of fear and foul darkness, usually born under an ominous new moon or by the intervention of a deity of shadows and terror. Many serve vampires, protecting their masters from hunters and hazardous daylight.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "worg-mythic"
+  },
+  {
+    "name": "Worg, Winter Wolf",
+    "creature_type": "Magical Beast",
+    "creature_subtype": "cold, mythic",
+    "cr": "6",
+    "xp": "2,400",
+    "mr": "2",
+    "alignment": "NE",
+    "size": "Large",
+    "init": "+5",
+    "senses": "darkvision 60 ft., low-light vision, scent; Perception +11",
+    "languages": "Common, Giant",
+    "ac": "19, touch 10, flat-footed 18 (+1 Dex, +9 natural, -1 size)",
+    "hp": "77 (6d10+44)",
+    "dr": "5/epic",
+    "immune": "cold",
+    "weaknesses": "vulnerable to fire",
+    "speed": "50 ft.",
+    "melee": "bite +11 (1d8+9 plus 1d6 bleed and 1d6 cold and trip)",
+    "space": "10 ft.",
+    "reach": "5 ft.",
+    "special_attacks": "bleed (1d6), breath weapon (15-ft. cone, 6d6 cold and slow for 2 rounds, Reflex DC 17 half, usable every 1d4 rounds), lingering breath (2d6 cold, 2 rounds), mythic power (2/day, surge +1d6)",
+    "base_attack": "+6",
+    "cmb": "+13",
+    "cmd": "24 (28 vs. trip)",
+    "feats": "Improved Initiative, Run, Skill Focus (Perception)M",
+    "skills": "Perception +11, Stealth +4 (+10 in snow), Survival +5",
+    "racial_modifiers": "+2 Perception, +2 Stealth (+8 in snow), +2 Survival",
+    "environment": "cold forests and plains",
+    "organization": "solitary, pair, or pack (6-11)",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+9",
+      "ref": "+6",
+      "will": "+3"
+    },
+    "ability_scores": {
+      "str": 22,
+      "dex": 13,
+      "con": 18,
+      "int": 9,
+      "wis": 13,
+      "cha": 10
+    },
+    "description": "This giant wolf's fur is so white it's almost blinding to behold.",
+    "ecology": "A mythic winter wolf is usually a leader among its kind. Many form alliances with frost giants or ice witches for mutual benefit.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "worg-winter-wolf"
+  },
+  {
+    "name": "Wyvern, Mythic",
+    "creature_type": "Dragon",
+    "creature_subtype": "mythic",
+    "cr": "8",
+    "xp": "4,800",
+    "mr": "3",
+    "alignment": "N",
+    "size": "Large",
+    "init": "+8M",
+    "senses": "darkvision 60 ft., low-light vision, scent; Perception +18",
+    "languages": "Draconic",
+    "ac": "22, touch 10, flat-footed 21 (+1 Dex, +12 natural, -1 size)",
+    "hp": "103 (7d12+58)",
+    "dr": "5/epic",
+    "immune": "dragon traits, paralysis, sleep",
+    "resist": "acid 10, cold 10, electricity 10, fire 10",
+    "speed": "20 ft., fly 100 ft. (average)",
+    "melee": "bite +11 (2d6+5 plus grab), sting +11 (1d8+5 plus poison), 2 wings +6 (1d8+2)",
+    "space": "10 ft.",
+    "reach": "5 ft.",
+    "special_attacks": "power lift, mythic power (3/day, surge +1d6), rake (2 talons +10, 1d6+5), swallow whole (1d6+5 bludgeoning, AC 14, 10 hp)",
+    "base_attack": "+7",
+    "cmb": "+13 (+17 grapple)",
+    "cmd": "24",
+    "feats": "Flyby Attack, Improved InitiativeM, Iron WillM, Skill Focus (Perception)",
+    "skills": "Fly +9, Perception +18, Sense Motive +11, Stealth +7",
+    "racial_modifiers": "+4 Perception",
+    "environment": "temperate or warm hills",
+    "organization": "solitary, pair, or flight (3-6)",
+    "treasure": "standard",
+    "saving_throws": {
+      "fort": "+9",
+      "ref": "+6",
+      "will": "+8"
+    },
+    "ability_scores": {
+      "str": 21,
+      "dex": 12,
+      "con": 18,
+      "int": 7,
+      "wis": 12,
+      "cha": 9
+    },
+    "description": "This serpentine dragon has huge wings, two taloned legs, and a tail stinger, and its blue scales are mottled with other colors.",
+    "special_abilities": [
+      {
+        "name": "Poison",
+        "type": "Extraordinary",
+        "description": "Sting—injury; save DC 17; frequency 1/round for 6 rounds; effect 1d4 Constitution damage; cure 2 consecutive saves. The save DC is Constitution-based."
+      },
+      {
+        "name": "Power Lift",
+        "type": "Extraordinary",
+        "description": "A mythic wyvern can expend one use of mythic power to withdraw as a move action (instead of a full-round action), moving up to its speed instead of double. It can even move straight up. If it's grappling a creature, the wyvern can bring the grappled creature with it. Usually a wyvern uses this ability to carry off its prey and drop it from above onto a hard surface. Since this is a move action, the wyvern can damage its target, withdraw, and drop its target all in the same round."
+      }
+    ],
+    "ecology": "A mythic wyvern has one or more true dragons in its recent ancestry, making it strong and resilient. Despite its greater power and ego, it is more inclined to accept a rider than other wyverns, perhaps because it recognizes the value of an alliance.",
+    "source": "Mythic Adventures",
+    "page": "myth-bestiary-m-z",
+    "anchor": "wyvern-mythic"
   }
 ]
