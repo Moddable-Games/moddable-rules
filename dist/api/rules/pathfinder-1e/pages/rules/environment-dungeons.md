@@ -534,7 +534,7 @@ This feature applies to any trap that needs only a successful touch attack (mele
 
 ### Sample Traps
 
-The following sample traps represent just some of the possibilities when constructing traps to challenge the player characters. (The 32 named sample traps in the core rulebook, such as Arrow Trap, Pit Trap, Poisoned Dart Trap, Swinging Axe Trap, and Fireball Trap, are presented as structured stat blocks rather than prose descriptions, so their full mechanical writeups are deferred to a future data batch. The trap-design guidelines below are fully covered.)
+The following sample traps represent just some of the possibilities when constructing traps to challenge the player characters. Every one is given in full, with its stat block, on the [Sample Traps](../sample-traps/) page.
 
 #### Designing a Trap
 

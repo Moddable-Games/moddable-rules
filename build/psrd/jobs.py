@@ -11,7 +11,45 @@ MI = "magic_items"
 
 MAGIC_ITEM_FIELDS = ["aura", "cl", "slot", "price", "weight"]
 
+ENV = "environment"
+GL = "glossary"
+SA = ["Special Abilities"]
+
 JOBS = {
+    "core-traps-afflictions": {
+        "pages": [
+            {
+                "slug": "afflictions",
+                "title": "Afflictions: Curses, Diseases and Poisons",
+                "intro": "How afflictions work, then every sample curse, disease and poison in the Core Rulebook as a full stat block: how it is contracted, the save, onset, frequency, effect and cure.",
+                "sections": [(CR, GL, SA + ["Afflictions"]), (CR, GL, SA + ["Curses"]),
+                             (CR, GL, SA + ["Diseases"]), (CR, GL, SA + ["Poison"])],
+            },
+            {
+                "slug": "sample-traps",
+                "title": "Sample Traps",
+                "intro": "The Core Rulebook's ready-made traps from CR 1 to CR 20, mechanical and magic, each with its Perception and Disable Device DCs, trigger, reset and effect. The rules for building your own are on the Dungeons and Traps page.",
+                "sections": [(CR, ENV, ["Sample Traps"])],
+            },
+        ],
+        "data": [
+            {
+                "file": "traps.json",
+                "record_type": "trap",
+                "fields": ["cr", "trap_type", "perception", "disable_device", "trigger",
+                           "duration", "reset", "effect"],
+                "sections": [(CR, ENV, ["Sample Traps"], "sample")],
+            },
+            {
+                "file": "afflictions.json",
+                "record_type": "affliction",
+                "fields": ["contracted", "save", "onset", "frequency", "initial_effect",
+                           "effect", "secondary_effect", "cure", "cost"],
+                "sections": [(CR, GL, SA + ["Curses"], "curse"), (CR, GL, SA + ["Diseases"], "disease"),
+                             (CR, GL, SA + ["Poison"], "poison")],
+            },
+        ],
+    },
     "core-magic-items": {
         "pages": [
             {

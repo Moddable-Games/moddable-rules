@@ -34,6 +34,11 @@
     },
     {
       "section": "rules",
+      "slug": "afflictions",
+      "title": "Afflictions: Curses, Diseases and Poisons"
+    },
+    {
+      "section": "rules",
       "slug": "appendix-ogl",
       "title": "Appendix: Open Game License"
     },
@@ -229,6 +234,11 @@
     },
     {
       "section": "rules",
+      "slug": "sample-traps",
+      "title": "Sample Traps"
+    },
+    {
+      "section": "rules",
       "slug": "skills-2",
       "title": "Skills (Knowledge–Use Magic Device)"
     },
@@ -255,6 +265,7 @@
   ],
   "data": [
     "ability-scores",
+    "afflictions",
     "classes",
     "conditions",
     "equipment",
@@ -263,7 +274,8 @@
     "monsters",
     "races",
     "skills",
-    "spells"
+    "spells",
+    "traps"
   ],
   "oracleCount": 0,
   "sections": [

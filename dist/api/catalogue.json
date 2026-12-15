@@ -4,9 +4,9 @@
     "totalGames": 46,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 183,
+    "totalPages": 185,
     "totalOracleTables": 458,
-    "totalDataFiles": 51,
+    "totalDataFiles": 53,
     "byType": {
       "standalone": 3,
       "hub": 2,
@@ -4154,6 +4154,11 @@
         },
         {
           "section": "rules",
+          "slug": "afflictions",
+          "title": "Afflictions: Curses, Diseases and Poisons"
+        },
+        {
+          "section": "rules",
           "slug": "appendix-ogl",
           "title": "Appendix: Open Game License"
         },
@@ -4349,6 +4354,11 @@
         },
         {
           "section": "rules",
+          "slug": "sample-traps",
+          "title": "Sample Traps"
+        },
+        {
+          "section": "rules",
           "slug": "skills-2",
           "title": "Skills (Knowledge–Use Magic Device)"
         },
@@ -4375,6 +4385,7 @@
       ],
       "data": [
         "ability-scores",
+        "afflictions",
         "classes",
         "conditions",
         "equipment",
@@ -4383,7 +4394,8 @@
         "monsters",
         "races",
         "skills",
-        "spells"
+        "spells",
+        "traps"
       ],
       "oracleCount": 0,
       "sections": [

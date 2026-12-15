@@ -189,6 +189,59 @@
       "linkPath": "rules/glossary-conditions/"
     },
     {
+      "id": "traps",
+      "label": "Traps",
+      "file": "traps.json",
+      "color": "#5d6d7e",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "trap_type",
+        "trigger"
+      ],
+      "tag": {
+        "field": "cr",
+        "prefix": "CR "
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{trap_type} · Perception {perception} · Disable Device {disable_device}",
+          "Trigger {trigger} · Reset {reset}"
+        ],
+        "description": "effect"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "afflictions",
+      "label": "Afflictions",
+      "file": "afflictions.json",
+      "color": "#6c3483",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category",
+        "contracted"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{contracted} · {save}",
+          "{frequency} · Cure {cure}"
+        ],
+        "description": "effect"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
       "id": "skills",
       "label": "Skills",
       "file": "skills.json",

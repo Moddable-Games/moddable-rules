@@ -20,6 +20,8 @@ LABELS = {
     "cl": "CL", "bp": "BP", "lot": "Lots", "acr": "ACR", "dv": "DV", "om": "OM",
     "hp": "HP", "xp": "XP", "upgrade_to": "Upgrades to", "upgrade_from": "Upgrades from",
     "resource_create": "Create", "resource_limit": "Limit", "magic_items": "Magic Items",
+    "cr": "CR", "trap_type": "Type", "disable_device": "Disable Device", "contracted": "Type",
+    "initial_effect": "Initial Effect", "secondary_effect": "Secondary Effect",
 }
 
 # The order fields appear in, per record type. Fields not listed follow, sorted.
@@ -29,6 +31,10 @@ FIELD_ORDER = {
                          "upgrade_to", "magic_items", "settlement", "special", "resource_limit"],
     "army": ["xp", "alignment", "size", "creature_type", "hp", "acr", "dv", "om",
              "tactics", "resources", "special", "speed", "consumption", "note"],
+    "trap": ["cr", "trap_type", "perception", "disable_device", "trigger", "duration",
+             "reset", "effect"],
+    "affliction": ["contracted", "save", "onset", "frequency", "initial_effect", "effect",
+                   "secondary_effect", "cure", "cost"],
     "resource": ["earnings", "benefit", "create", "resource_create", "time", "size",
                  "rooms", "teams", "wage", "skills", "upgrade_from", "upgrade_to"],
 }

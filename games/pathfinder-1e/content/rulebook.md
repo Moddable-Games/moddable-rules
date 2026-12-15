@@ -118,7 +118,8 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Environment & Gamemastering**
 
 - [Additional Rules](rules/additional-rules/) — Alignment, aging, carrying capacity, movement, vision and light, breaking objects
-- [Dungeons & Traps](rules/environment-dungeons/) — Dungeon types and terrain, trap design and mechanics, sample traps
+- [Dungeons & Traps](rules/environment-dungeons/) — Dungeon types and terrain, trap design and mechanics
+- [Sample Traps](rules/sample-traps/) — Every ready-made mechanical and magic trap, CR 1 to 20, as a full stat block
 - [Wilderness & Urban Adventures](rules/environment-wilderness/) — 7 terrain types, getting lost, city adventuring, siege engines
 - [Weather, Planes & Environmental Rules](rules/environment-weather-planes/) — Weather, storms, planes of existence, falling, drowning
 - [Gamemastering](rules/gamemastering/) — Encounters, experience, treasure, creating NPCs, beyond 20th level
@@ -126,6 +127,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Glossary**
 
 - [Special Abilities](rules/glossary-special-abilities/) — Extraordinary, spell-like, supernatural abilities; curses, diseases, poison
+- [Afflictions](rules/afflictions/) — Every sample curse, disease and poison as a full stat block
 - [Conditions](rules/glossary-conditions/) — The standardized status conditions referenced throughout the rules
 
 **Bestiary**
@@ -156,6 +158,8 @@ Structured JSON, sourced from `devonjones/PSRD-Data` (OGL 1.0a).
 - [spells.json](../../games/pathfinder-1e/data/spells.json) — All 623 core spells with school, classes, components, and descriptions
 - [equipment.json](../../games/pathfinder-1e/data/equipment.json) — All 241 items (weapons, armor, gear, mounts, services)
 - [magic-items.json](../../games/pathfinder-1e/data/magic-items.json) — Every core magic item with aura, caster level, slot, price, construction requirements, full description and a link to its entry
+- [traps.json](../../games/pathfinder-1e/data/traps.json) — Every sample trap with CR, type, DCs, trigger, reset and effect
+- [afflictions.json](../../games/pathfinder-1e/data/afflictions.json) — Every sample curse, disease and poison with save, onset, frequency, effect and cure
 - [monsters.json](../../games/pathfinder-1e/data/monsters.json) — All 336 core Bestiary creatures with complete stat blocks
 
 </div>
