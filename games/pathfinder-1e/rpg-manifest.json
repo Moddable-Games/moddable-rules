@@ -28,7 +28,7 @@
         ],
         "description": "short_description"
       },
-      "linkPath": "rules/spells/"
+      "linkPath": "rules/{page}/#{anchor}"
     },
     {
       "id": "monsters",
@@ -161,14 +161,41 @@
       "arrayKey": null,
       "displayField": "name",
       "searchFields": [
-        "name"
+        "name",
+        "category"
       ],
       "cardFields": {
         "title": "name",
-        "meta": [],
+        "meta": [
+          "{category} race · {source}"
+        ],
         "description": "description"
       },
-      "linkPath": "rules/races/"
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "racial-traits",
+      "label": "Racial Traits",
+      "file": "racial-traits.json",
+      "color": "#229954",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category} · {source}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
     },
     {
       "id": "conditions",

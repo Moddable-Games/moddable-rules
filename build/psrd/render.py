@@ -106,8 +106,39 @@ def render_feat(feat, level):
     return "\n\n".join(out)
 
 
+def render_spell(spell, level):
+    """A spell with its stat block, as the books print it."""
+    out = [heading(level, spell["name"].strip())]
+    school = spell.get("school") or ""
+    if spell.get("subschool"):
+        school += f" ({', '.join(spell['subschool'])})"
+    if spell.get("descriptor"):
+        school += f" [{', '.join(spell['descriptor'])}]"
+    levels = ", ".join(f"{l['class'].lower()} {l['level']}" for l in spell.get("levels") or [])
+    lines = [f"**School** {school}" + (f"; **Level** {levels}" if levels else "")]
+    for key, label_text in (("casting_time", "Casting Time"), ("component_text", "Components"), ("range", "Range")):
+        if spell.get(key):
+            lines.append(f"**{label_text}** {decode(spell[key])}")
+    for effect in spell.get("effects") or []:
+        lines.append(f"**{effect['name']}** {decode(effect.get('text', ''))}")
+    if spell.get("duration"):
+        lines.append(f"**Duration** {decode(spell['duration'])}")
+    resist = [f"**{t}** {decode(spell[k])}" for k, t in (("saving_throw", "Saving Throw"),
+                                                        ("spell_resistance", "Spell Resistance")) if spell.get(k)]
+    if resist:
+        lines.append("; ".join(resist))
+    out.append("  \n".join(lines))
+    if spell.get("body"):
+        out.append(html_to_md(spell["body"]))
+    for child in spell.get("sections") or []:
+        out.append(render(child, level + 1))
+    return "\n\n".join(o for o in out if o.strip())
+
+
 def render(section, level, skip_names=(), in_record=False):
     """Render one section and everything under it, starting at heading `level`."""
+    if section.get("type") == "spell" and section.get("school"):
+        return render_spell(section, level)
     if section.get("type") == "feat":
         return render_feat(section, level)
     out = []

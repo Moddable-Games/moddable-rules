@@ -171,41 +171,58 @@ The following spells grant temporary hero points or prevent characters from usin
 
 ##### Heroic Fortune
 
-**Casting time** 1 standard action; **Component text** V, S, DF, M (diamond dust worth 100 gp); **Components** {'type': 'V'}, {'type': 'S'}, {'type': 'DF'}, {'text': 'diamond dust worth 100 gp', 'type': 'M'}; **Duration** 1 round/level; **Effects** {'text': 'creature touched', 'name': 'Target'}; **Level text** alchemist: 2; investigator: 2; bard: 2; skald: 2; cleric: 2; oracle: 2; warpriest: 2; paladin: 3; **Levels** {'class': 'Alchemist', 'level': 2}, {'class': 'Bard', 'level': 2}, {'class': 'Cleric', 'level': 2}, {'class': 'Investigator', 'level': 2}, {'class': 'Oracle', 'level': 2}, {'class': 'Paladin', 'level': 3}, {'class': 'Skald', 'level': 2}, {'class': 'Warpriest', 'level': 2}; **Range** touch; **Saving throw** Will negates (harmless); **School** evocation; **Spell resistance** no
-
-Grants one hero point to a character
+**School** evocation; **Level** alchemist 2, bard 2, cleric 2, investigator 2, oracle 2, paladin 3, skald 2, warpriest 2  
+**Casting Time** 1 standard action  
+**Components** V, S, DF, M (diamond dust worth 100 gp)  
+**Range** touch  
+**Target** creature touched  
+**Duration** 1 round/level  
+**Saving Throw** Will negates (harmless); **Spell Resistance** no
 
 This spell grants 1 hero point to the target. This hero point must be spent before the duration expires, or it is lost. The bonus hero point is spent before any other hero points the target might possess.
 
 ##### Heroic Fortune, Mass
 
-**Component text** V, S, DF, M (diamond dust worth 1,000 gp); **Components** {'type': 'V'}, {'type': 'S'}, {'type': 'DF'}, {'text': 'diamond dust worth 1,000 gp', 'type': 'M'}; **Effects** {'text': 'one or more creatures, no two of which can be more than 30 ft. apart', 'name': 'Targets'}; **Level text** skald: 4; cleric: 5; oracle: 5; warpriest: 5; **Levels** {'class': 'Cleric', 'level': 5}, {'class': 'Oracle', 'level': 5}, {'class': 'Skald', 'level': 4}, {'class': 'Warpriest', 'level': 5}; **Range** close (25 ft. + 5 ft./2 levels); **School** evocation
-
-Grants one hero point to all characters in range
+**School** evocation; **Level** cleric 5, oracle 5, skald 4, warpriest 5  
+**Components** V, S, DF, M (diamond dust worth 1,000 gp)  
+**Range** close (25 ft. + 5 ft./2 levels)  
+**Targets** one or more creatures, no two of which can be more than 30 ft. apart
 
 This spell functions like *heroic fortune*, except as noted above.
 
 ##### Malediction
 
-**Casting time** 1 standard action; **Component text** V, S, F (onyx dust worth 500 gp); **Components** {'type': 'V'}, {'type': 'S'}, {'text': 'onyx dust worth 500 gp', 'type': 'F'}; **Descriptor** death, evil; **Descriptor text** death, evil; **Duration** instantaneous/1 minute per HD of the target; see text; **Effects** {'text': 'living creature touched', 'name': 'Target'}; **Level text** sorcerer: 3; wizard: 3; arcanist: 3; witch: 3; **Levels** {'class': 'Arcanist', 'level': 3}, {'class': 'Sorcerer', 'level': 3}, {'class': 'Witch', 'level': 3}, {'class': 'Wizard', 'level': 3}; **Range** touch; **Saving throw** Will negates; **School** necromancy; **Spell resistance** yes
-
-You curse a dying creature to gain hero points.
+**School** necromancy [death, evil]; **Level** arcanist 3, sorcerer 3, witch 3, wizard 3  
+**Casting Time** 1 standard action  
+**Components** V, S, F (onyx dust worth 500 gp)  
+**Range** touch  
+**Target** living creature touched  
+**Duration** instantaneous/1 minute per HD of the target; see text  
+**Saving Throw** Will negates; **Spell Resistance** yes
 
 You utter a dire curse over the body of a dying creature, allowing you to consume its waning life force. Upon casting this spell, you touch a living creature that has –1 or fewer hit points. If the target fails its saving throw, it dies and you gain 1 hero point for every 5 Hit Dice possessed by the target (minimum 1, maximum 3). These hero points last for a number of minutes equal to the target's Hit Dice. Any hero points remaining when this spell ends are lost.
 
 ##### Severed Fate
 
-**Casting time** 1 standard action; **Component text** V, S; **Components** {'type': 'V'}, {'type': 'S'}; **Duration** 10 minutes/level; **Effects** {'text': 'one living creature', 'name': 'Target'}; **Level text** cleric: 3; oracle: 3; warpriest: 3; witch: 2; **Levels** {'class': 'Cleric', 'level': 3}, {'class': 'Oracle', 'level': 3}, {'class': 'Warpriest', 'level': 3}, {'class': 'Witch', 'level': 2}; **Range** close (25 ft. + 5 ft./2 levels); **Saving throw** Will negates; **School** enchantment; **Spell resistance** yes
-
-You curse the target causing them to be shaken and preventing them from using hero points.
+**School** enchantment; **Level** cleric 3, oracle 3, warpriest 3, witch 2  
+**Casting Time** 1 standard action  
+**Components** V, S  
+**Range** close (25 ft. + 5 ft./2 levels)  
+**Target** one living creature  
+**Duration** 10 minutes/level  
+**Saving Throw** Will negates; **Spell Resistance** yes
 
 You curse the target, preventing it from drawing upon the powers of destiny. The target is shaken and cannot use hero points for the duration of the spell. This effect can be removed by *dispel magic, remove curse*, or other similar effects.
 
 ##### Unravel Destiny
 
-**Casting time** 1 standard action; **Component text** V, S, DF; **Components** {'type': 'V'}, {'type': 'S'}, {'type': 'DF'}; **Duration** 1 round/level; **Effects** {'text': 'one creature', 'name': 'Target'}; **Level text** cleric: 3; oracle: 3; warpriest: 3; sorcerer: 3; wizard: 3; arcanist: 3; witch: 3; **Levels** {'class': 'Arcanist', 'level': 3}, {'class': 'Cleric', 'level': 3}, {'class': 'Oracle', 'level': 3}, {'class': 'Sorcerer', 'level': 3}, {'class': 'Warpriest', 'level': 3}, {'class': 'Witch', 'level': 3}, {'class': 'Wizard', 'level': 3}; **Range** short (25 ft. + 5 ft./2 levels); **Saving throw** Will negates; **School** divination; **Spell resistance** yes
-
-Target suffers a penalty to multiple rules for every hero point they possess.
+**School** divination; **Level** arcanist 3, cleric 3, oracle 3, sorcerer 3, warpriest 3, witch 3, wizard 3  
+**Casting Time** 1 standard action  
+**Components** V, S, DF  
+**Range** short (25 ft. + 5 ft./2 levels)  
+**Target** one creature  
+**Duration** 1 round/level  
+**Saving Throw** Will negates; **Spell Resistance** yes
 
 You utter a dire portent, causing destiny and fate to unravel around the target. This profoundly disturbing effect causes the target to suffer a cumulative –2 penalty on all ability checks, attack rolls, saving throws, and skill checks for every hero point it possesses. The target can reduce this penalty by spending hero points normally, but it takes 2d6 points of damage for each hero point spent while this spell is in effect.
 

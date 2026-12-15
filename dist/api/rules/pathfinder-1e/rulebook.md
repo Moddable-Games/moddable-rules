@@ -7,7 +7,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook, the Bestiary, the Advanced Player's Guide and Ultimate Campaign. Other Paizo books (Advanced Race Guide, Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table and the Advanced Player's Guide's sample campaign traits are omitted, and worked examples set in a named town say "the town" instead.
+**Scope note:** This hub covers the Core Rulebook, the Bestiary, the Advanced Player's Guide, the Advanced Race Guide and Ultimate Campaign. Other Paizo books (Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", and the setting's underworld is called "the lands deep underground".
 
 </div>
 
@@ -53,7 +53,8 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 
 - [Magic](rules/magic/) — Casting spells, concentration, counterspells, arcane vs divine casting
 - [Spell Statistics](rules/magic-spell-statistics/) — Reading a spell stat block: school, components, range, duration, saving throw
-- [Spells](rules/spells/) — All 623 core spells by level: school, classes, and summary
+- [Spells](rules/spells/) — Core spells by level: school, classes and summary
+- Core Rulebook spells, full text: [A to B](rules/core-spells-a-b/) · [C to D](rules/core-spells-c-d/) · [E to G](rules/core-spells-e-g/) · [H to M](rules/core-spells-h-m/) · [N to R](rules/core-spells-n-r/) · [S](rules/core-spells-s/) · [T to Z](rules/core-spells-t-z/)
 
 **Equipment**
 
@@ -111,6 +112,19 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Wondrous Items, Cursed Items and Artifacts: Advanced Player's Guide](rules/apg-wondrous-items/) — New wondrous items, cursed items and artifacts
 - [Combat Maneuvers and Hero Points](rules/apg-new-rules/) — New combat maneuvers and the hero point system
 - [Traits: Advanced Player's Guide](rules/apg-traits/) — The trait system with its combat, faith, magic, social, race and regional traits
+- Advanced Player's Guide spells, full text: [A to D](rules/apg-spells-a-d/) · [E to O](rules/apg-spells-e-o/) · [P to Z](rules/apg-spells-p-z/)
+
+**Advanced Race Guide**
+
+- [Races: Advanced Race Guide](rules/arg-races/) — How the book presents its races and the alternate racial rules they share
+- Core races: [Dwarves](rules/arg-dwarves/), [Elves](rules/arg-elves/), [Gnomes](rules/arg-gnomes/), [Half-Elves](rules/arg-half-elves/), [Half-Orcs](rules/arg-half-orcs/), [Halflings](rules/arg-halflings/), [Humans](rules/arg-humans/)
+- Featured races: [Aasimars](rules/arg-aasimars/), [Catfolk](rules/arg-catfolk/), [Dhampirs](rules/arg-dhampirs/), [Drow](rules/arg-drow/), [Fetchlings](rules/arg-fetchlings/), [Goblins](rules/arg-goblins/), [Hobgoblins](rules/arg-hobgoblins/), [Ifrits](rules/arg-ifrits/), [Kobolds](rules/arg-kobolds/), [Orcs](rules/arg-orcs/), [Oreads](rules/arg-oreads/), [Ratfolk](rules/arg-ratfolk/), [Sylphs](rules/arg-sylphs/), [Tengus](rules/arg-tengus/), [Tieflings](rules/arg-tieflings/), [Undines](rules/arg-undines/)
+- Uncommon races: [Changelings](rules/arg-changelings/), [Duergar](rules/arg-duergar/), [Gillmen](rules/arg-gillmen/), [Gripplis](rules/arg-gripplis/), [Kitsune](rules/arg-kitsune/), [Merfolk](rules/arg-merfolk/), [Nagaji](rules/arg-nagaji/), [Samsarans](rules/arg-samsarans/), [Strix](rules/arg-strix/), [Sulis](rules/arg-sulis/), [Svirfneblin](rules/arg-svirfneblin/), [Vanaras](rules/arg-vanaras/), [Vishkanyas](rules/arg-vishkanyas/), [Wayangs](rules/arg-wayangs/)
+- [Race Builder](rules/arg-race-builder/) — The point-based system for building new races, with example races
+- [Age, Height and Weight](rules/arg-age-height-weight/) — Starting ages, aging effects, height and weight for every race
+- [Feats: Advanced Race Guide](rules/arg-feats/) — Every feat in the book, most tied to a race
+- [Spells: Advanced Race Guide](rules/arg-spells/) — Every spell in the book, with stat block and description
+- [Equipment and Magic Items: Advanced Race Guide](rules/arg-equipment/) — Racial equipment and magic items
 
 **Ultimate Campaign**
 
@@ -147,22 +161,23 @@ Every chapter of the Core Rulebook is covered, Magic Items included, along with 
 Structured JSON, sourced from `devonjones/PSRD-Data` (OGL 1.0a).
 
 - [ability-scores.json](../../games/pathfinder-1e/data/ability-scores.json) — The six abilities and their effects
-- [races.json](../../games/pathfinder-1e/data/races.json) — The seven core races and their racial traits
-- [skills.json](../../games/pathfinder-1e/data/skills.json) — All 26 skills with key ability and training requirements
-- [classes.json](../../games/pathfinder-1e/data/classes.json) — All 11 core classes with hit die, BAB, saves, and skill ranks
-- [conditions.json](../../games/pathfinder-1e/data/conditions.json) — All 34 standardized conditions
-- [feats.json](../../games/pathfinder-1e/data/feats.json) — Every feat from the Core Rulebook and Advanced Player's Guide, with prerequisites, benefit, normal and special, linked to its entry
-- [spells.json](../../games/pathfinder-1e/data/spells.json) — Every spell from the Core Rulebook and Advanced Player's Guide with school, class levels, components and full description
-- [equipment.json](../../games/pathfinder-1e/data/equipment.json) — All 241 items (weapons, armor, gear, mounts, services)
-- [magic-items.json](../../games/pathfinder-1e/data/magic-items.json) — Every core magic item with aura, caster level, slot, price, construction requirements, full description and a link to its entry
+- [races.json](../../games/pathfinder-1e/data/races.json) — Every race from the Core Rulebook and Advanced Race Guide, with description, racial traits and alternate traits, linked to its page
+- [skills.json](../../games/pathfinder-1e/data/skills.json) — Every skill with key ability and training requirements
+- [classes.json](../../games/pathfinder-1e/data/classes.json) — The core classes with hit die, BAB, saves, and skill ranks
+- [conditions.json](../../games/pathfinder-1e/data/conditions.json) — The standard conditions
+- [feats.json](../../games/pathfinder-1e/data/feats.json) — Every feat from the Core Rulebook, Advanced Player's Guide and Advanced Race Guide, with prerequisites, benefit, normal and special, linked to its entry
+- [spells.json](../../games/pathfinder-1e/data/spells.json) — Every spell from the Core Rulebook, Advanced Player's Guide and Advanced Race Guide with school, class levels, components and full description, linked to its entry
+- [equipment.json](../../games/pathfinder-1e/data/equipment.json) — Weapons, armor, gear, mounts and services, with the Advanced Race Guide's racial equipment
+- [magic-items.json](../../games/pathfinder-1e/data/magic-items.json) — Every magic item from the Core Rulebook, Advanced Player's Guide and Advanced Race Guide with aura, caster level, slot, price, construction requirements, full description and a link to its entry
 - [traps.json](../../games/pathfinder-1e/data/traps.json) — Every sample trap with CR, type, DCs, trigger, reset and effect
 - [afflictions.json](../../games/pathfinder-1e/data/afflictions.json) — Every sample curse, disease and poison with save, onset, frequency, effect and cure
 - [traits.json](../../games/pathfinder-1e/data/traits.json) — Traits and drawbacks by category, from the Advanced Player's Guide and Ultimate Campaign
+- [racial-traits.json](../../games/pathfinder-1e/data/racial-traits.json) — Alternate racial traits from the Advanced Race Guide, with the race each belongs to
 - [archetypes.json](../../games/pathfinder-1e/data/archetypes.json) — Class archetypes, with the class each belongs to
 - [kingdom-buildings.json](../../games/pathfinder-1e/data/kingdom-buildings.json) — Every settlement building with BP cost, lots, kingdom and settlement modifiers
 - [armies.json](../../games/pathfinder-1e/data/armies.json) — Every sample army with ACR, DV, OM, hit points, tactics and special abilities
 - [downtime-resources.json](../../games/pathfinder-1e/data/downtime-resources.json) — Downtime buildings, organizations, rooms, teams and managers with earnings, cost and time
-- [monsters.json](../../games/pathfinder-1e/data/monsters.json) — All 336 core Bestiary creatures with complete stat blocks
+- [monsters.json](../../games/pathfinder-1e/data/monsters.json) — Every Bestiary creature with a complete stat block
 
 **Roll tables** (oracle format: each entry has a `min`–`max` range and a `result`)
 

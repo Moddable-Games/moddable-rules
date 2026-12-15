@@ -14,6 +14,7 @@ import os
 import re
 
 from html_to_md import decode, html_to_md
+from render import excluded
 
 
 
@@ -94,3 +95,52 @@ def feat_row(record):
 
 
 MAPPERS = {"spell": spell_row, "feat": feat_row}
+
+
+def page_slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+ABILITY_LINE = re.compile(r"^[+-]\d+ (Strength|Dexterity|Constitution|Intelligence|Wisdom|Charisma)\b")
+
+
+def paragraphs(markdown):
+    return [p.strip() for p in markdown.split("\n\n") if p.strip()]
+
+
+def race_row(record, page_prefix="arg-"):
+    """A race in the shape of the core races already in races.json."""
+    row = {"index": slug(record["name"]), "name": record["name"],
+           "category": (record.get("subtype") or "").replace("_race", "") or None,
+           "desc": paragraphs(underscores(html_to_md(record.get("body") or ""))),
+           "traits": {}, "racial_traits": [], "alternate_racial_traits": []}
+    for section in record.get("sections") or []:
+        name = (section.get("name") or "").strip()
+        if name == "Description":
+            for part in section.get("sections") or []:
+                row["traits"][slug(part["name"])] = underscores(text_of(part))
+        elif name.endswith("Racial Traits") and name != "Alternate Racial Traits":
+            for part in section.get("sections") or []:
+                text = underscores(text_of(part))
+                if ABILITY_LINE.match(part["name"]):
+                    row["racial_traits"].append({"name": "Attributes", "desc": text, "modifier": part["name"]})
+                else:
+                    row["racial_traits"].append({"name": part["name"], "desc": text, "modifier": None})
+        elif name == "Alternate Racial Traits":
+            row["alternate_racial_traits"] = [p["name"] for p in section.get("sections") or []
+                                              if p.get("type") == "racial_trait" and not excluded(name, p["name"])]
+    row["description"] = row["desc"][0] if row["desc"] else None
+    row["page"] = page_prefix + page_slug(record["name"])
+    row["source"] = record.get("source")
+    return row
+
+
+def racial_trait_row(record, page_prefix="arg-"):
+    """An alternate racial trait, linked to its race's page (named in its PSRD url)."""
+    race = record["url"].split("/")[4]
+    return {"index": slug(record["name"]), "name": record["name"], "category": race,
+            "description": underscores(text_of(record)),
+            "page": page_prefix + page_slug(race), "source": record.get("source")}
+
+
+MAPPERS.update({"race": race_row, "racial_trait": racial_trait_row})

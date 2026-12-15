@@ -304,6 +304,26 @@ APG_PAGES = [
              (APG, "new_rules", ["Traits"])),
 ]
 
+def spell_pages(book, prefix, label, ranges):
+    """Full-text spell pages for one book, split by first letter."""
+    return [apg_page(f"{prefix}-spells-{a}-{b}" if a != b else f"{prefix}-spells-{a}",
+                     f"Spells {a.upper()}" + (f" to {b.upper()}" if a != b else "") + f": {label}",
+                     f"{label} spells starting with " + (f"{a.upper()} to {b.upper()}" if a != b else a.upper())
+                     + ", each with its full stat block and description.",
+                     (book, ENTITIES, f"spell:{a}-{b}"))
+            for a, b in ranges]
+
+
+CORE_SPELL_PAGES = spell_pages("core_rulebook", "core", "Core Rulebook",
+                               [("a", "b"), ("c", "d"), ("e", "g"), ("h", "m"), ("n", "r"), ("s", "s"), ("t", "z")])
+APG_SPELL_PAGES = spell_pages(APG, "apg", "Advanced Player's Guide", [("a", "d"), ("e", "o"), ("p", "z")])
+
+JOBS["core-spells"] = {
+    "pages": CORE_SPELL_PAGES,
+    "entities": [{"file": "spells.json", "mapper": "spell", "entities": [("core_rulebook", "spell")],
+                  "link_pages": [p["slug"] for p in CORE_SPELL_PAGES]}],
+}
+
 JOBS["advanced-players-guide"] = {
     # Deity-bound traits are Product Identity, as in Ultimate Campaign. The
     # sample campaign traits belong to one Golarion adventure and its town.
@@ -325,6 +345,76 @@ JOBS["advanced-players-guide"] = {
         {"file": "feats.json", "mapper": "feat", "entities": [("core_rulebook", "feat"), (APG, "feat")],
          "replaces_sources": ["Pathfinder 1e Core Rulebook (PFSRD)"],
          "link_pages": ["apg-feats", "feats-combat", "feats-general", "feats-other"]},
-        {"file": "spells.json", "mapper": "spell", "entities": [("core_rulebook", "spell"), (APG, "spell")]},
+        {"file": "spells.json", "mapper": "spell", "entities": [(APG, "spell")],
+         "link_pages": [p["slug"] for p in APG_SPELL_PAGES]},
+    ],
+}
+JOBS["advanced-players-guide"]["pages"] += APG_SPELL_PAGES
+
+
+# --- Advanced Race Guide -------------------------------------------------------
+
+ARG = "advanced_race_guide"
+ALL = ["*"]
+ARG_RACES = {
+    "core": ["dwarves", "elves", "gnomes", "half-elves", "half-orcs", "halflings", "humans"],
+    "featured": ["aasimars", "catfolk", "dhampirs", "drow", "fetchlings", "goblins", "hobgoblins", "ifrits",
+                 "kobolds", "orcs", "oreads", "ratfolk", "sylphs", "tengus", "tieflings", "undines"],
+    "uncommon": ["changelings", "duergar", "gillmen", "gripplis", "kitsune", "merfolk", "nagaji", "samsarans",
+                 "strix", "sulis", "svirfneblin", "vanaras", "vishkanyas", "wayangs"],
+}
+RACE_INTRO = {
+    "core": "The Advanced Race Guide's full treatment of {name}: description, racial traits, alternate racial traits, favored class options, racial archetypes and new racial rules.",
+    "featured": "{name}, a featured race from the Advanced Race Guide: description, racial traits, alternate racial traits, favored class options, racial archetypes and new racial rules.",
+    "uncommon": "{name}, an uncommon race from the Advanced Race Guide: description, racial traits, alternate racial traits and favored class options.",
+}
+
+
+def race_title(file_slug):
+    return "-".join(part.capitalize() for part in file_slug.split("-"))
+
+
+ARG_PAGES = [
+    apg_page("arg-races", "Races: Advanced Race Guide",
+             "How the Advanced Race Guide presents its core, featured and uncommon races, and the alternate racial rules they share. Each race has its own page.",
+             (ARG, "core_races", ALL), (ARG, "featured_races", ALL), (ARG, "uncommon_races", ALL)),
+] + [
+    apg_page(f"arg-{race}", race_title(race), RACE_INTRO[group].format(name=race_title(race)),
+             (ARG, ENTITY, f"race/{group}_race/{race}"))
+    for group, races in ARG_RACES.items() for race in races
+] + [
+    apg_page("arg-race-builder", "Race Builder",
+             "The Advanced Race Guide's point-based system for building new races, with every racial quality and trait and its cost, and the example races built with it.",
+             (ARG, "race_builder", ALL)),
+    apg_page("arg-age-height-weight", "Age, Height and Weight",
+             "Random starting ages, aging effects and random height and weight for the core, featured and uncommon races.",
+             (ARG, "age_height__weight", ALL)),
+    apg_page("arg-feats", "Feats: Advanced Race Guide",
+             "Every feat in the Advanced Race Guide, most of them tied to a race, as full entries.",
+             (ARG, ENTITIES, "feat")),
+    apg_page("arg-spells", "Spells: Advanced Race Guide",
+             "Every spell in the Advanced Race Guide, with its full stat block and description.",
+             (ARG, ENTITIES, "spell")),
+    apg_page("arg-equipment", "Equipment and Magic Items: Advanced Race Guide",
+             "The racial equipment and magic items of the Advanced Race Guide, with their statistics and descriptions.",
+             (ARG, ENTITIES, "item")),
+]
+
+JOBS["advanced-race-guide"] = {
+    # Product Identity: the fiendish deities with their domains and weapons,
+    # and the setting's underworld, which also names one feat.
+    "exclude": ["Fiendish Patrons", "Darklands Stalker"],
+    "substitute": {"the Darklands": "the lands deep underground"},
+    "pages": ARG_PAGES,
+    "entities": [
+        {"file": "races.json", "mapper": "race",
+         "entities": [(ARG, "race/featured_race"), (ARG, "race/uncommon_race")]},
+        {"file": "racial-traits.json", "mapper": "racial_trait", "entities": [(ARG, "racial_trait")]},
+        {"file": "feats.json", "mapper": "feat", "entities": [(ARG, "feat")], "link_pages": ["arg-feats"]},
+        {"file": "spells.json", "mapper": "spell", "entities": [(ARG, "spell")], "link_pages": ["arg-spells"]},
+        {"file": "magic-items.json", "mapper": "item", "where": "magic", "entities": [(ARG, "item")],
+         "fields": ["aura", "cl", "slot", "price", "weight"], "link_pages": ["arg-equipment"]},
+        {"file": "equipment.json", "mapper": "item", "where": "mundane", "entities": [(ARG, "item")],
+         "fields": ["price", "weight"], "link_pages": ["arg-equipment"]},
     ],
 }

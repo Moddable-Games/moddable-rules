@@ -4,9 +4,9 @@
     "totalGames": 46,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 220,
+    "totalPages": 273,
     "totalOracleTables": 612,
-    "totalDataFiles": 58,
+    "totalDataFiles": 59,
     "byType": {
       "standalone": 3,
       "hub": 2,
@@ -4137,7 +4137,7 @@
         "combat"
       ],
       "complexity": "complex",
-      "how_to_play": "Create characters from 11 classes and 7 races. Roll d20 + modifiers for skill checks, attacks, and saves. Build characters through feats, spells, and equipment. The most complete open ruleset in existence, evolved from D&D 3.5.",
+      "how_to_play": "Create characters from the eleven core classes and seven core races, or from the new classes, archetypes and races of the Advanced Player's Guide and Advanced Race Guide. Roll d20 + modifiers for skill checks, attacks, and saves. Build characters through feats, spells, and equipment. The most complete open ruleset in existence, evolved from D&D 3.5.",
       "related": [
         "dnd-5e",
         "dungeon-world",
@@ -4234,6 +4234,21 @@
         },
         {
           "section": "rules",
+          "slug": "apg-spells-a-d",
+          "title": "Spells A to D: Advanced Player's Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-spells-e-o",
+          "title": "Spells E to O: Advanced Player's Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "apg-spells-p-z",
+          "title": "Spells P to Z: Advanced Player's Guide"
+        },
+        {
+          "section": "rules",
           "slug": "apg-summoner",
           "title": "Summoner"
         },
@@ -4256,6 +4271,221 @@
           "section": "rules",
           "slug": "appendix-ogl",
           "title": "Appendix: Open Game License"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-aasimars",
+          "title": "Aasimars"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-age-height-weight",
+          "title": "Age, Height and Weight"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-catfolk",
+          "title": "Catfolk"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-changelings",
+          "title": "Changelings"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-dhampirs",
+          "title": "Dhampirs"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-drow",
+          "title": "Drow"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-duergar",
+          "title": "Duergar"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-dwarves",
+          "title": "Dwarves"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-elves",
+          "title": "Elves"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-equipment",
+          "title": "Equipment and Magic Items: Advanced Race Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-feats",
+          "title": "Feats: Advanced Race Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-fetchlings",
+          "title": "Fetchlings"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-gillmen",
+          "title": "Gillmen"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-gnomes",
+          "title": "Gnomes"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-goblins",
+          "title": "Goblins"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-gripplis",
+          "title": "Gripplis"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-half-elves",
+          "title": "Half-Elves"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-half-orcs",
+          "title": "Half-Orcs"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-halflings",
+          "title": "Halflings"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-hobgoblins",
+          "title": "Hobgoblins"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-humans",
+          "title": "Humans"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-ifrits",
+          "title": "Ifrits"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-kitsune",
+          "title": "Kitsune"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-kobolds",
+          "title": "Kobolds"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-merfolk",
+          "title": "Merfolk"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-nagaji",
+          "title": "Nagaji"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-orcs",
+          "title": "Orcs"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-oreads",
+          "title": "Oreads"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-race-builder",
+          "title": "Race Builder"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-races",
+          "title": "Races: Advanced Race Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-ratfolk",
+          "title": "Ratfolk"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-samsarans",
+          "title": "Samsarans"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-spells",
+          "title": "Spells: Advanced Race Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-strix",
+          "title": "Strix"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-sulis",
+          "title": "Sulis"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-svirfneblin",
+          "title": "Svirfneblin"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-sylphs",
+          "title": "Sylphs"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-tengus",
+          "title": "Tengus"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-tieflings",
+          "title": "Tieflings"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-undines",
+          "title": "Undines"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-vanaras",
+          "title": "Vanaras"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-vishkanyas",
+          "title": "Vishkanyas"
+        },
+        {
+          "section": "rules",
+          "slug": "arg-wayangs",
+          "title": "Wayangs"
         },
         {
           "section": "rules",
@@ -4346,6 +4576,41 @@
           "section": "rules",
           "slug": "combat",
           "title": "Combat"
+        },
+        {
+          "section": "rules",
+          "slug": "core-spells-a-b",
+          "title": "Spells A to B: Core Rulebook"
+        },
+        {
+          "section": "rules",
+          "slug": "core-spells-c-d",
+          "title": "Spells C to D: Core Rulebook"
+        },
+        {
+          "section": "rules",
+          "slug": "core-spells-e-g",
+          "title": "Spells E to G: Core Rulebook"
+        },
+        {
+          "section": "rules",
+          "slug": "core-spells-h-m",
+          "title": "Spells H to M: Core Rulebook"
+        },
+        {
+          "section": "rules",
+          "slug": "core-spells-n-r",
+          "title": "Spells N to R: Core Rulebook"
+        },
+        {
+          "section": "rules",
+          "slug": "core-spells-s",
+          "title": "Spells S: Core Rulebook"
+        },
+        {
+          "section": "rules",
+          "slug": "core-spells-t-z",
+          "title": "Spells T to Z: Core Rulebook"
         },
         {
           "section": "rules",
@@ -4572,6 +4837,7 @@
         "magic-items",
         "monsters",
         "races",
+        "racial-traits",
         "skills",
         "spells",
         "traits",

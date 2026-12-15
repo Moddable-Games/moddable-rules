@@ -1043,6 +1043,8 @@ Another guild is moving in on your territory. Treat this as the rivalry event fr
 
 #### Room/Team
 
+*Rooms And Teams Reference*
+
 | Room/Team | Create |
 |---|---|
 | Acolyte | 2 Goods, 2 Influence, 2 Labor, 3 Magic (440 gp) |
@@ -1146,6 +1148,4 @@ Another guild is moving in on your territory. Treat this as the rivalry event fr
 | Trophy Room | 6 Goods, 1 Influence, 5 Labor (250 gp) |
 | Vault | 8 Goods, 7 Labor (300 gp) |
 | War Room | 8 Goods, 7 Labor (300 gp) |
-| 8 Goods, 7 Labor (300 gp) |  |
-
-Rooms And Teams ReferenceWorkstation
+| Workstation | 8 Goods, 7 Labor (300 gp) |

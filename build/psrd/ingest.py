@@ -37,6 +37,7 @@ def slugify(name):
 
 ENTITY = "@entity"      # one record file, rendered as the page itself
 ENTITIES = "@entities"  # every record in a folder, each under its own heading
+ALL = ["*"]             # as a section path: the whole chapter
 
 
 def load_entity(source_root, book, relpath):
@@ -110,15 +111,26 @@ def write_page(page, source_root):
     with page_excludes(page):
         for book, chapter, path in page["sections"]:
             if chapter == ENTITIES:
-                # Every record in a book's entity folder, A to Z.
-                for record in load_records(source_root, book, path):
-                    if record["name"].strip() not in render_module.EXCLUDED:
+                # Every record in a book's entity folder, A to Z; "spell:a-c"
+                # takes only the names starting with those letters.
+                folder, _, letters = path.partition(":")
+                first, _, last = letters.partition("-")
+                for record in load_records(source_root, book, folder):
+                    name = record["name"].strip()
+                    if letters and not (first <= name[0].lower() <= (last or first)):
+                        continue
+                    if name not in render_module.EXCLUDED:
                         parts += ["", render(record, 3)]
                 continue
             if chapter == ENTITY:
                 # A whole record (a class, say) whose name is the page title.
                 record = load_entity(source_root, book, path)
                 parts += ["", render(record, 2, skip_names=(record["name"],))]
+                continue
+            if path == ALL:
+                # Every top-level section of the chapter, without the chapter's own heading.
+                for child in load_chapter(source_root, book, chapter).get("sections") or []:
+                    parts += ["", render(child, 3)]
                 continue
             section = find(load_chapter(source_root, book, chapter), path)
             parts += ["", render(section, 3)]
@@ -171,22 +183,40 @@ def write_data(spec, source_root, pages):
             category = category_or_subtype or record.get("subtype") or record.get("type")
             # Each record links to its own heading; repeated names take ids in order.
             ids = PAGE_ANCHORS.get(page, {}).get(record["name"].strip(), [])
-            row = {"index": slugify(record["name"]), "name": record["name"], "category": category,
-                   "page": page, "anchor": ids.pop(0) if ids else None}
-            for field in spec["fields"]:
-                value = record.get(field)
-                if isinstance(value, str):
-                    value = plain_text(html_to_md(value)) if "<" in value else decode(value)
-                row[field] = value
-            for group, entries in (record.get("misc") or {}).items():
-                if isinstance(entries, dict):
-                    for key, value in entries.items():
-                        row[f"{slugify(group)}_{slugify(key)}"] = decode(str(value))
-            row["description"] = record_description(record)
-            row["source"] = record.get("source")
-            rows.append(row)
+            rows.append(record_row(record, spec["fields"], category, page, ids.pop(0) if ids else None))
     target = os.path.join(GAME, "data", spec["file"])
     return merge_by_source(target, rows), len(rows)
+
+
+def record_row(record, fields, category, page=None, anchor=None):
+    """A typed record (item, trap...) as a data row: its fields, misc lines and prose."""
+    row = {"index": slugify(record["name"]), "name": record["name"], "category": category,
+           "page": page, "anchor": anchor}
+    for field in fields:
+        value = record.get(field)
+        if isinstance(value, str):
+            value = plain_text(html_to_md(value)) if "<" in value else decode(value)
+        row[field] = value
+    for group, entries in (record.get("misc") or {}).items():
+        if isinstance(entries, dict):
+            for key, value in entries.items():
+                # Ungrouped misc lines come under the key "null" in PSRD-Data.
+                field = slugify(key) if group == "null" else f"{slugify(group)}_{slugify(key)}"
+                row[field] = decode(str(value))
+    row["description"] = record_description(record)
+    row["source"] = record.get("source")
+    return row
+
+
+def item_mapper(spec):
+    """Items from an entity folder, split magic (has an aura) from mundane."""
+    def mapper(record):
+        if spec["where"] == "magic" and not record.get("aura"):
+            return None
+        if spec["where"] == "mundane" and record.get("aura"):
+            return None
+        return record_row(record, spec["fields"], spec.get("category") or record.get("subtype") or "item")
+    return mapper
 
 
 def anchors_on_disk(slug):
@@ -205,7 +235,7 @@ def write_entities(spec, source_root):
     name. `replaces_sources` drops records an earlier process wrote under
     another source label, so a regenerated book does not appear twice.
     """
-    mapper = MAPPERS[spec["mapper"]]
+    mapper = item_mapper(spec) if spec["mapper"] == "item" else MAPPERS[spec["mapper"]]
     pages = [(slug, {k: list(v) for k, v in anchors_on_disk(slug).items()})
              for slug in spec.get("link_pages", [])]
     rows = []
@@ -214,6 +244,14 @@ def write_entities(spec, source_root):
             if (record.get("name") or "").strip() in render_module.EXCLUDED:
                 continue
             row = mapper(record)
+            if row is None:
+                continue
+            if row.get("page"):
+                # The mapper knows the page (a racial trait, its race's page).
+                ids = anchors_on_disk(row["page"]).get(record["name"].strip(), [])
+                row["anchor"] = ids[0] if ids else None
+                rows.append(row)
+                continue
             for slug, anchors in pages:
                 ids = anchors.get(record["name"].strip())
                 if ids:

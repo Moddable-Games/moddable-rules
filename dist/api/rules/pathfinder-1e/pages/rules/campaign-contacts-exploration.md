@@ -120,7 +120,7 @@ A relationship with a contact develops as you spend time with him. Each time you
 
 ##### NPC Trust
 
-| NPC Trust (Score) |  |
+| NPC Trust (Score) | Diplomacy DC\* |
 |---|---|
 | Wary (1) | 20 |
 | Skeptical (2) | 15 |
@@ -129,8 +129,6 @@ A relationship with a contact develops as you spend time with him. Each time you
 | Confidant (5) | 20 |
 
 \*If the contact has a bonus on Diplomacy checks made to negotiate with you from failing or abandoning a task, add that bonus to this DC.
-
-Diplomacy DC\*
 
 At the GM's discretion, if you're away from the contact for a month or longer, that contact's Trust score with you might decrease as he forgets about you. If this happens, attempt a Diplomacy check against the above DC. Success means the contact's Trust level remains the same, and failure means it decreases by 1 (minimum 1). At the GM's discretion, some contacts with special relationships to you, such as childhood friends or old mentors, might not lose Trust in this manner, or you could have to make these checks only once per year instead of once per month.
 

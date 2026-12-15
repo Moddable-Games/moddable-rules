@@ -94,6 +94,10 @@ def render_table(table):
         return None
     header, body = split_table(table)
     width = len(header)
+    if width == 1 and not body:
+        # A one-cell table is the source's sidebar box: a note, not a table.
+        note = [f"> **{table['caption']}**", ">"] if table["caption"] else []
+        return "\n".join(note + [f"> {header[0]}"])
 
     lines = []
     if table["caption"]:
@@ -208,25 +212,51 @@ class Converter(HTMLParser):
             self.cell = None
         elif tag in ("td", "th") and self.table is not None and self.cell is not None:
             text = tidy_inline(clean("".join(self.cell))).replace("|", "\\|")
+            if self.table["row"] is None:
+                self.table["row"] = []   # a cell outside any <tr> opens one, as browsers do
             self.table["row"].append((text, self.cell_span, self.cell_is_header, self.cell_rows))
             self.cell = None
         elif tag == "tr" and self.table is not None and self.table["row"] is not None:
-            row = self.table["row"]
-            section = self.table["section"]
-            # A body row made only of <th> cells is really a header row.
-            if section == "body" and not self.table["head"] and not self.table["body"] and all(c[2] for c in row):
-                section = "head"
-            self.table[section].append(row)
-            self.table["row"] = None
+            self.end_row()
         elif tag == "table" and self.table is not None:
+            if self.table["row"]:
+                self.end_row()   # a row the source never closed
             self.tables.append(self.table)
             self.blocks.append(render_table(self.table))
             self.table = None
 
+    def end_row(self):
+        row = self.table["row"]
+        section = self.table["section"]
+        # A body row made only of <th> cells is really a header row.
+        if section == "body" and not self.table["head"] and not self.table["body"] and all(c[2] for c in row):
+            section = "head"
+        self.table[section].append(row)
+        self.table["row"] = None
+
     def handle_data(self, data):
         # Entities are already decoded; a literal "<" must not read as a tag, and
         # a literal "*" (the source uses them as footnote marks) not as emphasis.
+        if self.table is not None and self.cell is None:
+            self.stray_table_text(data)
+            return
         self.emit(data.replace("<", "&lt;").replace("*", "\\*"))
+
+    def stray_table_text(self, data):
+        """Text inside a table but in no cell, where the source dropped a tag.
+
+        Before the first row it is the table's title (a missing <caption>);
+        inside a row it is a cell (a missing <th> or <td>); anywhere else it
+        is a stray character and is dropped.
+        """
+        text = clean(data.replace("<", "&lt;").replace("*", "\\*")).strip()
+        if not text:
+            return
+        table = self.table
+        if table["row"] is not None:
+            table["row"].append((tidy_inline(text), 1, table["section"] == "head", 1))
+        elif not (table["head"] or table["body"] or table["caption"]):
+            table["caption"] = tidy_inline(text)
 
     def result(self):
         self.flush()
@@ -253,9 +283,24 @@ def decode(text):
     return substitute(html.unescape(re.sub(r"&(mdash|ndash|times|frac12|frac14|frac34)(?![;a-z])", r"&\1;", text)))
 
 
+# Corrections to PSRD-Data's markup (never its words), applied before parsing.
+MARKUP_FIXES = {
+    # Ultimate Campaign, NPC Trust: a two-column table whose first header
+    # spans two columns and whose second sits outside any <th>.
+    '<th colspan="2">NPC Trust (Score)</th>Diplomacy DC*': "<th>NPC Trust (Score)</th><th>Diplomacy DC*</th>",
+}
+
+
+def prepare(fragment):
+    fragment = fragment or ""
+    for wrong, right in MARKUP_FIXES.items():
+        fragment = fragment.replace(wrong, right)
+    return re.sub(r"&(mdash|ndash|times|frac12|frac14|frac34)(?![;a-z])", r"&\1;", fragment)
+
+
 def html_to_md(fragment):
     converter = Converter()
-    converter.feed(re.sub(r"&(mdash|ndash|times|frac12|frac14|frac34)(?![;a-z])", r"&\1;", fragment or ""))
+    converter.feed(prepare(fragment))
     converter.close()
     return substitute(converter.result())
 
@@ -263,7 +308,7 @@ def html_to_md(fragment):
 def parse_tables(fragment):
     """Every table in a fragment as {caption, header, rows}, cells as markdown."""
     converter = Converter()
-    converter.feed(re.sub(r"&(mdash|ndash|times|frac12|frac14|frac34)(?![;a-z])", r"&\1;", fragment or ""))
+    converter.feed(prepare(fragment))
     converter.close()
     parsed = []
     for table in converter.tables:
