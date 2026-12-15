@@ -4,9 +4,9 @@
     "totalGames": 46,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 375,
+    "totalPages": 395,
     "totalOracleTables": 612,
-    "totalDataFiles": 62,
+    "totalDataFiles": 63,
     "byType": {
       "standalone": 3,
       "hub": 2,
@@ -5329,6 +5329,106 @@
         },
         {
           "section": "rules",
+          "slug": "ucb-archetypes-1",
+          "title": "Class Options: Ultimate Combat (Alchemist, Bard, Cleric, Druid)"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-archetypes-2",
+          "title": "Class Options: Ultimate Combat (Barbarian, Cavalier)"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-archetypes-3",
+          "title": "Class Options: Ultimate Combat (Fighter, Gunslinger, Inquisitor)"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-archetypes-4",
+          "title": "Class Options: Ultimate Combat (Magus, Monk)"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-archetypes-5",
+          "title": "Class Options: Ultimate Combat (Paladin, Ranger, Rogue, Wizard)"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-duels-performance",
+          "title": "Duels and Performance Combat"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-eastern-arms",
+          "title": "Eastern Armor and Weapons"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-feats-a-l",
+          "title": "Feats A to L: Ultimate Combat"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-feats-m-z",
+          "title": "Feats M to Z: Ultimate Combat"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-firearms",
+          "title": "Firearms"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-gladiator-primitive",
+          "title": "Gladiator Weapons and Primitive Arms"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-gunslinger",
+          "title": "Gunslinger"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-ninja",
+          "title": "Ninja"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-samurai",
+          "title": "Samurai"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-siege-engines",
+          "title": "Siege Engines"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-spells-a-k",
+          "title": "Spells A to K: Ultimate Combat"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-spells-l-z",
+          "title": "Spells L to Z: Ultimate Combat"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-variant-rules-1",
+          "title": "Variant Rules: Armor as Damage Reduction and Called Shots"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-variant-rules-2",
+          "title": "Variant Rules: Piecemeal Armor and Wounds and Vigor"
+        },
+        {
+          "section": "rules",
+          "slug": "ucb-vehicles",
+          "title": "Vehicles"
+        },
+        {
+          "section": "rules",
           "slug": "wizard",
           "title": "Wizard"
         }
@@ -5354,7 +5454,8 @@
         "spells",
         "technology",
         "traits",
-        "traps"
+        "traps",
+        "vehicles"
       ],
       "oracleCount": 154,
       "sections": [

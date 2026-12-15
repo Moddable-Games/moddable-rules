@@ -1033,11 +1033,11 @@ Snapping turtles are water-dwelling reptiles known for their propensity to bite 
 
 #### Giant Snapping Turtle
 
-**Ability scores** Str 8, Dex 10, Con 9, Int 1, Wis 13, Cha 6; **Ac** +10 natural; **Attack** bite (1d6); **Size** Medium; **Special qualities** low-light vision, hold breath, scent.; **Speed** 20 ft., swim 20 ft.
+**Ability scores** Str 8, Dex 10, Con 9, Int 1, Wis 13, Cha 6; **AC** +10 natural; **Attack** bite (1d6); **Size** Medium; **Special qualities** low-light vision, hold breath, scent.; **Speed** 20 ft., swim 20 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 natural; **Attack** bite (1d8); **Level** 7th; **Size** Large; **Special attacks** grab.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 natural; **Attack** bite (1d8); **Level** 7th; **Size** Large; **Special attacks** grab.
 
 ### Twigjack
 

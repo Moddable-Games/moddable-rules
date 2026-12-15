@@ -564,11 +564,11 @@ An yzobu can be taken as an animal companion or mount by cavaliers, druids, hunt
 
 ###### Yzobu
 
-**Ability scores** Str 14, Dex 12, Con 12, Int 2, Wis 11, Cha 4; **Ac** +1 natural armor; **Attack** gore (1d6); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 40 ft.
+**Ability scores** Str 14, Dex 12, Con 12, Int 2, Wis 11, Cha 4; **AC** +1 natural armor; **Attack** gore (1d6); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 40 ft.
 
 ###### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +3 natural armor; **Attack** gore (1d8); **Level** 7th; **Size** Large; **Special qualities** stampede, stench, trample.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +3 natural armor; **Attack** gore (1d8); **Level** 7th; **Size** Large; **Special qualities** stampede, stench, trample.
 
 ### Hobgoblin Encounters
 

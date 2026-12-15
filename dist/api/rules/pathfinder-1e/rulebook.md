@@ -7,7 +7,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook, Bestiary 1 to 4, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Monster Codex, the NPC Codex, the Technology Guide and Ultimate Campaign. Other Paizo books (Ultimate Combat, Magic and Equipment, Mythic Adventures) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
+**Scope note:** This hub covers the Core Rulebook, Bestiary 1 to 4, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Monster Codex, the NPC Codex, the Technology Guide, Ultimate Combat and Ultimate Campaign. Other Paizo books (Ultimate Magic, Ultimate Equipment, Mythic Adventures) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
 
 </div>
 
@@ -169,6 +169,20 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Technology Feats and Spells](rules/tg-feats-spells/) — Feats and spells for using or fighting technology
 - [Technology Archetypes and the Technomancer](rules/tg-archetypes-technomancer/) — Technology archetypes and the technomancer prestige class
 
+**Ultimate Combat**
+
+- Classes: [Gunslinger](rules/ucb-gunslinger/) · [Ninja](rules/ucb-ninja/) · [Samurai](rules/ucb-samurai/)
+- Class options and archetypes: [Alchemist, bard, cleric, druid](rules/ucb-archetypes-1/) · [Barbarian, cavalier](rules/ucb-archetypes-2/) · [Fighter, gunslinger, inquisitor](rules/ucb-archetypes-3/) · [Magus, monk](rules/ucb-archetypes-4/) · [Paladin, ranger, rogue, wizard](rules/ucb-archetypes-5/)
+- Feats: [A to L](rules/ucb-feats-a-l/) · [M to Z](rules/ucb-feats-m-z/); spells: [A to K](rules/ucb-spells-a-k/) · [L to Z](rules/ucb-spells-l-z/)
+- [Eastern Armor and Weapons](rules/ucb-eastern-arms/) — Eastern armor and weapons
+- [Firearms](rules/ucb-firearms/) — Firearm rules, every firearm and firearm magic items
+- [Gladiator Weapons and Primitive Arms](rules/ucb-gladiator-primitive/) — Gladiator weapons and stone and bronze age arms
+- [Duels and Performance Combat](rules/ucb-duels-performance/) — Formal duels and fighting before a crowd
+- [Siege Engines](rules/ucb-siege-engines/) — Siege engine rules and siege weapons
+- [Variant Rules: Armor as Damage Reduction and Called Shots](rules/ucb-variant-rules-1/) — Optional rules
+- [Variant Rules: Piecemeal Armor and Wounds and Vigor](rules/ucb-variant-rules-2/) — Optional rules
+- [Vehicles](rules/ucb-vehicles/) — Vehicle rules and every land, water and air vehicle
+
 **Ultimate Campaign**
 
 - [Downtime](rules/downtime/) — Capital, earning and spending it, downtime phases and activities
@@ -222,6 +236,7 @@ Structured JSON, sourced from `devonjones/PSRD-Data` (OGL 1.0a).
 - [downtime-resources.json](../../games/pathfinder-1e/data/downtime-resources.json) — Downtime buildings, organizations, rooms, teams and managers with earnings, cost and time
 - [monsters.json](../../games/pathfinder-1e/data/monsters.json) — Every creature, NPC and AI stat block on this hub, complete and linked to it
 - [technology.json](../../games/pathfinder-1e/data/technology.json) — Technological weapons, armor, pharmaceuticals, cybertech, gear and artifacts with price, weight, slot and construction
+- [vehicles.json](../../games/pathfinder-1e/data/vehicles.json) — Ultimate Combat's land, water and air vehicles with size, AC, hardness, hit points, speed, propulsion and crew
 - [settlements.json](../../games/pathfinder-1e/data/settlements.json) — The Game Mastery Guide's sample settlements with their statistics and qualities
 - [haunts.json](../../games/pathfinder-1e/data/haunts.json) — Sample haunts with CR, notice, trigger, reset, effect and destruction
 

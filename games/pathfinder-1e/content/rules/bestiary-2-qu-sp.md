@@ -295,11 +295,11 @@ N Large animal (aquatic)
 
 #### Manta Ray Companion
 
-**Ability scores** Str 8, Dex 15, Con 11, Int 1, Wis 13, Cha 2; **Ac** +1 natural; **Attack** tail slap (1d4); **Size** Medium; **Special qualities** low-light vision.; **Speed** swim 60 ft.
+**Ability scores** Str 8, Dex 15, Con 11, Int 1, Wis 13, Cha 2; **AC** +1 natural; **Attack** tail slap (1d4); **Size** Medium; **Special qualities** low-light vision.; **Speed** swim 60 ft.
 
 ##### 4th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 natural armor; **Attack** tail slap (1d6); **Level** 4th; **Size** Large; **Special qualities** blindsense 30 ft.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 natural armor; **Attack** tail slap (1d6); **Level** 4th; **Size** Large; **Special qualities** blindsense 30 ft.
 
 ### Ray, Stingray
 
@@ -344,7 +344,7 @@ The stingray presented here is a relatively large member of the species; for sma
 
 ##### 4th-Level Advancement
 
-**Ability scores** Str +4, Dex -2, Con +2; **Ac** +1 natural armor; **Attack** sting (1d4 plus poison); **Level** 4th; **Size** Medium; **Special qualities** blindsense 30 ft.
+**Ability scores** Str +4, Dex -2, Con +2; **AC** +1 natural armor; **Attack** sting (1d4 plus poison); **Level** 4th; **Size** Medium; **Special qualities** blindsense 30 ft.
 
 ### Redcap
 

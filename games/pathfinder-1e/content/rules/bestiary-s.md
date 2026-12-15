@@ -1016,7 +1016,7 @@ Squids are aggressive predators that fear little and are more than willing to at
 
 #### Squid
 
-**Ability scores** Str 14, Dex 15, Con 11, Int 2, Wis 12, Cha 2; **Ac** +1 natural; **Attack** tentacles (1d4 plus grab), bite (1d3); **Size** Medium; **Special qualities** low-light vision, ink cloud.; **Speed** swim 60 ft., jet 240 ft.
+**Ability scores** Str 14, Dex 15, Con 11, Int 2, Wis 12, Cha 2; **AC** +1 natural; **Attack** tentacles (1d4 plus grab), bite (1d3); **Size** Medium; **Special qualities** low-light vision, ink cloud.; **Speed** swim 60 ft., jet 240 ft.
 
 ##### 4th-Level Advancement
 

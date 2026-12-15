@@ -707,3 +707,93 @@ def later_bestiary(book):
 
 for _book in BESTIARY_RANGES:
     JOBS[_book.replace("_", "-")] = later_bestiary(_book)
+
+
+# --- Ultimate Combat ---------------------------------------------------------------------
+
+UCB = "ultimate_combat"
+
+
+def chapter_sections(book, chapter, names):
+    return [(book, chapter, [n]) for n in names]
+
+
+UCB_PAGES = [
+    apg_page("ucb-archetypes-1", "Class Options: Ultimate Combat (Alchemist, Bard, Cleric, Druid)",
+             "How archetypes and alternate class features work, then Ultimate Combat's new options and archetypes for the alchemist, bard, cleric and druid.",
+             *chapter_sections(UCB, "class_archetypes", ["Class Archetypes", "Alchemist", "Bard", "Cleric", "Druid"])),
+    apg_page("ucb-archetypes-2", "Class Options: Ultimate Combat (Barbarian, Cavalier)",
+             "Ultimate Combat's rage powers, cavalier orders and archetypes for the barbarian and cavalier.",
+             *chapter_sections(UCB, "class_archetypes", ["Barbarian", "Cavalier"])),
+    apg_page("ucb-archetypes-3", "Class Options: Ultimate Combat (Fighter, Gunslinger, Inquisitor)",
+             "Ultimate Combat's fighter archetypes and expanded weapon groups, gunslinger archetypes, and inquisitions and inquisitor archetypes.",
+             *chapter_sections(UCB, "class_archetypes", ["Fighter", "Gunslinger", "Inquisitor"])),
+    apg_page("ucb-archetypes-4", "Class Options: Ultimate Combat (Magus, Monk)",
+             "Ultimate Combat's magus arcana and archetypes, and monk archetypes.",
+             *chapter_sections(UCB, "class_archetypes", ["Magus", "Monk"])),
+    apg_page("ucb-archetypes-5", "Class Options: Ultimate Combat (Paladin, Ranger, Rogue, Wizard)",
+             "Ultimate Combat's archetypes for the paladin, ranger and wizard, and rogue talents, advanced talents and archetypes.",
+             *chapter_sections(UCB, "class_archetypes", ["Paladin", "Ranger", "Rogue", "Wizard"])),
+] + [
+    apg_page(f"ucb-{c}", c.capitalize(),
+             f"The {c}, from Ultimate Combat: role, class skills, the full level progression and every class feature.",
+             (UCB, ENTITY, f"class/{sub}/{c}"))
+    for sub, c in (("base", "gunslinger"), ("base", "ninja"), ("base", "samurai"))
+] + [
+    apg_page("ucb-feats-a-l", "Feats A to L: Ultimate Combat",
+             "The types of feats in Ultimate Combat (critical, grit, performance, style and teamwork among them), then every feat from A to L in full.",
+             *chapter_sections(UCB, "feats", ["Types of Feats", "Feat Descriptions"]), (UCB, ENTITIES, "feat:a-l")),
+    apg_page("ucb-feats-m-z", "Feats M to Z: Ultimate Combat", "Every Ultimate Combat feat from M to Z, in full.",
+             (UCB, ENTITIES, "feat:m-z")),
+    apg_page("ucb-spells-a-k", "Spells A to K: Ultimate Combat",
+             "Notes on Ultimate Combat's spells, communal spells among them, then every spell from A to K with its full stat block.",
+             (UCB, "spell_lists", ALL), (UCB, ENTITIES, "spell:a-k")),
+    apg_page("ucb-spells-l-z", "Spells L to Z: Ultimate Combat", "Every Ultimate Combat spell from L to Z with its full stat block.",
+             (UCB, ENTITIES, "spell:l-z")),
+    apg_page("ucb-eastern-arms", "Eastern Armor and Weapons", "Ultimate Combat's eastern armor and weapons, with their statistics and descriptions.",
+             (UCB, "mastering_combat", ["Mastering Combat"]), (UCB, "mastering_combat", ["Eastern Armor and Weapons"])),
+    apg_page("ucb-firearms", "Firearms", "Firearms in a campaign, the firearm rules, every firearm and firearm magic items.",
+             (UCB, "mastering_combat", ["Firearms"])),
+    apg_page("ucb-gladiator-primitive", "Gladiator Weapons and Primitive Arms", "Gladiator weapons, and primitive materials, armor and weapons of the stone and bronze ages.",
+             *chapter_sections(UCB, "mastering_combat", ["Gladiator Weapons", "Primitive Armor and Weapons"])),
+    apg_page("ucb-duels-performance", "Duels and Performance Combat", "Rules for formal duels, and for fighting before a crowd.",
+             *chapter_sections(UCB, "mastering_combat", ["Duels", "Performance Combat"])),
+    apg_page("ucb-siege-engines", "Siege Engines", "Siege engine rules, every siege weapon, and structure hardness and hit points.",
+             (UCB, "mastering_combat", ["Siege Engines"])),
+    apg_page("ucb-variant-rules-1", "Variant Rules: Armor as Damage Reduction and Called Shots",
+             "Optional rules from Ultimate Combat: armor that reduces damage instead of preventing hits, and called shots to specific body parts.",
+             *chapter_sections(UCB, "variant_rules", ["Variant Rules", "Armor as Damage Reduction", "Called Shots"])),
+    apg_page("ucb-variant-rules-2", "Variant Rules: Piecemeal Armor and Wounds and Vigor",
+             "Optional rules from Ultimate Combat: armor assembled piece by piece, and hit points split into wounds and vigor.",
+             *chapter_sections(UCB, "variant_rules", ["Piecemeal Armor", "Wounds and Vigor"])),
+    apg_page("ucb-vehicles", "Vehicles", "Vehicle rules: drivers, propulsion, movement and combat, and every land, water and air vehicle.",
+             (UCB, "vehicles", ALL)),
+]
+UCB_ARCHETYPE_CLASSES = ["Alchemist", "Bard", "Cleric", "Druid", "Barbarian", "Cavalier", "Fighter", "Gunslinger",
+                         "Inquisitor", "Magus", "Monk", "Paladin", "Ranger", "Rogue", "Wizard"]
+UCB_GEAR_PAGES = ["ucb-eastern-arms", "ucb-firearms", "ucb-gladiator-primitive", "ucb-siege-engines",
+                  "ucb-variant-rules-2"]
+
+JOBS["ultimate-combat"] = {
+    "substitute": {
+        "Pathfinder's world of Golarion uses the rules for emerging guns, which is also the default category of gun rarity detailed in this Pathfinder RPG supplement.":
+            "Emerging guns are the default category of gun rarity detailed in this Pathfinder RPG supplement.",
+    },
+    "pages": UCB_PAGES,
+    "data": [
+        {"file": "archetypes.json", "record_type": "class_archetype", "fields": [],
+         "sections": [(UCB, "class_archetypes", [c], c.lower()) for c in UCB_ARCHETYPE_CLASSES]},
+        {"file": "vehicles.json", "record_type": "vehicle", "fields": ["size", "vehicle_type", "squares", "cost", "ac", "hardness", "hp", "base_save", "maximum_speed", "acceleration", "cmb", "cmd", "ramming_damage", "propulsion", "driving_check", "forward_facing", "driving_device", "driving_space", "decks", "crew", "weapons"],
+         "sections": [(UCB, "vehicles", ALL, None)]},
+    ],
+    "entities": [
+        {"file": "feats.json", "mapper": "feat", "entities": [(UCB, "feat")],
+         "link_pages": ["ucb-feats-a-l", "ucb-feats-m-z", "ucb-variant-rules-1", "ucb-variant-rules-2"]},
+        {"file": "spells.json", "mapper": "spell", "entities": [(UCB, "spell")],
+         "link_pages": ["ucb-spells-a-k", "ucb-spells-l-z"]},
+        {"file": "magic-items.json", "mapper": "item", "where": "magic", "entities": [(UCB, "item")],
+         "fields": ["aura", "cl", "slot", "price", "weight"], "link_pages": UCB_GEAR_PAGES},
+        {"file": "equipment.json", "mapper": "item", "where": "mundane", "entities": [(UCB, "item")],
+         "fields": ["price", "weight"], "link_pages": UCB_GEAR_PAGES},
+    ],
+}

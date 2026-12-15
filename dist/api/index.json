@@ -747,7 +747,7 @@
     },
     {
       "path": "/api/rules/pathfinder-1e/data/",
-      "description": "Pathfinder 1st Edition (PFSRD) data files (21)",
+      "description": "Pathfinder 1st Edition (PFSRD) data files (22)",
       "type": "directory"
     },
     {
@@ -762,7 +762,7 @@
     },
     {
       "path": "/api/rules/pathfinder-1e/pages/",
-      "description": "Pathfinder 1st Edition (PFSRD) sub-pages (237)",
+      "description": "Pathfinder 1st Edition (PFSRD) sub-pages (257)",
       "type": "directory"
     },
     {
@@ -1026,9 +1026,9 @@
     "totalGames": 46,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 375,
+    "totalPages": 395,
     "totalOracleTables": 612,
-    "totalDataFiles": 62,
+    "totalDataFiles": 63,
     "byType": {
       "standalone": 3,
       "hub": 2,
@@ -1044,7 +1044,7 @@
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 7643
+    "totalEntities": 8303
   },
   "deprecations": [
     {

@@ -1299,11 +1299,11 @@ A huge, swift hunter, the allosaurus measures 30 feet in length and weighs 10,00
 
 #### Allosaurus
 
-**Ability scores** Str 14, Dex 16, Con 10, Int 2, Wis 15, Cha 10; **Ac** +4 natural armor; **Attack** bite (1d6), 2 claws (1d4); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 40 ft.
+**Ability scores** Str 14, Dex 16, Con 10, Int 2, Wis 15, Cha 10; **AC** +4 natural armor; **Attack** bite (1d6), 2 claws (1d4); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 40 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 natural armor; **Attack** bite (1d8), 2 claws (1d6); **Level** 7th; **Size** Large; **Special qualities** grab, pounce.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 natural armor; **Attack** bite (1d8), 2 claws (1d6); **Level** 7th; **Size** Large; **Special qualities** grab, pounce.
 
 ### Dinosaur, Compsognathus
 
@@ -1378,11 +1378,11 @@ This herbivore is 30 feet long and weighs 10,500 pounds. It is notable for the l
 
 #### Parasaurolophus
 
-**Ability scores** Str 11, Dex 18, Con 9, Int 2, Wis 13, Cha 10; **Ac** +2 natural armor; **Attack** tail (1d6); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
+**Ability scores** Str 11, Dex 18, Con 9, Int 2, Wis 13, Cha 10; **AC** +2 natural armor; **Attack** tail (1d6); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 natural armor; **Attack** tail (1d8); **Size** Large; **Special qualities** trample (1d8).
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 natural armor; **Attack** tail (1d8); **Size** Large; **Special qualities** trample (1d8).
 
 ### Dinosaur, Tylosaurus
 
@@ -1419,8 +1419,8 @@ This predatory marine lizard swims with four flippered limbs and a powerful, flu
 
 #### Tylosaurus
 
-**Ability scores** Str 10, Dex 17, Con 10, Int 2, Wis 13, Cha 9; **Ac** +3 natural armor; **Attack** bite (1d6); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 20 ft., swim 50 ft.
+**Ability scores** Str 10, Dex 17, Con 10, Int 2, Wis 13, Cha 9; **AC** +3 natural armor; **Attack** bite (1d6); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 20 ft., swim 50 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 natural armor; **Attack** bite (1d8); **Size** Large; **Special qualities** grab.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 natural armor; **Attack** bite (1d8); **Size** Large; **Special qualities** grab.

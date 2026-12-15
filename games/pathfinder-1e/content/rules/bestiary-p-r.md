@@ -571,11 +571,11 @@ The rhinoceros feeds on leafy plants, branches, and even thorny shrubs. Its thic
 
 #### Rhinoceros
 
-**Ability scores** Str 14, Dex 14, Con 15, Int 2, Wis 13, Cha 5; **Ac** +4 natural; **Attack** gore (1d8); **Size** Medium; **Special qualities** scent.; **Speed** 40 ft.
+**Ability scores** Str 14, Dex 14, Con 15, Int 2, Wis 13, Cha 5; **AC** +4 natural; **Attack** gore (1d8); **Size** Medium; **Special qualities** scent.; **Speed** 40 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +3 natural armor; **Attack** gore (2d6); **Level** 7th; **Size** Large; **Special qualities** powerful charge.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +3 natural armor; **Attack** gore (2d6); **Level** 7th; **Size** Large; **Special qualities** powerful charge.
 
 ### Rhinoceros, Woolly
 
@@ -650,11 +650,11 @@ Rocs taken as animal companions by druids or rangers are typically newly hatched
 
 #### Roc
 
-**Ability scores** Str 12, Dex 19, Con 9, Int 2, Wis 13, Cha 11; **Ac** +5 natural armor; **Attack** 2 talons (1d4), bite (1d6); **Size** Medium; **Special qualities** low-light vision.; **Speed** 20 ft., fly 80 ft.
+**Ability scores** Str 12, Dex 19, Con 9, Int 2, Wis 13, Cha 11; **AC** +5 natural armor; **Attack** 2 talons (1d4), bite (1d6); **Size** Medium; **Special qualities** low-light vision.; **Speed** 20 ft., fly 80 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4.; **Ac** +3 natural armor; **Attack** 2 talons (1d6 plus grab), bite (1d8); **Level** 7th; **Size** Large
+**Ability scores** Str +8, Dex -2, Con +4.; **AC** +3 natural armor; **Attack** 2 talons (1d6 plus grab), bite (1d8); **Level** 7th; **Size** Large
 
 ### Roper
 

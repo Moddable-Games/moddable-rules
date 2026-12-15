@@ -588,6 +588,32 @@
         "description": "description"
       },
       "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "vehicles",
+      "label": "Vehicles",
+      "file": "vehicles.json",
+      "color": "#6e2c00",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "vehicle_type",
+        "propulsion"
+      ],
+      "tag": {
+        "field": "vehicle_type"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{size} {vehicle_type} vehicle · {cost}",
+          "AC {ac} · hp {hp} · speed {maximum_speed}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
     }
   ],
   "chargen": {

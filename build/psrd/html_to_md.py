@@ -39,6 +39,12 @@ def tidy_inline(text):
     return re.sub(r" {2,}", " ", text).strip()
 
 
+def span(value):
+    """A colspan/rowspan as an int; the source sometimes writes colspan='9"'."""
+    digits = re.match(r"\d+", (value or "").strip())
+    return int(digits.group()) if digits else 1
+
+
 def layout(rows, repeat_spans):
     """Place cells on a grid, honouring colspan and rowspan.
 
@@ -172,8 +178,8 @@ class Converter(HTMLParser):
             self.table["row"] = []
         elif tag in ("td", "th") and self.table is not None:
             self.cell = []
-            self.cell_span = int(attrs.get("colspan") or 1)
-            self.cell_rows = int(attrs.get("rowspan") or 1)
+            self.cell_span = span(attrs.get("colspan"))
+            self.cell_rows = span(attrs.get("rowspan"))
             self.cell_is_header = tag == "th"
 
     def handle_endtag(self, tag):

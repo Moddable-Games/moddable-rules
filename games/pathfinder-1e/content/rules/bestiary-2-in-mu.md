@@ -1042,11 +1042,11 @@ The arsinoitherium is a herbivore, but it displays a fierce and threatening beha
 
 #### Arsinoitherium
 
-**Ability scores** Str 14, Dex 12, Con 15, Int 2, Wis 13, Cha 3; **Ac** +4 natural; **Attack** gore (1d8); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
+**Ability scores** Str 14, Dex 12, Con 15, Int 2, Wis 13, Cha 3; **AC** +4 natural; **Attack** gore (1d8); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 30 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 natural; **Attack** gore (2d8); **Level** 7th; **Size** Large; **Special qualities** powerful charge (2d8), trample.
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 natural; **Attack** gore (2d8); **Level** 7th; **Size** Large; **Special qualities** powerful charge (2d8), trample.
 
 ### Megafauna, Gylptodon
 
@@ -1082,11 +1082,11 @@ The gylptodon is often hunted for the value of its outer armor, made up of bony 
 
 #### Gylptodon
 
-**Ability scores** Str 13, Dex 12, Con 13, Int 2, Wis 13, Cha 6; **Ac** +5 natural armor; **Attack** 2 claws (1d8); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 20 ft.
+**Ability scores** Str 13, Dex 12, Con 13, Int 2, Wis 13, Cha 6; **AC** +5 natural armor; **Attack** 2 claws (1d8); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 20 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4.; **Ac** +2 natural armor; **Attack** 2 claws (1d10); **Level** 7th; **Size** Large
+**Ability scores** Str +8, Dex -2, Con +4.; **AC** +2 natural armor; **Attack** 2 claws (1d10); **Level** 7th; **Size** Large
 
 ### Megafauna, Megaloceros
 
@@ -1123,11 +1123,11 @@ The megaloceros is a powerful and enormous elk, also known as a “great elk” 
 
 #### Megaloceros
 
-**Ability scores** Str 12, Dex 17, Con 14, Int 2, Wis 15, Cha 5; **Ac** +3 natural armor; **Attack** gore (1d8); **Size** Medium; **Special abilities** low-light vision, scent.; **Speed** 50 ft.
+**Ability scores** Str 12, Dex 17, Con 14, Int 2, Wis 15, Cha 5; **AC** +3 natural armor; **Attack** gore (1d8); **Size** Medium; **Special abilities** low-light vision, scent.; **Speed** 50 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 natural armor; **Attack** gore (2d6), 2 hooves (1d4); **Level** 7th; **Size** Large; **Special qualities** powerful charge (2d6).
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 natural armor; **Attack** gore (2d6), 2 hooves (1d4); **Level** 7th; **Size** Large; **Special qualities** powerful charge (2d6).
 
 ### Megafauna, Megatherium
 
@@ -1164,11 +1164,11 @@ The megatherium is a massive sloth weighing 10,000 pounds. It can balance on its
 
 #### Megatherium
 
-**Ability scores** Str 9, Dex 14, Con 11, Int 2, Wis 13, Cha 6; **Ac** +5 natural armor; **Attack** 2 claws (1d4); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 40 ft., climb 10 ft.
+**Ability scores** Str 9, Dex 14, Con 11, Int 2, Wis 13, Cha 6; **AC** +5 natural armor; **Attack** 2 claws (1d4); **Size** Medium; **Special qualities** low-light vision, scent.; **Speed** 40 ft., climb 10 ft.
 
 ##### 7th-Level Advancement
 
-**Ability scores** Str +8, Dex -2, Con +4; **Ac** +2 natural armor; **Attack** 2 claws (1d6); **Level** 7th; **Size** Large; **Special qualities** rend (2 claws, 1d8).
+**Ability scores** Str +8, Dex -2, Con +4; **AC** +2 natural armor; **Attack** 2 claws (1d6); **Level** 7th; **Size** Large; **Special qualities** rend (2 claws, 1d8).
 
 ### Mercane
 
