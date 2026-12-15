@@ -4,7 +4,7 @@
 
 Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first released in 2009. This hub covers the Pathfinder Roleplaying Game Reference Document: the open-licensed core rules covering character creation, classes, races, feats, spells, equipment, combat, and the Bestiary.
 
-**Licence:** Open Game License 1.0a.
+**Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
 **Scope note:** This hub covers the Core Rulebook only, the same scope the "5e SRD" label implies for D&D 5e. Later Paizo splatbooks (Advanced Player's Guide, Advanced Race Guide, Bestiary 2-4, Ultimate Combat/Magic/Equipment/Campaign) are out of scope and would be tracked separately if pursued.
@@ -83,6 +83,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Reference**
 
 - [Character Sheet](rules/character-sheet/) — Blank character sheet (printable) with interactive generator
+- [Open Game License](rules/appendix-ogl/) — The full OGL 1.0a text, Paizo's Product Identity declaration and every Section 15 notice
 
 The Core Rulebook is fully covered: all 11 classes, 175 feats, Combat, Magic, Equipment, Environment, Gamemastering, Glossary, and Bestiary chapters complete. 623 spells, 241 equipment items, and 336 monsters available as structured data below.
 

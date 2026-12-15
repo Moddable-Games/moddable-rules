@@ -4,7 +4,7 @@
     "totalGames": 46,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 177,
+    "totalPages": 178,
     "totalOracleTables": 458,
     "totalDataFiles": 50,
     "byType": {
@@ -4127,8 +4127,8 @@
       "tagline": "Paizo's fork of D&D 3.5, the most complete open ruleset in existence",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-09-27",
-      "version": "0.1.1",
+      "updated": "2026-12-15",
+      "version": "0.1.2",
       "mechanics": [
         "character-building",
         "dice-rolling",
@@ -4151,6 +4151,11 @@
           "section": "rules",
           "slug": "additional-rules",
           "title": "Additional Rules"
+        },
+        {
+          "section": "rules",
+          "slug": "appendix-ogl",
+          "title": "Appendix: Open Game License"
         },
         {
           "section": "rules",

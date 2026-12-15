@@ -22,6 +22,13 @@ Provided all derivative works remain under CC-BY-SA 4.0.
 
 Full license text: https://creativecommons.org/licenses/by-sa/4.0/
 
+## Third-Party Rules Content
+
+Some hubs reproduce rules published by others under open licences: the RPG system reference documents, for example. That content keeps its upstream licence and attribution, which each hub states in its opening section. The CC-BY-SA 4.0 terms above cover Moddable.Games' own writing, not this material.
+
+- **Creative Commons content** (CC BY, CC BY-SA) is credited as its licence requires.
+- **Open Game License 1.0a content** is Open Game Content and is distributed under the OGL only. The OGL forbids adding other terms, so it is not relicensed under CC-BY-SA. Each OGL hub carries the full licence text, the publisher's Product Identity declaration and every Section 15 copyright notice in an appendix page, and excludes Product Identity.
+
 ## Code
 
 All source code (HTML, CSS, JavaScript, build scripts) used to generate and display these rulebooks is licensed under:

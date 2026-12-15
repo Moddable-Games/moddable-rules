@@ -22,6 +22,11 @@ jobs:
       - name: Check attribution
         run: node scripts/check-attribution.mjs
 
+      # OGL 1.0a Section 7: a publisher's deities, places and characters stay
+      # out, even where the rule around them is Open Game Content.
+      - name: Check OGL Product Identity
+        run: node scripts/check-product-identity.mjs
+
       # A count is the cheapest fact about a starting position. Dai Shogi's
       # file stated 65 pieces per side while its setup held 63, four lines
       # apart, for eight weeks.
