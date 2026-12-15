@@ -318,12 +318,17 @@ def merge_by_source(target, rows):
     job therefore never disturbs another's.
     """
     sources = {row.get("source") for row in rows}
-    kept = []
+    existing = []
     if os.path.exists(target):
         with open(target) as f:
-            kept = [r for r in json.load(f) if r.get("source") not in sources]
+            existing = json.load(f)
+    # The new rows go where that book's rows were, so the order of a shared
+    # file does not depend on which job ran last.
+    first = next((i for i, r in enumerate(existing) if r.get("source") in sources), len(existing))
+    before = [r for r in existing[:first] if r.get("source") not in sources]
+    after = [r for r in existing[first:] if r.get("source") not in sources]
     with open(target, "w") as f:
-        json.dump(kept + rows, f, indent=2, ensure_ascii=False)
+        json.dump(before + rows + after, f, indent=2, ensure_ascii=False)
         f.write("\n")
     return target
 
@@ -428,7 +433,8 @@ def main():
     for job_name in sys.argv[2:]:
         job = jobs.JOBS[job_name]
         render_module.EXCLUDED = set(job.get("exclude", []))
-        html_to_md_module.SUBSTITUTIONS = dict(job.get("substitute", {}))
+        # A job's own replacements first (they may contain a common phrase).
+        html_to_md_module.SUBSTITUTIONS = {**job.get("substitute", {}), **jobs.COMMON_SUBSTITUTIONS}
         for page in job.get("pages", []):
             target, size = write_page(page, source_root)
             print(f"  page {os.path.relpath(target, ROOT)}  {size:,} chars")

@@ -15,6 +15,9 @@ ENV = "environment"
 GL = "glossary"
 SA = ["Special Abilities"]
 
+# Setting names replaced in every book (Product Identity under the OGL).
+COMMON_SUBSTITUTIONS = {"the Darklands": "the lands deep underground"}
+
 JOBS = {
     "core-traps-afflictions": {
         "pages": [
@@ -404,7 +407,6 @@ JOBS["advanced-race-guide"] = {
     # Product Identity: the fiendish deities with their domains and weapons,
     # and the setting's underworld, which also names one feat.
     "exclude": ["Fiendish Patrons", "Darklands Stalker"],
-    "substitute": {"the Darklands": "the lands deep underground"},
     "pages": ARG_PAGES,
     "entities": [
         {"file": "races.json", "mapper": "race",
@@ -558,4 +560,42 @@ JOBS["technology-guide"] = {
         {"file": "spells.json", "mapper": "spell", "entities": [(TG, "spell")], "link_pages": ["tg-feats-spells"]},
         {"file": "monsters.json", "mapper": "creature", "entities": [(TG, "creature")], "link_pages": ["tg-hazards-ai"]},
     ],
+}
+
+
+# --- NPC Codex ------------------------------------------------------------------------
+
+NPC = "npc_codex"
+PRESTIGE_CLASSES = ["Arcane Archer", "Arcane Trickster", "Assassin", "Dragon Disciple", "Duelist",
+                    "Eldritch Knight", "Loremaster", "Mystic Theurge", "Pathfinder Chronicler", "Shadowdancer"]
+NPC_PAGES = [
+    apg_page("npc-codex", "NPC Codex: Using the NPCs",
+             "How the NPC Codex's ready-made characters are built and how to use them as antagonists, allies or player characters, with notes on each class.",
+             (NPC, "core_class_npcs", ["Core Classes"]), (NPC, "npc_class_npcs", ["NPC Classes"]),
+             (NPC, "prestige_class_npcs", ["Prestige Classes"])),
+] + [
+    apg_page(f"npc-codex-{c.lower()}", f"NPC Codex: {c}s",
+             f"Twenty ready-made {c.lower()}s from the NPC Codex, from 1st to 20th level, each as a full stat block.",
+             (NPC, "core_class_npcs", [c]))
+    for c in CORE_CLASSES
+] + [
+    apg_page("npc-codex-npc-classes", "NPC Codex: Adepts, Aristocrats, Commoners, Experts and Warriors",
+             "Ready-made characters of the five NPC classes, each as a full stat block.",
+             *[(NPC, "npc_class_npcs", [c]) for c in ("Adept", "Aristocrat", "Commoner", "Expert", "Warrior")]),
+    apg_page("npc-codex-prestige-1", "NPC Codex: Arcane Archers to Eldritch Knights",
+             "Ready-made prestige class characters from the arcane archer to the eldritch knight, each as a full stat block.",
+             *[(NPC, "prestige_class_npcs", [c]) for c in PRESTIGE_CLASSES[:6]]),
+    apg_page("npc-codex-prestige-2", "NPC Codex: Loremasters to Shadowdancers",
+             "Ready-made prestige class characters from the loremaster to the shadowdancer, each as a full stat block.",
+             *[(NPC, "prestige_class_npcs", [c]) for c in PRESTIGE_CLASSES[6:]]),
+]
+
+JOBS["npc-codex"] = {
+    "substitute": {
+        "as a contact in Cayden Cailean's church": "as a contact in his church",
+        "to the church of Asmodeus": "to an evil church",
+    },
+    "pages": NPC_PAGES,
+    "entities": [{"file": "monsters.json", "mapper": "creature", "entities": [(NPC, "creature")],
+                  "link_pages": [p["slug"] for p in NPC_PAGES]}],
 }

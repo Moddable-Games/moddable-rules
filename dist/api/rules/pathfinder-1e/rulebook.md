@@ -7,7 +7,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook, the Bestiary, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Technology Guide and Ultimate Campaign. Other Paizo books (Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
+**Scope note:** This hub covers the Core Rulebook, the Bestiary, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the NPC Codex, the Technology Guide and Ultimate Campaign. Other Paizo books (Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
 
 </div>
 
@@ -141,6 +141,13 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Planar Adventures](rules/gmg-planar-adventures/) — Planar traits and the planes of the Great Beyond
 - [Sanity and Madness](rules/gmg-sanity-madness/) — Insanity and its cures
 - [Settlements](rules/gmg-settlements/) — Settlement statistics, qualities and sample settlements
+
+**NPC Codex**
+
+- [NPC Codex: Using the NPCs](rules/npc-codex/) — How the ready-made NPCs are built and used, with notes on each class
+- Core class NPCs, 1st to 20th level: [Barbarians](rules/npc-codex-barbarian/) · [Bards](rules/npc-codex-bard/) · [Clerics](rules/npc-codex-cleric/) · [Druids](rules/npc-codex-druid/) · [Fighters](rules/npc-codex-fighter/) · [Monks](rules/npc-codex-monk/) · [Paladins](rules/npc-codex-paladin/) · [Rangers](rules/npc-codex-ranger/) · [Rogues](rules/npc-codex-rogue/) · [Sorcerers](rules/npc-codex-sorcerer/) · [Wizards](rules/npc-codex-wizard/)
+- [NPC Codex: Adepts, Aristocrats, Commoners, Experts and Warriors](rules/npc-codex-npc-classes/) — NPC class characters
+- Prestige class NPCs: [Arcane Archers to Eldritch Knights](rules/npc-codex-prestige-1/) · [Loremasters to Shadowdancers](rules/npc-codex-prestige-2/)
 
 **Technology Guide**
 
