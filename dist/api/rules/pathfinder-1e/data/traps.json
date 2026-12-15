@@ -559,5 +559,39 @@
     "effect": "spell effect (heightened destruction, 190 damage, DC 23 Fortitude save reduces damage to 10d6)",
     "description": "",
     "source": "Core Rulebook"
+  },
+  {
+    "index": "proximity_mine",
+    "name": "Proximity Mine",
+    "category": "trap",
+    "page": "tg-hazards-ai",
+    "anchor": "proximity-mine",
+    "cr": "5",
+    "trap_type": "mechanical and technological",
+    "perception": "DC 28",
+    "disable_device": "DC 20",
+    "trigger": "genetic, proximity",
+    "duration": null,
+    "reset": "none",
+    "effect": "one grenade worth 1,000 gp or less, multiple targets and saves",
+    "description": "",
+    "source": "Technology Guide"
+  },
+  {
+    "index": "electrified_door",
+    "name": "Electrified Door",
+    "category": "trap",
+    "page": "tg-hazards-ai",
+    "anchor": "electrified-door",
+    "cr": "11",
+    "trap_type": "mechanical and technological",
+    "perception": "DC 32",
+    "disable_device": "DC 29",
+    "trigger": "touch (see text)",
+    "duration": null,
+    "reset": "automatic (1 minute; see text)",
+    "effect": "10d8 electricity damage (Reflex DC 25 half) to anyone touching the door; typically an electrified door triggers only if a creature attempts to bypass or force the door; electrified doors connected to a generator have no charge limit, otherwise the trap has only enough energy to function once with no reset",
+    "description": "",
+    "source": "Technology Guide"
   }
 ]

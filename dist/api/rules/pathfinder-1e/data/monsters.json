@@ -28202,5 +28202,142 @@
     "source": "Game Mastery Guide",
     "page": "gmg-npc-gallery-l-z",
     "anchor": "watch-captain"
+  },
+  {
+    "name": "Analyst AI",
+    "creature_type": "Intelligence",
+    "cr": "12",
+    "xp": "19,200",
+    "alignment": "N",
+    "size": "artificial",
+    "init": "+11",
+    "senses": "Perception +15",
+    "languages": "Abyssal, Aklo, Common, Draconic, Dwarven, Elven, Giant, Gnome, Goblin, Halfling, Orc",
+    "feats": "Alertness, Combat Expertise, Craft Technological Item, Improved Initiative, Improved Iron Will, Iron Will, TechnologistB",
+    "skills": "Appraise +19, Craft (mechanical) +19, Diplomacy +13, Disable Device +19, Heal +13, Linguistics +23, Knowledge (engineering, geography, history, nature, religion) +23, Perception +15, Sense Motive +15",
+    "special_qualities": "expert knowledge, multi-core processor, remote consult",
+    "saving_throws": {
+      "fort": "+4",
+      "ref": "+4",
+      "will": "+11"
+    },
+    "ability_scores": {
+      "str": "-",
+      "dex": "-",
+      "con": "-",
+      "int": 24,
+      "wis": 12,
+      "cha": 12
+    },
+    "special_abilities": [
+      {
+        "name": "Expert Knowledge",
+        "type": "Extraordinary",
+        "description": "An analyst AI treats all Knowledge skills as class skills and can make all Knowledge skill checks untrained."
+      },
+      {
+        "name": "Multi-Core Processor",
+        "type": "Extraordinary",
+        "description": "When an analyst AI takes 10 on an Intelligence- or Wisdom-based skill check, it rolls a d20 as well. If the die exceeds 10, it uses that instead."
+      },
+      {
+        "name": "Remote Consult",
+        "type": "Extraordinary",
+        "description": "An analyst AI uses its Intelligence modifier instead of its Dexterity modifier on Disable Device checks. Additionally, while in contact with an ally, it can use aid another on that ally's skill checks. This adds an additional round to the skill check, or multiple rounds for complicated questions. For every 5 points by which the AI's result exceeds 10, the bonus on the ally's check increases by 1."
+      }
+    ],
+    "ecology": "Analyst AIs serve as expert systems to assist researchers. When not actively engaged in a project, they use their vast intellects and processing capabilities to ponder profound philosophical questions of existence.",
+    "source": "Technology Guide",
+    "page": "tg-hazards-ai",
+    "anchor": "analyst-ai"
+  },
+  {
+    "name": "Security AI",
+    "creature_type": "Intelligence",
+    "cr": "8",
+    "xp": "4,800",
+    "alignment": "LN",
+    "size": "artificial",
+    "init": "+6",
+    "senses": "Perception +16",
+    "languages": "Common",
+    "special_attacks": "precision targeting",
+    "feats": "Alertness, Improved Initiative, Point-Blank Shot, Precise Shot, TechnologistB",
+    "skills": "Bluff +10, Diplomacy +10, Intimidate +10, Knowledge (engineering, geography) +10, Perception +16, Profession (soldier) +11, Sense Motive +16",
+    "saving_throws": {
+      "fort": "+2",
+      "ref": "+2",
+      "will": "+9"
+    },
+    "ability_scores": {
+      "str": "-",
+      "dex": "-",
+      "con": "-",
+      "int": 14,
+      "wis": 16,
+      "cha": 14
+    },
+    "special_abilities": [
+      {
+        "name": "Precision Targeting",
+        "type": "Extraordinary",
+        "description": "Robots and technological traps controlled by a security AI gain an insight bonus equal to the AI's Intelligence bonus on ranged attack rolls."
+      }
+    ],
+    "ecology": "Security AIs control the defenses and robots of high-security alien facilities.",
+    "source": "Technology Guide",
+    "page": "tg-hazards-ai",
+    "anchor": "security-ai"
+  },
+  {
+    "name": "Security Mannequin",
+    "creature_type": "Construct",
+    "creature_subtype": "robot",
+    "cr": "3",
+    "xp": "800",
+    "alignment": "LN",
+    "size": "Medium",
+    "init": "+6",
+    "senses": "darkvision 60 ft., low-light vision; Perception +16",
+    "languages": "Common",
+    "ac": "15, touch 12, flat-footed 13 (+2 Dex, +3 natural)",
+    "hp": "31 (2d10+20)",
+    "immune": "construct traits, hardness 5",
+    "resist": "electricity 5, fire 5",
+    "weaknesses": "vulnerable to critical hits and electricity",
+    "speed": "30 ft.",
+    "melee": "2 slams +4 (1d4+2)",
+    "ranged": "stun gun +6 touch (1d8 nonlethal)",
+    "special_attacks": "precision targeting",
+    "base_attack": "+2",
+    "cmb": "+4",
+    "cmd": "16",
+    "feats": "Alertness, Improved Initiative, Point-Blank Shot, Precise Shot, TechnologistB",
+    "skills": "Bluff +10, Diplomacy +10, Disguise +3 (+11 to appear human), Intimidate +10, Knowledge (engineering, geography) +10, Knowledge (local) +6, Perception +16, Profession (soldier) +11, Sense Motive +16",
+    "special_qualities": "false flesh",
+    "npc_class_levels": "aggregate security ai mannequin robot",
+    "saving_throws": {
+      "fort": "+0",
+      "ref": "+2",
+      "will": "+3"
+    },
+    "ability_scores": {
+      "str": 15,
+      "dex": 14,
+      "con": "-",
+      "int": 14,
+      "wis": 16,
+      "cha": 14
+    },
+    "special_abilities": [
+      {
+        "name": "False Flesh",
+        "type": "Extraordinary",
+        "description": "The synthetic flesh and hair of a security mannequin give it a +8 bonus on Disguise checks to appear human (but not to impersonate a specific human)."
+      }
+    ],
+    "source": "Technology Guide",
+    "page": "tg-hazards-ai",
+    "anchor": "security-mannequin"
   }
 ]

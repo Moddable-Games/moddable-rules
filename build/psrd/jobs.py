@@ -495,3 +495,67 @@ JOBS["game-mastery-guide"] = {
     "entities": [{"file": "monsters.json", "mapper": "creature", "entities": [(GMG, "creature")],
                   "link_pages": ["gmg-npc-gallery-a-k", "gmg-npc-gallery-l-z"]}],
 }
+
+
+# --- Technology Guide ----------------------------------------------------------------
+
+TG = "technology_guide"
+TG_PAGES = [
+    apg_page("tg-technology", "Technology in the World",
+             "How technological equipment works (charges, timeworn items, identifying technology), the skills used with it, and crafting high-tech items, from the Technology Guide.",
+             (TG, "equipment", ["Introduction"]), (TG, "technology_in_the_world", ["Skills"]),
+             (TG, "technology_in_the_world", ["Crafting"])),
+    apg_page("tg-weapons", "Technological Weapons", "Firearms, energy weapons and other technological weapons, with their statistics and descriptions.",
+             (TG, "equipment", ["Weapons"])),
+    apg_page("tg-armor-pharmaceuticals", "Technological Armor and Pharmaceuticals",
+             "Technological armor and shields, and pharmaceuticals, with their statistics and descriptions.",
+             (TG, "equipment", ["Armor"]), (TG, "equipment", ["Pharmaceuticals"])),
+    apg_page("tg-cybertech", "Cybertech", "Cybernetic implants: slots, installation, implantation and every implant.",
+             (TG, "equipment", ["Cybertech"])),
+    apg_page("tg-gear", "Technological Gear", "Technological gear from batteries to robot control devices.",
+             (TG, "equipment", ["Gear"])),
+    apg_page("tg-hazards-ai", "Technological Hazards and Artificial Intelligences",
+             "Timeworn technology and its glitches, technological hazards, and artificial intelligences.",
+             (TG, "hazards_and_artifacts", ["Hazards"]), (TG, "hazards_and_artifacts", ["Artifical Intelligence"])),
+    apg_page("tg-artifacts", "Technological Artifacts and Power Generators",
+             "Technological artifacts and the power generators that run larger machines.",
+             (TG, "hazards_and_artifacts", ["Artifacts"])),
+    apg_page("tg-feats-spells", "Technology Feats and Spells", "Feats and spells for characters who use, build or fight technology.",
+             (TG, "technology_in_the_world", ["Feats"]), (TG, "technology_in_the_world", ["Spells"])),
+    apg_page("tg-archetypes-technomancer", "Technology Archetypes and the Technomancer",
+             "Technology-themed archetypes and the technomancer prestige class.",
+             (TG, "technology_in_the_world", ["Archtypes"]), (TG, "technology_in_the_world", ["Technomancer"])),
+]
+
+JOBS["technology-guide"] = {
+    # Paizo's alien setting language and Golarion's languages are Product Identity.
+    "exclude": ["Linguistics > Androffan"],
+    "substitute": {
+        "Abyssal, Aklo, Androffan, Common, Draconic, Dwarven, Elven, Giant, Gnome, Goblin, Halfling, Hallit, Kellish, Orc, Osiriani, Polyglot, Skald, Tien, Varisian, Vudrani":
+            "Abyssal, Aklo, Common, Draconic, Dwarven, Elven, Giant, Gnome, Goblin, Halfling, Orc",
+        "Androffan, Common, Hallit": "Common",
+        "Note that many of these messages are written in Androffan. This language is spoken outside only rarely, and even within its borders, some have tried (quite unsuccessfully) to keep it a secret language.":
+            "Note that many of these messages are written in an alien language.",
+        "written in Androffan": "written in an alien language",
+        "Androffan gear": "alien gear",
+        "AIs speak Androffan.": "AIs speak an alien language.",
+        "high-security Androffan facilities": "high-security alien facilities",
+    },
+    "pages": TG_PAGES,
+    "data": [
+        {"file": "technology.json", "record_type": "item", "fields": ["price", "weight", "slot", "aura", "cl"],
+         "sections": [(TG, "equipment", [s], c) for s, c in (("Weapons", "weapon"), ("Armor", "armor"),
+                                                             ("Pharmaceuticals", "pharmaceutical"),
+                                                             ("Cybertech", "cybertech"), ("Gear", "gear"))]
+                     + [(TG, "hazards_and_artifacts", ["Artifacts"], "artifact")]},
+        {"file": "archetypes.json", "record_type": "class_archetype", "fields": [],
+         "sections": [(TG, "technology_in_the_world", ["Archtypes"], None)]},
+        {"file": "traps.json", "record_type": "trap",
+         "fields": ["cr", "trap_type", "perception", "disable_device", "trigger", "duration", "reset", "effect"],
+         "sections": [(TG, "hazards_and_artifacts", ["Hazards"], None)]},
+    ],
+    "entities": [
+        {"file": "spells.json", "mapper": "spell", "entities": [(TG, "spell")], "link_pages": ["tg-feats-spells"]},
+        {"file": "monsters.json", "mapper": "creature", "entities": [(TG, "creature")], "link_pages": ["tg-hazards-ai"]},
+    ],
+}

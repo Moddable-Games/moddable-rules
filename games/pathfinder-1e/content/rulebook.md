@@ -51,7 +51,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook, the Bestiary, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide and Ultimate Campaign. Other Paizo books (Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", and the setting's underworld is called "the lands deep underground".
+**Scope note:** This hub covers the Core Rulebook, the Bestiary, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Technology Guide and Ultimate Campaign. Other Paizo books (Bestiary 2-4, Ultimate Combat, Magic and Equipment) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
 
 </div>
 
@@ -186,6 +186,18 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Sanity and Madness](rules/gmg-sanity-madness/) — Insanity and its cures
 - [Settlements](rules/gmg-settlements/) — Settlement statistics, qualities and sample settlements
 
+**Technology Guide**
+
+- [Technology in the World](rules/tg-technology/) — Charges, timeworn items, skills and crafting high-tech items
+- [Technological Weapons](rules/tg-weapons/) — Energy weapons and other technological arms
+- [Technological Armor and Pharmaceuticals](rules/tg-armor-pharmaceuticals/) — Technological armor, shields and drugs
+- [Cybertech](rules/tg-cybertech/) — Cybernetic implants and how they are installed
+- [Technological Gear](rules/tg-gear/) — Batteries, tools, robot controls and other gear
+- [Technological Hazards and Artificial Intelligences](rules/tg-hazards-ai/) — Timeworn glitches, technological hazards and AIs
+- [Technological Artifacts and Power Generators](rules/tg-artifacts/) — Technological artifacts and power generators
+- [Technology Feats and Spells](rules/tg-feats-spells/) — Feats and spells for using or fighting technology
+- [Technology Archetypes and the Technomancer](rules/tg-archetypes-technomancer/) — Technology archetypes and the technomancer prestige class
+
 **Ultimate Campaign**
 
 - [Downtime](rules/downtime/) — Capital, earning and spending it, downtime phases and activities
@@ -237,7 +249,8 @@ Structured JSON, sourced from `devonjones/PSRD-Data` (OGL 1.0a).
 - [kingdom-buildings.json](../../games/pathfinder-1e/data/kingdom-buildings.json) — Every settlement building with BP cost, lots, kingdom and settlement modifiers
 - [armies.json](../../games/pathfinder-1e/data/armies.json) — Every sample army with ACR, DV, OM, hit points, tactics and special abilities
 - [downtime-resources.json](../../games/pathfinder-1e/data/downtime-resources.json) — Downtime buildings, organizations, rooms, teams and managers with earnings, cost and time
-- [monsters.json](../../games/pathfinder-1e/data/monsters.json) — Every Bestiary creature and Game Mastery Guide NPC with a complete stat block, linked to it
+- [monsters.json](../../games/pathfinder-1e/data/monsters.json) — Every creature, NPC and AI stat block on this hub, complete and linked to it
+- [technology.json](../../games/pathfinder-1e/data/technology.json) — Technological weapons, armor, pharmaceuticals, cybertech, gear and artifacts with price, weight, slot and construction
 - [settlements.json](../../games/pathfinder-1e/data/settlements.json) — The Game Mastery Guide's sample settlements with their statistics and qualities
 - [haunts.json](../../games/pathfinder-1e/data/haunts.json) — Sample haunts with CR, notice, trigger, reset, effect and destruction
 

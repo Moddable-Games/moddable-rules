@@ -278,7 +278,9 @@ def creature_sections(creature, level):
 def render(section, level, skip_names=(), in_record=False):
     """Render one section and everything under it, starting at heading `level`."""
     if section.get("type") == "creature":
-        return render_creature(section, level) if section.get("hp") else render_family(section, level)
+        # A stat block has initiative (an AI has no hit points); a family lead-in has neither.
+        is_stat_block = section.get("hp") or section.get("init")
+        return render_creature(section, level) if is_stat_block else render_family(section, level)
     if section.get("type") == "spell" and section.get("school"):
         return render_spell(section, level)
     if section.get("type") == "feat":

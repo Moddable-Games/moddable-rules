@@ -207,7 +207,9 @@ def record_row(record, fields, category, page=None, anchor=None):
         if isinstance(entries, dict):
             for key, value in entries.items():
                 # Ungrouped misc lines come under the key "null" in PSRD-Data.
-                field = slugify(key) if group == "null" else f"{slugify(group)}_{slugify(key)}"
+                # A group named after the record itself ("Goo Tube") is ungrouped too.
+                ungrouped = group == "null" or group.strip() == record["name"].strip()
+                field = slugify(key) if ungrouped else f"{slugify(group)}_{slugify(key)}"
                 row[field] = decode(str(value))
     row["description"] = record_description(record)
     row["source"] = record.get("source")

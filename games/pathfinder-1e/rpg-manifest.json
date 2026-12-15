@@ -562,6 +562,32 @@
         "description": "effect"
       },
       "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "technology",
+      "label": "Technology",
+      "file": "technology.json",
+      "color": "#1f618d",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category",
+        "slot"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category} · {price}",
+          "{weight}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
     }
   ],
   "chargen": {

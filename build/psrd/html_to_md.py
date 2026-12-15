@@ -274,7 +274,8 @@ SUBSTITUTIONS = {}
 
 def substitute(text):
     for name, neutral in SUBSTITUTIONS.items():
-        text = re.sub(rf"\b{re.escape(name)}\b", neutral, text)
+        # Look-arounds rather than \b, so a phrase may end in punctuation.
+        text = re.sub(rf"(?<!\w){re.escape(name)}(?!\w)", neutral, text)
     return text
 
 

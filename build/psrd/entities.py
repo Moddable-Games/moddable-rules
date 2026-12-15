@@ -177,7 +177,7 @@ def plain_marks(text):
 def creature_row(record):
     """A creature in the shape of the Bestiary records already in monsters.json."""
     from render import creature_spells, field_text
-    if not record.get("hp"):
+    if not (record.get("hp") or record.get("init")):
         return None   # a family's lead-in (age table, shared abilities), not a creature
     row = {"name": record["name"]}
     for source_key, key in CREATURE_FIELDS.items():
