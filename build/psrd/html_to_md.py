@@ -39,6 +39,34 @@ def tidy_inline(text):
     return re.sub(r" {2,}", " ", text).strip()
 
 
+def new_table(caption="", section="body"):
+    return {"caption": caption, "head": [], "body": [], "foot": [], "section": section, "row": None}
+
+
+def name_parts(parts):
+    """Captions for the tables one source <table> was split into.
+
+    Each part is named after the first header column that differs between
+    them ("1st-Level Potions and Oils: Uncommon Potion or Oil"), else after
+    its first cell, else numbered.
+    """
+    if len(parts) < 2:
+        return parts
+    headers = [split_table(p)[0] for p in parts]
+    width = min(len(h) for h in headers)
+    column = next((i for i in range(width) if len({h[i] for h in headers}) == len(parts)), None)
+    if column is None:
+        # Identical headers: name each part by its first cell instead.
+        firsts = [(split_table(p)[1] or [[""]])[0][0] for p in parts]
+        if all(firsts) and len(set(firsts)) == len(parts):
+            headers = [[f] for f in firsts]
+            column = 0
+    for index, (part, header) in enumerate(zip(parts, headers)):
+        label = header[column] if column is not None else f"part {index + 1}"
+        part["caption"] = f"{part['caption']}: {label}" if part["caption"] else label
+    return parts
+
+
 def span(value):
     """A colspan/rowspan as an int; the source sometimes writes colspan='9"'."""
     digits = re.match(r"\d+", (value or "").strip())
@@ -169,9 +197,17 @@ class Converter(HTMLParser):
             self.flush()
         elif tag == "table":
             self.flush()
-            self.table = {"caption": "", "head": [], "body": [], "foot": [], "section": "body", "row": None}
+            self.table = new_table()
+            self.table_parts = []
         elif tag == "caption" and self.table is not None:
             self.cell = []
+        elif tag == "thead" and self.table is not None and self.table["body"]:
+            # A second header after body rows starts a table of its own: the
+            # source stacks "common" and "uncommon" roll tables in one <table>.
+            if self.table["row"]:
+                self.end_row()
+            self.table_parts.append(self.table)
+            self.table = new_table(caption=self.table["caption"], section="head")
         elif tag in ("thead", "tbody", "tfoot") and self.table is not None:
             self.table["section"] = {"thead": "head", "tbody": "body", "tfoot": "foot"}[tag]
         elif tag == "tr" and self.table is not None:
@@ -227,8 +263,10 @@ class Converter(HTMLParser):
         elif tag == "table" and self.table is not None:
             if self.table["row"]:
                 self.end_row()   # a row the source never closed
-            self.tables.append(self.table)
-            self.blocks.append(render_table(self.table))
+            parts = name_parts(self.table_parts + [self.table])
+            self.tables += parts
+            rendered = [render_table(part) for part in parts]
+            self.blocks.append("\n\n".join(r for r in rendered if r) if len(parts) > 1 else rendered[0])
             self.table = None
 
     def end_row(self):
@@ -295,6 +333,11 @@ MARKUP_FIXES = {
     # Ultimate Campaign, NPC Trust: a two-column table whose first header
     # spans two columns and whose second sits outside any <th>.
     '<th colspan="2">NPC Trust (Score)</th>Diplomacy DC*': "<th>NPC Trust (Score)</th><th>Diplomacy DC*</th>",
+    # Ultimate Equipment, 5th-Level Arcane Scrolls: the table closes after its
+    # 37-38 row and its remaining rows run on, unclosed, into the next table.
+    '</tr></table></td><td></td><td><tr class="even"><td>39&ndash;40': '</tr><tr class="even"><td>39&ndash;40',
+    '<td>1,375 gp</td></tr><table id="6th-level-arcane-scrolls-table">':
+        '<td>1,375 gp</td></tr></table><table id="6th-level-arcane-scrolls-table">',
 }
 
 
@@ -304,6 +347,9 @@ def prepare(fragment):
         fragment = fragment.replace(wrong, right)
     # Inline tags the source escaped twice (Monster Codex: "&lt;i&gt;Bestiary&lt;/i&gt;").
     fragment = re.sub(r"&lt;(/?(?:i|b|em|strong))&gt;", r"<\1>", fragment)
+    # A placeholder label PSRD-Data's conversion left in stat blocks
+    # ("<b>descriptor </b>hp 51"); the book's own text follows it.
+    fragment = re.sub(r"<b>\s*descriptor\s*</b>\s*", "", fragment)
     return re.sub(r"&(mdash|ndash|times|frac12|frac14|frac34)(?![;a-z])", r"&\1;", fragment)
 
 

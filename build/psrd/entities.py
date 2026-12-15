@@ -14,7 +14,7 @@ import os
 import re
 
 from html_to_md import decode, html_to_md
-from render import excluded
+from render import excluded, scrub
 
 
 
@@ -30,7 +30,7 @@ def underscores(markdown):
 def load_records(source_root, book, folder):
     """Every record in a book's entity folder (subfolders included), by name."""
     paths = glob.glob(os.path.join(source_root, book, folder, "**", "*.json"), recursive=True)
-    records = [json.load(open(p)) for p in paths]
+    records = [scrub(json.load(open(p))) for p in paths]
     return sorted(records, key=lambda r: r["name"].lower())
 
 

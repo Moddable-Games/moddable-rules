@@ -31,7 +31,9 @@ When wielding this weapon, if an attack or combat maneuver made with this weapon
 
 ##### Table: Gladiator Weapons
 
-| Martial Exotic Weapons | Cost Cost | Dmg (S) Dmg (S) | Dmg (M) Dmg (M) | Critical Critical | Range Range | Weight<sup>1</sup> Weight<sup>1</sup> | Type<sup>2</sup> Type<sup>2</sup> | Special Special |
+*Table: Gladiator Weapons: Martial*
+
+| Martial | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight<sup>1</sup> | Type<sup>2</sup> | Special |
 |---|---|---|---|---|---|---|---|---|
 | *Light Melee Weapons* |  |  |  |  |  |  |  |  |
 | Gladius | 15 gp | 1d4 | 1d6 | 19–20/×2 | — | 3 lbs. | P or S | performance |
@@ -40,6 +42,11 @@ When wielding this weapon, if an attack or combat maneuver made with this weapon
 | *Ranged Weapons* |  |  |  |  |  |  |  |  |
 | Amentum | — | 1d4 | 1d6 | ×2 | 50 ft. | 1 lb. | P | performance |
 | Javelin | 1 gp | — | — | — | — | 2 lbs. | — | — |
+
+*Table: Gladiator Weapons: Exotic Weapons*
+
+| Exotic Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight<sup>1</sup> | Type<sup>2</sup> | Special |
+|---|---|---|---|---|---|---|---|---|
 | *Light Melee Weapons* |  |  |  |  |  |  |  |  |
 | Aklys | 5 gp | 1d6 | 1d8 | ×2 | 20 ft. | 2 lbs. | B | performance, trip |
 | Knuckle axe | 9 gp | 1d4 | 1d6 | ×3 | — | 2 lbs. | S | monk, performance |
@@ -365,10 +372,17 @@ This short and broad club is made of hardened wood or bone. It has a notch on on
 
 ##### Table: Stone Age Weapons
 
-| Simple Weapons Martial Weapons Exotic Weapons | Cost Cost Cost | Dmg (S) Dmg (S) Dmg (S) | Dmg (M) Dmg (M) Dmg (M) | Critical Critical Critical | Range Range Range | Weight<sup>1</sup> Weight<sup>1</sup> Weight<sup>1</sup> | Type<sup>2</sup> Type<sup>2</sup> Type<sup>2</sup> | Special Special Special |
+*Table: Stone Age Weapons: Simple Weapons*
+
+| Simple Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight<sup>1</sup> | Type<sup>2</sup> | Special |
 |---|---|---|---|---|---|---|---|---|
 | *One-Handed Melee Weapons* |  |  |  |  |  |  |  |  |
 | Mere club | 2 gp | 1d3 | 1d4 | ×2 | — | 2 lbs. | B or P | fragile |
+
+*Table: Stone Age Weapons: Martial Weapons*
+
+| Martial Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight<sup>1</sup> | Type<sup>2</sup> | Special |
+|---|---|---|---|---|---|---|---|---|
 | *One-Handed Melee Weapons* |  |  |  |  |  |  |  |  |
 | Terbutje | 5 gp | 1d6 | 1d8 | 19–20/×2 | — | 2 lbs. | S | fragile |
 | *Two-Handed Melee Weapons* |  |  |  |  |  |  |  |  |
@@ -376,6 +390,11 @@ This short and broad club is made of hardened wood or bone. It has a notch on on
 | *Ranged Weapons* |  |  |  |  |  |  |  |  |
 | Atlatl | 2 gp | 1d4 | 1d6 | ×2 | 50 ft. | 2 lbs. | P | — |
 | Atlatl dart | 1 gp | — | — | — | — | 2 lbs. | — | — |
+
+*Table: Stone Age Weapons: Exotic Weapons*
+
+| Exotic Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight<sup>1</sup> | Type<sup>2</sup> | Special |
+|---|---|---|---|---|---|---|---|---|
 | *One-Handed Melee Weapons* |  |  |  |  |  |  |  |  |
 | Taiaha | 10 gp | 1d8/1d4 | 1d10/1d6 | ×2/×3 | — | 8 lbs. | B or P | double |
 | Terbutje, great | 12 gp | 1d8 | 1d10 | 19–20/×2 | — | 4 lbs. | S | fragile |
@@ -441,11 +460,18 @@ This weapon is an early polearm consisting of a long, single-edged blade attache
 
 ##### Table: Bronze Age Weapons
 
-| Martial Weapons Exotic Weapons | Cost Cost | Dmg (S) Dmg (S) | Dmg (M) Dmg (M) | Critical Critical | Range Range | Weight<sup>1</sup> Weight<sup>1</sup> | Type<sup>2</sup> Type<sup>2</sup> | Special Special |
+*Table: Bronze Age Weapons: Martial Weapons*
+
+| Martial Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight<sup>1</sup> | Type<sup>2</sup> | Special |
 |---|---|---|---|---|---|---|---|---|
 | *Two-Handed Melee Weapons* |  |  |  |  |  |  |  |  |
 | Mattock | 12 gp | 1d6 | 2d4 | ×4 | — | 12 lbs. | P | fragile |
 | Rhomphaia | 15 gp | 1d6 | 2d4 | ×3 | — | 10 lbs. | P or S | brace, fragile,reach |
+
+*Table: Bronze Age Weapons: Exotic Weapons*
+
+| Exotic Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight<sup>1</sup> | Type<sup>2</sup> | Special |
+|---|---|---|---|---|---|---|---|---|
 | *Two-Handed Melee Weapons* |  |  |  |  |  |  |  |  |
 | Harpoon | 5 gp | 1d6 | 1d8 | ×3 | 10 ft. | 16 lbs. | P | fragile, grappling (see description) |
 | *Ranged Weapons* |  |  |  |  |  |  |  |  |

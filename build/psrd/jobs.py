@@ -880,3 +880,109 @@ JOBS["ultimate-magic"] = {
         {"file": "monsters.json", "mapper": "creature", "entities": [(UM, "creature")], "link_pages": ["um-familiars"]},
     ],
 }
+
+
+# --- Ultimate Equipment ------------------------------------------------------------------
+
+UE = "ultimate_equipment"
+
+
+def ue_page(slug, title, intro, chapter, *paths):
+    return apg_page(slug, title, intro, *[(UE, chapter, p if isinstance(p, list) else [p]) for p in paths])
+
+
+WONDROUS_INTRO = ["Slotted Wondrous Items", "Other Wondrous Items", "Special Wondrous Items", "Activation",
+                  "Extradimensional Spaces"]
+
+UE_PAGES = [
+    ue_page("ue-armor", "Armor and Special Materials: Ultimate Equipment",
+            "Armor statistics and every suit of armor and shield, then the special materials arms and armor can be made from.",
+            "arms_and_armor", "Arms and Armor", "Armor", "Special Materials"),
+    ue_page("ue-weapons-a-h", "Weapons A to H: Ultimate Equipment",
+            "Weapon statistics and tables, then every weapon from A to H.",
+            "arms_and_armor", ["Weapons", "@a-h"]),
+    ue_page("ue-weapons-i-z", "Weapons I to Z: Ultimate Equipment", "Every weapon from I to Z.",
+            "arms_and_armor", ["Weapons", "@i-z"]),
+    ue_page("ue-gear-a-f", "Adventuring Gear A to F: Ultimate Equipment",
+            "Kits and the adventuring gear tables, then every piece of adventuring gear from A to F.",
+            "gear", ["Adventuring Gear", "@a-f"]),
+    ue_page("ue-gear-g-z", "Adventuring Gear G to Z: Ultimate Equipment", "Every piece of adventuring gear from G to Z.",
+            "gear", ["Adventuring Gear", "@g-z"]),
+    ue_page("ue-tools-animals", "Tools, Skill Kits, Animals and Mounts",
+            "Tools and skill kits, then animals, mounts, tack and transports.",
+            "gear", "Tools and Skill Kits", "Animals, Mounts, and Related Gear"),
+    ue_page("ue-clothing-food-services", "Clothing, Trade Goods, Food and Services",
+            "Clothing, entertainment and trade goods, food and drink, and lodging and services.",
+            "gear", "Clothing", "Entertainment and Trade Goods", "Food and Drink", "Lodging and Services"),
+    ue_page("ue-alchemy", "Alchemical Items and Poisons",
+            "Alchemical remedies, tools and weapons, and poisons and how to apply them.",
+            "gear", "Alchemical Remedies", "Alchemical Tools", "Alchemical Weapons", "Poisons"),
+    ue_page("ue-armor-abilities", "Magic Armor and Shield Special Abilities",
+            "Caster level, activation and armor for unusual creatures, then every magic armor and shield special ability.",
+            "magic_arms_and_armor", "Armor Special Abilities"),
+    ue_page("ue-specific-armor", "Specific Magic Armor and Shields", "Every specific magic armor and shield.",
+            "magic_arms_and_armor", "Specific Magic Armor and Shields"),
+    ue_page("ue-weapon-abilities", "Magic Weapon Special Abilities", "Every magic weapon special ability.",
+            "magic_arms_and_armor", "Weapon Special Abilities"),
+    ue_page("ue-specific-weapons", "Specific Magic Weapons", "Every specific magic weapon.",
+            "magic_arms_and_armor", "Specific Magic Weapons"),
+    ue_page("ue-rings", "Rings: Ultimate Equipment", "How rings work, then every magic ring.",
+            "rings_rods__staves", "Rings, Rods, and Staves", "Rings"),
+    ue_page("ue-rods", "Rods: Ultimate Equipment", "Every rod, metamagic rods among them.", "rings_rods__staves", "Rods"),
+    ue_page("ue-staves", "Staves: Ultimate Equipment", "How staves work, then every staff.", "rings_rods__staves", "Staves"),
+    ue_page("ue-wondrous-belt-body", "Wondrous Items: Belt and Body",
+            "Wondrous item slots, activation and extradimensional spaces, then every belt and body slot item.",
+            "wondrous_items", *WONDROUS_INTRO, "Belt", "Body"),
+    ue_page("ue-wondrous-chest-feet", "Wondrous Items: Chest, Eyes and Feet", "Every chest, eyes and feet slot item.",
+            "wondrous_items", "Chest", "Eyes", "Feet"),
+    ue_page("ue-wondrous-hands-head", "Wondrous Items: Hands and Head", "Every hands and head slot item.",
+            "wondrous_items", "Hands", "Head"),
+    ue_page("ue-wondrous-headband-neck", "Wondrous Items: Headband and Neck", "Every headband and neck slot item.",
+            "wondrous_items", "Headbands", "Neck"),
+    ue_page("ue-wondrous-shoulders-wrists", "Wondrous Items: Shoulders and Wrists", "Every shoulders and wrists slot item.",
+            "wondrous_items", "Shoulders", "Wrists"),
+] + [
+    ue_page(f"ue-slotless-{a}-{b}", f"Slotless Wondrous Items {a.upper()} to {b.upper()}",
+            ("Slotless wondrous item tables, then every slotless item from A to C." if a == "a"
+             else f"Every slotless wondrous item from {a.upper()} to {b.upper()}."),
+            "wondrous_items", ["Slotless", f"@{a}-{b}"])
+    for a, b in (("a", "c"), ("d", "g"), ("h", "m"), ("n", "z"))
+] + [
+    ue_page("ue-artifacts", "Artifacts: Ultimate Equipment", "Every minor and major artifact.",
+            "artifacts_and_other_items", "Artifacts"),
+    ue_page("ue-cursed-items", "Cursed Items: Ultimate Equipment",
+            "Identifying and removing cursed items, common curse effects, and every specific cursed item.",
+            "artifacts_and_other_items", "Cursed Items"),
+    ue_page("ue-intelligent-items", "Intelligent Items: Ultimate Equipment",
+            "Designing intelligent items: alignment, ability scores, languages, senses, powers, purpose and ego, with specific intelligent items.",
+            "artifacts_and_other_items", "Intelligent Items"),
+    ue_page("ue-treasure-generator", "Treasure Generator",
+            "Ultimate Equipment's three-step treasure generator: the treasure budget, treasure types, and the tables for generating each type.",
+            "appendix", "Treasure Generator"),
+]
+UE_LINKS = [p["slug"] for p in UE_PAGES]
+
+JOBS["ultimate-equipment"] = {
+    "substitute": {"Darklands Goggles": "Deepdark Goggles", "Darklands goggles": "Deepdark goggles"},
+    "pages": UE_PAGES,
+    "data": [
+        {"file": "traps.json", "record_type": "trap",
+         "fields": ["cr", "trap_type", "perception", "disable_device", "trigger", "duration", "reset", "effect"],
+         "sections": [(UE, "gear", ["Adventuring Gear"], None), (UE, "gear", ["Tools and Skill Kits"], None)]},
+    ],
+    "entities": [
+        {"file": "magic-items.json", "mapper": "item", "where": "magic", "entities": [(UE, "item")],
+         "fields": ["aura", "cl", "slot", "price", "weight"], "link_pages": UE_LINKS},
+        {"file": "equipment.json", "mapper": "item", "where": "mundane", "entities": [(UE, "item")],
+         "fields": ["price", "weight"], "link_pages": UE_LINKS},
+    ],
+    "oracles": [
+        {
+            "file": "treasure-generator.json",
+            "name": "Pathfinder 1e: Treasure Generator",
+            "usage_note": "Ultimate Equipment's random treasure tables. Set a budget from Treasure Values per Encounter, choose treasure types for the creatures, then roll on the type tables and the random armor, weapon, potion, scroll and item tables they point to. Full item descriptions are on the Ultimate Equipment pages.",
+            "attribution": "Pathfinder Roleplaying Game Ultimate Equipment, copyright 2012, Paizo Publishing, LLC. Open Game Content under OGL 1.0a; see the hub's Open Game License appendix.",
+            "sections": [(UE, "appendix", ["Treasure Generator"])],
+        },
+    ],
+}

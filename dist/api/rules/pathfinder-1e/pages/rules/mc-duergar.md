@@ -171,7 +171,7 @@ The wearer of this black leather headband can spend 10 minutes attuning the head
 
 Duergar-created items of this type are usually protected by a *dust ward* \* spell.
 
-**Construction Requirements:** **descriptor** 500 gpCraft Wondrous Item, control vermin *; **Cost** 
+**Construction Requirements:** **Cost** 500 gp; **Requirements** Craft Wondrous Item, control vermin *
 
 ### Example Duergar
 

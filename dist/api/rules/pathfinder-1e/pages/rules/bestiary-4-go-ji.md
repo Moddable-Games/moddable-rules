@@ -433,7 +433,7 @@ N Tiny fey (aquatic)
 
 **Special Abilities**
 
-**descriptor** Hanivers are swift and curious, possessing an uncanny ability to meddle with the possessions of any character whose square they enter. Any time a haniver succeeds at a Sleight of Hand check against a creature, it also rearranges that creature's possessions. The next time that creature attempts to produce a weapon or item, it finds its possessions misplaced or disarranged; retrieving a stored item or drawing a weapon then requires a standard action instead of a move action (unless the haniver has stolen the item in question). After spending this standard action, the character takes mental inventory and is no longer affected by this ability.Occasionally, hanivers replace items they've stolen or leave their old treasures—seashells, old fish, clumps of sand—in containers or clothing they have rooted through. They do this without any added difficultly to their Sleight of Hand checks.
+Hanivers are swift and curious, possessing an uncanny ability to meddle with the possessions of any character whose square they enter. Any time a haniver succeeds at a Sleight of Hand check against a creature, it also rearranges that creature's possessions. The next time that creature attempts to produce a weapon or item, it finds its possessions misplaced or disarranged; retrieving a stored item or drawing a weapon then requires a standard action instead of a move action (unless the haniver has stolen the item in question). After spending this standard action, the character takes mental inventory and is no longer affected by this ability.Occasionally, hanivers replace items they've stolen or leave their old treasures—seashells, old fish, clumps of sand—in containers or clothing they have rooted through. They do this without any added difficultly to their Sleight of Hand checks.
 
 **Misplacement (Su)**
 
@@ -1262,7 +1262,7 @@ stomp +35 (6d6+30 plus pinning stomp)
 
 **Alternate Form (Ex)** As a full-round action, an iron colossus can transform its legs into a massive, destructive track. Its speed becomes 80 ft., it can't be tripped, and it gains a trample attack that deals 4d8+30 damage. It loses its stomp attack. It can resume its base form as a full-round action.
 
-**descriptor** An iron colossus emits a 30-foot-radius cloud of poisonous gas, exposing creatures that start their turn in this area.Deadly Fumes: inhaled—save Fort DC 21; frequency 1/round for 2 rounds; effect 1d4 Constitution damage and sickened; cure 1 save.
+An iron colossus emits a 30-foot-radius cloud of poisonous gas, exposing creatures that start their turn in this area.Deadly Fumes: inhaled—save Fort DC 21; frequency 1/round for 2 rounds; effect 1d4 Constitution damage and sickened; cure 1 save.
 
 **Deadly Fumes (Ex)**
 
@@ -1413,7 +1413,7 @@ At will-*share memory* (with a range of 55 feet, targeting the jinmenju and 1 cr
 
 **Special Abilities**
 
-**descriptor** Any creature that begins its turn within 5 feet of a jinmenju must succeed at a DC 22 Will save or be magically compelled to immediately grab a head-fruit and eat it. This is a mind-affecting compulsion effect. A creature that successfully saves is immune to that jinmenju's enticing head-fruits for 24 hours. The save DC is Constitution-based. Anyone who takes a bite out of one suffers from the following effect.Head-Fruit Poison: Head-fruit—ingested; save Fort DC 22; frequency 1/round for 6 rounds; effect 1d3 Wisdom damage and confused for 1 round; cure 2 consecutive saves. The save DC is Constitution-based.
+Any creature that begins its turn within 5 feet of a jinmenju must succeed at a DC 22 Will save or be magically compelled to immediately grab a head-fruit and eat it. This is a mind-affecting compulsion effect. A creature that successfully saves is immune to that jinmenju's enticing head-fruits for 24 hours. The save DC is Constitution-based. Anyone who takes a bite out of one suffers from the following effect.Head-Fruit Poison: Head-fruit—ingested; save Fort DC 22; frequency 1/round for 6 rounds; effect 1d3 Wisdom damage and confused for 1 round; cure 2 consecutive saves. The save DC is Constitution-based.
 
 **Enticing Head-Fruits (Su)**
 

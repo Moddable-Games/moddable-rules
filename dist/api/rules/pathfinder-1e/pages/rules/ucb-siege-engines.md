@@ -160,7 +160,9 @@ To fire an indirect-fire ranged siege engine, the crew leader makes a targeting 
 
 ##### Table: Ranged Siege Engines
 
-| Direct-Fire Engines Indirect-Fire Engines | Cost Cost | Dmg Dmg | Critical Critical | Range Range | Type<sup>1</sup> Type | Crew Crew | Aim Aim | Load Load | Speed Speed |
+*Table: Ranged Siege Engines: Direct-Fire Engines*
+
+| Direct-Fire Engines | Cost | Dmg | Critical | Range | Type<sup>1</sup> | Crew | Aim | Load | Speed |
 |---|---|---|---|---|---|---|---|---|---|
 | *Large Siege Engines* |  |  |  |  |  |  |  |  |  |
 | Ballista, light | 500 gp | 3d8 | 19–20/×2 | 120 ft. | P | 1 | 0 | 2 | 10 ft. |
@@ -172,6 +174,11 @@ To fire an indirect-fire ranged siege engine, the crew leader makes a targeting 
 | *Gargantuan Siege Engines* |  |  |  |  |  |  |  |  |  |
 | Ballista, gate breaker | 1,200 gp | 6d8 | 19–20/×2 | 100 ft. | B | 5 | 3 | 5 | 0 ft. |
 | Firewyrm | 6,000 gp | 6d6 | — | — | fire | 5 | 2 | 6 | 0 ft. |
+
+*Table: Ranged Siege Engines: Indirect-Fire Engines*
+
+| Indirect-Fire Engines | Cost | Dmg | Critical | Range | Type | Crew | Aim | Load | Speed |
+|---|---|---|---|---|---|---|---|---|---|
 | *Large Siege Engines* |  |  |  |  |  |  |  |  |  |
 | Bombard, light | 6,000 gp | 5d6 | ×4 | 100 ft. (50 ft. min.) | B and P | 2 | 1 | 3 | 10 ft. |
 | Catapult, light | 550 gp | 4d6 | ×2 | 150 ft. (50 ft. min.) | B | 2 | 2 | 3 | 10 ft. |

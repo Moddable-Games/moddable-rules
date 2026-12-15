@@ -191,7 +191,7 @@ Rarely does a troll spellcaster take an interest in crafting magic items, but wh
 
 This long cloak is a patchwork of beast and humanoid hides roughly stitched together. A crude, crown-shaped patch of yellow-dyed fabric is sewn on the back, and a length of knotted hemp rope secures the cloak around the wearer's neck. The wearer gains a +5 competence bonus on Intimidate checks and the ability to use *burning hands* as a spell-like ability three times per day.
 
-**Construction Requirements:** **descriptor** 4,500 gpCraft Wondrous Item, burning hands, cause fear; **Cost** 
+**Construction Requirements:** **Cost** 4,500 gp; **Requirements** Craft Wondrous Item, burning hands, cause fear
 
 ##### Gauntlets of Rending
 
@@ -199,7 +199,7 @@ This long cloak is a patchwork of beast and humanoid hides roughly stitched toge
 
 These Large gauntlets are bulky, and the palms and fingers are studded with wickedly serrated spikes. The wearer gains a +2 bonus on damage rolls with its claw attacks; the wearer adds this bonus damage once for each claw attack used in a rend. The crude construction and thick metal used in the gauntlets make it difficult for the wearer to perform fine manipulation. Consequently, the wearer takes a –4 penalty on all Dexterity-based checks involving her hands.
 
-**Construction Requirements:** **descriptor** 4,000 gpCraft Magic Arms and Armor, magic weapon; **Cost** 
+**Construction Requirements:** **Cost** 4,000 gp; **Requirements** Craft Magic Arms and Armor, magic weapon
 
 ### Example Trolls
 
@@ -755,4 +755,4 @@ Too important for all but the biggest raids, the troll monarch lives in his secl
 
 **XP** 9,600 each
 
-**descriptor** hp 147 each
+hp 147 each

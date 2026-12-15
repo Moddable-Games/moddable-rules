@@ -106,7 +106,7 @@ This huge, sooty cauldron has two sets of rings aligned on opposite sides. Throu
 
 Any non-orc who consumes even a single spoonful of the soup or gruel immediately become nauseated for 10 minutes and does not gain any benefits.
 
-**Construction Requirements:** **descriptor** 14,000 gpCraft Wondrous Item, pass without trace; **Cost** 
+**Construction Requirements:** **Cost** 14,000 gp; **Requirements** Craft Wondrous Item, pass without trace
 
 ##### Banner of the Rushing Horde
 
@@ -114,7 +114,7 @@ Any non-orc who consumes even a single spoonful of the soup or gruel immediately
 
 The *banner of the rushing horde* is a tattered cloth flag, typically 3 feet wide and 6 feet long, depicting the device or insignia of an orc tribe or unit. It can be carried on a staff, affixed to a pole that's planted in the ground, or hung from the harness of a great beast. Allies within 60 feet of the banner gain the benefits of the Improved Bull Rush and Improved Overrun feats. If planted, the flag does not need a bearer, but if it is toppled or touched by an enemy, it loses its effectiveness until reclaimed and replanted by allies of its owner.
 
-**Construction Requirements:** **descriptor** 30,000 gpCraft Wondrous Item, bull's strength; **Cost** 
+**Construction Requirements:** **Cost** 30,000 gp; **Requirements** Craft Wondrous Item, bull's strength
 
 ##### Crashing Boots
 
@@ -122,7 +122,7 @@ The *banner of the rushing horde* is a tattered cloth flag, typically 3 feet wid
 
 These thick, stout boots, crafted from the hide of a gorthek, grant their wearer a +2 enhancement bonus on attack rolls when charging. In addition, once per day when the wearer hits a Large or smaller creature with an attack, he can send his foe flying 10 feet. The foe must be thrown in a straight line away from the wearer, and lands prone at the end of the movement. If an obstacle prevents the completion of the opponent's move, the opponent and the obstacle each take 1d6 points of damage, and the opponent is knocked prone in the space adjacent to the obstacle.
 
-**Construction Requirements:** **descriptor** 4,400 gpCraft Wondrous Item, bull's strength, enlarge person; **Cost** 
+**Construction Requirements:** **Cost** 4,400 gp; **Requirements** Craft Wondrous Item, bull's strength, enlarge person
 
 ##### Gorthek Masks
 
@@ -134,7 +134,7 @@ The orc's mask is fashioned with horns on the side, resembling those of a gorthe
 
 The gorthek's mask depicts fearsome tusks, scales, or other features meant to make the creature look more terrifying. A gorthek wearing its mask ignores the first 5 points of hardness of any object it hits with a gore attack when performing a sunder combat maneuver or when smashing an object. Any creature other than its handler takes a –10 penalty on Handle Animal checks against a bonded gorthek.
 
-**Construction Requirements:** **descriptor** 2,900 gpCraft Wondrous Item, speak with animals, versatile weapon; **Cost** 
+**Construction Requirements:** **Cost** 2,900 gp; **Requirements** Craft Wondrous Item, speak with animals, versatile weapon
 
 ##### Spikebones
 
@@ -144,7 +144,7 @@ The gorthek's mask depicts fearsome tusks, scales, or other features meant to ma
 
 are a collection of bleached humanoid bones—typically the ribs, vertebrae, and finger bones—carried in a crude pouch made of the humanoid's skin and connective tissue. Three times per day, the *spikebones* can be cast upon the ground as a standard action to create an area of dangerous spikes. Bony in color and shape, these sharp protrusions function like a *spike growth* spell. The spikes fill four contiguous 10-foot-square areas, shaped by the user at the time of deployment. The spikes remain effective for up to 3 hours, after which they vanish and the *spikebones* magically reappearing in their pouch.
 
-**Construction Requirements:** **descriptor** 11,000 gpCraft Wondrous Item, animate dead, spike growth; **Cost** 
+**Construction Requirements:** **Cost** 11,000 gp; **Requirements** Craft Wondrous Item, animate dead, spike growth
 
 ##### War Drums of Savagery
 
@@ -156,7 +156,7 @@ When *war drums of savagery* are beaten rhythmically during battle, all of the d
 
 If the drummer plays the *war drums of savagery* as part of a bardic performance, those affected by the *rage* effect don't take the penalty to AC as long as the drummer's bardic performance continues.
 
-**Construction Requirements:** **descriptor** 17,500 gpCraft Wondrous Item, rage; **Cost** 
+**Construction Requirements:** **Cost** 17,500 gp; **Requirements** Craft Wondrous Item, rage
 
 ### Example Orcs
 

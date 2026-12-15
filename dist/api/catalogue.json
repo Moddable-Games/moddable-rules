@@ -4,8 +4,8 @@
     "totalGames": 46,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 414,
-    "totalOracleTables": 612,
+    "totalPages": 442,
+    "totalOracleTables": 680,
     "totalDataFiles": 63,
     "byType": {
       "standalone": 3,
@@ -5429,6 +5429,146 @@
         },
         {
           "section": "rules",
+          "slug": "ue-alchemy",
+          "title": "Alchemical Items and Poisons"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-armor-abilities",
+          "title": "Magic Armor and Shield Special Abilities"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-armor",
+          "title": "Armor and Special Materials: Ultimate Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-artifacts",
+          "title": "Artifacts: Ultimate Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-clothing-food-services",
+          "title": "Clothing, Trade Goods, Food and Services"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-cursed-items",
+          "title": "Cursed Items: Ultimate Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-gear-a-f",
+          "title": "Adventuring Gear A to F: Ultimate Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-gear-g-z",
+          "title": "Adventuring Gear G to Z: Ultimate Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-intelligent-items",
+          "title": "Intelligent Items: Ultimate Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-rings",
+          "title": "Rings: Ultimate Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-rods",
+          "title": "Rods: Ultimate Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-slotless-a-c",
+          "title": "Slotless Wondrous Items A to C"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-slotless-d-g",
+          "title": "Slotless Wondrous Items D to G"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-slotless-h-m",
+          "title": "Slotless Wondrous Items H to M"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-slotless-n-z",
+          "title": "Slotless Wondrous Items N to Z"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-specific-armor",
+          "title": "Specific Magic Armor and Shields"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-specific-weapons",
+          "title": "Specific Magic Weapons"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-staves",
+          "title": "Staves: Ultimate Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-tools-animals",
+          "title": "Tools, Skill Kits, Animals and Mounts"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-treasure-generator",
+          "title": "Treasure Generator"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-weapon-abilities",
+          "title": "Magic Weapon Special Abilities"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-weapons-a-h",
+          "title": "Weapons A to H: Ultimate Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-weapons-i-z",
+          "title": "Weapons I to Z: Ultimate Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-wondrous-belt-body",
+          "title": "Wondrous Items: Belt and Body"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-wondrous-chest-feet",
+          "title": "Wondrous Items: Chest, Eyes and Feet"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-wondrous-hands-head",
+          "title": "Wondrous Items: Hands and Head"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-wondrous-headband-neck",
+          "title": "Wondrous Items: Headband and Neck"
+        },
+        {
+          "section": "rules",
+          "slug": "ue-wondrous-shoulders-wrists",
+          "title": "Wondrous Items: Shoulders and Wrists"
+        },
+        {
+          "section": "rules",
           "slug": "um-binding-outsiders",
           "title": "Binding Outsiders"
         },
@@ -5552,7 +5692,7 @@
         "traps",
         "vehicles"
       ],
-      "oracleCount": 154,
+      "oracleCount": 222,
       "sections": [
         "Pathfinder 1st Edition"
       ],

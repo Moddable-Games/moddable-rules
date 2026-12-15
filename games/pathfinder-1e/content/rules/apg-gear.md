@@ -227,7 +227,9 @@ This close combat weapon is just a sharpened piece of wood. Iron spikes used as 
 
 #### Table: Weapons
 
-| Simple Weapons Martial Weapons Exotic Weapons | Cost Cost Cost | Dmg (S) Dmg (S) Dmg (S) | Dmg (M) Dmg (M) Dmg (M) | Critical Critical Critical | Range Range Range | Weight<sup>1</sup> Weight<sup>1</sup> Weight<sup>1</sup> | Type<sup>2</sup> Type<sup>2</sup> Type<sup>2</sup> | Special Special Special |
+*Table: Weapons: Simple Weapons*
+
+| Simple Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight<sup>1</sup> | Type<sup>2</sup> | Special |
 |---|---|---|---|---|---|---|---|---|
 | *Unarmed Attacks* |  |  |  |  |  |  |  |  |
 | Brass knuckles | 1 gp | 1d2 | 1d3 | ×2 | — | 1 lb. | B | monk, see text |
@@ -238,6 +240,11 @@ This close combat weapon is just a sharpened piece of wood. Iron spikes used as 
 | *Two-Handed Melee Weapons* |  |  |  |  |  |  |  |  |
 | Bayonet | 5 gp | 1d4 | 1d6 | ×2 | — | 1 lb. | P | — |
 | Boar spear | 5 gp | 1d6 | 1d8 | ×2 | — | 8 lbs. | P | brace, see text |
+
+*Table: Weapons: Martial Weapons*
+
+| Martial Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight<sup>1</sup> | Type<sup>2</sup> | Special |
+|---|---|---|---|---|---|---|---|---|
 | *One-Handed Melee Weapons* |  |  |  |  |  |  |  |  |
 | Sword cane | 45 gp | 1d4 | 1d6 | ×2 | — | 4 lbs. | P | — |
 | *Two-Handed Melee Weapons* |  |  |  |  |  |  |  |  |
@@ -252,6 +259,11 @@ This close combat weapon is just a sharpened piece of wood. Iron spikes used as 
 | Arrow, smoke | 10 gp | — | — | — | — | — | P | see text |
 | Chakram | 1 gp | 1d6 | 1d8 | ×2 | 30 ft. | 1 lb. | S | — |
 | Pilum | 5 gp | 1d6 | 1d8 | ×2 | 20 ft. | 4 lbs. | P | see text |
+
+*Table: Weapons: Exotic Weapons*
+
+| Exotic Weapons | Cost | Dmg (S) | Dmg (M) | Critical | Range | Weight<sup>1</sup> | Type<sup>2</sup> | Special |
+|---|---|---|---|---|---|---|---|---|
 | *Light Melee Weapons* |  |  |  |  |  |  |  |  |
 | Swordbreaker dagger | 10 gp | 1d3 | 1d4 | ×2 | — | 3 lbs. | S | disarm, see text |
 | *One-Handed Melee Weapons* |  |  |  |  |  |  |  |  |

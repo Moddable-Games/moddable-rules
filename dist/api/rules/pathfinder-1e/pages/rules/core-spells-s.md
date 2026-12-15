@@ -84,12 +84,17 @@ You can observe a creature at any distance. If the subject succeeds on a Will sa
 
 #### Knowledge
 
-| Knowledge Connection | Will Save Modifier Will Save Modifier |
+| Knowledge | Will Save Modifier |
 |---|---|
 | None\* | +10 |
 | Secondhand (you have heard of the subject) | +5 |
 | Firsthand (you have met the subject) | +0 |
 | Familiar (you know the subject well) | –5 |
+
+*Connection*
+
+| Connection | Will Save Modifier |
+|---|---|
 | Likeness or picture | –2 |
 | Possession or garment | –4 |
 | Body part, lock of hair, bit of nail, etc. | –10 |

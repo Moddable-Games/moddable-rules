@@ -313,6 +313,25 @@
       "linkPath": null
     },
     {
+      "id": "treasure-generator",
+      "label": "Treasure Generator",
+      "file": "../oracles/treasure-generator.json",
+      "color": "#b7950b",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
+    },
+    {
       "id": "traits",
       "label": "Traits",
       "file": "traits.json",

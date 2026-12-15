@@ -780,7 +780,7 @@ Mounted on sharks, a sahuagin baron and his retinue hunt the dangerous game of t
 
 **XP** 800 each
 
-**descriptor** Advanced shark
+Advanced shark
 
 **hp** 30 each
 

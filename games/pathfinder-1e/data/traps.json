@@ -882,5 +882,39 @@
     "effect": "The trap releases a bat swarm, rat swarm, or spider swarm that attacks all creatures in the area. The swarm remains in the general area for no longer than 1 round per ranger level, after which it disperses. If the trap is an extraordinary trap, the ranger must provide the creatures of the swarm (typically in a small box, cage, or crate); these creatures may die of starvation before the trap is triggered (an extraordinary trap lasts 1 day per level).",
     "description": "",
     "source": "Ultimate Magic"
+  },
+  {
+    "index": "tripwire_trap",
+    "name": "Tripwire Trap",
+    "category": "trap",
+    "page": "ue-gear-g-z",
+    "anchor": "tripwire-trap",
+    "cr": "1/3",
+    "trap_type": "mechanical",
+    "perception": "DC 15",
+    "disable_device": "DC 10",
+    "trigger": "location",
+    "duration": null,
+    "reset": "automatic",
+    "effect": "trip combat maneuver +5 (+10 if the target is running)",
+    "description": "",
+    "source": "Ultimate Equipment"
+  },
+  {
+    "index": "bear_trap",
+    "name": "Bear Trap",
+    "category": "trap",
+    "page": "ue-tools-animals",
+    "anchor": "bear-trap",
+    "cr": "1",
+    "trap_type": "mechanical",
+    "perception": "DC 15",
+    "disable_device": "DC 20",
+    "trigger": "location",
+    "duration": null,
+    "reset": "manual",
+    "effect": "Atk +10 melee (2d6+3); sharp jaws spring shut around the creature's ankle and halve the creature's base speed (or hold the creature immobile if the trap is attached to a solid object); the creature can escape with a DC 20 Disable Device check, DC 22 Escape Artist check, or DC 26 Strength check.",
+    "description": "",
+    "source": "Ultimate Equipment"
   }
 ]

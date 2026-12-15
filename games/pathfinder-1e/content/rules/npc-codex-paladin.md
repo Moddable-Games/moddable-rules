@@ -355,8 +355,6 @@ At will-*detect evil*
 
 **During Combat** The paladin draws attention away from weaker allies, and heals allies who are competent fighters.
 
-**descriptor**
-
 A desert protector watches over the bodies and souls of a nomadic desert community.
 
 ###### Oriana Sallic

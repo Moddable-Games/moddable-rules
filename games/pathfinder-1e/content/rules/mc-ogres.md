@@ -724,7 +724,7 @@ This encounter could be a priestess and a small group of followers could be on a
 
 **XP** 1,200
 
-**descriptor** hp 51 (page 154)
+hp 51 (page 154)
 
 ##### Ogres
 
@@ -732,7 +732,7 @@ This encounter could be a priestess and a small group of followers could be on a
 
 **XP** 800 each
 
-**descriptor** hp 30 each
+hp 30 each
 
 #### Hunting Party
 
@@ -744,7 +744,7 @@ These savagely efficient teams stalk and kill both animals and two-legged prey. 
 
 **XP** 6,400
 
-**descriptor** hp 81
+hp 81
 
 ##### Troggle Raider
 
@@ -752,7 +752,7 @@ These savagely efficient teams stalk and kill both animals and two-legged prey. 
 
 **XP** 2,400
 
-**descriptor** hp 54
+hp 54
 
 ##### Wolf Companion
 
@@ -760,7 +760,7 @@ These savagely efficient teams stalk and kill both animals and two-legged prey. 
 
 **XP** —
 
-**descriptor** hp 19
+hp 19
 
 #### Village Eaters
 
@@ -772,7 +772,7 @@ When times are lean, multiple ogre clans gather together to utterly destroy a vi
 
 **XP** 3,200
 
-**descriptor** hp 76
+hp 76
 
 ##### Ogre Mancatcher
 
@@ -780,7 +780,7 @@ When times are lean, multiple ogre clans gather together to utterly destroy a vi
 
 **XP** 4,800
 
-**descriptor** hp 86
+hp 86
 
 ##### Ogres
 
@@ -788,7 +788,7 @@ When times are lean, multiple ogre clans gather together to utterly destroy a vi
 
 **XP** 800 each
 
-**descriptor** hp 30 each
+hp 30 each
 
 #### Savage Gang
 
@@ -800,7 +800,7 @@ This ogre band kills not just for food, but also for the sheer pleasure of destr
 
 **XP** —
 
-**descriptor** hp 42
+hp 42
 
 ##### Ogre Destroyer
 
@@ -808,7 +808,7 @@ This ogre band kills not just for food, but also for the sheer pleasure of destr
 
 **XP** 9,600
 
-**descriptor** hp 107
+hp 107
 
 ##### Ogre Mancatchers
 
@@ -816,4 +816,4 @@ This ogre band kills not just for food, but also for the sheer pleasure of destr
 
 **XP** 4,800 each
 
-**descriptor** hp 86 each
+hp 86 each

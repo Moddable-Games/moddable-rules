@@ -90703,7 +90703,7 @@
         "description": "If Bokrug confirms a critical hit with his sting, he injects his foe with 3 doses of poison (this increases the save DC by 4). A foe that is normally immune to poison can be affected by Bokrug's poison in this way, but treats the poisoning as if it had been injected with only 1 dose."
       },
       {
-        "name": "descriptor",
+        "name": null,
         "type": null,
         "description": "If Bokrug is killed, his body immediately begins to thrash and writhe spasmodically, continuing to do so for 1d4 rounds. During this time, he makes a single sting attack against one random target in reach. At the end of this time, his body grows still, then melts into water and evaporates away. Bokrug reforms in dormancy back in his realm in the Dimension of Dreams soon thereafter, remaining in a comatose state for hundreds of years unless he is awoken earlier via complex rituals.Any effect that destroys Bokrug's body (such as disintegrate) merely reduces his remains to water that then evaporates away as described above, but such measures do prevent his body from thrashing and stinging prior to this supernatural evaporation."
       },
@@ -92024,7 +92024,7 @@
         "description": "An advodaza can grant worthy servants a measure of its power. As a full-round action, an advodaza can touch a willing creature, marking it with a unique symbol. For as long as the creature is marked, it gains a spell-like ability it can use once per day. This spell-like ability comes from the advodaza's chosen domain (see false divinity, below). The target can also telepathically communicate with the advodaza over any distance while on the same plane. An advodaza can dismiss its mark as a standard action, no matter where the bearer is. It can also, as a standard action, cause pain to a mark bearer that deals 6d6 points of damage with no saving throw. An advodaza can mark multiple creatures, up to a number equal to its Hit Dice (typically 18)."
       },
       {
-        "name": "descriptor",
+        "name": null,
         "type": null,
         "description": "Each advodaza chooses one cleric domain and gains the domain spells (5th level and lower) of that domain as spell-like abilities. Each of these abilities can be used 3 times per day. The advodaza does not gain any of the domain's granted powers. Most advodazas possess powers from the Evil, Fire, Law, Trickery, War, or Weather domains, though any domains except Good or Chaos are possible. These spell-like abilities are not included in the stat block above.Evil Domain: align weapon (evil only), dispel good, magic circle against good, protection from good, unholy blight"
       },
@@ -92452,7 +92452,7 @@
     "description": "Two pairs of stretched and veiny leather wings adorn the back of this shrouded reptilian nightmare.",
     "special_abilities": [
       {
-        "name": "descriptor",
+        "name": null,
         "type": "Supernatural",
         "description": ": When a dorvae succeeds at a grapple check against an opponent, the serpents of its body writhe around the grappled foe, biting wherever they can gain purchase. This deals 2d8 points of piercing damage, and the grappled foe is subject to the dorvae's supernatural poison.Dorvae Poison Writhing snakes—injury; save DC 20; frequency 1/round for 12 rounds; effect 1d4 Wis and on the first failed save the target is susceptible to the dorvae's lesser geas no matter its Hit Dice for 24 hours. Cure 3 saves. The save DC is Constitution-based."
       },
@@ -94349,12 +94349,12 @@
     "description": "Composed of half-formed body parts, this creature stands on two bizarre legs. Its mouth is full of jagged teeth and a slavering tongue.",
     "special_abilities": [
       {
-        "name": "descriptor",
+        "name": null,
         "type": null,
         "description": "Each fleshdreg possesses an additional attack depending on its sin type. The save DCs are Charisma-based.Envy: An envy fleshdreg's bite attack can temporarily interfere with magic. If an envy fleshdreg deals damage with its bite attack to any creature under a magic effect, the fleshdreg attempts a dispel check as if it were caster level 3rd against the spell effect with the highest caster level. If the dispel check is successful, the effect is suppressed for 1d4 rounds."
       },
       {
-        "name": "descriptor",
+        "name": null,
         "type": null,
         "description": "Gluttony: A gluttony fleshdreg's bite attack can wither and weaken the body of the creature it attacks. Any creature that takes damage from a gluttony fleshdreg's bite attack must succeed at a DC 12 Fortitude save or become fatigued. Subsequent uses of this ability do not cause a bitten creature to become exhausted."
       },
@@ -96243,7 +96243,7 @@
     "description": "This small, bizarre humanoid creature has finlike wings, strange yellow skin, and tiny black eyes burning with malevolence.",
     "special_abilities": [
       {
-        "name": "descriptor",
+        "name": null,
         "type": null,
         "description": "Hanivers are swift and curious, possessing an uncanny ability to meddle with the possessions of any character whose square they enter. Any time a haniver succeeds at a Sleight of Hand check against a creature, it also rearranges that creature's possessions. The next time that creature attempts to produce a weapon or item, it finds its possessions misplaced or disarranged; retrieving a stored item or drawing a weapon then requires a standard action instead of a move action (unless the haniver has stolen the item in question). After spending this standard action, the character takes mental inventory and is no longer affected by this ability.Occasionally, hanivers replace items they've stolen or leave their old treasures—seashells, old fish, clumps of sand—in containers or clothing they have rooted through. They do this without any added difficultly to their Sleight of Hand checks."
       },
@@ -97401,7 +97401,7 @@
         "description": "As a full-round action, an iron colossus can transform its legs into a massive, destructive track. Its speed becomes 80 ft., it can't be tripped, and it gains a trample attack that deals 4d8+30 damage. It loses its stomp attack. It can resume its base form as a full-round action."
       },
       {
-        "name": "descriptor",
+        "name": null,
         "type": null,
         "description": "An iron colossus emits a 30-foot-radius cloud of poisonous gas, exposing creatures that start their turn in this area.Deadly Fumes: inhaled—save Fort DC 21; frequency 1/round for 2 rounds; effect 1d4 Constitution damage and sickened; cure 1 save."
       },
@@ -97612,7 +97612,7 @@
     "description": "A low hum surrounds this huge, gnarled tree. The rotten fruits that hang from its sickly branches look vaguely like human heads.",
     "special_abilities": [
       {
-        "name": "descriptor",
+        "name": null,
         "type": null,
         "description": "Any creature that begins its turn within 5 feet of a jinmenju must succeed at a DC 22 Will save or be magically compelled to immediately grab a head-fruit and eat it. This is a mind-affecting compulsion effect. A creature that successfully saves is immune to that jinmenju's enticing head-fruits for 24 hours. The save DC is Constitution-based. Anyone who takes a bite out of one suffers from the following effect.Head-Fruit Poison: Head-fruit—ingested; save Fort DC 22; frequency 1/round for 6 rounds; effect 1d3 Wisdom damage and confused for 1 round; cure 2 consecutive saves. The save DC is Constitution-based."
       },
@@ -97772,7 +97772,7 @@
         "description": "Any creature within 100 feet of the julunggali who can see it must succeed at a Will save (DC 26) or be fascinated as long as it remains within range. A creature that saves against the julunggali's aura is immune to it for 24 hours. The save DC is Charisma-based."
       },
       {
-        "name": "descriptor",
+        "name": null,
         "type": null,
         "description": "A julunggali has three different poisons. Each time it bites, it decides which poison to inject.Julunggali Venom: Bite—injury; save Fort DC 30; frequency 1/round for 6 rounds; effect 1d6 Con or 1d6 Dex or age one age category (julunggali's choice); cure 2 consecutive saves. The save DC is Constitution-based."
       },
@@ -100818,7 +100818,7 @@
     "description": "This creature combines the features of a sprightly girl and a black rabbit. A wicked, whimsical grin gleams on her face.",
     "special_abilities": [
       {
-        "name": "descriptor",
+        "name": null,
         "type": null,
         "description": "As a standard action, a pooka can blow across her palm and create a 5-foot-diameter cloud of intoxicating dust. The pooka decides when she uses this ability whether the dust acts as an inhaled poison or a mild intoxicant (equivalent to 1-2 glasses of beer).Pooka Dust (Su): Inhaled; save Fort DC 13; frequency 1/round for 6 rounds; effect 1d2 Wis and 1d2 Cha (or intoxication); cure 2 consecutive saves."
       },

@@ -172,7 +172,7 @@ The following magic items are favored by gnolls and flinds.
 
 This nose ring seems to be braided from five platinum strands. It grants its wearer the scent ability along with a +4 competence bonus on Perception checks involving smell and on Survival checks to track using scent.
 
-**Construction Requirements:** **descriptor** 5,000 gpCraft Wondrous Item, bloodhound, platinum ring worth 250 gp; **Cost** 
+**Construction Requirements:** **Cost** 5,000 gp; **Requirements** Craft Wondrous Item, bloodhound, platinum ring worth 250 gp
 
 ##### Hyena Shawl
 
@@ -182,7 +182,7 @@ When wrapped around the neck and jaw, this swath of black cloth lets its wearer 
 
 Once per day on command, the shawl's wearer can emit a strange cackling. Enemies within 30 feet of the shawl's wearer who can hear the cackling must succeed at a DC 16 Will saving throw or become frightened for 1 round. Those who succeed at the saving throw are shaken for 1d4 rounds instead. Both of the cackle's effects are sonic mind-affecting fear effects.
 
-**Construction Requirements:** **descriptor** 5,500 gpCraft Wondrous Item, fear; **Cost** 
+**Construction Requirements:** **Cost** 5,500 gp; **Requirements** Craft Wondrous Item, fear
 
 ##### Pugwampi Braid
 
@@ -192,7 +192,7 @@ This braid, crafted from strips of pugwampi pelts, is 1 inch in diameter and 12 
 
 Once per day with a command word, the owner of the braid can create a 5-foot-radius aura around the braid for 1 minute. Creatures other than the owner within the aura must roll twice and use the lower result whenever a situation calls for a d20 roll. This is a mind-affecting effect that does not work on humanoids with the gnoll subtype, animals, or gremlins. A creature under the effect of a luck bonus is immune to the aura.
 
-**Construction Requirements:** **descriptor** 4,500 gpCraft Wondrous Item, bestow curse; **Cost** 
+**Construction Requirements:** **Cost** 4,500 gp; **Requirements** Craft Wondrous Item, bestow curse
 
 ### Example Gnolls
 

@@ -165,7 +165,7 @@ Frost giants are reputed to have created the first of these magic items, and mos
 
 These goggles are made of polished rock crystal, with frames of polished brass and a simple leather strap and buckle sized for a giant's head (but easily adjustable for smaller wearers). The goggles allow the wearer to see through magical and normal fogs, mists, and similar obscurement. They do not confer darkvision or low-light vision. Further, the goggles distort and skew vision strangely, imposing a –4 penalty on Perception checks.
 
-**Construction Requirements:** **descriptor** 4,000 gpCraft Wondrous Item, darkvision, fog cloud; **Cost** 
+**Construction Requirements:** **Cost** 4,000 gp; **Requirements** Craft Wondrous Item, darkvision, fog cloud
 
 ##### Frostblood Axe
 
@@ -173,7 +173,7 @@ These goggles are made of polished rock crystal, with frames of polished brass a
 
 This *+1 frost wounding battleaxe* sacrifices the souls of those it kills to the foul gods of the frost giants. Whenever it kills a creature with at least 1 Hit Die (including creatures killed by its bleed damage), as an immediate action the wielder can activate either *divine favor* on himself or *bless* on himself and his allies.
 
-**Construction Requirements:** **descriptor** 20,310 gpCraft Wondrous Item, bleed, bless, chill metal, death knell, divine favor; **Cost** 
+**Construction Requirements:** **Cost** 20,310 gp; **Requirements** Craft Wondrous Item, bleed, bless, chill metal, death knell, divine favor
 
 ##### Irongrip Gauntlets
 
@@ -181,7 +181,7 @@ This *+1 frost wounding battleaxe* sacrifices the souls of those it kills to the
 
 These gloves are made of goatskin reinforced with heavy iron strips. They provide a sure, strengthened grip on large or awkwardly shaped items. When the wearer wields an improvised melee weapon or inappropriately sized weapon, reduce the penalty for doing so by 2 (minimum 0). The gloves don't change the number of hands required to wield such a weapon.
 
-**Construction Requirements:** **descriptor** 2,000 gpCraft Wondrous Item, bull's strength, enlarge person; **Cost** 
+**Construction Requirements:** **Cost** 2,000 gp; **Requirements** Craft Wondrous Item, bull's strength, enlarge person
 
 ##### Winter Wolf Runetooth
 
@@ -189,7 +189,7 @@ These gloves are made of goatskin reinforced with heavy iron strips. They provid
 
 When this canine fang is crushed or broken as a full-round action, it summons a winter wolf. The wolf is under the control of the creature that broke the fang. The wolf remains for 1 minute or until slain.
 
-**Construction Requirements:** **descriptor** 1,250 gpCraft Wondrous Item, summon nature's ally V; **Cost** 
+**Construction Requirements:** **Cost** 1,250 gp; **Requirements** Craft Wondrous Item, summon nature's ally V
 
 ### Example Frost Giants
 

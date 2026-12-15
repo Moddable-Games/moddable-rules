@@ -7,7 +7,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook, Bestiary 1 to 4, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Monster Codex, the NPC Codex, the Technology Guide, Ultimate Combat, Ultimate Magic and Ultimate Campaign. Other Paizo books (Ultimate Equipment, Mythic Adventures) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
+**Scope note:** This hub covers the Core Rulebook, Bestiary 1 to 4, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Monster Codex, the NPC Codex, the Technology Guide, Ultimate Combat, Ultimate Magic, Ultimate Equipment and Ultimate Campaign. Other Paizo books (Mythic Adventures) are tracked separately. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists.
 
 </div>
 
@@ -196,6 +196,17 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Designing Spells](rules/um-designing-spells/) — Guidelines for designing new spells
 - [Words of Power](rules/um-words-of-power-1/) · [Effect, meta and target words](rules/um-words-of-power-2/) — The words of power spellcasting system
 
+**Ultimate Equipment**
+
+- Arms and armor: [Armor and special materials](rules/ue-armor/) · weapons [A to H](rules/ue-weapons-a-h/) · [I to Z](rules/ue-weapons-i-z/)
+- Gear: adventuring gear [A to F](rules/ue-gear-a-f/) · [G to Z](rules/ue-gear-g-z/) · [Tools, skill kits, animals and mounts](rules/ue-tools-animals/) · [Clothing, trade goods, food and services](rules/ue-clothing-food-services/) · [Alchemical items and poisons](rules/ue-alchemy/)
+- Magic arms and armor: [Armor special abilities](rules/ue-armor-abilities/) · [Specific armor and shields](rules/ue-specific-armor/) · [Weapon special abilities](rules/ue-weapon-abilities/) · [Specific weapons](rules/ue-specific-weapons/)
+- Rings, rods and staves: [Rings](rules/ue-rings/) · [Rods](rules/ue-rods/) · [Staves](rules/ue-staves/)
+- Wondrous items by slot: [Belt and body](rules/ue-wondrous-belt-body/) · [Chest, eyes and feet](rules/ue-wondrous-chest-feet/) · [Hands and head](rules/ue-wondrous-hands-head/) · [Headband and neck](rules/ue-wondrous-headband-neck/) · [Shoulders and wrists](rules/ue-wondrous-shoulders-wrists/)
+- Slotless wondrous items: [A to C](rules/ue-slotless-a-c/) · [D to G](rules/ue-slotless-d-g/) · [H to M](rules/ue-slotless-h-m/) · [N to Z](rules/ue-slotless-n-z/)
+- [Artifacts](rules/ue-artifacts/) · [Cursed items](rules/ue-cursed-items/) · [Intelligent items](rules/ue-intelligent-items/)
+- [Treasure Generator](rules/ue-treasure-generator/) — Budget, treasure types and the tables for generating each
+
 **Ultimate Campaign**
 
 - [Downtime](rules/downtime/) — Capital, earning and spending it, downtime phases and activities
@@ -256,6 +267,7 @@ Structured JSON, sourced from `devonjones/PSRD-Data` (OGL 1.0a).
 **Roll tables** (oracle format: each entry has a `min`–`max` range and a `result`)
 
 - [magic-item-generation.json](../../games/pathfinder-1e/oracles/magic-item-generation.json) — The Core Rulebook's d% treasure tables, split by minor, medium and major grade
+- [treasure-generator.json](../../games/pathfinder-1e/oracles/treasure-generator.json) — Ultimate Equipment's treasure generator: treasure types, and random armor, weapons, potions, scrolls, wands and items
 - [background-generator.json](../../games/pathfinder-1e/oracles/background-generator.json) — Ultimate Campaign's three-step background generator
 - [downtime-events.json](../../games/pathfinder-1e/oracles/downtime-events.json) — Downtime event tables by building and organization
 - [kingdoms-and-war.json](../../games/pathfinder-1e/oracles/kingdoms-and-war.json) — Kingdom event and mass combat tables

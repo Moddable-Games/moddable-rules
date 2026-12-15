@@ -170,7 +170,7 @@ Ordinary boggards are rarely proficient at crafting mundane items, as priest-kin
 
 This floppy leather hat allows a boggard or other froglike creature to drain the strength of those it strikes with its tongue attack. If the wearer ends its turn with its tongue attached to or grappling another creature, the grappled creature takes a –1 penalty to Strength, and the wearer's tongue gains 5 temporary hit points. The penalty and temporary hit points last for 1 minute. For each round that the target remains attached, the Strength penalty increases by 1, the tongue gains an additional 5 temporary hit points (maximum 10), and the duration resets.
 
-**Construction Requirements:** **descriptor** 1,750 gpCraft Wondrous Item, ray of enfeeblement, vampiric touch; **Cost** 
+**Construction Requirements:** **Cost** 1,750 gp; **Requirements** Craft Wondrous Item, ray of enfeeblement, vampiric touch
 
 ##### Venomsweat Salve
 
@@ -182,7 +182,7 @@ When applied to a creature's skin, scales, or carapace, this greasy unguent caus
 
 : Contact or injury; *save* Fort DC 16; *frequency* 1/round for 6 rounds; *effect* 1d3 Dexterity damage; *cure* 1 save.
 
-**Construction Requirements:** **descriptor** 1,250 gpCraft Wondrous Item, poison; **Cost** 
+**Construction Requirements:** **Cost** 1,250 gp; **Requirements** Craft Wondrous Item, poison
 
 ### Example Boggards
 

@@ -101,7 +101,7 @@ Though troglodytes possess only primitive technology, their magical traditions d
 
 A *cave dweller's greataxe* appears to be a thin slab of stone crudely lashed to a bone haft. It's as serviceable as a metal weapon of the same type would be, and functions as a *+1 greataxe* . Once per day when the wielder of a *cave dweller's greataxe* hits a creature, the wielder can speak a command word to force the hit creature to attempt a DC 16 Fortitude save. If the creature fails, it becomes slowed for 1 round. At the end of that round, the creature is no longer slowed, but it must succeed at a second saving throw or it becomes petrified for 1d4 rounds.
 
-**Construction Requirements:** **descriptor** 4,305 gpCraft Magic Arms and Armor, calcific touch; **Cost** 
+**Construction Requirements:** **Cost** 4,305 gp; **Requirements** Craft Magic Arms and Armor, calcific touch
 
 ##### Stench Spray Amulet
 
@@ -111,7 +111,7 @@ This fetish of bone, shed reptilian skin, and small stones can be worn around th
 
 Furthermore, the floor in the cone becomes coated in the slick slime for 1 minute. This has the same effects as coating a solid surface with a *grease* spell (DC 11), but doesn't require creatures to attempt saving throws if they're in the area when the cone is created—only if they move through the area.
 
-**Construction Requirements:** **descriptor** 800 gpCraft Wondrous Item, grease; **Cost** 
+**Construction Requirements:** **Cost** 800 gp; **Requirements** Craft Wondrous Item, grease
 
 ### Example Troglodytes
 

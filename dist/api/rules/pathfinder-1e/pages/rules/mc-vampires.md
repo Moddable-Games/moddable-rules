@@ -150,7 +150,7 @@ Three flensed skulls jut from the face of this *+2 heavy steel shield* . Three t
 
 When using the *bloodfeast shield's* ability, if the wearer is a vampire (or regains hit points from blood drain in a similar manner), she also heals 5 hit points or gains 5 temporary hit points for 1 hour.
 
-**Construction Requirements:** **descriptor** 9,545 gpCraft Magic Arms and Armor, vampiric touch; **Cost** 
+**Construction Requirements:** **Cost** 9,545 gp; **Requirements** Craft Magic Arms and Armor, vampiric touch
 
 ##### Bloodletting Thimble
 
@@ -158,7 +158,7 @@ When using the *bloodfeast shield's* ability, if the wearer is a vampire (or reg
 
 This platinum thimble, intricately crafted in the shape of an animal claw, is worn on one finger. A vampire wearer can use the thimble to inflict a tiny wound as part of the use of a blood drain, energy drain, or drain chi ability; use of the thimble in this way isn't an action. This wound deals no additional damage, but it turns the target's pain to pleasure. The target must succeed at a DC 14 Will save or become fascinated by the wearer and make no attempt to resist the draining on that round and the following 2 rounds. At the end of this time, the creature's senses return and it can react accordingly.
 
-**Construction Requirements:** **descriptor** 1,000 gpForge Ring, enthrall; **Cost** 
+**Construction Requirements:** **Cost** 1,000 gpForge Ring, enthrall
 
 ### Example Vampires
 
@@ -610,7 +610,7 @@ Many times, a true vampire sends mortal and undead minions to scout out an area,
 
 **XP** 200 each
 
-**descriptor** Addle-minded brigand
+Addle-minded brigand
 
 **hp** 15 each
 

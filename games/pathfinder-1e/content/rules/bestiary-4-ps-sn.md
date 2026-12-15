@@ -1508,8 +1508,6 @@ A skinstitch's body is made from leather and cloth costing at least 500 gp.
 
 **CL** 8th; **Price** 6,500 gp
 
-**Construction:** **descriptor** 
-
 ### Sloth
 
 **Sloth** **CR 1/6**  

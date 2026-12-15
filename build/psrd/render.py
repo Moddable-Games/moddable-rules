@@ -84,10 +84,57 @@ def stat_line(record):
     return "; ".join(parts)
 
 
+def scrub(node):
+    """Clear the placeholder name "descriptor" PSRD-Data's conversion left where
+    a section's real name was lost; the section then renders unnamed."""
+    if isinstance(node, dict):
+        if (node.get("name") or "").strip() == "descriptor":
+            node["name"] = None
+        for child in node.get("sections") or []:
+            scrub(child)
+    return node
+
+
+GLUED_COST = re.compile(r"^([\d,.]+ gp|\+\d+ bonus)\s*(Craft\b.*)$", re.S)
+
+
+def tidy_misc(misc):
+    """A record's misc block with PSRD-Data's conversion slips repaired.
+
+    Construction blocks sometimes arrive as {"descriptor": "1,750 gpCraft
+    Wondrous Item, ...", "Cost": ""}: the book's "Craft Wondrous Item, ...;
+    Cost 1,750 gp" with the label lost. They are split back into Cost and
+    Requirements, the shape every other item has; "Cost Varies" becomes
+    Cost: Varies, and empty placeholders are dropped. No words are added.
+    """
+    tidy = {}
+    for group, entries in (misc or {}).items():
+        if not isinstance(entries, dict):
+            tidy[group] = entries
+            continue
+        fixed, requirements = {}, None
+        for key, value in entries.items():
+            value = str(value)
+            glued = GLUED_COST.match(value.strip())
+            if glued:
+                value, requirements = glued.group(1), " ".join(glued.group(2).split())
+            if key == "descriptor":
+                if not value.strip():
+                    continue   # an empty placeholder; other empty entries are flags and stay
+                key, value = "Cost", value[len("Cost "):] if value.startswith("Cost ") else value
+            if value.strip() or not fixed.get(key):
+                fixed[key] = value   # the empty "Cost" beside a repaired descriptor never wins
+        if requirements and "Requirements" not in fixed:
+            fixed["Requirements"] = requirements
+        if fixed or not entries:
+            tidy[group] = fixed
+    return tidy
+
+
 def misc_lines(record):
     """PSRD keeps construction costs and the like in a nested 'misc' block."""
     lines = []
-    for group, entries in (record.get("misc") or {}).items():
+    for group, entries in tidy_misc(record.get("misc")).items():
         if isinstance(entries, dict):
             text = "; ".join(f"**{k}** {decode(str(v))}" for k, v in entries.items())
             lines.append(f"**{group}:** {text}")

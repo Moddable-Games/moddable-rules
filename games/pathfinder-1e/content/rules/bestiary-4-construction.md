@@ -75,17 +75,13 @@ How to build the Bestiary 4 constructs: price, caster level and construction req
 
 #### Destruction
 
-**descriptor** The Scepter of Shibaxet can be broken by a redeemed demon lord if the regenerating towers of Shibaxet are already destroyed.
-
-**descriptor**
+The Scepter of Shibaxet can be broken by a redeemed demon lord if the regenerating towers of Shibaxet are already destroyed.
 
 **Scepter of Shibaxet:** **CR** Major Artifact
 
 ### Skinstitch
 
 **CL** 8th; **Price** 6,500 gp
-
-**Construction:** **descriptor** 
 
 ### Soulbound Shell
 

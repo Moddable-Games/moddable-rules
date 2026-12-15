@@ -22,7 +22,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 
 import html_to_md as html_to_md_module  # noqa: E402
 import render as render_module  # noqa: E402
-from render import DIE, find, plain_text, render, roll_range  # noqa: E402
+from render import DIE, find, plain_text, render, roll_range, scrub, tidy_misc  # noqa: E402
 from html_to_md import decode, html_to_md, parse_tables  # noqa: E402
 import jobs  # noqa: E402
 from entities import MAPPERS, load_records  # noqa: E402
@@ -43,12 +43,12 @@ ALL = ["*"]             # as a section path: the whole chapter
 def load_entity(source_root, book, relpath):
     """One record file, e.g. ("advanced_players_guide", "@entity", "class/base/witch")."""
     with open(os.path.join(source_root, book, f"{relpath}.json")) as f:
-        return json.load(f)
+        return scrub(json.load(f))
 
 
 def load_chapter(source_root, book, chapter):
     with open(os.path.join(source_root, book, "rules", f"{chapter}.json")) as f:
-        return json.load(f)
+        return scrub(json.load(f))
 
 
 def heading_anchors(markdown):
@@ -100,6 +100,38 @@ def in_range(name, first, last):
     return first <= name[:len(first)] and name[:len(last)] <= last
 
 
+UNTYPED = (None, "section", "list", "table")
+
+
+def has_records(section):
+    return any(c.get("type") not in UNTYPED or has_records(c) for c in section.get("sections") or [])
+
+
+def restrict(section, first, last):
+    """A copy of a section holding only the records named from first to last.
+
+    Splits a long item list over several pages: the range starting at "a" also
+    keeps the section's prose and tables; later ranges keep only their records
+    and the headings above them.
+    """
+    keep_prose = first == "a"
+    children = []
+    for child in section.get("sections") or []:
+        if child.get("type") not in UNTYPED:
+            if in_range((child.get("name") or "").strip().lower(), first, last):
+                children.append(child)
+        elif has_records(child):
+            trimmed = restrict(child, first, last)
+            if trimmed.get("sections") or (keep_prose and trimmed.get("body")):
+                children.append(trimmed)
+        elif keep_prose:
+            children.append(child)
+    copy = dict(section, sections=children)
+    if not keep_prose:
+        copy.pop("body", None)
+    return copy
+
+
 def write_page(page, source_root):
     parts = [
         "---",
@@ -137,7 +169,11 @@ def write_page(page, source_root):
                 for child in load_chapter(source_root, book, chapter).get("sections") or []:
                     parts += ["", render(child, 3)]
                 continue
-            section = find(load_chapter(source_root, book, chapter), path)
+            letters = path[-1][1:] if path[-1].startswith("@") else None
+            section = find(load_chapter(source_root, book, chapter), path[:-1] if letters else path)
+            if letters:
+                first, _, last = letters.partition("-")
+                section = restrict(section, first, last or first)
             parts += ["", render(section, 3)]
     text = "\n".join(parts).rstrip() + "\n"
     PAGE_ANCHORS[page["slug"]] = heading_anchors(text)
@@ -168,12 +204,24 @@ def record_description(record):
     return render(copy, 5).strip()
 
 
-def page_for(pages, book, chapter, path):
-    """The slug of the page that renders this section, so tools can link to it."""
+def pages_for(pages, book, chapter, path):
+    """Slugs of the pages that render this section, so tools can link to it.
+
+    A section split by letter range (path + ["@a-f"]) is on several pages.
+    """
+    found = []
     for page in pages:
-        if (book, chapter, path) in page["sections"]:
-            return page["slug"]
-    return None
+        for b, c, p in page["sections"]:
+            split = isinstance(p, list) and p[:-1] == path and str(p[-1]).startswith("@")
+            if (b, c) == (book, chapter) and (p == path or split):
+                found.append(page["slug"])
+                break
+    return found
+
+
+def page_for(pages, book, chapter, path):
+    found = pages_for(pages, book, chapter, path)
+    return found[0] if found else None
 
 
 def write_data(spec, source_root, pages):
@@ -188,22 +236,26 @@ def write_data(spec, source_root, pages):
         for _, record in found:
             category = category_or_subtype or record.get("subtype") or record.get("type")
             # Each record links to its own heading; repeated names take ids in order.
-            ids = PAGE_ANCHORS.get(page, {}).get(record["name"].strip(), [])
-            rows.append(record_row(record, spec["fields"], category, page, ids.pop(0) if ids else None))
+            name = record["name"].strip()
+            home = next((slug for slug in pages_for(pages, book, chapter, path)
+                         if PAGE_ANCHORS.get(slug, {}).get(name)), page)
+            ids = PAGE_ANCHORS.get(home, {}).get(name, [])
+            rows.append(record_row(record, spec["fields"], category, home, ids.pop(0) if ids else None))
     target = os.path.join(GAME, "data", spec["file"])
     return merge_by_source(target, rows), len(rows)
 
 
 def record_row(record, fields, category, page=None, anchor=None):
     """A typed record (item, trap...) as a data row: its fields, misc lines and prose."""
-    row = {"index": slugify(record["name"]), "name": record["name"], "category": category,
+    name = decode(record["name"])   # substitutions reach names too
+    row = {"index": slugify(name), "name": name, "category": category,
            "page": page, "anchor": anchor}
     for field in fields:
         value = record.get(field)
         if isinstance(value, str):
             value = plain_text(html_to_md(value)) if "<" in value else decode(value)
         row[field] = value
-    for group, entries in (record.get("misc") or {}).items():
+    for group, entries in tidy_misc(record.get("misc")).items():
         if isinstance(entries, dict):
             for key, value in entries.items():
                 # Ungrouped misc lines come under the key "null" in PSRD-Data.
@@ -381,6 +433,41 @@ def roll_tables(section, trail=()):
         yield from roll_tables(child, trail)
 
 
+def range_note(roll_type, entries):
+    """Say where the printed ranges leave a roll uncovered or overlap.
+
+    Tables are transcribed as printed; a tool rolling on one should know
+    when a number has no result, or two.
+    """
+    match = re.match(r"^d(\d+|%)$", roll_type)
+    if not match:
+        return None
+    sides = 100 if match.group(1) == "%" else int(match.group(1))
+    hits = [0] * (sides + 1)
+    for entry in entries:
+        for value in range(max(1, entry["min"]), min(sides, entry["max"]) + 1):
+            hits[value] += 1
+
+    def runs(test):
+        found, start = [], None
+        for value in range(1, sides + 2):
+            if value <= sides and test(hits[value]):
+                start = value if start is None else start
+            elif start is not None:
+                found.append(f"{start}" if start == value - 1 else f"{start}–{value - 1}")
+                start = None
+        return found
+
+    if max(e["max"] for e in entries) < sides * 0.5:
+        return None   # a table that rolls lower than its die (a d% table with a smaller range)
+    parts = []
+    if runs(lambda h: h == 0):
+        parts.append("no result covers " + ", ".join(runs(lambda h: h == 0)))
+    if runs(lambda h: h > 1):
+        parts.append("ranges overlap at " + ", ".join(runs(lambda h: h > 1)))
+    return f"As printed in the source, {' and '.join(parts)}." if parts else None
+
+
 def write_oracles(spec, source_root, pages):
     tables = []
     for book, chapter, path in spec["sections"]:
@@ -402,6 +489,9 @@ def write_oracles(spec, source_root, pages):
                 entries.append(entry)
             if not entries:
                 continue
+            note = range_note(roll_type, entries)
+            if note:
+                notes = list(notes or []) + [note]
             tables.append({
                 "id": slugify(title).replace("_", "-"),
                 "name": title,

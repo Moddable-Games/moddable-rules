@@ -155,7 +155,7 @@ This finely wrought iron slave collar is embedded with flecks of pyrite and rese
 
 Instead of the penalties associated with that spell, if the wearer deviates from this action or attempts to remove the collar before the service ends—either directly or by encouraging others to—the collar tightens and begins to choke the wearer into submission (as if affected by *suffocation*). The choking effect ends once the wearer falls unconscious. A *serpentine choker* can be removed safely if the controlling creature speaks the command word again while touching the collar, or as if it were a cursed item.
 
-**Construction Requirements:** **descriptor** 8,000 gpCraft Wondrous Item, geas/quest, suffocation; **Cost** 
+**Construction Requirements:** **Cost** 8,000 gp; **Requirements** Craft Wondrous Item, geas/quest, suffocation
 
 ##### Serpent-Necked Flail
 
@@ -163,7 +163,7 @@ Instead of the penalties associated with that spell, if the wearer deviates from
 
 The head of this weapon resembles a knot of entwined serpents. In this form, it can be used as a masterwork heavy mace. Upon command, the head separates into three individual snakes joined to the weapon's handle by their tails, and the weapon acts as a *+1 speed heavy flail* . Speaking the command word again makes the weapon revert to its mace form.
 
-**Construction Requirements:** **descriptor** 16,165 gpCraft Magic Arms and Armor, haste; **Cost** 
+**Construction Requirements:** **Cost** 16,165 gp; **Requirements** Craft Magic Arms and Armor, haste
 
 ##### Snakebiter Arrow
 
@@ -171,7 +171,7 @@ The head of this weapon resembles a knot of entwined serpents. In this form, it 
 
 This animated wood and metal snake squirms and hisses when handled, attempting to bite its holder just as a real snake might. To use the *snakebiter arrow* as a projectile, the bearer must first succeed at a DC 10 Handle Animal or wild empathy check to get the snake to shape itself into a *+1 seeking arrow* or a *+1 seeking bolt* (this is considered a trick known by the snake) for 1 minute. Failure means the snake attacks the bearer for 1 round, using the statistics of a Tiny viper familiar. A target struck by the projectile must succeed at a saving throw or be affected by a powerful variant black adder venom (Fortitude DC 20). Normally, these items are carried in a pouch rather than a quiver to prevent them from getting loose.
 
-**Construction Requirements:** **descriptor** 156 gpCraft Magic Arms and Armor, animate objects, poison, true strike; **Cost** 
+**Construction Requirements:** **Cost** 156 gp; **Requirements** Craft Magic Arms and Armor, animate objects, poison, true strike
 
 ### Example Serpentfolk
 

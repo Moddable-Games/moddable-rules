@@ -165,9 +165,16 @@ If you have the Criminal social trait, roll on Table 1—30 to determine the cri
 
 ##### Determining Alignment
 
-| 1 1 | 2 2 | 3 3 | 4 4 | 5 5 | 6 6 | 7 7 | 8 8 | 9 9 |
+*Determining Alignment: Lawful*
+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
 |---|---|---|---|---|---|---|---|---|
 | Lawful |  |  | Neutral |  |  | Chaotic |  |  |
+
+*Determining Alignment: Good*
+
+| 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---|---|---|---|---|---|---|---|
 | Good |  |  | Neutral |  |  | Evil |  |  |
 
 ##### Romantic Relationships

@@ -122,7 +122,7 @@ Up to three times per day, the bearer of a *burning* weapon can, on command, cau
 
 Fire giants often make use of *burning* weapons in their fervid crusades against other races.
 
-**Construction Requirements:** **descriptor** +2 bonusCraft Magic Arms and Armor, elemental touch; **Cost** 
+**Construction Requirements:** **Cost** +2 bonus; **Requirements** Craft Magic Arms and Armor, elemental touch
 
 ##### Steaming
 
@@ -134,7 +134,7 @@ When the wearer speaks the command word and at the start of the wearer's turn du
 
 The *steaming* armor special ability can be applied only to medium and heavy armors.
 
-**Construction Requirements:** **descriptor** +2 bonusCraft Magic Arms and Armor, elemental aura; **Cost** 
+**Construction Requirements:** **Cost** +2 bonus; **Requirements** Craft Magic Arms and Armor, elemental aura
 
 ### Example Fire Giants
 
@@ -248,7 +248,7 @@ LE Large humanoid (fire, giant)
 
 **CR** CR —
 
-**descriptor** Giant dire boar
+Giant dire boar
 
 **hp** 52
 
