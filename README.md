@@ -223,6 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
+- Basic Fantasy Role-Playing Game hub: the 4th Edition core rulebook (Release 142, CC BY-SA 4.0) transcribed from the official ODT with no artwork, print page references linked, and spells, monsters, weapons, armor and equipment as data
 - The three Fate hubs point to one another as editions of the same system; the SRD hub is titled 3.5 System Reference Document
 - Pathfinder 1e no longer names D&D: its Open Game Content comes from the 3.5 SRD, whose licence bars naming Wizards of the Coast's marks; it links the SRD 3.5 hub instead, and the Product Identity check now covers those marks there
 - Social previews fixed for every sub-page: rules pages and component games named a /variants/ URL and an image that did not exist; they now give their own URL and fall back to the hub's image. Hub titles no longer carry a literal <br> in their meta tags

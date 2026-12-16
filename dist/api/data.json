@@ -255,6 +255,38 @@
         ]
       }
     },
+    "basic-fantasy": {
+      "title": "Basic Fantasy Role-Playing Game",
+      "type": "rpg",
+      "hub_type": null,
+      "players": "2–8",
+      "status": "live",
+      "mechanics": [
+        "dice",
+        "combat",
+        "exploration",
+        "magic",
+        "dungeon-crawl"
+      ],
+      "complexity": "light",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 0,
+        "topologies": []
+      },
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "content": {
+          "source": "data/",
+          "schema": {
+            "type": "category-list"
+          }
+        }
+      }
+    },
     "bavarian-32": {
       "title": "Bavarian 32-Card Games",
       "type": "component",
@@ -6717,7 +6749,7 @@
     }
   },
   "stats": {
-    "totalFamilies": 50,
+    "totalFamilies": 51,
     "totalVariants": 296,
     "totalPlayable": 282,
     "totalDiagrams": 346,
@@ -6726,7 +6758,7 @@
       "graph": 15,
       "track": 14,
       "tableau": 40,
-      "rpg": 24,
+      "rpg": 25,
       "grid": 236,
       "hexagonal-trisection": 2,
       "pit": 8,
@@ -6736,8 +6768,8 @@
       "standalone": 3,
       "hub": 2,
       "classic": 19,
+      "rpg": 15,
       "component": 6,
-      "rpg": 14,
       "platform": 1,
       "mod": 4,
       "game": 1

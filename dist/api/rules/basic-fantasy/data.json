@@ -1,0 +1,52 @@
+{
+  "slug": "basic-fantasy",
+  "title": "Basic Fantasy Role-Playing Game",
+  "type": "rpg",
+  "hub_type": null,
+  "players": "2–8",
+  "status": "live",
+  "mechanics": [
+    "dice",
+    "combat",
+    "exploration",
+    "magic",
+    "dungeon-crawl"
+  ],
+  "complexity": "light",
+  "engine": {
+    "topology": {
+      "type": "none"
+    },
+    "content": {
+      "source": "data/",
+      "schema": {
+        "type": "category-list"
+      }
+    }
+  },
+  "variants": [],
+  "games": [],
+  "diagrams": {
+    "total": 1,
+    "rendered": 0,
+    "entries": [
+      {
+        "family": "basic-fantasy",
+        "familyTitle": "Basic Fantasy Role-Playing Game",
+        "variant": "reference",
+        "variantTitle": "Basic Fantasy Role-Playing Game",
+        "topology": "rpg",
+        "svg": null,
+        "rulesUrl": "basic-fantasy/index.html",
+        "status": "generator",
+        "reason": "rpg-provider"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 0,
+    "topologies": []
+  }
+}

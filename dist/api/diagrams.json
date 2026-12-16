@@ -1,15 +1,15 @@
 {
   "generated": "2026-12-16",
-  "total": 363,
+  "total": 364,
   "rendered": 346,
-  "missing": 17,
-  "families": 51,
+  "missing": 18,
+  "families": 52,
   "topologies": {
     "hex": 23,
     "graph": 15,
     "track": 14,
     "tableau": 40,
-    "rpg": 24,
+    "rpg": 25,
     "grid": 236,
     "hexagonal-trisection": 2,
     "pit": 8,
@@ -4269,6 +4269,17 @@
       "playable": true,
       "status": "rendered",
       "players": 2
+    },
+    {
+      "family": "basic-fantasy",
+      "familyTitle": "Basic Fantasy Role-Playing Game",
+      "variant": "reference",
+      "variantTitle": "Basic Fantasy Role-Playing Game",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "basic-fantasy/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
     },
     {
       "family": "brp",

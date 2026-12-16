@@ -1,0 +1,104 @@
+---
+title: "Dungeon Adventures"
+slug: "dungeon-adventures"
+parent: basic-fantasy
+published: true
+---
+
+## Dungeon Adventures
+
+### Carrying Capacity
+
+Normal Human, Elven, and Dwarvish player characters are able to carry up to 60 pounds and still be considered lightly loaded, or up to 150 pounds and be considered heavily loaded. Halflings may carry up to 50 pounds and be considered lightly loaded, or up to 100 pounds and be heavily loaded. Note that armor for Halfling characters is about one-quarter as heavy as armor for the other races.
+
+These figures are affected by Strength; each +1 of Strength bonus adds 10% to the capacity of the character, while each -1 deducts 20%. Thus, carrying capacities for normal characters are as shown below (rounded to the nearest 5 pounds for convenience):
+
+|  | Dwarf, Elf, Human |  | Halfling |  |
+|---|---|---|---|---|
+| **STR** | **Light Load** | **Heavy Load** | **Light Load** | **Heavy Load** |
+| **3** | 25 | 60 | 20 | 40 |
+| **4-5** | 35 | 90 | 30 | 60 |
+| **6-8** | 50 | 120 | 40 | 80 |
+| **9-12** | 60 | 150 | 50 | 100 |
+| **13-15** | 65 | 165 | 55 | 110 |
+| **16-17** | 70 | 180 | 60 | 120 |
+| **18** | 80 | 195 | 65 | 130 |
+
+The carrying capacities of various domesticated animals are given in the **Monsters** section, in the entry for each type of animal.
+
+### Movement and Encumbrance
+
+The movement rate of a character or creature is expressed as the number of feet it can move per combat round. The normal player character races can all move 40' per round. When exploring a dungeon, time is expressed in turns, as explained above; normal movement per turn is 3 times the movement rate per round.
+
+This may seem slow, but this rate of movement includes such things as drawing maps, watching out for traps and monsters (though they may still surprise the party), etc. In a combat situation, on the other hand, everyone is moving around swiftly, and such things as drawing maps are not important.
+
+A character's movement rate is adjusted by their **Encumbrance** (the load they are carrying) as follows:
+
+| Armor Type | Lightly Loaded | Heavily Loaded |
+|---|---|---|
+| No Armor or Magic Leather | 40' | 30' |
+| Leather Armor or Magic Metal | 30' | 20' |
+| Metal Armor | 20' | 10' |
+
+Count the weight of armor worn when calculating encumbrance, because armor counts both for bulk and restrictiveness as well as for weight. Magic armor counts for its full weight but is not as bulky and restrictive as normal armor, thus granting an improved movement rate.
+
+For animals such as horses, being heavily loaded reduces movement rate as shown below:
+
+| Normal Mv | Heavy Load |  | Normal Mv | Heavy Load |
+|---|---|---|---|---|
+| 10' | 5' |  | 130' | 100' |
+| 20' | 10' |  | 140' | 110' |
+| 30' | 20' |  | 150' | 120' |
+| 40' | 30' |  | 160' | 130' |
+| 50'-60' | 40' |  | 170'-180' | 140' |
+| 70' | 50' |  | 190' | 150' |
+| 80' | 60' |  | 200' | 160' |
+| 90' | 70' |  | 210' | 170' |
+| 100' | 80' |  | 220' | 180' |
+| 110'-120' | 90' |  | 230'-240' | 190' |
+
+### Mapping
+
+In any dungeon expedition, making maps is important. Generally one player will do this, drawing a map on graph paper as the Game Master describes each room or corridor. Absolute accuracy is usually not possible; the main thing is to ensure that the party can find its way back out of the dungeon.
+
+### Light
+
+A torch or lantern will provide light covering a 30' radius; dim light will extend about 20' further. Normal torches burn for 1d4+4 turns, while a flask of oil in a lantern will burn for 1d6+18 turns. A candle will shed light over a 5' radius, with dim light extending 5' further. In general, taper candles such as are used for illumination will burn about 3 turns per inch of height.
+
+### Darkvision
+
+Some character races as well as almost all monsters have Darkvision, an ability which allows them to see even in total darkness. Such vision is in black and white, but otherwise like normal sight. Magical darkness obstructs Darkvision just as it does normal vision. The range of Darkvision is typically either 30' or 60'; if not given for a particular creature, assume the 60' range.
+
+Darkvision is totally ineffective in any light greater than moonlight.
+
+### Doors
+
+A stuck door can be opened on a roll of 1 on 1d6; add the character's Strength bonus to the range, so that a character with a bonus of +2 can open a stuck door on a roll of 1-3 on 1d6.
+
+Locked doors can be forced by rolling the same range, but on 1d10. Metal bars can sometimes be bent on a roll of this range on 1d20.
+
+A careful character might choose to listen at a door before opening it. Thieves have a special ability, Listen, which should be applied if the listener is a Thief. For other characters, the GM rolls 1d6, with 1 indicating success. Sounds heard might include voices, footsteps, or any other sound the GM considers appropriate. Of course, the room beyond the door might really be silent; thus, the Game Master must make the roll, so that a roll of 1 in such a case will not give anything away to the players.
+
+### Traps
+
+Dungeons and ruins frequently contain traps, including spear-throwers, covered pits, etc. The GM will decide what is required to trigger a trap, and what happens when the trap is triggered. (Some guidance on this is provided in the Game Master section later in this book.) In general, there will be some way to avoid or reduce the effect of the trap being sprung. For instance, a save vs. Death Ray is often used to avoid falling into a covered pit (with Dexterity bonus added), while spear-throwers, automated crossbows, and the like are sometimes treated as if they were monsters (attacking vs. the victim's Armor Class at some given attack bonus).
+
+Normal characters have a chance equal to a roll of 1 on 1d6 to detect a trap if a search for one is made. Note that this is about a 16.7% chance; Thieves have a special ability to find and remove traps, which supersedes this roll, as does the stonework trap-finding ability of Dwarves. A Dwarven Thief is a special case; apply whichever trap-detection ability is higher. In all cases, a search for traps takes at least a turn per 10' square area. A single character may only effectively search a given area for traps once, even if the character has more than one trap-detection roll "type" allowed (such as the Dwarven Thief above).
+
+Trap detection may not be allowed if the trap is purely magical in nature; on the other hand, in such cases Magic-Users and/or Clerics may be able to detect magical traps at the given 1 in 1d6 chance, at the Game Master's option. Note also the 2nd level Clerical spell **find traps**, available to 4th level and higher Clerics.
+
+### Secret Doors
+
+Under normal conditions, searching for secret doors takes one turn per character per 10' of wall searched. A secret door is found on a roll of 1 on 1d6; characters with 15 or higher Intelligence succeed on a roll of 1-2. Also, as noted previously, Elves add 1 to the range automatically, such that an Elf discovers secret doors on a 1-2 on 1d6, or 1-3 if the Elf has an Intelligence of 15 or higher. The GM may create secret doors that are more difficult (or easier) to detect at their option.
+
+Multiple characters searching for secret doors ensures that any such will eventually be found; however, if the first and second searchers fail, the next searcher must take two turns to search, and all subsequent searches of the area require an hour.
+
+Note that finding a secret door does not grant understanding of how it works. The GM may require additional rolls or other actions to be taken before the door can be opened.
+
+### Dungeon Survival
+
+As described previously in the **Equipment** section, normal characters must consume one day's worth of rations (or equivalent food) and at least one quart of water per day.
+
+Failure to consume enough food does not significantly affect a character for the first two days, after which they suffer 1 point of damage per day. Furthermore, at that point the character loses the ability to heal wounds normally, though magic will still work. Eating enough food for a day (over the course of about a day, not all at once) restores the ability to heal, and the character will resume recovering lost hit points at the normal rate.
+
+Inadequate water affects characters more swiftly; after a single day without adequate water, the character loses 1d4 hit points, and will lose an additional 1d4 hit points per day thereafter. Healing ability is lost when the first die of damage is rolled.

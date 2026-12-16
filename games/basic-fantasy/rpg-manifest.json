@@ -1,0 +1,119 @@
+{
+  "label": "Basic Fantasy RPG",
+  "version": "2",
+  "dataPath": "games/basic-fantasy/data/",
+  "rulesUrl": "basic-fantasy/",
+  "categories": [
+    {
+      "id": "spells",
+      "label": "Spells",
+      "file": "spells.json",
+      "color": "#8d6e63",
+      "dataType": "entity",
+      "arrayKey": "spells",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "range",
+          "duration"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "monsters",
+      "label": "Monsters",
+      "file": "monsters.json",
+      "color": "#6d4c41",
+      "dataType": "entity",
+      "arrayKey": "monsters",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "entry"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "entry",
+          "armor_class",
+          "hit_dice",
+          "xp"
+        ],
+        "description": "damage"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "weapons",
+      "label": "Weapons",
+      "file": "weapons.json",
+      "color": "#a1887f",
+      "dataType": "entity",
+      "arrayKey": "weapons",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "category",
+          "price",
+          "dmg"
+        ],
+        "description": "category"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "armor",
+      "label": "Armor",
+      "file": "armor.json",
+      "color": "#795548",
+      "dataType": "entity",
+      "arrayKey": "armor",
+      "displayField": "name",
+      "searchFields": [
+        "name"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "price",
+          "ac"
+        ],
+        "description": "weight"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "equipment",
+      "label": "Equipment",
+      "file": "equipment.json",
+      "color": "#bcaaa4",
+      "dataType": "entity",
+      "arrayKey": "equipment",
+      "displayField": "name",
+      "searchFields": [
+        "name"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "price",
+          "weight"
+        ],
+        "description": "price"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    }
+  ]
+}

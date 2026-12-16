@@ -55,3 +55,8 @@ def drop_typed_list_numbers(fragment):
             return ol.group(0)
         return re.sub(r"(<li[^>]*>(?:\s*<[^/][^>]*>)*\s*)\d+\.\s", r"\1", ol.group(0))
     return re.sub(r"<ol[^>]*>.*?</ol>", fix, fragment, flags=re.S)
+
+
+def unbold_table_headers(md):
+    """A table's header row is bold already; bold typed inside its cells would only darken it."""
+    return re.sub(r"(?m)^(\|.*\|)\n(?=\|[-| ]+\|$)", lambda m: m.group(1).replace("**", "") + "\n", md)

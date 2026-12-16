@@ -1,0 +1,279 @@
+{
+  "slug": "basic-fantasy",
+  "title": "Basic Fantasy Role-Playing Game",
+  "players": "2–8",
+  "duration": "varies",
+  "age": "7+",
+  "tagline": "Rules-light old-school fantasy roleplaying: four classes, four races, spells, monsters and treasure, complete in one book",
+  "type": "rpg",
+  "status": "live",
+  "updated": "2026-12-16",
+  "version": "0.1.0",
+  "mechanics": [
+    "dice",
+    "combat",
+    "exploration",
+    "magic",
+    "dungeon-crawl"
+  ],
+  "complexity": "light",
+  "how_to_play": "Roll 3d6 for each ability, choose a race and a class (Cleric, Fighter, Magic-User or Thief), then roll hit points and buy equipment. To hit, roll 1d20 plus attack bonus and any ability bonus; a total equal to or greater than the target's Armor Class hits. Saving throws are a d20 roll against a number set by class and level.",
+  "related": [
+    "srd-35",
+    "cairn",
+    "knave",
+    "maze-rats"
+  ],
+  "hub_type": null,
+  "variants": [],
+  "games": [],
+  "pages": [
+    {
+      "section": "rules",
+      "slug": "character-advancement",
+      "title": "Character Advancement"
+    },
+    {
+      "section": "rules",
+      "slug": "character-classes",
+      "title": "Character Classes"
+    },
+    {
+      "section": "rules",
+      "slug": "character-races",
+      "title": "Character Races"
+    },
+    {
+      "section": "rules",
+      "slug": "cleric-spells",
+      "title": "Cleric Spells"
+    },
+    {
+      "section": "rules",
+      "slug": "cost-of-weapons-and-equipment",
+      "title": "Cost of Weapons and Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "creating-a-dungeon-adventure",
+      "title": "Creating a Dungeon Adventure"
+    },
+    {
+      "section": "rules",
+      "slug": "creating-an-npc-party",
+      "title": "Creating An NPC Party"
+    },
+    {
+      "section": "rules",
+      "slug": "dealing-with-players",
+      "title": "Dealing with Players"
+    },
+    {
+      "section": "rules",
+      "slug": "designing-a-wilderness-adventure",
+      "title": "Designing a Wilderness Adventure"
+    },
+    {
+      "section": "rules",
+      "slug": "dungeon-adventures",
+      "title": "Dungeon Adventures"
+    },
+    {
+      "section": "rules",
+      "slug": "dungeon-encounters",
+      "title": "Dungeon Encounters"
+    },
+    {
+      "section": "rules",
+      "slug": "explanation-of-equipment",
+      "title": "Explanation of Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "explanation-of-magic-items",
+      "title": "Explanation of Magic Items"
+    },
+    {
+      "section": "rules",
+      "slug": "getting-started-with-basic-fantasy-rpg",
+      "title": "Getting Started with Basic Fantasy RPG"
+    },
+    {
+      "section": "rules",
+      "slug": "magic-item-generation",
+      "title": "Magic Item Generation"
+    },
+    {
+      "section": "rules",
+      "slug": "magic-user-spells",
+      "title": "Magic-User Spells"
+    },
+    {
+      "section": "rules",
+      "slug": "magical-research",
+      "title": "Magical Research"
+    },
+    {
+      "section": "rules",
+      "slug": "monsters-a-c",
+      "title": "Monsters A–C"
+    },
+    {
+      "section": "rules",
+      "slug": "monsters-d",
+      "title": "Monsters D"
+    },
+    {
+      "section": "rules",
+      "slug": "monsters-e-g",
+      "title": "Monsters E–G"
+    },
+    {
+      "section": "rules",
+      "slug": "monsters-h-k",
+      "title": "Monsters H–K"
+    },
+    {
+      "section": "rules",
+      "slug": "monsters-l-m",
+      "title": "Monsters L–M"
+    },
+    {
+      "section": "rules",
+      "slug": "monsters-n-s",
+      "title": "Monsters N–S"
+    },
+    {
+      "section": "rules",
+      "slug": "monsters-t-w",
+      "title": "Monsters T–W"
+    },
+    {
+      "section": "rules",
+      "slug": "monsters-y-z",
+      "title": "Monsters Y–Z"
+    },
+    {
+      "section": "rules",
+      "slug": "optional-rules",
+      "title": "Optional Rules"
+    },
+    {
+      "section": "rules",
+      "slug": "part-1-introduction",
+      "title": "Part 1: Introduction"
+    },
+    {
+      "section": "rules",
+      "slug": "part-2-player-characters",
+      "title": "Part 2: Player Characters"
+    },
+    {
+      "section": "rules",
+      "slug": "part-3-spells",
+      "title": "Part 3: Spells"
+    },
+    {
+      "section": "rules",
+      "slug": "part-4-the-adventure",
+      "title": "Part 4: The Adventure"
+    },
+    {
+      "section": "rules",
+      "slug": "part-5-the-encounter",
+      "title": "Part 5: The Encounter"
+    },
+    {
+      "section": "rules",
+      "slug": "part-6-monsters",
+      "title": "Part 6: Monsters"
+    },
+    {
+      "section": "rules",
+      "slug": "part-7-treasure",
+      "title": "Part 7: Treasure"
+    },
+    {
+      "section": "rules",
+      "slug": "retainers-specialists-and-mercenaries",
+      "title": "Retainers, Specialists and Mercenaries"
+    },
+    {
+      "section": "rules",
+      "slug": "saving-throws",
+      "title": "Saving Throws"
+    },
+    {
+      "section": "rules",
+      "slug": "siege-engines",
+      "title": "Siege Engines"
+    },
+    {
+      "section": "rules",
+      "slug": "spells-a-f",
+      "title": "Spells A–F"
+    },
+    {
+      "section": "rules",
+      "slug": "spells-g-m",
+      "title": "Spells G–M"
+    },
+    {
+      "section": "rules",
+      "slug": "spells-n-r",
+      "title": "Spells N–R"
+    },
+    {
+      "section": "rules",
+      "slug": "spells-s-w",
+      "title": "Spells S–W"
+    },
+    {
+      "section": "rules",
+      "slug": "strongholds",
+      "title": "Strongholds"
+    },
+    {
+      "section": "rules",
+      "slug": "treasure-types",
+      "title": "Treasure Types"
+    },
+    {
+      "section": "rules",
+      "slug": "vehicles",
+      "title": "Vehicles"
+    },
+    {
+      "section": "rules",
+      "slug": "wandering-monsters",
+      "title": "Wandering Monsters"
+    },
+    {
+      "section": "rules",
+      "slug": "wilderness-adventures",
+      "title": "Wilderness Adventures"
+    },
+    {
+      "section": "rules",
+      "slug": "wilderness-encounters",
+      "title": "Wilderness Encounters"
+    }
+  ],
+  "data": [
+    "armor",
+    "equipment",
+    "monsters",
+    "spells",
+    "weapons"
+  ],
+  "oracleCount": 0,
+  "sections": [
+    "Basic Fantasy Role-Playing Game"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/basic-fantasy/rulebook.md",
+    "meta": "/api/rules/basic-fantasy/meta.json",
+    "pages": "/api/rules/basic-fantasy/pages/",
+    "data": "/api/rules/basic-fantasy/data/"
+  }
+}
