@@ -1,15 +1,15 @@
 {
   "generated": "2026-12-16",
-  "total": 1129,
-  "totalPages": 39578,
-  "families": 54,
+  "total": 1291,
+  "totalPages": 43012,
+  "families": 56,
   "byType": {
-    "rulebook": 108,
+    "rulebook": 112,
     "library": 34,
     "variant": 284,
-    "complete": 40,
-    "componentGame": 40,
-    "subPage": 623
+    "complete": 44,
+    "subPage": 777,
+    "componentGame": 40
   },
   "files": [
     {
@@ -143,6 +143,504 @@
       "family": "baristasaurus",
       "type": "rulebook",
       "pages": 12
+    },
+    {
+      "path": "basic-fantasy/pdf/basic-fantasy-complete-v0.2.1.pdf",
+      "family": "basic-fantasy",
+      "type": "complete",
+      "pages": 902
+    },
+    {
+      "path": "basic-fantasy/pdf/basic-fantasy-complete.pdf",
+      "family": "basic-fantasy",
+      "type": "complete",
+      "pages": 902
+    },
+    {
+      "path": "basic-fantasy/pdf/basic-fantasy-rulebook-v0.2.1.pdf",
+      "family": "basic-fantasy",
+      "type": "rulebook",
+      "pages": 7
+    },
+    {
+      "path": "basic-fantasy/pdf/basic-fantasy-rulebook.pdf",
+      "family": "basic-fantasy",
+      "type": "rulebook",
+      "pages": 7
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/animals.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/armor-shields.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/clothing.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/game-masters-information.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/general-equipment.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/introduction.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/revised-magic-item-tables.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/services.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/siege-engines.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/stock-and-trade-goods.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/storage-containers.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/vehicles.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "basic-fantasy/pdf/equipment-emporium/weapons.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/introduction.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-a.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 24
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-b.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 43
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-c.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-d.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 49
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-e.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 17
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-f.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 15
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-g.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 41
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-h-i.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 44
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-j-l.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 29
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-m.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-n.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 15
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-o.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-p.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-q-r.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 17
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-s.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 58
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-t.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-u-w.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "basic-fantasy/pdf/field-guide/monsters-x-z.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/character-advancement.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/character-classes.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/character-races.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/character-sheet.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/cleric-spells.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/cost-of-weapons-and-equipment.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/creating-a-dungeon-adventure.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/creating-an-npc-party.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/dealing-with-players.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/designing-a-wilderness-adventure.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/dungeon-adventures.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/dungeon-encounters.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/explanation-of-equipment.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/explanation-of-magic-items.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/getting-started-with-basic-fantasy-rpg.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/magic-item-generation.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/magic-user-spells.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/magical-research.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/monsters-a-c.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/monsters-d.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/monsters-e-g.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/monsters-h-k.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 16
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/monsters-l-m.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 17
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/monsters-n-s.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 29
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/monsters-t-w.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 15
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/monsters-y-z.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/optional-rules.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/part-1-introduction.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/part-2-player-characters.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/part-3-spells.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/part-4-the-adventure.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/part-5-the-encounter.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 16
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/part-6-monsters.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/part-7-treasure.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/retainers-specialists-and-mercenaries.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/saving-throws.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/siege-engines.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/spells-a-f.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/spells-g-m.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/spells-n-r.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/spells-s-w.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/strongholds.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/treasure-types.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/vehicles.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/wandering-monsters.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/wilderness-adventures.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "basic-fantasy/pdf/rules/wilderness-encounters.pdf",
+      "family": "basic-fantasy",
+      "type": "subPage",
+      "pages": 4
     },
     {
       "path": "bavarian-32/pdf/bavarian-32-complete-v0.1.1.pdf",
@@ -1327,6 +1825,456 @@
       "pages": 4
     },
     {
+      "path": "d100-fantasy/pdf/characters/character-generation.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "d100-fantasy/pdf/characters/character-growth.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/characters/character-sheet.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/characters/non-human-adventurers.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/characters/ready-made-concepts.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/close-combat-actions.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/combat-actions-summary.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/combat-rules.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/defensive-reactions.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/ending-the-combat.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/magical-combat.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/movement-combat-actions.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/other-actions.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/physical-combat.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/ranged-combat-actions.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/social-combat.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/special-combat-results.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/special-combat-rules.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "d100-fantasy/pdf/combat/unarmed-combat-actions.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/creatures/animal-list.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/creatures/creature-format.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/creatures/creatures-a-to-c.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/creatures/creatures-d-to-f.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "d100-fantasy/pdf/creatures/creatures-g.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "d100-fantasy/pdf/creatures/creatures-h-to-m.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "d100-fantasy/pdf/creatures/creatures-n-to-t.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "d100-fantasy/pdf/creatures/creatures-s.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "d100-fantasy/pdf/creatures/creatures-u-to-x.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "d100-fantasy/pdf/d100-fantasy-complete-v0.1.1.pdf",
+      "family": "d100-fantasy",
+      "type": "complete",
+      "pages": 222
+    },
+    {
+      "path": "d100-fantasy/pdf/d100-fantasy-complete.pdf",
+      "family": "d100-fantasy",
+      "type": "complete",
+      "pages": 222
+    },
+    {
+      "path": "d100-fantasy/pdf/d100-fantasy-rulebook-v0.1.1.pdf",
+      "family": "d100-fantasy",
+      "type": "rulebook",
+      "pages": 6
+    },
+    {
+      "path": "d100-fantasy/pdf/d100-fantasy-rulebook.pdf",
+      "family": "d100-fantasy",
+      "type": "rulebook",
+      "pages": 6
+    },
+    {
+      "path": "d100-fantasy/pdf/equipment/armour.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/equipment/close-combat-weapons.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/equipment/equipment-lists.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/equipment/other-equipment.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/equipment/ranged-weapons.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/loot/loot.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/divine-magic-rules.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/divine-magic-spells-a-to-d.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/divine-magic-spells-e-to-h.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/divine-magic-spells-i-to-l.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/divine-magic-spells-m-to-q.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/divine-magic-spells-r-to-z.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/personal-magic-rules.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/personal-magic-spells-a-to-d.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/personal-magic-spells-e-to-h.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/personal-magic-spells-i-to-l.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/personal-magic-spells-m-to-p.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/personal-magic-spells-q-to-t.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/personal-magic-spells-u-to-z.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/religions.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/shamanism.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/sorcery-rules.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/sorcery-spells-a-to-d.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/sorcery-spells-e-to-l.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/sorcery-spells-m-to-q.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/sorcery-spells-r-to-z.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/the-wise.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "d100-fantasy/pdf/magic/types-of-sorcerer.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "d100-fantasy/pdf/skills/difficulty.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/skills/skill-descriptions.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "d100-fantasy/pdf/skills/skill-rules.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/breaking-inanimate-objects.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/burning.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/disease.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/encumbrance.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/falling.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/fatigue.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/healing.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/illumination-and-darkness.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/poison.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/ships-and-sailing.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/suffocation.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "d100-fantasy/pdf/spot-rules/travel.pdf",
+      "family": "d100-fantasy",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
       "path": "dnd-5e/pdf/classes/barbarian.pdf",
       "family": "dnd-5e",
       "type": "subPage",
@@ -1366,7 +2314,7 @@
       "path": "dnd-5e/pdf/classes/paladin.pdf",
       "family": "dnd-5e",
       "type": "subPage",
-      "pages": 8
+      "pages": 9
     },
     {
       "path": "dnd-5e/pdf/classes/ranger.pdf",
@@ -1402,13 +2350,13 @@
       "path": "dnd-5e/pdf/dnd-5e-complete-v0.1.0.pdf",
       "family": "dnd-5e",
       "type": "complete",
-      "pages": 744
+      "pages": 745
     },
     {
       "path": "dnd-5e/pdf/dnd-5e-complete.pdf",
       "family": "dnd-5e",
       "type": "complete",
-      "pages": 744
+      "pages": 745
     },
     {
       "path": "dnd-5e/pdf/dnd-5e-rulebook-v0.1.0.pdf",
@@ -2077,28 +3025,28 @@
       "pages": 5
     },
     {
-      "path": "fate-accelerated/pdf/fate-accelerated-complete-v0.1.0.pdf",
+      "path": "fate-accelerated/pdf/fate-accelerated-complete-v0.1.2.pdf",
       "family": "fate-accelerated",
       "type": "complete",
-      "pages": 37
+      "pages": 40
     },
     {
       "path": "fate-accelerated/pdf/fate-accelerated-complete.pdf",
       "family": "fate-accelerated",
       "type": "complete",
-      "pages": 37
+      "pages": 40
     },
     {
-      "path": "fate-accelerated/pdf/fate-accelerated-rulebook-v0.1.0.pdf",
+      "path": "fate-accelerated/pdf/fate-accelerated-rulebook-v0.1.2.pdf",
       "family": "fate-accelerated",
       "type": "rulebook",
-      "pages": 3
+      "pages": 4
     },
     {
       "path": "fate-accelerated/pdf/fate-accelerated-rulebook.pdf",
       "family": "fate-accelerated",
       "type": "rulebook",
-      "pages": 3
+      "pages": 4
     },
     {
       "path": "fate-accelerated/pdf/rules/aspects-and-fate-points.pdf",
@@ -2117,6 +3065,12 @@
       "family": "fate-accelerated",
       "type": "subPage",
       "pages": 3
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/character-sheet.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 2
     },
     {
       "path": "fate-accelerated/pdf/rules/example-characters.pdf",
@@ -2167,19 +3121,19 @@
       "pages": 4
     },
     {
-      "path": "fate-condensed/pdf/fate-condensed-complete-v0.1.0.pdf",
+      "path": "fate-condensed/pdf/fate-condensed-complete-v0.1.2.pdf",
       "family": "fate-condensed",
       "type": "complete",
-      "pages": 51
+      "pages": 53
     },
     {
       "path": "fate-condensed/pdf/fate-condensed-complete.pdf",
       "family": "fate-condensed",
       "type": "complete",
-      "pages": 51
+      "pages": 53
     },
     {
-      "path": "fate-condensed/pdf/fate-condensed-rulebook-v0.1.0.pdf",
+      "path": "fate-condensed/pdf/fate-condensed-rulebook-v0.1.2.pdf",
       "family": "fate-condensed",
       "type": "rulebook",
       "pages": 3
@@ -2207,6 +3161,12 @@
       "family": "fate-condensed",
       "type": "subPage",
       "pages": 8
+    },
+    {
+      "path": "fate-condensed/pdf/rules/character-sheet.pdf",
+      "family": "fate-condensed",
+      "type": "subPage",
+      "pages": 2
     },
     {
       "path": "fate-condensed/pdf/rules/credits.pdf",
@@ -2245,19 +3205,19 @@
       "pages": 1
     },
     {
-      "path": "fate-core/pdf/fate-core-complete-v0.1.0.pdf",
+      "path": "fate-core/pdf/fate-core-complete-v0.1.2.pdf",
       "family": "fate-core",
       "type": "complete",
-      "pages": 98
+      "pages": 101
     },
     {
       "path": "fate-core/pdf/fate-core-complete.pdf",
       "family": "fate-core",
       "type": "complete",
-      "pages": 98
+      "pages": 101
     },
     {
-      "path": "fate-core/pdf/fate-core-rulebook-v0.1.0.pdf",
+      "path": "fate-core/pdf/fate-core-rulebook-v0.1.2.pdf",
       "family": "fate-core",
       "type": "rulebook",
       "pages": 4
@@ -2302,7 +3262,7 @@
       "path": "fate-core/pdf/rules/character-sheet.pdf",
       "family": "fate-core",
       "type": "subPage",
-      "pages": 2
+      "pages": 3
     },
     {
       "path": "fate-core/pdf/rules/cheat-sheet-and-veterans-guide.pdf",
@@ -2326,7 +3286,7 @@
       "path": "fate-core/pdf/rules/running-the-game.pdf",
       "family": "fate-core",
       "type": "subPage",
-      "pages": 14
+      "pages": 15
     },
     {
       "path": "fate-core/pdf/rules/skills-and-stunts.pdf",
@@ -2338,7 +3298,7 @@
       "path": "fate-core/pdf/rules/the-basics.pdf",
       "family": "fate-core",
       "type": "subPage",
-      "pages": 8
+      "pages": 9
     },
     {
       "path": "fate-core/pdf/rules/the-long-game.pdf",
@@ -2395,19 +3355,19 @@
       "pages": 3
     },
     {
-      "path": "forged-in-the-dark/pdf/forged-in-the-dark-complete-v0.1.0.pdf",
+      "path": "forged-in-the-dark/pdf/forged-in-the-dark-complete-v0.1.1.pdf",
       "family": "forged-in-the-dark",
       "type": "complete",
-      "pages": 99
+      "pages": 102
     },
     {
       "path": "forged-in-the-dark/pdf/forged-in-the-dark-complete.pdf",
       "family": "forged-in-the-dark",
       "type": "complete",
-      "pages": 99
+      "pages": 102
     },
     {
-      "path": "forged-in-the-dark/pdf/forged-in-the-dark-rulebook-v0.1.0.pdf",
+      "path": "forged-in-the-dark/pdf/forged-in-the-dark-rulebook-v0.1.1.pdf",
       "family": "forged-in-the-dark",
       "type": "rulebook",
       "pages": 5
@@ -2453,6 +3413,12 @@
       "family": "forged-in-the-dark",
       "type": "subPage",
       "pages": 10
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/character-sheet.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 3
     },
     {
       "path": "forged-in-the-dark/pdf/rules/characters.pdf",
@@ -2920,13 +3886,13 @@
       "path": "knave/pdf/knave-complete-v0.1.0.pdf",
       "family": "knave",
       "type": "complete",
-      "pages": 19
+      "pages": 20
     },
     {
       "path": "knave/pdf/knave-complete.pdf",
       "family": "knave",
       "type": "complete",
-      "pages": 19
+      "pages": 20
     },
     {
       "path": "knave/pdf/knave-rulebook-v0.1.0.pdf",
@@ -2968,7 +3934,7 @@
       "path": "knave/pdf/rules/playing-the-game.pdf",
       "family": "knave",
       "type": "subPage",
-      "pages": 4
+      "pages": 5
     },
     {
       "path": "landlords-game/pdf/landlords-game-rulebook-v0.2.1.pdf",
@@ -3409,7 +4375,7 @@
       "pages": 3
     },
     {
-      "path": "pathfinder-1e/pdf/pathfinder-1e-complete-v0.2.2.pdf",
+      "path": "pathfinder-1e/pdf/pathfinder-1e-complete-v0.2.3.pdf",
       "family": "pathfinder-1e",
       "type": "complete",
       "pages": 7818
@@ -3421,7 +4387,7 @@
       "pages": 7818
     },
     {
-      "path": "pathfinder-1e/pdf/pathfinder-1e-rulebook-v0.2.2.pdf",
+      "path": "pathfinder-1e/pdf/pathfinder-1e-rulebook-v0.2.3.pdf",
       "family": "pathfinder-1e",
       "type": "rulebook",
       "pages": 12
@@ -5755,6 +6721,12 @@
       "pages": 15
     },
     {
+      "path": "srd-35/pdf/rules/character-sheet.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
       "path": "srd-35/pdf/rules/classes-i.pdf",
       "family": "srd-35",
       "type": "subPage",
@@ -6259,19 +7231,19 @@
       "pages": 41
     },
     {
-      "path": "srd-35/pdf/srd-35-complete-v0.1.0.pdf",
+      "path": "srd-35/pdf/srd-35-complete-v0.1.2.pdf",
       "family": "srd-35",
       "type": "complete",
-      "pages": 2356
+      "pages": 2359
     },
     {
       "path": "srd-35/pdf/srd-35-complete.pdf",
       "family": "srd-35",
       "type": "complete",
-      "pages": 2356
+      "pages": 2359
     },
     {
-      "path": "srd-35/pdf/srd-35-rulebook-v0.1.0.pdf",
+      "path": "srd-35/pdf/srd-35-rulebook-v0.1.2.pdf",
       "family": "srd-35",
       "type": "rulebook",
       "pages": 6
