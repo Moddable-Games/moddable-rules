@@ -330,6 +330,12 @@ def decode(text):
 
 # Corrections to PSRD-Data's markup (never its words), applied before parsing.
 MARKUP_FIXES = {
+    # Advanced Class Guide, arcanist and warpriest progressions: "Spells per Day"
+    # declares more columns (10, 12) than the level columns beneath it (9, 7).
+    '<th colspan="10" style="text-align: center;">Spells per Day</th></tr><tr><th>1st</th>':
+        '<th colspan="9" style="text-align: center;">Spells per Day</th></tr><tr><th>1st</th>',
+    '<th colspan="12" style="text-align: center;">Spells per Day</th></tr><tr><th>0</th><th>1st</th><th>2nd</th><th>3rd</th><th>4th</th><th>5th</th><th>6th</th></tr>':
+        '<th colspan="7" style="text-align: center;">Spells per Day</th></tr><tr><th>0</th><th>1st</th><th>2nd</th><th>3rd</th><th>4th</th><th>5th</th><th>6th</th></tr>',
     # Ultimate Campaign, NPC Trust: a two-column table whose first header
     # spans two columns and whose second sits outside any <th>.
     '<th colspan="2">NPC Trust (Score)</th>Diplomacy DC*': "<th>NPC Trust (Score)</th><th>Diplomacy DC*</th>",

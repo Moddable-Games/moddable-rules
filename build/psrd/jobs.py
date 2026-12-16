@@ -1068,3 +1068,83 @@ JOBS["mythic-adventures"] = {
          "link_pages": [s for s in MA_LINKS if s.startswith("myth-bestiary-")]},
     ],
 }
+
+
+# --- Advanced Class Guide ------------------------------------------------------------------
+# PSRD-Data ships this book only as book-acg.db; ingest.py writes its folder tree
+# with db_export.py first (checked byte for byte against seven books that ship both ways).
+
+ACG = "advanced_class_guide"
+ACG_CLASSES = ["arcanist", "bloodrager", "brawler", "hunter", "investigator", "shaman", "skald", "slayer",
+               "swashbuckler", "warpriest"]
+ACG_OPTION_GROUPS = [
+    ["Class Options", "Alchemist", "Arcanist", "Barbarian", "Bard", "Bloodrager"],
+    ["Brawler", "Cavalier", "Cleric", "Druid", "Fighter", "Gunslinger"],
+    ["Hunter", "Inquisitor", "Investigator", "Magus", "Monk"],
+    ["Oracle", "Paladin", "Ranger", "Rogue", "Shaman"],
+    ["Skald", "Slayer", "Sorcerer", "Summoner"],
+    ["Swashbuckler", "Warpriest", "Witch", "Wizard"],
+]
+
+
+def acg_options(number, names):
+    classes = [n for n in names if n != "Class Options"]
+    intro = ("How the Advanced Class Guide's archetypes and class options work, then " if "Class Options" in names
+             else "") + f"new options and archetypes for the {', '.join(c.lower() for c in classes[:-1])} and {classes[-1].lower()}."
+    return apg_page(f"acg-class-options-{number}", f"Class Options: Advanced Class Guide ({', '.join(classes)})",
+                    intro[0].upper() + intro[1:], *chapter_sections(ACG, "class_options", names))
+
+
+ACG_PAGES = [
+    apg_page("acg-hybrid-classes", "Hybrid Classes",
+             "How the Advanced Class Guide's ten hybrid classes are built from two parent classes, and favored class options for the core races.",
+             (ACG, "hybrid_classes", ALL)),
+] + [
+    apg_page(f"acg-{c}", c.capitalize(),
+             f"The {c}, a hybrid class from the Advanced Class Guide: role, class skills, the full level progression and every class feature.",
+             (ACG, ENTITY, f"class/hybrid/{c}"))
+    for c in ACG_CLASSES
+] + [acg_options(i, names) for i, names in enumerate(ACG_OPTION_GROUPS, 1)] + [
+    apg_page("acg-feats-a-l", "Feats A to L: Advanced Class Guide",
+             "The types of feats in the Advanced Class Guide, then every feat from A to L in full.",
+             *chapter_sections(ACG, "feats", ["Types of Feats", "Feat Descriptions"]), (ACG, ENTITIES, "feat:a-l")),
+    apg_page("acg-feats-m-z", "Feats M to Z: Advanced Class Guide", "Every Advanced Class Guide feat from M to Z, in full.",
+             (ACG, ENTITIES, "feat:m-z")),
+    apg_page("acg-spells-a-k", "Spells A to K: Advanced Class Guide",
+             "Notes on the Advanced Class Guide's spells, then every spell from A to K with its full stat block.",
+             (ACG, "spell_lists", ALL), (ACG, ENTITIES, "spell:a-k")),
+    apg_page("acg-spells-l-z", "Spells L to Z: Advanced Class Guide", "Every Advanced Class Guide spell from L to Z with its full stat block.",
+             (ACG, ENTITIES, "spell:l-z")),
+    apg_page("acg-gear", "Gear: Advanced Class Guide",
+             "New adventuring gear and alchemical remedies, tools and weapons from the Advanced Class Guide.",
+             *chapter_sections(ACG, "gear", ["Gear", "Adventuring Gear", "Alchemical Remedies", "Alchemical Tools", "Alchemical Weapons"])),
+    apg_page("acg-magic-items", "Magic Items: Advanced Class Guide",
+             "New specific armor, shields and weapons, armor and weapon special abilities, rings, rods and staves from the Advanced Class Guide.",
+             *chapter_sections(ACG, "gear", ["Specific Armors & Shields", "Armor Special Abilities", "Specific Weapons",
+                                             "Weapon Special Abilities", "Rings", "Rods", "Staves"])),
+    apg_page("acg-wondrous-items", "Wondrous Items: Advanced Class Guide", "The Advanced Class Guide's wondrous items.",
+             (ACG, "gear", ["Wondrous Items"])),
+    apg_page("acg-designing-classes", "Designing Classes",
+             "Guidance on choosing between a class, an archetype and a prestige class, then designing each: hit dice, skills, saves, features and balance.",
+             (ACG, "designing_classes", ALL)),
+]
+ACG_OPTION_CLASSES = [n for group in ACG_OPTION_GROUPS for n in group if n != "Class Options"]
+ACG_GEAR_PAGES = ["acg-gear", "acg-magic-items", "acg-wondrous-items"]
+
+JOBS["advanced-class-guide"] = {
+    "from_db": {ACG: "book-acg.db"},
+    "pages": ACG_PAGES,
+    "data": [
+        {"file": "archetypes.json", "record_type": "class_archetype", "fields": [],
+         "sections": [(ACG, "class_options", [c], c.lower()) for c in ACG_OPTION_CLASSES]},
+    ],
+    "entities": [
+        {"file": "feats.json", "mapper": "feat", "entities": [(ACG, "feat")], "link_pages": ["acg-feats-a-l", "acg-feats-m-z"]},
+        {"file": "spells.json", "mapper": "spell", "entities": [(ACG, "spell")],
+         "link_pages": ["acg-spells-a-k", "acg-spells-l-z"]},
+        {"file": "magic-items.json", "mapper": "item", "where": "magic", "entities": [(ACG, "item")],
+         "fields": ["aura", "cl", "slot", "price", "weight"], "link_pages": ACG_GEAR_PAGES},
+        {"file": "equipment.json", "mapper": "item", "where": "mundane", "entities": [(ACG, "item")],
+         "fields": ["price", "weight"], "link_pages": ACG_GEAR_PAGES},
+    ],
+}

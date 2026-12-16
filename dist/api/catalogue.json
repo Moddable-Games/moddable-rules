@@ -4,7 +4,7 @@
     "totalGames": 46,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 459,
+    "totalPages": 484,
     "totalOracleTables": 680,
     "totalDataFiles": 65,
     "byType": {
@@ -4127,8 +4127,8 @@
       "tagline": "Paizo's fork of D&D 3.5, the most complete open ruleset in existence",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-12-15",
-      "version": "0.2.0",
+      "updated": "2026-12-16",
+      "version": "0.2.1",
       "mechanics": [
         "character-building",
         "dice-rolling",
@@ -4147,6 +4147,131 @@
       "variants": [],
       "games": [],
       "pages": [
+        {
+          "section": "rules",
+          "slug": "acg-arcanist",
+          "title": "Arcanist"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-bloodrager",
+          "title": "Bloodrager"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-brawler",
+          "title": "Brawler"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-class-options-1",
+          "title": "Class Options: Advanced Class Guide (Alchemist, Arcanist, Barbarian, Bard, Bloodrager)"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-class-options-2",
+          "title": "Class Options: Advanced Class Guide (Brawler, Cavalier, Cleric, Druid, Fighter, Gunslinger)"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-class-options-3",
+          "title": "Class Options: Advanced Class Guide (Hunter, Inquisitor, Investigator, Magus, Monk)"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-class-options-4",
+          "title": "Class Options: Advanced Class Guide (Oracle, Paladin, Ranger, Rogue, Shaman)"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-class-options-5",
+          "title": "Class Options: Advanced Class Guide (Skald, Slayer, Sorcerer, Summoner)"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-class-options-6",
+          "title": "Class Options: Advanced Class Guide (Swashbuckler, Warpriest, Witch, Wizard)"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-designing-classes",
+          "title": "Designing Classes"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-feats-a-l",
+          "title": "Feats A to L: Advanced Class Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-feats-m-z",
+          "title": "Feats M to Z: Advanced Class Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-gear",
+          "title": "Gear: Advanced Class Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-hunter",
+          "title": "Hunter"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-hybrid-classes",
+          "title": "Hybrid Classes"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-investigator",
+          "title": "Investigator"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-magic-items",
+          "title": "Magic Items: Advanced Class Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-shaman",
+          "title": "Shaman"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-skald",
+          "title": "Skald"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-slayer",
+          "title": "Slayer"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-spells-a-k",
+          "title": "Spells A to K: Advanced Class Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-spells-l-z",
+          "title": "Spells L to Z: Advanced Class Guide"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-swashbuckler",
+          "title": "Swashbuckler"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-warpriest",
+          "title": "Warpriest"
+        },
+        {
+          "section": "rules",
+          "slug": "acg-wondrous-items",
+          "title": "Wondrous Items: Advanced Class Guide"
+        },
         {
           "section": "rules",
           "slug": "additional-rules",

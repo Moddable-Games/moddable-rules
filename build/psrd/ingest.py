@@ -24,6 +24,7 @@ import html_to_md as html_to_md_module  # noqa: E402
 import render as render_module  # noqa: E402
 from render import DIE, find, plain_text, render, roll_range, scrub, tidy_misc  # noqa: E402
 from html_to_md import decode, html_to_md, parse_tables  # noqa: E402
+import db_export  # noqa: E402
 import jobs  # noqa: E402
 from entities import MAPPERS, load_records  # noqa: E402
 
@@ -525,6 +526,11 @@ def main():
     source_root = sys.argv[1]
     for job_name in sys.argv[2:]:
         job = jobs.JOBS[job_name]
+        # Books PSRD-Data ships only as SQLite: write their folder tree first
+        for book, db_file in job.get("from_db", {}).items():
+            if not os.path.isdir(os.path.join(source_root, book)):
+                db_export.export(os.path.join(source_root, db_file), os.path.join(source_root, book))
+                print(f"  exported {db_file} to {book}/")
         render_module.EXCLUDED = set(job.get("exclude", []))
         # A job's own replacements first (they may contain a common phrase).
         html_to_md_module.SUBSTITUTIONS = {**job.get("substitute", {}), **jobs.COMMON_SUBSTITUTIONS}

@@ -2,7 +2,7 @@
 title: "Pathfinder 1st Edition (PFSRD)"
 short_title: "Pathfinder 1e"
 display_title: "Pathfinder<br>1st Edition"
-version: "0.2.0"
+version: "0.2.1"
 slug: "pathfinder-1e"
 players: "2–7"
 duration: "varies"
@@ -10,7 +10,7 @@ age: "13+"
 tagline: "Paizo's fork of D&D 3.5, the most complete open ruleset in existence"
 type: "rpg"
 status: "live"
-updated: "2026-12-15"
+updated: "2026-12-16"
 published: true
 variants: false
 theme:
@@ -51,7 +51,7 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.
 
-**Scope note:** This hub covers the Core Rulebook, Bestiary 1 to 4, the Advanced Player's Guide, the Advanced Race Guide, the Game Mastery Guide, the Monster Codex, the NPC Codex, the Technology Guide, Ultimate Combat, Ultimate Magic, Ultimate Equipment, Ultimate Campaign and Mythic Adventures. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists. Three items named after setting places or deities are renamed: Deepdark goggles, the Bow of the Hunter and the Reveler's Cup.
+**Scope note:** This hub covers the Core Rulebook, Bestiary 1 to 4, the Advanced Player's Guide, the Advanced Race Guide, the Advanced Class Guide, the Game Mastery Guide, the Monster Codex, the NPC Codex, the Technology Guide, Ultimate Combat, Ultimate Magic, Ultimate Equipment, Ultimate Campaign and Mythic Adventures. Paizo's setting material (deities, places and characters) is Product Identity under the Open Game License and is left out: religion traits, the background generator's deity table, the tiefling's table of fiendish patrons and the Advanced Player's Guide's sample campaign traits are omitted. Worked examples set in a named town say "the town", the setting's underworld is called "the lands deep underground", and the Technology Guide's alien language is "an alien language". Setting languages are left out of creatures' language lists. Three items named after setting places or deities are renamed: Deepdark goggles, the Bow of the Hunter and the Reveler's Cup.
 
 </div>
 
@@ -239,6 +239,15 @@ Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first release
 - [Spellbooks and Preparation Rituals](rules/um-spellbooks/) — Preparation rituals and sample spellbooks
 - [Designing Spells](rules/um-designing-spells/) — Guidelines for designing new spells
 - [Words of Power](rules/um-words-of-power-1/) · [Effect, meta and target words](rules/um-words-of-power-2/) — The words of power spellcasting system
+
+**Advanced Class Guide**
+
+- [Hybrid Classes](rules/acg-hybrid-classes/) — How the ten hybrid classes combine two parent classes, and favored class options
+- Classes: [Arcanist](rules/acg-arcanist/) · [Bloodrager](rules/acg-bloodrager/) · [Brawler](rules/acg-brawler/) · [Hunter](rules/acg-hunter/) · [Investigator](rules/acg-investigator/) · [Shaman](rules/acg-shaman/) · [Skald](rules/acg-skald/) · [Slayer](rules/acg-slayer/) · [Swashbuckler](rules/acg-swashbuckler/) · [Warpriest](rules/acg-warpriest/)
+- Class options and archetypes: [Alchemist, arcanist, barbarian, bard, bloodrager](rules/acg-class-options-1/) · [Brawler, cavalier, cleric, druid, fighter, gunslinger](rules/acg-class-options-2/) · [Hunter, inquisitor, investigator, magus, monk](rules/acg-class-options-3/) · [Oracle, paladin, ranger, rogue, shaman](rules/acg-class-options-4/) · [Skald, slayer, sorcerer, summoner](rules/acg-class-options-5/) · [Swashbuckler, warpriest, witch, wizard](rules/acg-class-options-6/)
+- Feats: [A to L](rules/acg-feats-a-l/) · [M to Z](rules/acg-feats-m-z/); spells: [A to K](rules/acg-spells-a-k/) · [L to Z](rules/acg-spells-l-z/)
+- [Gear](rules/acg-gear/) · [Magic Items](rules/acg-magic-items/) · [Wondrous Items](rules/acg-wondrous-items/) — Adventuring gear, alchemical items, magic arms and armor, rings, rods, staves and wondrous items
+- [Designing Classes](rules/acg-designing-classes/) — Choosing between a class, archetype and prestige class, and designing each
 
 **Ultimate Equipment**
 
