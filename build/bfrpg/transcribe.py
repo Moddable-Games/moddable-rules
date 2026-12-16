@@ -1,22 +1,21 @@
 #!/usr/bin/env python3
-"""Transcribe the Basic Fantasy Role-Playing Game (4th Edition) into the basic-fantasy hub.
+"""Transcribe the Basic Fantasy Role-Playing Game (4th Edition) books into the basic-fantasy hub.
 
-Source: the official rulebook as an OpenDocument file, Release 142
-(Basic-Fantasy-RPG-Rules-r142.odt from basicfantasy.org/downloads.html,
-which refuses automated downloads, so the file is supplied by hand).
-build/bfrpg/sources.json records its sha256.
+Sources: the official OpenDocument files from basicfantasy.org/downloads
+(which refuses automated downloads, so they are supplied by hand). Each book
+in BOOKS is found by file name in the folder given; build/bfrpg/sources.json
+records every file's sha256.
 
-    python3 build/bfrpg/transcribe.py <Basic-Fantasy-RPG-Rules-r142.odt> <Basic-Fantasy-RPG-Rules-r142.pdf>
+    python3 build/bfrpg/transcribe.py <folder of the .odt files and the core rulebook .pdf>
 
-The PDF (same release) only says which printed page each heading is on, so
-that the book's "see page 43" can link to the right place.
+The core rulebook's PDF (same release) only says which printed page each
+heading is on, so that the book's "see page 43" can link to the right place.
 
-Licence (the rulebook's own legal page): all text, maps, diagrams, charts and
+Licence (each book's own legal page): all text, maps, diagrams, charts and
 forms are CC BY-SA 4.0; most artwork is not licensed, so no image is used.
 
-Pages: each Part's opening text, then one page per level-2 section, in book
-order. Layout changes only: tab stops become spaces or bold labels, headings
-set in capitals read in title case.
+Pages: one per section, in book order. Layout changes only: tab stops become
+spaces or bold labels, headings set in capitals read in title case.
 """
 
 import hashlib
@@ -109,18 +108,21 @@ def place_floating_tables(body):
     return front + rest
 
 
-def pages_of(body):
-    """[(title, html)] split at Part (h1) and section (h2) headings; front matter before Part 1 is left to the hub."""
-    pieces = re.split(r"(<h[12]>.*?</h[12]>)", body, flags=re.S)
+def pages_of(body, book):
+    """[(title, html)] split at the book's page heading levels; front matter before its start is left to the hub."""
+    body = body[body.index(book["start"]):]
+    levels = book["page_levels"]
+    pattern = "|".join(str(level) for level in levels)
+    pieces = re.split(rf"(<h(?:{pattern})>.*?</h(?:{pattern})>)", body, flags=re.S)
     pages, current = [], None
     for piece in pieces:
-        match = re.match(r"<h([12])>(.*?)</h\1>", piece, re.S)
-        if match:
+        match = re.fullmatch(r"<h(\d)>(.*?)</h\1>", piece, re.S)
+        if match and int(match.group(1)) in levels:
             title = title_case(html.unescape(re.sub(r"<[^>]+>", "", match.group(2))))
             if not title:
                 continue
-            if match.group(1) == "1" and not title.startswith("Part"):
-                current = None  # the table of contents heading
+            if title in book.get("skip", ()) or (book.get("parts") and match.group(1) == "1" and not title.startswith("Part")):
+                current = None  # the table of contents, or an index of printed pages
                 continue
             current = [title, ""]
             pages.append(current)
@@ -130,13 +132,11 @@ def pages_of(body):
 
 
 # Long alphabetical sections become pages of about this many words, split between letters.
-SPLIT = {"Monster Descriptions": "Monsters", "All Spells, in Alphabetical Order": "Spells"}
 SPLIT_WORDS = 4000
 
 
-def split_alphabetically(title, fragment):
+def split_alphabetically(prefix, fragment):
     """[(title, html)] for one long section: entries (h3) grouped by first letter, letters joined into pages."""
-    prefix = SPLIT[title]
     pieces = re.split(r"(?=<h3>)", fragment)
     lead, entries = pieces[0], pieces[1:]
     by_letter = {}
@@ -155,48 +155,79 @@ def split_alphabetically(title, fragment):
     return [(f"{prefix} {ls[0]}" if len(ls) == 1 else f"{prefix} {ls[0]}–{ls[-1]}", h) for ls, h in pages]
 
 
-def to_markdown(fragment):
+def to_markdown(fragment, deepest_page_level):
     fragment = tabs(split_heading_tabs(fragment))
-    # h3 and below: one level under the page title (##)
-    fragment = re.sub(r"<h([3-6])>(.*?)</h\1>",
-                      lambda m: f"<p>{'#' * min(int(m.group(1)), 6)} {title_case(html.unescape(re.sub('<[^>]+>', '', m.group(2))))}</p>",
-                      fragment, flags=re.S)
+    # Headings under the page title (##) start at ###
+    def heading(match):
+        level = min(int(match.group(1)) - deepest_page_level + 2, 6)
+        return f"<p>{'#' * level} {title_case(html.unescape(re.sub('<[^>]+>', '', match.group(2))))}</p>"
+    fragment = re.sub(r"<h([1-6])>(.*?)</h\1>", heading, fragment, flags=re.S)
     return unbold_table_headers(tidy_markdown(html_to_md(fragment)))
 
 
-def main():
-    odt, pdf = Path(sys.argv[1]), Path(sys.argv[2])
-    data = odt.read_bytes()
+BOOKS = [
+    {"file": "Basic-Fantasy-RPG-Rules-r142.odt", "pdf": "Basic-Fantasy-RPG-Rules-r142.pdf", "folder": "rules",
+     "start": "<h1>PART 1", "page_levels": (1, 2), "parts": True, "floating_tables": True,
+     "split": {"Monster Descriptions": "Monsters", "All Spells, in Alphabetical Order": "Spells"}},
+    {"file": "Field-Guide-Omnibus-r4.odt", "folder": "field-guide",
+     "start": "<h2>INTRODUCTION", "page_levels": (2,), "skip": ("Monster Index",),
+     "split": {"Monsters": "Monsters"}},
+    {"file": "EE1-Equipment-Emporium-r33.odt", "folder": "equipment-emporium",
+     "start": "<h1>INTRODUCTION", "page_levels": (1,),
+     # subheadings here are paragraphs in a heading style, not outline headings
+     "paragraph_headings": {"SubHeading": 2, "SubHeading-NoToC": 2}},
+]
+
+
+def book_pages(book, folder):
+    odt = folder / book["file"]
     with tempfile.TemporaryDirectory() as tmp, zipfile.ZipFile(odt) as archive:
         archive.extract("content.xml", tmp)
         archive.extract("styles.xml", tmp)
-        body = odt_html(Path(tmp) / "content.xml", Path(tmp) / "styles.xml")
-    out = HUB / "content" / "rules"
-    out.mkdir(parents=True, exist_ok=True)
-    pages = {}
-    order = []
+        body = odt_html(Path(tmp) / "content.xml", Path(tmp) / "styles.xml", book.get("paragraph_headings"))
+    if book.get("floating_tables"):
+        body = place_floating_tables(body)
     sections = []
-    for title, fragment in pages_of(place_floating_tables(body)):
-        sections.extend(split_alphabetically(title, fragment) if title in SPLIT else [(title, fragment)])
+    for title, fragment in pages_of(body, book):
+        split = book.get("split", {})
+        sections.extend(split_alphabetically(split[title], fragment) if title in split else [(title, fragment)])
+    pages, order = {}, []
     for title, fragment in sections:
         slug = slugify(title)
         if slug in pages:
-            raise ValueError(f"two pages would share the slug {slug}")
-        md = to_markdown(fragment)
-        doc = f'---\ntitle: "{title}"\nslug: "{slug}"\nparent: basic-fantasy\npublished: true\n---\n\n## {title}\n\n{md.strip()}\n'
-        pages[slug] = doc
+            raise ValueError(f"{book['file']}: two pages would share the slug {slug}")
+        md = to_markdown(fragment, max(book["page_levels"]))
+        pages[slug] = f'---\ntitle: "{title}"\nslug: "{slug}"\nparent: basic-fantasy\npublished: true\n---\n\n## {title}\n\n{md.strip()}\n'
         order.append((slug, title))
-    pages, linked, missed = link_page_refs(pages, order, pdf, heading_anchors)
-    print(f"  page references linked: {linked}")
-    if missed:
-        raise ValueError("page references with no target: " + "; ".join(missed))
-    for slug, doc in pages.items():
-        (out / f"{slug}.md").write_text(doc, encoding="utf-8")
-        print(f"  {slug:45} {len(doc.split()):6} words")
-    sources = {"files": {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in (odt, pdf)}, "pages": order}
+    if book.get("pdf"):
+        pages, linked, missed = link_page_refs(pages, order, folder / book["pdf"], heading_anchors)
+        print(f"  page references linked: {linked}")
+        if missed:
+            raise ValueError("page references with no target: " + "; ".join(missed))
+    return pages, order
+
+
+def main():
+    folder = Path(sys.argv[1])
+    sources, all_pages = {"files": {}, "books": {}}, {}
+    for book in BOOKS:
+        pages, order = book_pages(book, folder)
+        out = HUB / "content" / book["folder"]
+        if out.exists():
+            for old in out.glob("*.md"):
+                old.unlink()
+        out.mkdir(parents=True, exist_ok=True)
+        print(f"{book['file']} -> content/{book['folder']}/")
+        for slug, doc in pages.items():
+            (out / f"{slug}.md").write_text(doc, encoding="utf-8")
+            print(f"  {slug:45} {len(doc.split()):6} words")
+        for name in (book["file"], book.get("pdf")):
+            if name:
+                sources["files"][name] = hashlib.sha256((folder / name).read_bytes()).hexdigest()
+        sources["books"][book["folder"]] = order
+        all_pages[book["folder"]] = pages
     (ROOT / "build" / "bfrpg" / "sources.json").write_text(json.dumps(sources, indent=2) + "\n", encoding="utf-8")
-    write_data(HUB, pages)
-    return pages
+    write_data(HUB, all_pages)
 
 
 if __name__ == "__main__":

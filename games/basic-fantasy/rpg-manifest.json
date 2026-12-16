@@ -114,6 +114,30 @@
         "description": "price"
       },
       "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "field-guide-monsters",
+      "label": "Field Guide Monsters",
+      "file": "field-guide-monsters.json",
+      "color": "#4e342e",
+      "dataType": "entity",
+      "arrayKey": "monsters",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "entry"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "entry",
+          "armor_class",
+          "hit_dice",
+          "xp"
+        ],
+        "description": "damage"
+      },
+      "linkPath": "field-guide/{page}/#{anchor}"
     }
   ]
 }

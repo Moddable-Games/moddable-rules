@@ -92,7 +92,7 @@
     },
     {
       "path": "/api/rules/basic-fantasy/data/",
-      "description": "Basic Fantasy Role-Playing Game data files (5)",
+      "description": "Basic Fantasy Role-Playing Game data files (6)",
       "type": "directory"
     },
     {
@@ -102,7 +102,7 @@
     },
     {
       "path": "/api/rules/basic-fantasy/pages/",
-      "description": "Basic Fantasy Role-Playing Game sub-pages (46)",
+      "description": "Basic Fantasy Role-Playing Game sub-pages (78)",
       "type": "directory"
     },
     {
@@ -1156,9 +1156,9 @@
     "totalGames": 51,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 669,
+    "totalPages": 701,
     "totalOracleTables": 693,
-    "totalDataFiles": 88,
+    "totalDataFiles": 89,
     "byType": {
       "rpg": 15,
       "standalone": 3,
@@ -1174,7 +1174,7 @@
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 14757
+    "totalEntities": 15437
   },
   "deprecations": [
     {

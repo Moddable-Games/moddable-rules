@@ -78,11 +78,13 @@ def spells(pages):
 
 
 def monsters(pages):
-    """One record per column of every stat block (tables with an 'Armor Class:' row)."""
+    """One record per column of every stat block (tables with an 'Armor Class:' row), under entry or group headings."""
     rows = []
     for slug in sorted(s for s in pages if s.startswith("monsters-")):
-        for heading, body, anchor in entries(pages[slug]):
+        for heading, body, anchor in entries(pages[slug], 3) + entries(pages[slug], 4):
             for table in tables(body):
+                for row in table:
+                    row[0] = row[0].replace("Armour", "Armor")  # some Field Guide entries spell it the British way
                 labels = [r[0] for r in table]
                 if "Armor Class:" not in labels:
                     continue
@@ -123,22 +125,31 @@ def priced_table(pages, slug, heading, first_column):
     return rows
 
 
+ATTRIBUTIONS = {
+    "rules": ATTRIBUTION,
+    "field-guide": ("Basic Fantasy Field Guide Omnibus, 1st Edition, Release 4. Copyright © 2010-2025 Chris Gonnerman, "
+                    "R. Kevin Smoot, James Lemon, Matt Sluis, and Contributors. Text distributed under the Creative Commons "
+                    "Attribution-ShareAlike 4.0 International License."),
+}
+
+# file: (book folder, array key, reader of that book's pages)
 DATA = {
-    "spells.json": ("spells", spells),
-    "monsters.json": ("monsters", monsters),
-    "weapons.json": ("weapons", lambda p: priced_table(p, "cost-of-weapons-and-equipment", "Weapons", "name")),
-    "armor.json": ("armor", lambda p: priced_table(p, "cost-of-weapons-and-equipment", "Armor and Shields", "name")),
-    "equipment.json": ("equipment", lambda p: priced_table(p, "cost-of-weapons-and-equipment", "Equipment", "name")),
+    "spells.json": ("rules", "spells", spells),
+    "monsters.json": ("rules", "monsters", monsters),
+    "weapons.json": ("rules", "weapons", lambda p: priced_table(p, "cost-of-weapons-and-equipment", "Weapons", "name")),
+    "armor.json": ("rules", "armor", lambda p: priced_table(p, "cost-of-weapons-and-equipment", "Armor and Shields", "name")),
+    "equipment.json": ("rules", "equipment", lambda p: priced_table(p, "cost-of-weapons-and-equipment", "Equipment", "name")),
+    "field-guide-monsters.json": ("field-guide", "monsters", monsters),
 }
 
 
-def write_data(hub, pages):
+def write_data(hub, books):
     out = hub / "data"
     out.mkdir(exist_ok=True)
-    for name, (key, reader) in DATA.items():
-        rows = reader(pages)
+    for name, (book, key, reader) in DATA.items():
+        rows = reader(books[book])
         if not rows:
             raise ValueError(f"{name}: no rows read")
-        doc = {"licence": LICENCE, "attribution": ATTRIBUTION, key: rows}
+        doc = {"licence": LICENCE, "attribution": ATTRIBUTIONS[book], key: rows}
         (out / name).write_text(json.dumps(doc, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-        print(f"  data {name:18} {len(rows)} records")
+        print(f"  data {name:28} {len(rows)} records")

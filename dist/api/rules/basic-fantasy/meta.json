@@ -8,7 +8,7 @@
   "type": "rpg",
   "status": "live",
   "updated": "2026-12-16",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "mechanics": [
     "dice",
     "combat",
@@ -28,6 +28,166 @@
   "variants": [],
   "games": [],
   "pages": [
+    {
+      "section": "equipment-emporium",
+      "slug": "animals",
+      "title": "Animals"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "armor-shields",
+      "title": "Armor & Shields"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "clothing",
+      "title": "Clothing"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "game-masters-information",
+      "title": "Game Master's Information"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "general-equipment",
+      "title": "General Equipment"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "introduction",
+      "title": "Introduction"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "revised-magic-item-tables",
+      "title": "Revised Magic Item Tables"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "services",
+      "title": "Services"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "siege-engines",
+      "title": "Siege Engines"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "stock-and-trade-goods",
+      "title": "Stock and Trade Goods"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "storage-containers",
+      "title": "Storage & Containers"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "vehicles",
+      "title": "Vehicles"
+    },
+    {
+      "section": "equipment-emporium",
+      "slug": "weapons",
+      "title": "Weapons"
+    },
+    {
+      "section": "field-guide",
+      "slug": "introduction",
+      "title": "Introduction"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-a",
+      "title": "Monsters –A"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-b",
+      "title": "Monsters B"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-c",
+      "title": "Monsters C"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-d",
+      "title": "Monsters D"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-e",
+      "title": "Monsters E"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-f",
+      "title": "Monsters F"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-g",
+      "title": "Monsters G"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-h-i",
+      "title": "Monsters H–I"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-j-l",
+      "title": "Monsters J–L"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-m",
+      "title": "Monsters M"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-n",
+      "title": "Monsters N"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-o",
+      "title": "Monsters O"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-p",
+      "title": "Monsters P"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-q-r",
+      "title": "Monsters Q–R"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-s",
+      "title": "Monsters S"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-t",
+      "title": "Monsters T"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-u-w",
+      "title": "Monsters U–W"
+    },
+    {
+      "section": "field-guide",
+      "slug": "monsters-x-z",
+      "title": "Monsters X–Z"
+    },
     {
       "section": "rules",
       "slug": "character-advancement",
@@ -262,6 +422,7 @@
   "data": [
     "armor",
     "equipment",
+    "field-guide-monsters",
     "monsters",
     "spells",
     "weapons"

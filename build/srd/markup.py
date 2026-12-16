@@ -30,7 +30,7 @@ def drop_images(fragment):
 
 def tidy_markdown(md):
     """Invisible characters (and the export's object-replacement marks) out, headings un-escaped and un-emphasised, blank runs collapsed."""
-    md = md.replace("\u200c", "").replace("\u00ad", "").replace("\ufffc", "").replace("\u00a0", " ")
+    md = md.replace("\u200c", "").replace("\u200d", "").replace("\u00ad", "").replace("\ufffc", "").replace("\u00a0", " ")
     md = re.sub(r"(?m)^\\(#{3,6} )", r"\1", md)
     md = re.sub(r"(?m)^(#{3,6}) \*\*(.*?)\*\*\s*$", r"\1 \2", md)
     md = re.sub(r"(?m)^(#{3,6}) \*(.*?)\*\s*$", r"\1 \2", md)
