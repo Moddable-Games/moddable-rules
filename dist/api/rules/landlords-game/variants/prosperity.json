@@ -21,6 +21,14 @@
       "player3",
       "player4"
     ],
+    "render": {
+      "seatTurns": [
+        0,
+        "3/4",
+        "1/2",
+        "1/4"
+      ]
+    },
     "setup": "",
     "surface": {
       "base": "parchment",

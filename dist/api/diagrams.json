@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-07",
-  "total": 359,
+  "generated": "2026-12-16",
+  "total": 363,
   "rendered": 346,
-  "missing": 13,
-  "families": 47,
+  "missing": 17,
+  "families": 51,
   "topologies": {
     "hex": 23,
     "graph": 15,
     "track": 14,
     "tableau": 40,
-    "rpg": 20,
+    "rpg": 24,
     "grid": 236,
     "hexagonal-trisection": 2,
     "pit": 8,
@@ -4327,6 +4327,28 @@
       "generator": "endless"
     },
     {
+      "family": "fate-accelerated",
+      "familyTitle": "Fate Accelerated",
+      "variant": "reference",
+      "variantTitle": "Fate Accelerated",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "fate-accelerated/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
+      "family": "fate-condensed",
+      "familyTitle": "Fate Condensed",
+      "variant": "reference",
+      "variantTitle": "Fate Condensed",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "fate-condensed/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
       "family": "fate-core",
       "familyTitle": "Fate Core",
       "variant": "reference",
@@ -4334,6 +4356,17 @@
       "topology": "rpg",
       "svg": null,
       "rulesUrl": "fate-core/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
+      "family": "forged-in-the-dark",
+      "familyTitle": "Forged in the Dark",
+      "variant": "reference",
+      "variantTitle": "Forged in the Dark",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "forged-in-the-dark/index.html",
       "status": "generator",
       "reason": "rpg-provider"
     },
@@ -4405,6 +4438,17 @@
       "topology": "rpg",
       "svg": null,
       "rulesUrl": "pathfinder-1e/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
+      "family": "srd-35",
+      "familyTitle": "System Reference Document 3.5",
+      "variant": "reference",
+      "variantTitle": "System Reference Document 3.5",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "srd-35/index.html",
       "status": "generator",
       "reason": "rpg-provider"
     },

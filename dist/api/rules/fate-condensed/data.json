@@ -1,0 +1,52 @@
+{
+  "slug": "fate-condensed",
+  "title": "Fate Condensed",
+  "type": "rpg",
+  "hub_type": null,
+  "players": "3-5",
+  "status": "live",
+  "mechanics": [
+    "dice",
+    "narrative",
+    "aspects",
+    "combat",
+    "exploration"
+  ],
+  "complexity": "light",
+  "engine": {
+    "topology": {
+      "type": "none"
+    },
+    "content": {
+      "source": "data/",
+      "schema": {
+        "type": "category-list"
+      }
+    }
+  },
+  "variants": [],
+  "games": [],
+  "diagrams": {
+    "total": 1,
+    "rendered": 0,
+    "entries": [
+      {
+        "family": "fate-condensed",
+        "familyTitle": "Fate Condensed",
+        "variant": "reference",
+        "variantTitle": "Fate Condensed",
+        "topology": "rpg",
+        "svg": null,
+        "rulesUrl": "fate-condensed/index.html",
+        "status": "generator",
+        "reason": "rpg-provider"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 0,
+    "topologies": []
+  }
+}

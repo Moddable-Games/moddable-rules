@@ -437,6 +437,14 @@
           "green",
           "blue"
         ],
+        "render": {
+          "seatTurns": [
+            0,
+            "3/4",
+            "1/2",
+            "1/4"
+          ]
+        },
         "pieces": {
           "set": "mce-cross-race"
         },

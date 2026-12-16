@@ -1,0 +1,174 @@
+{
+  "label": "Forged in the Dark",
+  "version": "2",
+  "dataPath": "games/forged-in-the-dark/data/",
+  "rulesUrl": "forged-in-the-dark/",
+  "categories": [
+    {
+      "id": "actions",
+      "label": "Actions",
+      "file": "actions.json",
+      "color": "#2c3e50",
+      "dataType": "entity",
+      "arrayKey": "actions",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{attribute}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}",
+      "tag": {
+        "field": "attribute"
+      }
+    },
+    {
+      "id": "special-abilities",
+      "label": "Special Abilities",
+      "file": "special-abilities.json",
+      "color": "#8e44ad",
+      "dataType": "entity",
+      "arrayKey": "abilities",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "text"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "text"
+      },
+      "linkPath": "rules/{page}/#{anchor}",
+      "tag": {
+        "field": "kind"
+      }
+    },
+    {
+      "id": "crew-upgrades",
+      "label": "Crew Upgrades",
+      "file": "crew-upgrades.json",
+      "color": "#16a085",
+      "dataType": "entity",
+      "arrayKey": "upgrades",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "text"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "text"
+      },
+      "linkPath": "rules/{page}/#{anchor}",
+      "tag": {
+        "field": "kind"
+      }
+    },
+    {
+      "id": "claims",
+      "label": "Claims",
+      "file": "claims.json",
+      "color": "#d35400",
+      "dataType": "entity",
+      "arrayKey": "claims",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "text"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "text"
+      },
+      "linkPath": "rules/{page}/#{anchor}",
+      "tag": {
+        "field": "kind"
+      }
+    },
+    {
+      "id": "downtime-activities",
+      "label": "Downtime Activities",
+      "file": "downtime-activities.json",
+      "color": "#27ae60",
+      "dataType": "entity",
+      "arrayKey": "activities",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "text"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "text"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "entanglements",
+      "label": "Entanglements",
+      "file": "entanglements.json",
+      "color": "#c0392b",
+      "dataType": "entity",
+      "arrayKey": "entanglements",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "text"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "text"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "trauma-conditions",
+      "label": "Trauma Conditions",
+      "file": "trauma-conditions.json",
+      "color": "#7f8c8d",
+      "dataType": "entity",
+      "arrayKey": "conditions",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "text"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "text"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "vices",
+      "label": "Vices",
+      "file": "vices.json",
+      "color": "#b7950b",
+      "dataType": "entity",
+      "arrayKey": "vices",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "text"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "text"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    }
+  ]
+}

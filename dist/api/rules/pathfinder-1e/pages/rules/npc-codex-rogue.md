@@ -1,0 +1,739 @@
+## NPC Codex: Rogues
+
+Twenty ready-made rogues from the NPC Codex, from 1st to 20th level, each as a full stat block.
+
+### Rogue
+
+#### Rogues
+
+##### Cutpurse
+
+**Cutpurse** **CR 1/2**  
+**XP** 200  
+human rogue 1  
+NE Medium humanoid (human)  
+**Init** +7; **Senses** Perception +3
+
+**Defense**  
+**AC** 16, touch 13, flat-footed 13 (+3 armor, +3 Dex)  
+**hp** 10 (1d8+2)  
+**Fort** +1, **Ref** +5, **Will** –1
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** short sword +3 (1d6+2/19–20)  
+**Ranged** dagger +3 (1d4+2/19–20)  
+**Special Attacks** sneak attack +1d6
+
+**Statistics**  
+**Str** 14, **Dex** 17, **Con** 13, **Int** 10, **Wis** 8, **Cha** 12  
+**Base Atk** +0; **CMB** +2; **CMD** 15  
+**Feats** Improved Initiative, Weapon Finesse  
+**Skills** Acrobatics +7, Climb +6, Disable Device +7, Escape Artist +7, Knowledge (local) +4, Perception +3, Sleight of Hand +7, Stealth +7, Swim +6  
+**Languages** Common  
+**SQ** trapfinding +1  
+**Combat Gear** potion of cure light wounds, acid (2), smokestick, tanglefoot bag; **Other Gear** masterwork studded leather, daggers (5), short sword, thieves' tools, 25 gp
+
+###### Tactics
+
+**Before Combat** The rogue hides so he can use sneak attack.
+
+**During Combat** The rogue continues to engage his initial opponent in melee, or throws acid if all his opponents are at range.
+
+The cutpurse is a dirty sneak who uses surprise and stealth to rob unsuspecting victims.
+
+##### Skulking Brute
+
+**Skulking Brute** **CR 1**  
+**XP** 400  
+half-orc rogue 2  
+CE Medium humanoid (human, orc)  
+**Init** +2; **Senses** darkvision 60 ft.; Perception +6
+
+**Defense**  
+**AC** 16, touch 12, flat-footed 14 (+4 armor, +2 Dex)  
+**hp** 19 (2d8+7)  
+**Fort** +1, **Ref** +5, **Will** +1  
+**Defensive Abilities** evasion, orc ferocity
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** mwk greataxe +5 (1d12+4/3)  
+**Ranged** shortspear +3 (1d6+3)  
+**Special Attacks** sneak attack +1d6
+
+**Statistics**  
+**Str** 17, **Dex** 14, **Con** 13, **Int** 8, **Wis** 12, **Cha** 10  
+**Base Atk** +1; **CMB** +4; **CMD** 16  
+**Feats** Toughness  
+**Skills** Acrobatics +5, Climb +6, Intimidate +7, Perception +6, Ride +2, Sense Motive +6, Stealth +5  
+**Languages** Common, Orc  
+**SQ** orc blood, rogue talents (bleeding attack +1), trapfinding +1, weapon familiarity  
+**Combat Gear** potions of cure light wounds (2), potion of disguise self, potion of divine favor, potion of feather fall, potion of hide from undead; **Other Gear** chain shirt, masterwork greataxe, shortspear, 59 gp
+
+###### Tactics
+
+**During Combat** The rogue charges at the nearest foe.
+
+The skulking brute extorts illegal tolls from travelers, attacking those who refuse to pay.
+
+##### Skilled Sniper
+
+**Skilled Sniper** **CR 2**  
+**XP** 600  
+half-elf rogue 3  
+CN Medium humanoid (elf, human)  
+**Init** +3; **Senses** low-light vision; Perception +11
+
+**Defense**  
+**AC** 16, touch 13, flat-footed 13 (+3 armor, +3 Dex)  
+**hp** 23 (3d8+6)  
+**Fort** +3, **Ref** +6, **Will** +1; +2 vs. enchantments  
+**Defensive Abilities** evasion, trap sense +1; **Immune** sleep
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** rapier +3 (1d6+1/18–20)  
+**Ranged** mwk composite longbow +6 (1d8+1/×3)  
+**Special Attacks** sneak attack +2d6
+
+**Statistics**  
+**Str** 12, **Dex** 17, **Con** 14, **Int** 13, **Wis** 10, **Cha** 8  
+**Base Atk** +2; **CMB** +3; **CMD** 16  
+**Feats** Point-Blank Shot, Precise Shot, Skill Focus (Perception)  
+**Skills** Acrobatics +9, Climb +7, Disguise +5, Escape Artist +9, Perception +11, Perform (wind) +5, Ride +6, Stealth +9, Survival +3, Swim +7  
+**Languages** Common, Dwarven, Elven  
+**SQ** elf blood, rogue talents (surprise attack), trapfinding +1  
+**Combat Gear** oil of magic weapon (2), potion of cure moderate wounds, potion of invisibility, sleep arrow; **Other Gear** masterwork studded leather, masterwork composite longbow with 20 arrows, rapier, 73 gp
+
+###### Tactics
+
+**Before Combat** The rogue picks a perch that's hard to reach and waits for targets to come into range.
+
+**During Combat** The rogue uses her sleep arrow against ranged attackers or anyone she needs to keep alive.
+
+The skilled sniper waits for the perfect opportunity to strike.
+
+##### Charlatan
+
+**Charlatan** **CR 3**  
+**XP** 800  
+human rogue 4  
+CN Medium humanoid (human)  
+**Init** +2; **Senses** Perception +8
+
+**Defense**  
+**AC** 16, touch 12, flat-footed 14 (+4 armor, +2 Dex)  
+**hp** 21 (4d8)  
+**Fort** +1, **Ref** +6, **Will** +2  
+**Defensive Abilities** evasion, trap sense +1, uncanny dodge
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** mwk rapier +3 (1d6–1/18–20)  
+**Ranged** light crossbow +5 (1d8/19–20)  
+**Special Attacks** sneak attack +2d6  
+**Rogue Spell-Like Abilities** (CL 4th, concentration +5)  
+3/day-*prestidigitation*  
+2/day-*disguise self*
+
+**Statistics**  
+**Str** 8, **Dex** 14, **Con** 10, **Int** 13, **Wis** 12, **Cha** 18  
+**Base Atk** +3; **CMB** +2; **CMD** 14  
+**Feats** Combat Expertise, Deceitful, Improved Feint  
+**Skills** Bluff +13, Diplomacy +11, Disable Device +9, Disguise +13, Heal +3, Knowledge (local) +8, Perception +8, Perform (sing) +9, Sense Motive +8, Sleight of Hand +9, Stealth +9, Use Magic Device +11  
+**Languages** Common, Elven  
+**SQ** rogue talents (major magic, minor magic), trapfinding +2  
+**Combat Gear** potion of cure moderate wounds, scroll of bless, scroll of burning hands, scroll of cure light wounds, scroll of magic missile, alchemist's fire (2), holy water, thunderstone; **Other Gear** +1 studded leather, light crossbow with 10 bolts, masterwork rapier, disguise kit, everburning torch, healer's kit, thieves' tools, wizard's spellbook, wooden holy symbol, 129 gp
+
+###### Tactics
+
+**Before Combat** Using Bluff or Disguise, the rogue avoids combat.
+
+**During Combat** The rogue uses Improved Feint to make sneak attacks while trying to escape.
+
+Using tricks, the charlatan imitates a mage, a priest, or an official.
+
+##### Guild Initiate
+
+**Guild Initiate** **CR 4**  
+**XP** 1,200  
+halfling rogue 5  
+LE Small humanoid (halfling)  
+**Init** +8; **Senses** Perception +9
+
+**Defense**  
+**AC** 18, touch 15, flat-footed 14 (+3 armor, +4 Dex, +1 size)  
+**hp** 41 (5d8+15)  
+**Fort** +4, **Ref** +11, **Will** +1; +2 vs. fear  
+**Defensive Abilities** evasion, trap sense +1, uncanny dodge
+
+**Offense**  
+**Speed** 20 ft.  
+**Melee** +1 short sword +9 (1d4+1/19–20)  
+**Ranged** mwk hand crossbow +9 (1d3/19–20)  
+**Special Attacks** sneak attack +3d6
+
+**Statistics**  
+**Str** 10, **Dex** 18, **Con** 14, **Int** 10, **Wis** 8, **Cha** 15  
+**Base Atk** +3; **CMB** +2; **CMD** 16  
+**Feats** Improved Initiative, Lightning Reflexes, Point-Blank Shot, Weapon Finesse  
+**Skills** Acrobatics +14 (+10 when jumping), Bluff +10, Climb +10, Disable Device +14, Knowledge (local) +8, Perception +9, Sleight of Hand +12, Stealth +16  
+**Languages** Common, Halfling  
+**SQ** rogue talents (finesse rogue, slow reactions), trapfinding +2  
+**Combat Gear** potions of cure light wounds (2), potion of invisibility; **Other Gear** masterwork studded leather, +1 short sword, masterwork hand crossbow with 20 bolts, masterwork thieves' tools, tindertwig (5), 60 gp
+
+###### Tactics
+
+**During Combat** The rogue uses surprise and flanking to make sneak attacks, as well as his slow reactions rogue talent.
+
+The guild initiate is a rogue who is still seeking to prove his worth to a thieves' guild.
+
+##### Cave Stalker
+
+**Cave Stalker** **CR 5**  
+**XP** 1,600  
+dwarf rogue 6  
+LN Medium humanoid (dwarf)  
+**Init** +3; **Senses** darkvision 60 ft., Perception +11
+
+**Defense**  
+**AC** 17, touch 13, flat-footed 14 (+4 armor, +3 Dex)  
+**hp** 54 (6d8+24)  
+**Fort** +5, **Ref** +8, **Will** +4; +2 vs. poison, spells, and spell-like abilities  
+**Defensive Abilities** defensive training (+4 dodge bonus to AC vs. giants), evasion, trap sense +2, uncanny dodge
+
+**Offense**  
+**Speed** 20 ft.  
+**Melee** mwk short sword +6 (1d6+1/19–20)  
+**Ranged** +1 light crossbow +9 (1d8+1/19–20)  
+**Special Attacks** +1 on attack rolls against goblinoid and orc humanoids, sneak attack +3d6
+
+**Statistics**  
+**Str** 13, **Dex** 16, **Con** 16, **Int** 10, **Wis** 14, **Cha** 6  
+**Base Atk** +4; **CMB** +5; **CMD** 18 (22 vs. bull rush or trip)  
+**Feats** Point-Blank Shot, Precise Shot, Rapid Reload, Rapid Shot, Weapon Focus (light crossbow)  
+**Skills** Acrobatics +12 (+8 when jumping), Climb +12, Escape Artist +12, Knowledge (dungeoneering) +9, Perception +11 (+13 to notice unusual stonework), Stealth +12, Survival +8, Swim +10  
+**Languages** Common, Dwarven  
+**SQ** rogue talents (combat trick, resiliency, weapon training), trapfinding +3  
+**Combat Gear** potion of cure moderate wounds, potions  of spider climb (2), alchemist's fire (2); **Other Gear** +1 studded leather, +1 light crossbow with 20 bolts, masterwork short sword, climber's kit, 308 gp
+
+###### Tactics
+
+**Before Combat** The rogue prefers to find an elevated spot so she can shoot opponents while they waste time climbing to her.
+
+**During Combat** The rogue uses Rapid Shot, making the most of Point Blank Shot and her darkvision.
+
+The cave stalker is an experienced spelunker and treasure hunter.
+
+##### Freelance Thief
+
+**Freelance Thief** **CR 6**  
+**XP** 2,400  
+human rogue 7  
+NE Medium humanoid (human)  
+**Init** +4; **Senses** Perception +10
+
+**Defense**  
+**AC** 19, touch 15, flat-footed 14 (+4 armor, +4 Dex, +1 dodge)  
+**hp** 42 (7d8+7)  
+**Fort** +4, **Ref** +10, **Will** +3  
+**Defensive Abilities** evasion, trap sense +2, uncanny dodge
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** +1 rapier +10 (1d6+3/18–20)  
+**Ranged** mwk light crossbow +10 (1d8/19–20)  
+**Special Attacks** sneak attack +4d6
+
+**Statistics**  
+**Str** 14, **Dex** 18, **Con** 12, **Int** 13, **Wis** 10, **Cha** 8  
+**Base Atk** +5; **CMB** +7; **CMD** 22  
+**Feats** Combat Reflexes, Dodge, Mobility, Spring Attack, Weapon Finesse  
+**Skills** Acrobatics +14, Bluff +9, Climb +12, Diplomacy +9, Disable Device +14, Disguise +9, Knowledge (local) +11, Perception +10, Sense Motive +10, Sleight of Hand +14, Stealth +14  
+**Languages** Common, Halfling  
+**SQ** rogue talents (bleeding attack +4, fast stealth, stand up), trapfinding +3  
+**Combat Gear** potion of cure moderate wounds, potion of invisibility, tanglefoot bag; **Other Gear** +1 studded leather, +1 rapier, masterwork light crossbow with 20 bolts, cloak of resistance +1, thieves' tools, 489 gp
+
+###### Tactics
+
+**During Combat** The rogue uses Spring Attack and Combat Expertise.
+
+The freelance thief sells his loyalty for gold.
+
+##### Trapsmith
+
+**Trapsmith** **CR 7**  
+**XP** 3,200  
+gnome rogue 8  
+NE Small humanoid (gnome)  
+**Init** +7; **Senses** low-light vision; Perception +14
+
+**Defense**  
+**AC** 19, touch 16, flat-footed 15 (+3 armor, +1 deflection, +3 Dex, +1 dodge, +1 size)  
+**hp** 63 (8d8+24)  
+**Fort** +6, **Ref** +12, **Will** +4; +2 vs. illusions  
+**Defensive Abilities** defensive training (+4 dodge bonus to AC vs. giants), evasion, improved uncanny dodge, trap sense +2
+
+**Offense**  
+**Speed** 20 ft.  
+**Melee** mwk dagger +7/+2 (1d3–1/19–20)  
+**Ranged** mwk light crossbow +11 (1d6/19–20)  
+**Special Attacks** +1 on attack rolls against goblinoid and reptilian humanoids, sneak attack +4d6
+
+**Statistics**  
+**Str** 8, **Dex** 16, **Con** 16, **Int** 14, **Wis** 12, **Cha** 10  
+**Base Atk** +6; **CMB** +4; **CMD** 19  
+**Feats** Dodge, Improved Initiative, Lightning Reflexes, Skill Focus (Craft [traps])  
+**Skills** Acrobatics +14 (+10 when jumping), Bluff +11, Climb +10, Craft (traps) +20, Disable Device +19, Escape Artist +14, Knowledge (dungeoneering) +13, Knowledge (engineering) +10, Perception +14, Stealth +18, Use Magic Device +11  
+**Languages** Common, Draconic, Dwarven, Gnome, Sylvan  
+**SQ** rogue talents (ledge walker, quick disable, resiliency, trap spotter), trapfinding +4  
+**Combat Gear** potion of cure moderate wounds, scroll of knock, wand of detect magic (20 charges); **Other Gear** mwk studded leather, mwk dagger, mwk light crossbow with 10 bolts, cloak of resistance +1, goggles of minute  seeing, ring of protection  +1, mwk artisan's tools, thieves' tools, 577 gp
+
+###### Tactics
+
+**During Combat** The rogue uses her crossbow to make direct attacks.
+
+This rogue excels at building, setting, and bypassing traps.
+
+##### Deadly Spy
+
+**Deadly Spy** **CR 8**  
+**XP** 4,800  
+elf rogue 9  
+CN Medium humanoid (elf)  
+**Init** +4; **Senses** low-light vision; Perception +13
+
+**Defense**  
+**AC** 19, touch 14, flat-footed 15 (+5 armor, +4 Dex)  
+**hp** 53 (9d8+9)  
+**Fort** +4, **Ref** +10, **Will** +2; +2 vs. enchantments  
+**Defensive Abilities** evasion, improved uncanny dodge, trap sense +3; **Immune** sleep
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** +1 rapier +11/+6 (1d6+1/18–20)  
+**Ranged** dagger +10/+5 (1d4/19–20)  
+**Special Attacks** sneak attack +5d6
+
+**Statistics**  
+**Str** 10, **Dex** 18, **Con** 12, **Int** 14, **Wis** 8, **Cha** 14  
+**Base Atk** +6; **CMB** +10 (+14 disarm); **CMD** 20 (22 vs. disarm)  
+**Feats** Agile Maneuvers, Combat Expertise, Deceitful, Greater Disarm, Improved Disarm, Weapon Finesse  
+**Skills** Acrobatics +16, Bluff +16, Diplomacy +14, Disable Device +16, Disguise +16, Escape Artist +16, Knowledge (local) +14, Perception +13, Sense Motive +11, Sleight of Hand +16, Stealth +16  
+**Languages** Common, Draconic, Dwarven, Elven  
+**SQ** elven magic, rogue talents (bleeding attack +5, finesse rogue, quick disable, surprise attack), trapfinding +4, weapon familiarity  
+**Combat Gear** potion of cure moderate wounds, potion of invisibility, potion of tongues; **Other Gear** +2 studded leather, +1 rapier, hat of disguise, dagger, thieves' tools, 373 gp
+
+###### Tactics
+
+**Before Combat** The rogue understands that fighting and killing raises too many questions, and thus uses Diplomacy and Bluff to avoid combat and maintain his cover if at all possible.
+
+**During Combat** The rogue prefers to use sneak attacks and disarm combat maneuvers against his opponents, and flees if he can get away safely. If any who are present can identify him as a spy—or if their continued existence is against the interests of his shadowy paymasters—he strikes to kill.
+
+The deadly spy is highly trained in the arts of diplomacy, mimicry, psychology, and assassination.
+
+##### Dancing Dervish
+
+**Dancing Dervish** **CR 9**  
+**XP** 6,400  
+human rogue 10  
+N Medium humanoid (human)  
+**Init** +8; **Senses** Perception +12
+
+**Defense**  
+**AC** 20, touch 16, flat-footed 15 (+4 armor, +1 deflection, +4 Dex, +1 dodge)  
+**hp** 68 (10d8+20)  
+**Fort** +4, **Ref** +11, **Will** +2  
+**Defensive Abilities** evasion, improved uncanny dodge, trap sense +3
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** +1 keen rapier +13/+8 (1d6+3/15–20)  
+**Ranged** light crossbow +11 (1d8/19–20)  
+**Special Attacks** sneak attack +5d6
+
+**Statistics**  
+**Str** 14, **Dex** 19, **Con** 12, **Int** 13, **Wis** 8, **Cha** 10  
+**Base Atk** +7; **CMB** +9; **CMD** 25  
+**Feats** Combat Expertise, Dodge, Improved Initiative, Mobility, Nimble Moves, Spring Attack, Weapon Finesse, Weapon Focus (rapier), Whirlwind Attack  
+**Skills** Acrobatics +17, Climb +15, Disable Device +19, Escape Artist +17, Intimidate +13, Perception +12, Perform (dance) +13, Sleight of Hand +17, Stealth +17, Swim +15  
+**Languages** Common, Elven  
+**SQ** rogue talents (combat trick, finesse rogue, opportunist, surprise attack, weapon training), trapfinding +5  
+**Combat Gear** potion of blur, potion of cat's grace, alchemist's fire (2); **Other Gear** +1 studded leather, +1 keen rapier, light crossbow with 20 bolts, ring of protection +1, masterwork thieves' tools, 480 gp
+
+###### Tactics
+
+**Before Combat** The rogue relishes combat, but often prefers to hide the full extent of his abilities until he's completely surrounded, the better to take his enemies by surprise and make use of Whirlwind Attack.
+
+**During Combat** The rogue charges into combat, trying to get in the middle of as many enemies as possible before using Whirlwind Attack, laughing and singing prayers as he lays waste to his enemies.
+
+The dancing dervish spins as a way to focus himself on achieving harmony with the gods.
+
+##### Contract Killer
+
+**Contract Killer** **CR 10**  
+**XP** 9,600  
+elf rogue 11  
+NE Medium humanoid (elf)  
+**Init** +5; **Senses** low-light vision; Perception +17
+
+**Defense**  
+**AC** 21, touch 16, flat-footed 16 (+5 armor, +1 deflection, +5 Dex)  
+**hp** 86 (11d8+33)  
+**Fort** +5, **Ref** +13, **Will** +5; +2 vs. enchantments  
+**Defensive Abilities** evasion, improved uncanny dodge, trap sense +3; **Immune** sleep
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** +1 rapier +15/+10 (1d6+3/15–20 plus poison)  
+**Ranged** mwk dagger +14/+9 (1d4+2/19–20 plus poison)  
+**Special Attacks** sneak attack +6d6
+
+**Statistics**  
+**Str** 14, **Dex** 20, **Con** 12, **Int** 12, **Wis** 12, **Cha** 8  
+**Base Atk** +8; **CMB** +10; **CMD** 26  
+**Feats** Combat Reflexes, Improved Critical (rapier), Power Attack, Stand Still, Toughness, Weapon Finesse, Weapon Focus (rapier)  
+**Skills** Acrobatics +19, Bluff +13, Climb +16, Disable Device +21, Disguise +13, Intimidate +13, Knowledge (local) +15, Perception +17, Stealth +19  
+**Languages** Common, Dwarven, Elven  
+**SQ** elven magic, rogue talents (bleeding attack +6, combat trick, crippling strike, fast stealth, surprise attack), trapfinding +5, weapon familiarity  
+**Combat Gear** elixir of hiding, potion of cure serious wounds, potion  of invisibility, antitoxin, blue whinnis poison (4); **Other Gear** +2  studded leather, +1 rapier, masterwork dagger, belt of  incredible dexterity +2, cloak of resistance +1, ring of protection +1, masterwork thieves' tools, sunrods (3), 617 gp
+
+###### Tactics
+
+**Before Combat** The rogue applies blue whinnis poison to his rapier and dagger.
+
+**During Combat** The rogue focuses on one target, using Power Attack, sneak attack, and the ongoing effects of his bleeding attack ability and blue whinnis poison to deal as much damage as possible in a short amount of time. If the target tries to flee, the contract killer uses Stand Still to prevent escape, or throws his poisoned dagger.
+
+The contract killer uses stealth and poison to kill his latest target.
+
+##### Dilettante
+
+**Dilettante** **CR 11**  
+**XP** 12,800  
+human rogue 12  
+N Medium humanoid (human)  
+**Init** +2; **Senses** Perception +20
+
+**Defense**  
+**AC** 18, touch 14, flat-footed 15 (+4 armor, +1 deflection, +2 Dex, +1 dodge)  
+**hp** 57 (12d8)  
+**Fort** +6, **Ref** +12, **Will** +7  
+**Defensive Abilities** improved evasion, improved uncanny dodge, trap sense +4
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** +1 frost dagger +12/+7 (1d4/19–20 plus 1d6 cold)  
+**Ranged** dagger +11 (1d4–1/19–20)  
+**Special Attacks** sneak attack +6d6  
+**Rogue Spell-Like Abilities** (CL 12th, concentration +16)  
+3/day-*message*  
+2/day-*comprehend languages*
+
+**Statistics**  
+**Str** 8, **Dex** 14, **Con** 10, **Int** 18, **Wis** 12, **Cha** 17  
+**Base Atk** +9; **CMB** +8; **CMD** 22  
+**Feats** Alertness, Combat Expertise, Deceitful, Dodge, Greater Disarm, Improved Disarm, Weapon Finesse  
+**Skills** Acrobatics +17, Bluff +22, Diplomacy +18, Disable Device +19, Disguise +22, Knowledge (local) +19, Knowledge (nobility, religion) +16, Perception +20, Perform (dance, sing) +18, Sense Motive +20, Stealth +17, Use Magic Device +18  
+**Languages** Common, Dwarven, Elven, Gnome, Halfling  
+**SQ** rogue talents (improved evasion, major magic, minor magic, quick disable, slippery mind, trap spotter), trapfinding +6  
+**Combat Gear** potions of glibness (2), scrolls of tongues (2), wand of mage armor (20 charges); **Other Gear** +1 frost dagger, dagger, cloak of resistance +2, headband of alluring charisma +2, ring of protection +1, disguise kit, masterwork thieves' tools, jewelry (worth 200 gp), 696 gp
+
+###### Tactics
+
+**Before Combat** The rogue uses his wand of mage armor.
+
+**During Combat** If forced to fight, the rogue uses the disarm combat maneuver against his opponent's weapon to defuse the situation.
+
+**Base Statistics** Without mage armor, the rogue's statistics are
+
+**AC** 14, touch 14, flat-footed 11.
+
+The dilettante developed magical abilities, but eventually decided to avoid both the arcane and divine paths.
+
+##### Guildmaster
+
+**Guildmaster** **CR 12**  
+**XP** 19,200  
+dwarf rogue 13  
+LE Medium humanoid (dwarf)  
+**Init** +4; **Senses** darkvision 60 ft.; Perception +18
+
+**Defense**  
+**AC** 23, touch 16, flat-footed 18 (+5 armor, +1 deflection, +4 Dex, +1 dodge, +1 natural, +1 shield)  
+**hp** 114 (13d8+52)  
+**Fort** +7, **Ref** +13, **Will** +9; +2 vs. poison, spells, and spell-like abilities  
+**Defensive Abilities** defensive training (+4 dodge bonus to AC vs. giants), improved evasion, improved uncanny dodge, trap sense +4
+
+**Offense**  
+**Speed** 20 ft.  
+**Melee** +1 short sword +12/+7 (1d6+1/17–20), +1 short sword +12/+7 (1d6+1/17–20) or  
+*+1 short sword* +14/+9 (1d6+1/17–20)  
+**Ranged** dagger +13/+8 (1d4/19–20)  
+**Special Attacks** +1 on attack rolls against goblinoid and orc humanoids, sneak attack +7d6  
+**Rogue Spell-Like Abilities** (CL 13th, concentration +14)  
+3/day-*detect magic*
+
+**Statistics**  
+**Str** 10, **Dex** 18, **Con** 14, **Int** 13, **Wis** 14, **Cha** 12  
+**Base Atk** +9; **CMB** +9; **CMD** 25 (29 vs. bull rush or trip)  
+**Feats** Dodge, Improved Critical (short sword), Improved Two-Weapon Fighting, Iron Will, Toughness, Two-Weapon Defense, Two-Weapon Fighting, Weapon Finesse  
+**Skills** Acrobatics +20 (+16 when jumping), Bluff +17, Climb +8, Disable Device +19, Disguise +9, Knowledge (arcana) +6, Knowledge (dungeoneering) +5, Knowledge (history) +2, Knowledge (local) +14, Perception +18 (+20 to notice unusual stonework), Sense Motive +18, Sleight of Hand +12, Stealth +20, Swim +8, Use Magic Device +9  
+**SQ** rogue talents (bleeding attack +7, combat trick, defensive roll, improved evasion, minor magic, resiliency), trapfinding +6  
+**Combat Gear** potion of cure serious wounds, potion of invisibility, antitoxin (2); **Other Gear** +2 studded leather, +1 short swords (2), daggers (4), amulet of natural armor +1, belt of physical might +2 (Dex, Con), cloak of resistance +1, ring of protection +1, masterwork thieves' tools, 2,047 gp
+
+###### Tactics
+
+**During Combat** The rogue uses flanking and sneak attacks as often as possible. He relies on his resiliency and defensive roll rogue talents to stay alive against dangerous opponents.
+
+The guildmaster manipulates crime and politics—often the same thing—to create wealth and stability for himself and his devoted thieves.
+
+##### Chain Mauler
+
+**Chain Mauler** **CR 13**  
+**XP** 25,600  
+human rogue 14  
+CE Medium humanoid (human)  
+**Init** +10; **Senses** Perception +16
+
+**Defense**  
+**AC** 21, touch 16, flat-footed 16 (+4 armor, +1 deflection, +5 Dex, +1 natural)  
+**hp** 108 (14d8+42)  
+**Fort** +6, **Ref** +16, **Will** +4  
+**Defensive Abilities** improved evasion, improved uncanny dodge, trap sense +4
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** +2 vicious spiked chain +19/+14 (2d4+5/19–20 plus 2d6)  
+**Special Attacks** sneak attack +7d6
+
+**Statistics**  
+**Str** 14, **Dex** 22, **Con** 12, **Int** 13, **Wis** 8, **Cha** 10  
+**Base Atk** +10; **CMB** +12 (+16 disarm or trip); **CMD** 29 (31 vs. disarm or trip)  
+**Feats** Combat Expertise, Exotic Weapon Proficiency (spiked chain), Greater Disarm, Greater Trip, Improved Critical (spiked chain), Improved Disarm, Improved Initiative, Improved Trip, Toughness, Weapon Finesse, Weapon Focus (spiked chain)  
+**Skills** Acrobatics +23, Climb +19, Disable Device +23, Escape Artist +23, Intimidate +17, Knowledge (dungeoneering) +8, Knowledge (local) +9, Knowledge (religion) +6, Perception +16, Sleight of Hand +23, Stealth +23, Survival +13, Swim +19  
+**SQ** rogue talents (bleeding attack +7, feat, finesse rogue, improved evasion, opportunist, stand up, weapon training), trapfinding +7  
+**Combat Gear** potions of cure serious wounds (3), potions of haste (2); **Other Gear** +1 studded leather, +2 vicious spiked chain, amulet of natural armor +1, belt of incredible dexterity +2, brooch of shielding, cloak of resistance +1, ring of protection +1, thieves' tools, 1,020 gp
+
+###### Tactics
+
+**During Combat** The rogue uses trip and disarm combat maneuvers to hinder opponents before finishing them off with damaging attacks.
+
+The chain mauler is a vicious sadist whose weapon allows her the bloodiest satisfaction.
+
+##### Unseen Archer
+
+**Unseen Archer** **CR 14**  
+**XP** 38,400  
+half-elf rogue 15  
+NE Medium humanoid (elf, human)  
+**Init** +6; **Senses** low-light vision; Perception +21
+
+**Defense**  
+**AC** 22, touch 17, flat-footed 16 (+5 armor, +1 deflection, +5 Dex, +1 dodge)  
+**hp** 101 (15d8+30)  
+**Fort** +7, **Ref** +16, **Will** +7; +2 vs. enchantments  
+**Defensive Abilities** improved evasion, improved uncanny dodge, trap sense +5
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** mwk rapier +14/+9/+4 (1d6+2/18–20)  
+**Ranged** +1 shock composite longbow +19/+14/+9 (1d8+3/×3 plus 1d6 electricity)  
+**Special Attacks** sneak attack +8d6
+
+**Statistics**  
+**Str** 14, **Dex** 22, **Con** 13, **Int** 10, **Wis** 12, **Cha** 8  
+**Base Atk** +11; **CMB** +13; **CMD** 31  
+**Feats** Dodge, Improved Precise Shot, Manyshot, Mobility, Point-Blank Shot, Precise Shot, Rapid Shot, Shot on the Run, Skill Focus (Stealth), Weapon Focus (composite longbow)  
+**Skills** Acrobatics +24, Climb +20, Disguise +17, Knowledge (dungeoneering) +8, Knowledge (geography) +5, Knowledge (nature) +15, Perception +21, Ride +21, Stealth +30, Swim +10  
+**Languages** Common, Elven  
+**SQ** rogue talents (bleeding attack +8, defensive roll, fast stealth, improved evasion, rogue crawl, slippery mind, weapon training), trapfinding +7, elf blood  
+**Combat Gear** +1 human-bane arrows (5), +1 magical beast-bane arrows (5), silversheen (2); **Other Gear** +2 studded leather, +1 shock composite longbow (+2 Str) with 50 arrows, masterwork rapier, belt of incredible dexterity +2, cloak of resistance +1, efficient quiver, ring of invisibility, ring of protection +1, disguise kit, sunrods (4), 1,587 gp
+
+###### Tactics
+
+**Before Combat** The rogue uses his ring of invisibility and finds a hiding place from which he can ambush the PCs.
+
+**During Combat** The rogue uses Manyshot and Rapid Shot against his foes. If discovered, he uses his ring of invisibility again and changes location.
+
+The unseen archer strikes from concealment, planning for his target to die before it has a chance to see him.
+
+##### Mage Slayer
+
+**Mage Slayer** **CR 15**  
+**XP** 51,200  
+half-orc rogue 16  
+NE Medium humanoid (human, orc)  
+**Init** +8; **Senses** darkvision 60 ft.; Perception +20
+
+**Defense**  
+**AC** 18, touch 14, flat-footed 14 (+4 armor, +4 Dex)  
+**hp** 123 (16d8+48)  
+**Fort** +12, **Ref** +19, **Will** +13  
+**Defensive Abilities** improved evasion, improved uncanny dodge, orc ferocity, trap sense +5
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** sword of subtlety +18/+13/+8 (1d6+5/17–20)  
+**Ranged** mwk dagger +17 (1d4+4/19–20)  
+**Special Attacks** sneak attack +8d6  
+**Rogue Spell-Like Abilities** (CL 16th, concentration +16)  
+3/day-*detect magic*  
+2/day-*shield*
+
+**Statistics**  
+**Str** 18, **Dex** 18, **Con** 14, **Int** 10, **Wis** 12, **Cha** 8  
+**Base Atk** +12; **CMB** +16; **CMD** 30  
+**Feats** Critical Focus, Dazzling Display, Improved Critical (short sword), Improved Initiative, Improved Iron Will, Iron Will, Shatter Defenses, Sickening Critical, Step Up, Weapon Finesse, Weapon Focus (short sword)  
+**Skills** Acrobatics +23, Disable Device +25, Fly +20, Intimidate +20, Knowledge (arcana) +16, Perception +20, Spellcraft +16, Stealth +23  
+**Languages** Common  
+**SQ** orc blood, rogue talents (combat trick, dispelling attack [CL 16th], feat, improved evasion, major magic, minor magic, slippery mind, weapon training), trapfinding +8, weapon familiarity  
+**Combat Gear** potions of cure serious wounds (2), potion of fly, potion of invisibility, potions of resist energy (acid, cold, fire); **Other Gear** +1 studded leather, sword of subtlety, masterwork dagger, belt of incredible dexterity +2, brooch of shielding, cloak of resistance +5, masterwork thieves' tools, 1,413 gp
+
+###### Tactics
+
+**Before Combat** The rogue drinks a potion of resist energy if he expects his target to use energy attacks and uses shield on himself.
+
+**During Combat** The rogue uses Sickening Critical or Intimidate to hinder opponents so he can use Shatter Defenses to sneak attack them. If the opponent has magical protections, the rogue uses the dispelling attack rogue talent to break those defenses.
+
+The mage slayer is trained and equipped to murder arcane spellcasters. Each one has some minor magical training, either from a church or arcane study.
+
+##### Masked Lord
+
+**Masked Lord** **CR 16**  
+**XP** 76,800  
+human rogue 17  
+LN Medium humanoid (human)  
+**Init** +6; **Senses** Perception +15
+
+**Defense**  
+**AC** 27, touch 19, flat-footed 21 (+7 armor, +3 deflection, +5 Dex, +1 dodge, +1 natural)  
+**hp** 148 (17d8+68)  
+**Fort** +9, **Ref** +18, **Will** +9  
+**Defensive Abilities** improved evasion, improved uncanny dodge, trap sense +5
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** +1 shock rapier +19/+14/+9 (1d6+1/15–20 plus 1d6 electricity)  
+**Ranged** +1 shortbow +19/+14/+9 (1d6+1/x3)  
+**Special Attacks** sneak attack +9d6
+
+**Statistics**  
+**Str** 10, **Dex** 22, **Con** 14, **Int** 14, **Wis** 10, **Cha** 12  
+**Base Atk** +12; **CMB** +12; **CMD** 32  
+**Feats** Combat Expertise, Dodge, Greater Feint, Improved Critical (rapier), Improved Feint, Iron Will, Mobility, Spring Attack, Toughness, Weapon Finesse  
+**Skills** Bluff +21, Climb +8, Diplomacy +21, Disable Device +23, Disguise +21, Escape Artist +19, Intimidate +9, Knowledge (arcana, geography) +7, Knowledge (local) +22, Knowledge (nobility) +12, Perception +15, Perform (act) +8, Ride +11, Sense Motive +15, Sleight of Hand +14, Stealth +26, Use Magic Device +16  
+**Languages** Common, Dwarven, Elven  
+**SQ** rogue talents (bleeding attack +9, crippling strike, defensive roll, fast stealth, improved evasion, slippery mind, stand up, trap spotter), trapfinding +8  
+**Combat Gear** potions of cure serious wounds (2), scroll of dimension door, scroll of heal, scrolls of invisibility (2); **Other Gear** +4 shadow studded leather, +1 shock rapier, +1 shortbow with 20 arrows, amulet of natural armor +1, bag of holding (type I),belt of incredible dexterity +4, cloak of resistance +2, hat of disguise, ring of protection +3, everburning torch, masterwork thieves' tools, 1,765 gp
+
+###### Tactics
+
+**Before Combat** The rogue prefers to work from the shadows, manipulating events and people to do his bidding. If combat is needed, he always attacks from surprise, when his foes least expect it.
+
+**During Combat** The rogue prefers to move up, strike suddenly, withdraw before his foes can respond, and use his hat of disguise to change his appearance once he's out of sight. He relies on his rogue talents to protect him.
+
+The masked lord manipulates events from the shadows, using a thousand different names. He creates conspiracies and topples empires without anyone ever knowing his true identity.
+
+##### Dagger Master
+
+**Dagger Master** **CR 17**  
+**XP** 102,400  
+halfling rogue 18  
+NE Small humanoid (halfling)  
+**Init** +5; **Senses** Perception +23
+
+**Defense**  
+**AC** 27, touch 18, flat-footed 22 (+6 armor, +2 deflection, +5 Dex, +2 natural, +1 shield, +1 size)  
+**hp** 138 (18d8+54)  
+**Fort** +9, **Ref** +17, **Will** +7; +2 vs. fear  
+**Defensive Abilities** 20% displacement, improved evasion, improved uncanny dodge, trap sense +6
+
+**Offense**  
+**Speed** 20 ft.  
+**Melee** +1 wounding dagger +19/+14/+9 (1d3+1/17–20 plus 1 bleed), +1 dagger +19/+14/+9 (1d3+1/17–20) or +1 wounding dagger +21/+16/+11 (1d3+1/17–20 plus 1 bleed)  
+**Ranged** mwk dagger +21/+16/+11 (1d3/17–20)  
+**Special Attacks** sneak attack +9d6
+
+**Statistics**  
+**Str** 10, **Dex** 20, **Con** 14, **Int** 14, **Wis** 10, **Cha** 10  
+**Base Atk** +13; **CMB** +12; **CMD** 29  
+**Feats** Combat Expertise, Critical Focus, Greater Feint, Greater Two-Weapon Fighting, Improved Critical (dagger), Improved Feint, Improved Two-Weapon Fighting, Quick Draw, Two-Weapon Defense, Two-Weapon Fighting, Weapon Finesse, Weapon Focus (dagger)  
+**Skills** Acrobatics +28 (+24 when jumping), Bluff +21, Climb +23, Diplomacy +12, Disable Device +28, Escape Artist +26, Intimidate +12, Knowledge (local) +14, Perception +23, Sleight of Hand +26, Stealth +30, Swim +12  
+**Languages** Common, Halfling  
+**SQ** rogue talents (bleeding attack +9, combat trick, crippling strike, defensive roll, feat, finesse rogue, improved evasion, slow reactions, surprise attack), trapfinding +9  
+**Gear** +4 leather armor, +1 dagger, +1 wounding dagger, daggers (4), masterwork daggers (4), amulet of natural armor +2, boots of speed, cloak of minor displacement, dust of appearance, ring of protection +2, salve of slipperiness, masterwork thieves' tools, 1,770 gp
+
+###### Tactics
+
+**During Combat** The rogue uses his boots of speed and enters melee, trying to kill one opponent as quickly as possible before moving to another. In ranged combat, he uses Quick Draw to draw and throw multiple daggers in 1 round.
+
+The dagger master has perfected the technique of killing with a small blade.
+
+##### Death Whisperer
+
+**Death Whisperer** **CR 18**  
+**XP** 153,600  
+human rogue 19  
+LE Medium humanoid (human)  
+**Init** +10; **Senses** Perception +23
+
+**Defense**  
+**AC** 28, touch 18, flat-footed 22 (+6 armor, +2 deflection, +5 Dex, +1 dodge, +2 natural, +2 shield)  
+**hp** 184 (19d8+95)  
+**Fort** +12, **Ref** +20, **Will** +12  
+**Defensive Abilities** improved evasion, improved uncanny dodge, trap sense +6
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** rapier of puncturing +23/+18/+13 (1d6+4/15–20 plus 1 bleed)  
+**Ranged** mwk dagger +21 (1d4+2/19–20)  
+**Special Attacks** sneak attack +10d6
+
+**Statistics**  
+**Str** 14, **Dex** 22, **Con** 16, **Int** 10, **Wis** 12, **Cha** 8  
+**Base Atk** +14; **CMB** +16; **CMD** 35  
+**Feats** Critical Focus, Dodge, Improved Critical (rapier), Improved Initiative, Improved Vital Strike, Iron Will, Lightning Stance, Mobility, Spring Attack, Staggering Critical, Toughness, Vital Strike, Weapon Finesse, Weapon Focus (rapier), Wind Stance  
+**Skills** Acrobatics +28, Bluff +21, Climb +24, Disable Device +39, Escape Artist +28, Perception +23, Sense Motive +23, Stealth +28, Swim +24  
+**Languages** Common  
+**SQ** rogue talents (bleeding attack +10, combat trick, defensive roll, feat, finesse rogue, improved evasion, rogue crawl, slippery mind, weapon training), trapfinding +9  
+**Combat Gear** potions of cure serious wounds (2), potion of fly, potions of haste (2), potions of invisibility (3); **Other Gear** +3  shadow studded leather, rapier of puncturing, masterwork dagger, amulet of natural armor +2, belt of incredible dexterity +4, cloak of resistance +3, ring of force shield, ring of protection +2, masterwork dagger (4), masterwork rapier, masterwork thieves' tools, 3,977 gp
+
+###### Tactics
+
+**During Combat** The rogue uses Spring Attack and Lightning Stance to reach opponents, and uses his rapier of puncturing to make sneak attacks.
+
+The death whisperer ends lives with a quiet sigh, freeing a last breath and a soul with one strike.
+
+##### Blade Lord
+
+**Blade Lord** **CR 19**  
+**XP** 204,800  
+elf rogue 20  
+NE Medium humanoid (elf)  
+**Init** +6; **Senses** low-light vision; Perception +25
+
+**Defense**  
+**AC** 30, touch 20, flat-footed 23 (+8 armor, +3 deflection, +6 Dex, +1 dodge, +1 natural, +1 shield)  
+**hp** 173 (20d8+80)  
+**Fort** +10, **Ref** +20, **Will** +8; +2 vs. enchantments  
+**Defensive Abilities** improved evasion, improved uncanny dodge, trap sense +6; **Immune** sleep
+
+**Offense**  
+**Speed** 30 ft.  
+**Melee** +2 brilliant energy longsword +19/+14/+9 (1d8+5/19–20), +1 frost short sword +20/+15/+10 (1d6+4/19–20 plus 1d6 cold) or +2 brilliant energy longsword +21/+16/+11 (1d8+5/19–20) or +1 keen rapier +22/+17/+12 (1d6+4/15–20) or +1 frost short sword +22/+17/+12 (1d6+4/19–20 plus 1d6 cold)  
+**Special Attacks** master strike (DC 23), sneak attack +10d6
+
+**Statistics**  
+**Str** 16, **Dex** 23, **Con** 14, **Int** 16, **Wis** 10, **Cha** 8  
+**Base Atk** +15; **CMB** +18; **CMD** 38  
+**Feats** Combat Expertise, Dodge, Greater Disarm, Greater Two-Weapon Fighting, Improved Disarm, Improved Two-Weapon Fighting, Mobility, Spring Attack, Toughness, Two-Weapon Defense, Two-Weapon Fighting, Weapon Finesse, Weapon Focus (longsword), Whirlwind Attack  
+**Skills** Acrobatics +29, Climb +26, Diplomacy +22, Disable Device +31, Disguise +22, Escape Artist +29, Intimidate +22, Knowledge (local) +26, Perception +25, Sense Motive +23, Stealth +29  
+**SQ** elven magic, rogue talents (bleeding attack +10, combat trick, crippling strike, fast stealth, feat, finesse rogue, improved evasion, slippery mind, surprise attack, weapon training), trapfinding +10, weapon familiarity  
+**Combat Gear** potions of cure serious wounds (3), potions of heroism (2), potions of invisibility (3); **Other Gear** +4 chain shirt, +2 brilliant energy longsword, +1 frost short sword, +1 keen rapier, amulet of natural armor +1, belt of physical perfection +2, cloak of resistance +2, headband of vast intelligence +2, ring of protection +3, masterwork thieves' tools, 4,055 gp
+
+###### Tactics
+
+**During Combat** The rogue uses Whirlwind Attack if engaging multiple foes, otherwise focusing all attacks with her longsword against a target whose defenses the weapon easily ignores.
+
+The blade lord has attained mastery with swords by forsaking all other weapons.

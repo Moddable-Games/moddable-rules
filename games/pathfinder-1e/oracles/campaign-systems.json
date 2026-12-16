@@ -1,0 +1,121 @@
+{
+  "name": "Pathfinder 1e: Campaign System Tables",
+  "usage_note": "Roll tables from Ultimate Campaign's campaign systems: contacts, exploration, honor, investment, lineage, relationships, reputation and the rest.",
+  "game": "pathfinder-1e",
+  "licence": "OGL 1.0a",
+  "attribution": "Pathfinder Roleplaying Game Ultimate Campaign, copyright 2013, Paizo Publishing, LLC. Open Game Content under OGL 1.0a; see the hub's Open Game License appendix.",
+  "tables": [
+    {
+      "id": "random-encounters",
+      "name": "Random Encounters",
+      "section": "Exploration > Random Encounters > d%",
+      "roll_type": "d%",
+      "page": "campaign-contacts-exploration",
+      "entries": [
+        {
+          "min": 1,
+          "max": 50,
+          "result": "No encounter"
+        },
+        {
+          "min": 51,
+          "max": 60,
+          "result": "Hazard"
+        },
+        {
+          "min": 61,
+          "max": 100,
+          "result": "Monster"
+        }
+      ]
+    },
+    {
+      "id": "random-map-generation",
+      "name": "Random Map Generation",
+      "section": "Exploration > Random Map Generation",
+      "roll_type": "d20",
+      "page": "campaign-contacts-exploration",
+      "entries": [
+        {
+          "min": 1,
+          "max": 3,
+          "result": "Forest"
+        },
+        {
+          "min": 4,
+          "max": 6,
+          "result": "Hill"
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "result": "Marsh"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "result": "Mountain"
+        },
+        {
+          "min": 11,
+          "max": 13,
+          "result": "Plain"
+        },
+        {
+          "min": 14,
+          "max": 14,
+          "result": "Settlement"
+        },
+        {
+          "min": 15,
+          "max": 16,
+          "result": "Water"
+        },
+        {
+          "min": 17,
+          "max": 20,
+          "result": "As previous terrain type"
+        }
+      ]
+    },
+    {
+      "id": "random-map-generation-2",
+      "name": "Random Map Generation",
+      "section": "Exploration > Random Map Generation",
+      "roll_type": "d20",
+      "page": "campaign-contacts-exploration",
+      "entries": [
+        {
+          "min": 1,
+          "max": 3,
+          "result": "Difficult"
+        },
+        {
+          "min": 4,
+          "max": 6,
+          "result": "Feature"
+        },
+        {
+          "min": 7,
+          "max": 10,
+          "result": "Hunting Ground"
+        },
+        {
+          "min": 11,
+          "max": 12,
+          "result": "Resource"
+        },
+        {
+          "min": 13,
+          "max": 14,
+          "result": "Secret"
+        },
+        {
+          "min": 15,
+          "max": 20,
+          "result": "Standard"
+        }
+      ]
+    }
+  ]
+}

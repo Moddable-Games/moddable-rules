@@ -2,7 +2,7 @@
   "label": "Pathfinder 1e (PFSRD)",
   "version": "2",
   "dataPath": "games/pathfinder-1e/data/",
-  "rulesUrl": "dist/pathfinder-1e/",
+  "rulesUrl": "pathfinder-1e/",
   "categories": [
     {
       "id": "spells",
@@ -24,11 +24,11 @@
         "title": "name",
         "meta": [
           "Level {min_level} {school}",
-          "{casting_time} \u00b7 {range} \u00b7 {duration}"
+          "{casting_time} · {range} · {duration}"
         ],
         "description": "short_description"
       },
-      "linkPath": "rules/spells/"
+      "linkPath": "rules/{page}/#{anchor}"
     },
     {
       "id": "monsters",
@@ -50,11 +50,11 @@
         "title": "name",
         "meta": [
           "{size} {creature_type}, {alignment}",
-          "AC {ac} \u00b7 HP {hp} \u00b7 CR {cr}"
+          "AC {ac} · HP {hp} · CR {cr}"
         ],
-        "description": null
+        "description": "description"
       },
-      "linkPath": "rules/bestiary/"
+      "linkPath": "rules/{page}/#{anchor}"
     },
     {
       "id": "classes",
@@ -70,7 +70,7 @@
       "cardFields": {
         "title": "name",
         "meta": [
-          "Hit Die: d{hit_die} \u00b7 BAB: {bab_progression} \u00b7 Skills: {skill_ranks_per_level}/lvl"
+          "Hit Die: d{hit_die} · BAB: {bab_progression} · Skills: {skill_ranks_per_level}/lvl"
         ],
         "description": null
       },
@@ -98,7 +98,7 @@
         ],
         "description": "benefit"
       },
-      "linkPath": null
+      "linkPath": "rules/{page}/#{anchor}"
     },
     {
       "id": "equipment",
@@ -126,6 +126,33 @@
       "linkPath": null
     },
     {
+      "id": "magic-items",
+      "label": "Magic Items",
+      "file": "magic-items.json",
+      "color": "#8e44ad",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category",
+        "slot",
+        "aura"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{slot} · {aura}",
+          "CL {cl} · {price}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
       "id": "races",
       "label": "Races",
       "file": "races.json",
@@ -134,14 +161,41 @@
       "arrayKey": null,
       "displayField": "name",
       "searchFields": [
-        "name"
+        "name",
+        "category"
       ],
       "cardFields": {
         "title": "name",
-        "meta": [],
+        "meta": [
+          "{category} race · {source}"
+        ],
         "description": "description"
       },
-      "linkPath": "rules/races/"
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "racial-traits",
+      "label": "Racial Traits",
+      "file": "racial-traits.json",
+      "color": "#229954",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category} · {source}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
     },
     {
       "id": "conditions",
@@ -160,6 +214,59 @@
         "description": "description"
       },
       "linkPath": "rules/glossary-conditions/"
+    },
+    {
+      "id": "traps",
+      "label": "Traps",
+      "file": "traps.json",
+      "color": "#5d6d7e",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "trap_type",
+        "trigger"
+      ],
+      "tag": {
+        "field": "cr",
+        "prefix": "CR "
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{trap_type} · Perception {perception} · Disable Device {disable_device}",
+          "Trigger {trigger} · Reset {reset}"
+        ],
+        "description": "effect"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "afflictions",
+      "label": "Afflictions",
+      "file": "afflictions.json",
+      "color": "#6c3483",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category",
+        "contracted"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{contracted} · {save}",
+          "{frequency} · Cure {cure}"
+        ],
+        "description": "effect"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
     },
     {
       "id": "skills",
@@ -185,6 +292,394 @@
         "description": "description"
       },
       "linkPath": "rules/skills/"
+    },
+    {
+      "id": "magic-item-generation",
+      "label": "Magic Item Generation",
+      "file": "../oracles/magic-item-generation.json",
+      "color": "#8e44ad",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
+    },
+    {
+      "id": "treasure-generator",
+      "label": "Treasure Generator",
+      "file": "../oracles/treasure-generator.json",
+      "color": "#b7950b",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
+    },
+    {
+      "id": "traits",
+      "label": "Traits",
+      "file": "traits.json",
+      "color": "#a04000",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "kingdom-buildings",
+      "label": "Kingdom Buildings",
+      "file": "kingdom-buildings.json",
+      "color": "#1e8449",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name"
+      ],
+      "tag": {
+        "field": "bp",
+        "prefix": "BP "
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{lot} lot(s) · {kingdom}",
+          "{settlement}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "armies",
+      "label": "Armies",
+      "file": "armies.json",
+      "color": "#922b21",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "creature_type"
+      ],
+      "tag": {
+        "field": "acr",
+        "prefix": "ACR "
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{size} {creature_type} · {alignment}",
+          "HP {hp} · DV {dv} · OM {om}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "downtime-resources",
+      "label": "Downtime Resources",
+      "file": "downtime-resources.json",
+      "color": "#7d6608",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{earnings}",
+          "{create} · {time}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "background-generator",
+      "label": "Background Generator",
+      "file": "../oracles/background-generator.json",
+      "color": "#a04000",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
+    },
+    {
+      "id": "downtime-events",
+      "label": "Downtime Events",
+      "file": "../oracles/downtime-events.json",
+      "color": "#7d6608",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
+    },
+    {
+      "id": "kingdoms-and-war",
+      "label": "Kingdom and Mass Combat Tables",
+      "file": "../oracles/kingdoms-and-war.json",
+      "color": "#1e8449",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
+    },
+    {
+      "id": "campaign-systems",
+      "label": "Campaign System Tables",
+      "file": "../oracles/campaign-systems.json",
+      "color": "#5b2c6f",
+      "dataType": "oracle",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "searchFields": [
+        "result"
+      ],
+      "cardFields": {
+        "title": "result",
+        "meta": [
+          "{_tableName} · Roll: {min}–{max}"
+        ]
+      },
+      "linkPath": null
+    },
+    {
+      "id": "archetypes",
+      "label": "Archetypes",
+      "file": "archetypes.json",
+      "color": "#2471a3",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category} archetype · {source}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "settlements",
+      "label": "Settlements",
+      "file": "settlements.json",
+      "color": "#7d6608",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "settlement_type",
+        "qualities"
+      ],
+      "tag": {
+        "field": "settlement_type"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{alignment} {settlement_type} · {government}",
+          "Population {population}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "haunts",
+      "label": "Haunts",
+      "file": "haunts.json",
+      "color": "#5b2c6f",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name"
+      ],
+      "tag": {
+        "field": "cr",
+        "prefix": "CR "
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "CR {cr} · {alignment}",
+          "{trigger} · {reset}"
+        ],
+        "description": "effect"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "technology",
+      "label": "Technology",
+      "file": "technology.json",
+      "color": "#1f618d",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category",
+        "slot"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category} · {price}",
+          "{weight}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "vehicles",
+      "label": "Vehicles",
+      "file": "vehicles.json",
+      "color": "#6e2c00",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "vehicle_type",
+        "propulsion"
+      ],
+      "tag": {
+        "field": "vehicle_type"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{size} {vehicle_type} vehicle · {cost}",
+          "AC {ac} · hp {hp} · speed {maximum_speed}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "mythic-path-abilities",
+      "label": "Mythic Path Abilities",
+      "file": "mythic-path-abilities.json",
+      "color": "#7d3c98",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category",
+        "description"
+      ],
+      "tag": {
+        "field": "category"
+      },
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category} path ability"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "mythic-spells",
+      "label": "Mythic Spells",
+      "file": "mythic-spells.json",
+      "color": "#5b2c6f",
+      "dataType": "entity",
+      "arrayKey": null,
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "spell_source",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "Augments {spell_source}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
     }
   ],
   "chargen": {

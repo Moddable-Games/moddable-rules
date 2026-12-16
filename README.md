@@ -222,6 +222,48 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 ## Changelog
 
+#### 2026-12-16
+- Social previews fixed for every sub-page: rules pages and component games named a /variants/ URL and an image that did not exist; they now give their own URL and fall back to the hub's image. Hub titles no longer carry a literal <br> in their meta tags
+- New RPG hub: System Reference Document 3.5 (OGL 1.0a), all 86 files of the 2003 SRD as 86 pages: core rules, spells, magic items, monsters, psionics, epic and divine rules. Data for tools: 605 spells, 387 feats, 534 monster stat blocks, 286 psionic powers and 37 conditions
+- The Product Identity check can exempt a hub's legal page and the copyright notice the licence requires word for word
+- Fate Condensed and Fate Accelerated gain their social preview images
+- Forged in the Dark gets a logo of its own (it shared Knave's); its hub, and the two Fate hubs, link each data and oracle file
+- New RPG hubs: Fate Condensed (9 pages) and Fate Accelerated (11 pages), transcribed from Evil Hat's official CC BY SRD files. Data for tools: Condensed's 19 skills and ladder; Accelerated's six approaches, ladder and four ready-to-play example characters
+- Page headers keep their buttons on one line when a page title is long: the title now truncates instead
+- New RPG hub: Forged in the Dark, the Blades in the Dark system reference document (CC BY 3.0), transcribed from the publisher's own SRD pages: 33 rules pages covering the core system, characters and crews, the score, downtime and the supernatural. Data for tools: the twelve actions with their attributes, sample special abilities, crew upgrades and claims, downtime activities, entanglements, trauma conditions and vices, plus oracle tables for every roll's results and the entanglement tables by heat
+- Quoted examples in RPG rules (worked examples, designer notes) are now set off by an accent rule instead of running into the next paragraph
+- Pathfinder 1e's NPC Codex leaves out the named sample characters attached to its stat blocks (personal names, backstories, combat and roleplaying notes), and Ultimate Equipment's Horns of Naraga become the Horns of the Undead Tyrant: Paizo declares characters' proper names Product Identity. Every stat block stays
+- Pathfinder 1e's class data grows from the 11 core classes to 31: the base, alternate and hybrid classes of the Advanced Player's Guide, Ultimate Combat, Ultimate Magic and the Advanced Class Guide, each with hit die, skill ranks, save and base attack progressions read from its own progression table and a link to its page. The swashbuckler is left out because its source table has lost its column labels
+- Pathfinder 1e gains the Advanced Class Guide: the ten hybrid classes (arcanist, bloodrager, brawler, hunter, investigator, shaman, skald, slayer, swashbuckler, warpriest), class options and archetypes for 29 classes, feats, spells, gear and magic items, and its class design guidance, over 25 pages. The source ships this book only as a database, so a new exporter rebuilds its entries; it reproduces seven other books' published files exactly
+- The contents sidebar no longer runs off the left edge of windows between 1280 and 1340px wide: it now appears from 1380px, where it fits beside the page
+- On windows too narrow for the contents sidebar (including phones), a floating button in the bottom-right corner opens the same section list as a dialog
+
+#### 2026-12-15
+- Pathfinder 1e gains the Core Rulebook's Magic Items chapter (five pages, every item as a stat block), the sample traps, and the sample curses, diseases and poisons, all of which were missing
+- Pathfinder 1e gains Ultimate Campaign: downtime, kingdom building, mass combat, character backgrounds and the background generator, traits and drawbacks, and the campaign systems, over sixteen pages
+- New Pathfinder data: magic items, traps, afflictions, traits, kingdom buildings, armies and downtime resources, each record linked to its entry on the page. New roll tables in oracle format: magic item generation, the background generator, downtime events, kingdom and campaign tables, each checked to cover its die with no gaps
+- Pathfinder 1e gains the Advanced Player's Guide: the six new base classes and the antipaladin, eight prestige classes, new options and archetypes for every core class, races, feats, equipment, magic items, hero points and traits, over nineteen pages
+- Pathfinder 1e gains Mythic Adventures over 17 pages: mythic heroes and the six paths, mythic feats and spells, running a mythic game, mythic monsters with 47 stat blocks, and mythic items, artifacts and legendary items. mythic-path-abilities.json and mythic-spells.json are new
+- Pathfinder 1e gains Ultimate Equipment over 28 pages: arms and armor, adventuring gear, alchemy, magic arms and armor, rings, rods, staves, wondrous items by slot, artifacts, cursed and intelligent items, and the treasure generator, whose 68 roll tables are a new oracle file. Roll tables note where the printed ranges skip or overlap a number
+- Stat blocks lose a "descriptor" placeholder label the source data left on 13 earlier pages, and construction costs fused to their requirements are split back apart. Source tables that stack two header rows now render as separate tables
+- Pathfinder 1e gains Ultimate Magic: the magus, class options and archetypes for fourteen spellcasting and hybrid classes, feats, spells, spellblights, spell duels, construct modifications, binding outsiders, spellbooks, spell design, new familiars and the words of power system, over nineteen pages
+- Pathfinder 1e gains Ultimate Combat: the gunslinger, ninja and samurai, class options and archetypes for fifteen classes, feats, spells, eastern, gladiator, primitive and firearm arms, duels, performance combat, siege engines, four variant rule systems and vehicles, over twenty pages. vehicles.json is new
+- Pathfinder 1e gains Bestiary 2, 3 and 4: 856 creatures as full stat blocks over 30 pages, plus each book's construct building costs and its poisons and diseases. monsters.json now holds every creature, NPC and AI on the hub
+- Pathfinder 1e gains the Monster Codex: twenty monster races (boggards to vampires), each with new rules, example stat blocks and encounters, and the appendix on modifying monsters
+- Pathfinder 1e gains the NPC Codex: 310 ready-made NPCs as full stat blocks, twenty per core class from 1st to 20th level plus the NPC and prestige classes, over fifteen pages
+- Pathfinder 1e gains the Technology Guide: technological weapons, armor, pharmaceuticals, cybertech, gear, hazards, AIs, artifacts, feats, spells, archetypes and the technomancer, over nine pages. technology.json is new
+- Every core Bestiary creature now has its full stat block on the site (eleven pages, A to Z), with dragon and elemental family entries, and monsters.json links each to it. The data was regenerated from the source: it gains 18 missing entries (Will-o'-Wisp, the familiars, the half-celestial and half-fiend) and corrections such as the aasimar's *daylight*, which is 1/day, not at will
+- Pathfinder 1e gains the Game Mastery Guide: chases, disasters, drugs, ship combat, haunts, hazards, NPC boons, planar adventures, sanity and settlements, and a two-page NPC gallery of full stat blocks. settlements.json and haunts.json are new
+- Class features and hexes on the Advanced Player's Guide pages no longer show a raw "Ability types" line; each now starts with its (Ex), (Su) or (Sp) tag
+- Pathfinder 1e gains the Advanced Race Guide: a page for each of its 37 races, the race builder, age, height and weight tables, and its feats, spells and equipment. races.json now covers every race, and racial-traits.json is new
+- Every Pathfinder spell now has a full-text entry (stat block and description) on per-book spell pages, and spells.json links each one to it. Before, the site listed core spells by level with no spell text at all
+- Tables the source marks up wrongly now render correctly: a missing caption, a header outside its cell (Ultimate Campaign's NPC Trust), a row whose first cell had lost its name (Workstation), and sidebars boxed in one-cell tables
+- Pathfinder's spells and feats data now span both books. The core feats were regenerated: two were missing, the benefit of thirty had been cut off after its first paragraph, and every feat now carries its flavour line, Normal and Special
+- Pathfinder pages and data are transcribed by a script from the PSRD-Data source, not retyped
+- Open Game License compliance: Pathfinder 1e carries the full licence, Paizo's Product Identity declaration and every Section 15 notice; LICENSE.md no longer claims OGL content is CC BY-SA; a CI check keeps Paizo's deities and places out of the content
+- Links into the RPG rulebooks from the engine's compendium used a /dist/ path that no longer exists, as did every game page's og:url
+- bump.sh no longer overwrites each game card's version on the homepage with the site version
+
 #### 2026-12-07
 - PDFs publish only the games changed since the release was last brought up to date, one file at a time with retries. Uploading all 584 on every push hit GitHub's rate limit, and the failed runs had left 16 families' PDFs missing from the downloads
 - Every game for three or more seats, and the two-player stars, says which way round each seat sees the board (`render.seatTurns`): quarter turns round the four-player boards, thirds round Yalta, sixths round the Stern-Halma star, half turns between teams

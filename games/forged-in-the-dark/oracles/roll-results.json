@@ -1,0 +1,339 @@
+{
+  "name": "Forged in the Dark: Roll Results",
+  "usage_note": "What each result of the game's rolls means: action rolls by position, fortune, engagement, incarceration, crafting and downtime rolls.",
+  "game": "forged-in-the-dark",
+  "licence": "CC BY 3.0",
+  "attribution": "This work is based on Blades in the Dark (found at http://www.bladesinthedark.com/), product of One Seven Design, developed and authored by John Harper, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/).",
+  "tables": [
+    {
+      "id": "action-controlled",
+      "name": "Action Roll: Controlled",
+      "section": "Action roll from a controlled position",
+      "roll_type": "dice pool: roll the dice and read the highest; two or more 6s are a critical. With zero dice, roll 2d6 and take the lowest (no critical).",
+      "page": "action-roll",
+      "entries": [
+        {
+          "min": 6,
+          "max": 6,
+          "critical": true,
+          "result": "You do it with **increased effect**."
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "critical": false,
+          "result": "You do it."
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "critical": false,
+          "result": "You hesitate. Withdraw and try a different approach, or else do it with a minor consequence: a minor **complication** occurs, you have **reduced effect**, you suffer **lesser harm**, you end up in a **risky** position."
+        },
+        {
+          "min": 1,
+          "max": 3,
+          "critical": false,
+          "result": "You falter. Press on by seizing a **risky** opportunity, or withdraw and try a different approach."
+        }
+      ]
+    },
+    {
+      "id": "action-risky",
+      "name": "Action Roll: Risky",
+      "section": "Action roll from a risky position",
+      "roll_type": "dice pool: roll the dice and read the highest; two or more 6s are a critical. With zero dice, roll 2d6 and take the lowest (no critical).",
+      "page": "action-roll",
+      "entries": [
+        {
+          "min": 6,
+          "max": 6,
+          "critical": true,
+          "result": "You do it with **increased effect**."
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "critical": false,
+          "result": "You do it."
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "critical": false,
+          "result": "You do it, but there’s a consequence: you suffer **harm**, a **complication** occurs, you have **reduced effect**, you end up in a **desperate** position."
+        },
+        {
+          "min": 1,
+          "max": 3,
+          "critical": false,
+          "result": "Things go badly. You suffer **harm**, a **complication** occurs, you end up in a **desperate** position, you **lose this opportunity**."
+        }
+      ]
+    },
+    {
+      "id": "action-desperate",
+      "name": "Action Roll: Desperate",
+      "section": "Action roll from a desperate position",
+      "roll_type": "dice pool: roll the dice and read the highest; two or more 6s are a critical. With zero dice, roll 2d6 and take the lowest (no critical).",
+      "page": "action-roll",
+      "entries": [
+        {
+          "min": 6,
+          "max": 6,
+          "critical": true,
+          "result": "You do it with **increased effect**."
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "critical": false,
+          "result": "You do it."
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "critical": false,
+          "result": "You do it, but there’s a consequence: you suffer **severe harm**, a **serious complication** occurs, you have **reduced effect**."
+        },
+        {
+          "min": 1,
+          "max": 3,
+          "critical": false,
+          "result": "It’s the worst outcome. You suffer **severe harm**, a **serious complication** occurs, you **lose this opportunity** for action."
+        }
+      ]
+    },
+    {
+      "id": "fortune",
+      "name": "Fortune Roll",
+      "section": "Fortune roll: 1d per trait rating",
+      "roll_type": "dice pool: roll the dice and read the highest; two or more 6s are a critical. With zero dice, roll 2d6 and take the lowest (no critical).",
+      "page": "fortune-roll",
+      "entries": [
+        {
+          "min": 6,
+          "max": 6,
+          "critical": true,
+          "result": "Exceptional result / Great, extreme effect."
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "critical": false,
+          "result": "Good result / Standard, full effect."
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "critical": false,
+          "result": "Mixed result / Limited, partial effect."
+        },
+        {
+          "min": 1,
+          "max": 3,
+          "critical": false,
+          "result": "Bad result / Poor, little effect."
+        }
+      ]
+    },
+    {
+      "id": "engagement",
+      "name": "Engagement Roll",
+      "section": "Engagement roll: 1d for sheer luck, plus or minus 1d per major advantage or disadvantage",
+      "roll_type": "dice pool: roll the dice and read the highest; two or more 6s are a critical. With zero dice, roll 2d6 and take the lowest (no critical).",
+      "page": "planning-engagement",
+      "entries": [
+        {
+          "min": 6,
+          "max": 6,
+          "critical": true,
+          "result": "Exceptional result. *You’ve already overcome the first obstacle and you’re in a controlled position for what’s next.*"
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "critical": false,
+          "result": "Good result. *You’re in a controlled position when the action starts.*"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "critical": false,
+          "result": "Mixed result. *You’re in a risky position when the action starts.*"
+        },
+        {
+          "min": 1,
+          "max": 3,
+          "critical": false,
+          "result": "Bad result. *You’re in a desperate position when the action starts.*"
+        }
+      ]
+    },
+    {
+      "id": "incarceration",
+      "name": "Incarceration Roll",
+      "section": "Incarceration roll: the crew's Tier as the dice pool",
+      "roll_type": "dice pool: roll the dice and read the highest; two or more 6s are a critical. With zero dice, roll 2d6 and take the lowest (no critical).",
+      "page": "heat",
+      "entries": [
+        {
+          "min": 6,
+          "max": 6,
+          "critical": true,
+          "result": "You make a name for yourself inside. You gain **+3** **rep** for your crew, **1 prison claim** and **+1 faction status** with a faction that you assisted while you served your time."
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "critical": false,
+          "result": "You do your time well. Your crew gains **1 prison claim** and **+1 faction status** with a faction that you assisted while you served your time."
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "critical": false,
+          "result": "You keep your head down and do your time without incident."
+        },
+        {
+          "min": 1,
+          "max": 3,
+          "critical": false,
+          "result": "It’s horrific. You suffer a level of **trauma** from the experience."
+        }
+      ]
+    },
+    {
+      "id": "acquire-asset",
+      "name": "Acquire Asset",
+      "section": "Roll the crew's Tier; the result is the asset's quality",
+      "roll_type": "dice pool: roll the dice and read the highest; two or more 6s are a critical. With zero dice, roll 2d6 and take the lowest (no critical).",
+      "page": "downtime-activities-play",
+      "entries": [
+        {
+          "min": 6,
+          "max": 6,
+          "critical": true,
+          "result": "Tier +2."
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "critical": false,
+          "result": "Tier +1."
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "critical": false,
+          "result": "Tier."
+        },
+        {
+          "min": 1,
+          "max": 3,
+          "critical": false,
+          "result": "Tier -1."
+        }
+      ]
+    },
+    {
+      "id": "long-term-project",
+      "name": "Long-Term Project",
+      "section": "Segments to mark on the project's clock",
+      "roll_type": "dice pool: roll the dice and read the highest; two or more 6s are a critical. With zero dice, roll 2d6 and take the lowest (no critical).",
+      "page": "downtime-activities-play",
+      "entries": [
+        {
+          "min": 6,
+          "max": 6,
+          "critical": true,
+          "result": "Five ticks."
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "critical": false,
+          "result": "Three ticks."
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "critical": false,
+          "result": "Two ticks."
+        },
+        {
+          "min": 1,
+          "max": 3,
+          "critical": false,
+          "result": "One tick."
+        }
+      ]
+    },
+    {
+      "id": "reduce-heat",
+      "name": "Reduce Heat",
+      "section": "Heat cleared by the action roll",
+      "roll_type": "dice pool: roll the dice and read the highest; two or more 6s are a critical. With zero dice, roll 2d6 and take the lowest (no critical).",
+      "page": "downtime-activities-play",
+      "entries": [
+        {
+          "min": 6,
+          "max": 6,
+          "critical": true,
+          "result": "Clear five **heat**."
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "critical": false,
+          "result": "Clear three **heat**."
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "critical": false,
+          "result": "Clear two **heat**."
+        },
+        {
+          "min": 1,
+          "max": 3,
+          "critical": false,
+          "result": "Clear one **heat**."
+        }
+      ]
+    },
+    {
+      "id": "crafting",
+      "name": "Crafting Roll",
+      "section": "Crafting roll: 1d per Tinker action dot; the result is the item's quality",
+      "roll_type": "dice pool: roll the dice and read the highest; two or more 6s are a critical. With zero dice, roll 2d6 and take the lowest (no critical).",
+      "page": "crafting",
+      "entries": [
+        {
+          "min": 6,
+          "max": 6,
+          "critical": true,
+          "result": "Quality level is Tier +2."
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "critical": false,
+          "result": "Quality level is Tier +1."
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "critical": false,
+          "result": "Quality level is equal to Tier."
+        },
+        {
+          "min": 1,
+          "max": 3,
+          "critical": false,
+          "result": "Quality level is Tier -1."
+        }
+      ]
+    }
+  ]
+}

@@ -22,10 +22,12 @@ echo "$NEW" > "$VERSION_FILE"
 # Update query strings in index.html
 sed -i '' "s/\?v=[0-9]*\.[0-9]*\.[0-9]*/\?v=${NEW}/g" index.html
 
-# Update footer version display
-sed -i '' "s/v[0-9]*\.[0-9]*\.[0-9]*<\/span>/v${NEW}<\/span>/g" index.html
-sed -i '' "s/v[0-9]*\.[0-9]*\.[0-9]*<\/span>/v${NEW}<\/span>/g" api/index.html
-sed -i '' "s/v[0-9]*\.[0-9]*\.[0-9]*<\/span>/v${NEW}<\/span>/g" diagrams/index.html
+# Update footer version display. Only the footer's own span: each game card
+# on the homepage carries its game's version in a span of its own.
+FOOTER_SED="s/<span class=\"footer-version\">v[0-9]*\.[0-9]*\.[0-9]*<\/span>/<span class=\"footer-version\">v${NEW}<\/span>/"
+for page in index.html api/index.html diagrams/index.html; do
+  sed -i '' "$FOOTER_SED" "$page"
+done
 
 # Game shell templates use {{version}} placeholders resolved at build time
 # from each game's frontmatter — no literal version strings to update here.

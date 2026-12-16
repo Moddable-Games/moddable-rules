@@ -1,0 +1,432 @@
+{
+  "Basics": {
+    "slug": "the-basics",
+    "git_blob": "391d8507ab3a7991391af26b00e1e8f776f55249",
+    "sha256": "5199d1f1de04b9b84f48e8d6060235dd2ab33ada0271a9a58205e6c99b1f9297"
+  },
+  "Races": {
+    "slug": "races",
+    "git_blob": "26ae504aaa4c572d555cd9c470f7a7fdcf73b885",
+    "sha256": "8778ab84a9bfaba25d17058cc1317e52c585647fc282317a9d06a2d02b8a4aab"
+  },
+  "ClassesI": {
+    "slug": "classes-i",
+    "git_blob": "b8471fde871e1b35631f08c5c2f8c24d0b094f66",
+    "sha256": "6b98a9a173b00951f0614002680f3cee7ccfdb127f73abdc3ef12dd18f4de539"
+  },
+  "ClassesII": {
+    "slug": "classes-ii",
+    "git_blob": "e96f0681886437d3e6926595e19b0d59934cb988",
+    "sha256": "798f0cda84359b35bae8159a3718a112aaac7e6de6618c2f3911d1fdfc6452f4"
+  },
+  "SkillsI": {
+    "slug": "skills-i",
+    "git_blob": "8a6fce6c470a674a2f626b10888efcfb4bc48668",
+    "sha256": "afb6c11a7625589ea1139f9c6601b84929b27e58448fe7b7375a38df18823936"
+  },
+  "SkillsII": {
+    "slug": "skills-ii",
+    "git_blob": "0f6d44c962aaeeb98e687b6a3301fe677a1348df",
+    "sha256": "c6b44d47334b1c9eae2112301f2f3f001a867aa87b57b523b3b8ee0424c81a7e"
+  },
+  "Feats": {
+    "slug": "feats",
+    "git_blob": "3f14f5ac56327c047d7bf15cf09b5a65e14d193e",
+    "sha256": "e6089581f16d1fcfe0fa1f6f61f19378b3c2cd701b8d86931b8aac26adc4f6a6"
+  },
+  "Description": {
+    "slug": "description",
+    "git_blob": "ff00a90fbb2a85599e65d020f94bffc677caed1c",
+    "sha256": "0655fa74a49b691d61ae0f0368974c8addadf31f8818f6a993a086822b3292c9"
+  },
+  "Equipment": {
+    "slug": "equipment",
+    "git_blob": "abc6289f50f9dbc758995850355c091b7bc55b9e",
+    "sha256": "8fdd7eea6eb6dc61fb73041e7ea5d769c06d71385475d5d0ab3a96e7610f0a0c"
+  },
+  "SpecialMaterials": {
+    "slug": "special-materials",
+    "git_blob": "62849cff3f2a64afa006c70de9233b1958223601",
+    "sha256": "8778687761b8ebb6fac93b4a2703ab61f9f08469202ab5a259921844df673aab"
+  },
+  "NPCClasses": {
+    "slug": "npc-classes",
+    "git_blob": "c725564f46f79e4d70bc0e82f5ff748b2bc1849e",
+    "sha256": "0979fff0f47e3294aee8040a29bbfe4c92877e91dcaec6fb73f3e6a74f26b4db"
+  },
+  "PrestigeClasses": {
+    "slug": "prestige-classes",
+    "git_blob": "9c1d52be5b5500b70d16866947b11afd6f8b332f",
+    "sha256": "e06d8f2af34d2a2e187e56861c7139b5396048fccb00e9851013636c3ae7d98c"
+  },
+  "CombatI": {
+    "slug": "combat-i",
+    "git_blob": "19486652cfa88cd65229d8d38c53aa4627a38452",
+    "sha256": "153903887d96959d7cb2d9cba4a2ef0740d43189e82e9a9d38e48399f9879ed5"
+  },
+  "CombatII": {
+    "slug": "combat-ii",
+    "git_blob": "e27746eac29a36da6d24d4b5c83c97b01a9132a1",
+    "sha256": "3d60edee550ee53d82bed28757492ebbdc81c5edf2429260d018851166865553"
+  },
+  "CarryingandExploration": {
+    "slug": "carrying-and-exploration",
+    "git_blob": "0953fa203187d11151c8c47b5fb74bdcb1b86947",
+    "sha256": "52584465e421d86c8917cf63e6b244b55d011cdc41c705f02045132d854246be"
+  },
+  "AbilitiesandConditions": {
+    "slug": "abilities-and-conditions",
+    "git_blob": "c39ca63ec9ff9cbf44bbbef1aa09b0d20cd83966",
+    "sha256": "2f57fc9358d447299746a852cfa7f216c1d3614f0a8ba53e10c690b3891d1aa5"
+  },
+  "WildernessandEnvironment": {
+    "slug": "wilderness-and-environment",
+    "git_blob": "b76465a16c2a629536d60758da00d05ea5d00f8b",
+    "sha256": "bd599f72026f856d4ccf4075004b26eaea293678181ea830588e8dae23f2bc0a"
+  },
+  "Traps": {
+    "slug": "traps",
+    "git_blob": "c3b4dbc60e143b35e8ce6a6c777620a03f2e5d72",
+    "sha256": "c8458b45504a3ea8845609c99985a3ae329c05135126b791b4bed5a506c29844"
+  },
+  "Planes": {
+    "slug": "planes",
+    "git_blob": "6e1e5db03ad071176269a038daf093f0e6399f00",
+    "sha256": "f1d85aec101b82fa88fc62d87f1db9ded87a95c29a378bdffb89fb71d36149cf"
+  },
+  "Treasure": {
+    "slug": "treasure",
+    "git_blob": "3ced230572550231e1a465c228d7e2c95b13a438",
+    "sha256": "40f6dbb84a4d259e387a07df3ad61c18390c2352529927fddd605acec0583ea3"
+  },
+  "MagicOverview": {
+    "slug": "magic-overview",
+    "git_blob": "89d5055a71475fcc989206f1649678ddc7351b58",
+    "sha256": "4c824e2ab9fab0f420258a66e2523483f8e4da766f0ce3bac6cf51a7505b9e70"
+  },
+  "SpellListI": {
+    "slug": "spell-list-i",
+    "git_blob": "30b4d05bc9948781acbb9fe37f1e50b61ac45ce2",
+    "sha256": "0aa7ca33b2296a66779d0d6e8c117628238b138b411832f00721faa367620872"
+  },
+  "SpellListII": {
+    "slug": "spell-list-ii",
+    "git_blob": "4551b955a9e6c93d7f9098140e4ff1e3a8245465",
+    "sha256": "527c859a07abfda7d2f241757fb83612d5e10f8f8a5d564f9aed5a9c4309f60c"
+  },
+  "SpellsA-B": {
+    "slug": "spells-a-b",
+    "git_blob": "2c0eca1ffad765a284b4a616af1bbaad4cf0f3eb",
+    "sha256": "e6b096cd28da7bfdcc000c37ce648d0260f629badf4ccf781656ab822a95e1da"
+  },
+  "SpellsC": {
+    "slug": "spells-c",
+    "git_blob": "28fa621cf3c20975c2a0c8505e97c6593b92db05",
+    "sha256": "97090bf4cfaa31852a7283ac0e53690c6cdbaaa428c447890ff7bc7c86120c56"
+  },
+  "SpellsD-E": {
+    "slug": "spells-d-e",
+    "git_blob": "e2b8b0f5c27b4e6bebdb42ec6a0db72f1f7ecbf9",
+    "sha256": "8543ac4b6623f016798f589d1c350fad45c02ead7ecfef0ec75ab58e9168cde5"
+  },
+  "SpellsF-G": {
+    "slug": "spells-f-g",
+    "git_blob": "ba6c05d009929e3b4f9f64166b7bcfe598afba8e",
+    "sha256": "3ac7389e8023f9995fbaa86075e15e67d23b9d6ed91fe8203ba5757a5277d3d3"
+  },
+  "SpellsH-L": {
+    "slug": "spells-h-l",
+    "git_blob": "c0209ef1ff6e2da852b74d68d14e5412df9af7e0",
+    "sha256": "3d14ba6972bf258a3a9b2066b37c037ec4b937dbcb0dc01d8c2a64e52b0b46af"
+  },
+  "SpellsM-O": {
+    "slug": "spells-m-o",
+    "git_blob": "a2aa57eb77094d6a346b58bb30d0716f18f1dcd8",
+    "sha256": "bbfb5904c84f07e5869976027cd15d347d8ef38045f4e9132e4ad4c0c3a45449"
+  },
+  "SpellsP-R": {
+    "slug": "spells-p-r",
+    "git_blob": "7067cff9024ae8be4a703b61d313871a34c3adff",
+    "sha256": "5a364ec95b01710c5c5c110ee19689d26e33961e7cdaa3446858f656ed70bdf8"
+  },
+  "SpellsS": {
+    "slug": "spells-s",
+    "git_blob": "38c2a1188b7c1aa59ce71b3c6d7ccc8940a3b630",
+    "sha256": "cc9e7aa3ad46f6093564bc1dacdcb3d7652b35e19447b0d3471b3aa411879487"
+  },
+  "SpellsT-Z": {
+    "slug": "spells-t-z",
+    "git_blob": "ffa10b777c49a9a74a80c6429ae5fc974cc8f4bb",
+    "sha256": "51f92b414a369652bdaa11876ba70ef06c5e838e164e6738d6f8c6b5722b7f33"
+  },
+  "MagicItemsI": {
+    "slug": "magic-items-i",
+    "git_blob": "4b2abe06aacdc888baa6416c10e555a60546f160",
+    "sha256": "a30ee29d5d385e27a393130221e6c7b4604f1085318dd4d2d829de0a3ccff0cf"
+  },
+  "MagicItemsII": {
+    "slug": "magic-items-ii",
+    "git_blob": "c9afbc7d371d410f4d4d1a933d13319d41ea07a3",
+    "sha256": "3ce2334b8c8c91dcf056e456782db3b6c9aa6d899212fe2b5729842144d17f94"
+  },
+  "MagicItemsIII": {
+    "slug": "magic-items-iii",
+    "git_blob": "6c5b58ccca4af7043ecc1e379eab1590f3feb705",
+    "sha256": "52e6c67f4632cf9d87e13b9fca3122319db656e7a4826d41e96c203f228c4fad"
+  },
+  "MagicItemsIV": {
+    "slug": "magic-items-iv",
+    "git_blob": "edab6de3f8c35d7eb1778381d150b58d29227fa7",
+    "sha256": "62a182dcd3cd9fa2fe055e6df781365b44867d77f6335b53f80da9ba5da2da32"
+  },
+  "MagicItemsV": {
+    "slug": "magic-items-v",
+    "git_blob": "df8745541a6eb759717ddadd959bcb41bcda2659",
+    "sha256": "7878d6080ed79c3f8b42c1c2108b6c8bd251488291f8012b55d4d070ee467adb"
+  },
+  "MagicItemsVI": {
+    "slug": "magic-items-vi",
+    "git_blob": "3a56fe44af43e5f1e0ffd728d842ad7bd421c0fd",
+    "sha256": "0f705ac3cc4aa67f4474610b4b8143e9d6da647c17c591770222ca79dd38961f"
+  },
+  "MonstersIntro-A": {
+    "slug": "monsters-intro-a",
+    "git_blob": "f88d550981acccf35eb4964d025a301a31f7c386",
+    "sha256": "0585baaa46c74aa0fc0a9f7bf19db182a617eafeabaeffe23bddaec3978d128c"
+  },
+  "MonstersB-C": {
+    "slug": "monsters-b-c",
+    "git_blob": "179ad9cfc8205707f6d288eebdd632253eab591c",
+    "sha256": "830f5e3831fb9345f3dd45a4f5221fb71b3a41ecb64c4e94e06080feb172f78c"
+  },
+  "MonstersD-De": {
+    "slug": "monsters-d-de",
+    "git_blob": "11671ff73a3cffc74da495b1810fe9f9472dd298",
+    "sha256": "05a0537f473ab08bfe4fbe13e6d7bfa40d40415da9d9649a8aeaf9736401890d"
+  },
+  "MonstersDi-Do": {
+    "slug": "monsters-di-do",
+    "git_blob": "a5cbfd1a217c18d3dab677db512f6a1dbe5b46aa",
+    "sha256": "533b046406006882de5414a4a1067df80fdde4695c6314993d3afbf4eb765141"
+  },
+  "MonstersDr-Dw": {
+    "slug": "monsters-dr-dw",
+    "git_blob": "984e4025a69d6ce5fe7760ed3b6e49e8e229fac5",
+    "sha256": "61f95bcb08870ba7f638d2a934a1bde6d4f396f011a1b3c8c26a3c1205aeaeef"
+  },
+  "MonstersE-F": {
+    "slug": "monsters-e-f",
+    "git_blob": "13ad9490996509b32f13e477fa33b0ac08479ae5",
+    "sha256": "342c690541dc6afe04239e1df08a09b53a2a3e9b6fad8907293488888c7aeea5"
+  },
+  "MonstersG": {
+    "slug": "monsters-g",
+    "git_blob": "4d929f00887b3071f86aca3402a516e139bdf106",
+    "sha256": "4d80edbdc9b7ab804505a347faa5c98fbe822502935742a7e7e61754c7061cf9"
+  },
+  "MonstersH-I": {
+    "slug": "monsters-h-i",
+    "git_blob": "2db83687e871a4405314ea012815a61ff5306494",
+    "sha256": "c4fd6c869bc9b02603dcc7ebcd226ada9a41f75f4ffc2f19fc4d0747d099a095"
+  },
+  "MonstersK-L": {
+    "slug": "monsters-k-l",
+    "git_blob": "43d45ac484ccebbfd87d13fd0a852582e9f3c4b2",
+    "sha256": "eb3ebe216db1857c74069cc58d9449dbf03bd5306c8412c817b0544d4ad07527"
+  },
+  "MonstersM-N": {
+    "slug": "monsters-m-n",
+    "git_blob": "7136ec604559e35a57c96f36fb43bcd8214059ea",
+    "sha256": "2dd062a43c5b6e6d6a6b0c6687afaf0a96cba6b1af7bcf2cfe1d57b56a1926aa"
+  },
+  "MonstersO-R": {
+    "slug": "monsters-o-r",
+    "git_blob": "e014f4bf49b6e4307700ea2d90ea289420115c18",
+    "sha256": "a55847ef48d93ab4cfc7651b5e7af29cab5d569045c0b3028fa3345b185be1a8"
+  },
+  "MonstersS": {
+    "slug": "monsters-s",
+    "git_blob": "72d4cfd0bd5e127bae0f417a69e2298c8f2d0b79",
+    "sha256": "c2818165ea35b7c6adaef9a3652b82b68921c31ae5fac40a7e904dedd5ececa8"
+  },
+  "MonstersT-Z": {
+    "slug": "monsters-t-z",
+    "git_blob": "d35ab321febadfd3d84214d8fae35498d0458fbe",
+    "sha256": "ec34336e265f174b12e3738ed151dbed6e4615e45646ba0d0acc5124b6e25042"
+  },
+  "MonstersAnimals": {
+    "slug": "monsters-animals",
+    "git_blob": "3875f6fef380ebd3d56941fdefa9ae2c0481f41d",
+    "sha256": "1093f05fe6208f90475386518d27cfd67c69baddad594acb06385bb372a871e2"
+  },
+  "MonstersVermin": {
+    "slug": "monsters-vermin",
+    "git_blob": "020004012dd1025af3a9bb42a942c38550dcdd3e",
+    "sha256": "5b872eb8e41b88afad53897eec3ff36a2e72bf6d485fb835f0a67cc623bf85f6"
+  },
+  "TypesSubtypesAbilities": {
+    "slug": "types-subtypes-abilities",
+    "git_blob": "917ebefd5d3a8fe096404354de9af379439837d5",
+    "sha256": "55a8375ee6c8e65cff00ec82770122eae9dca63996980e5abab9114dc13e8dfc"
+  },
+  "Improving Monsters": {
+    "slug": "improving-monsters",
+    "git_blob": "a50c0a0f1104b38a6de154b39e7e448788035dec",
+    "sha256": "504ab7b37601156bdafe9b1bdacb9ceceaf5251fb12e987cc8c58911ff7567a7"
+  },
+  "MonsterFeats": {
+    "slug": "monster-feats",
+    "git_blob": "84603192011e7c4a209768d61f9f1d39f722cdac",
+    "sha256": "c8b2ceaf8da45cbf4029a29966b67d7df42b4d05a69d761a220899a778b49a55"
+  },
+  "MonstersasRaces": {
+    "slug": "monsters-as-races",
+    "git_blob": "5c646eed8889b43c51584284ab1c0544af74adc3",
+    "sha256": "d0efa602f980fd5db91548c203d7e04688904ba21163bd9d9e6dede3ade44c37"
+  },
+  "PsionicRaces": {
+    "slug": "psionic-races",
+    "git_blob": "9ed0dfbf9c5c0c2eb3e0de628ecf54b7da52862b",
+    "sha256": "60f785bdb8dc3871d49cbad1bdb4169a76fef6068d4bb837207e54ebab7f6321"
+  },
+  "PsionicClasses": {
+    "slug": "psionic-classes",
+    "git_blob": "750bff8275cf25f9800764ab8f481d244378ccad",
+    "sha256": "54948d912e0abf3c44694ec7b0861ea9adedcd2728a475abae36ca2ae107bd96"
+  },
+  "PsionicSkills": {
+    "slug": "psionic-skills",
+    "git_blob": "d75dff9ea6c8df7a212d84777c31656f671810cf",
+    "sha256": "3a9a4787ffa42e1e5f173a8af72068167efa4a27591235465a823694f65167da"
+  },
+  "PsionicsFeats": {
+    "slug": "psionic-feats",
+    "git_blob": "7f69c165cf79b23a8168b4c45f899e5d8dc31d54",
+    "sha256": "15becf6af04872fbfd81e1f30ca0c28d4a26356f5a0a727de646a6d3e58e4481"
+  },
+  "PowersOverview": {
+    "slug": "psionic-powers-overview",
+    "git_blob": "a9564f7c6bb5dc6ad0b5a3895f856b191c750b06",
+    "sha256": "639f80a15cef14f6a667e87d1eb249341fb296d0a7dcc893f05039c290c9fba2"
+  },
+  "PowerList": {
+    "slug": "psionic-power-list",
+    "git_blob": "811419819c26740fe5514da1eeaba3e3bf11c690",
+    "sha256": "a1a3e6f9b848f139021fb79884ae7e94f82648a1e3e56d2577b2d6c15621e5c1"
+  },
+  "PsionicPowersA-C": {
+    "slug": "psionic-powers-a-c",
+    "git_blob": "0ee8047566be0d8a2a9df17d8eda48ce2df57e71",
+    "sha256": "0d29303aaa9771a4e6906d4ce6c7800f306437139f4555d72a08eab7c52ec64d"
+  },
+  "PsionicPowersD-F": {
+    "slug": "psionic-powers-d-f",
+    "git_blob": "4a3159da8dd75664b8154de51935a61d4855b775",
+    "sha256": "467502ade244079d2dc3aa0126c04ee43e699ce0ee59751d86bc7bf2a3be9370"
+  },
+  "PsionicPowersG-P": {
+    "slug": "psionic-powers-g-p",
+    "git_blob": "573ff19344f1cd8bd19fc0a2f5c6a459264d94d3",
+    "sha256": "de7e24ef802ea14075a1fd879fdaf1eda1e922ce23aa8350cc58084a8024f6f0"
+  },
+  "PsionicPowersQ-W": {
+    "slug": "psionic-powers-q-w",
+    "git_blob": "c00c2b7d293e1d78a11ef473e8dbaed44b0616de",
+    "sha256": "f3c273ca6f6d0cc01e6bd63b2c9539d79f82ff1131a3ea4c879a5a0212d91550"
+  },
+  "PsionicItems": {
+    "slug": "psionic-items",
+    "git_blob": "55fd12a1d081c14241ad0a233a6f4748db94bbee",
+    "sha256": "f1e7fab3599cd98afb262e04bd9292560b5743c8c9237520d6160cc3b2ee44e7"
+  },
+  "PsionicMonsters": {
+    "slug": "psionic-monsters",
+    "git_blob": "5d2cb484ed6643661d55e7b338515c139fc66e1d",
+    "sha256": "321daacafa122d64fd18fc9f194cddad07949060e960278fc551a99c971e5772"
+  },
+  "PsionicSpells": {
+    "slug": "psionic-spells",
+    "git_blob": "0d0ab71bc8698884490975a6d5adf1e038c213ad",
+    "sha256": "1a1f8df1bcadbd4fce224ae40b94321a7c8f842240cbb2a6d426ebcc67c71e5b"
+  },
+  "EpicLevelBasics": {
+    "slug": "epic-level-basics",
+    "git_blob": "285629f68504ce852bfa9caa38ac9b28a7ace712",
+    "sha256": "0abcfeae175c61e4453fa1576f8372b1853b50e271c5d8ef8088ba7dd3769f76"
+  },
+  "EpicClasses": {
+    "slug": "epic-classes",
+    "git_blob": "5b0c2536372c17f5eb5e0e8e52c14977b4d6624a",
+    "sha256": "7891cf43ce0dc7ece5f983ef633092052330e777f1790ae9b62faeefaaf093df"
+  },
+  "EpicPrestigeClasses": {
+    "slug": "epic-prestige-classes",
+    "git_blob": "6362ca5707266b3c9ce1e581f87354ca8d93f95b",
+    "sha256": "71a36cf9d17b94d7edd09611001d72cc01f7711be2a5f454aa05a6c870b80516"
+  },
+  "EpicSkills": {
+    "slug": "epic-skills",
+    "git_blob": "6d76d325d14b32c4f55925f0cb141778d32a0dbf",
+    "sha256": "b422e4562d9554ca21754b5bfb94cdd712de7d365b52499f57fb7e7ce0de20f0"
+  },
+  "EpicFeats": {
+    "slug": "epic-feats",
+    "git_blob": "ee0440b8479d939d3dace1607e713a0acb7d94bc",
+    "sha256": "e85e7da73c26acd2d06ec2e5afff27b006abd95e4d123fbcedccfe45efad21bc"
+  },
+  "EpicSpells": {
+    "slug": "epic-spells",
+    "git_blob": "cc932f5fe2ad2231b348b2008ba880d4b6e19281",
+    "sha256": "b07938804c5097d0cb26b9b2340cfafbeef17f0c8956429f6788bd0ebbc697c4"
+  },
+  "EpicMagicItems1": {
+    "slug": "epic-magic-items-i",
+    "git_blob": "bb4a986338984ca0f4b62361bb42c5bca182fb70",
+    "sha256": "421bd808633b5aecf9203dc632a22ae410b5467d93d61aaa37881d78b18d5ef7"
+  },
+  "EpicMagicItems2": {
+    "slug": "epic-magic-items-ii",
+    "git_blob": "79a7006bd3d027ba0a1e656cb73c7668755f9eb8",
+    "sha256": "23cc0dae52762d41c89dfa8070dbba9a01a719a064495d2361c2411272fd0a64"
+  },
+  "EpicMonsters(A-E)": {
+    "slug": "epic-monsters-a-e",
+    "git_blob": "0595d978a1025bc25e86cece40931dd66d857b4b",
+    "sha256": "8808809cc8710bc98d823156e7f46c2ffe928e04fc4f7277ce9c423be099d508"
+  },
+  "EpicMonsters(G-W)": {
+    "slug": "epic-monsters-g-w",
+    "git_blob": "5c010221fe6f4474ee160447b671f642b2684d5d",
+    "sha256": "e792ff0831bbec597abbf53b3f351dc77beb592c60cf71fa9f4a290e31f35b5c"
+  },
+  "EpicObstacles": {
+    "slug": "epic-obstacles",
+    "git_blob": "c6358cf47e5e3bbc9df56ac49159e72f96c45877",
+    "sha256": "d2815b3d08e23aa6c3377df1a0bd266a740d31714e352ef00d95c98eefb4a6c9"
+  },
+  "DivineRanksandPowers": {
+    "slug": "divine-ranks-and-powers",
+    "git_blob": "1611e4ac3377915fac97b62c31855f9a279cb7f4",
+    "sha256": "20291124fc9dbe3e602ae4d1ef913a3012d8bcff17ee06977ee19e7014e04a5d"
+  },
+  "DivineAbilitiesandFeats": {
+    "slug": "divine-abilities-and-feats",
+    "git_blob": "eb12c581131cf02aeb25fdf7e393b6cfbb9db0ce",
+    "sha256": "63e2f7e09fe0da21c904aa6c7e0b965968e998c97e8b1c0fc6633a195f4eb7ab"
+  },
+  "DivineDomainsandSpells": {
+    "slug": "divine-domains-and-spells",
+    "git_blob": "a15d60b554e2101ea578334de78a99c528e5360e",
+    "sha256": "d2ad1c2e0414cae8dd0e6eb24211ea2f8905e34386ff620f951003067f205461"
+  },
+  "DivineMinions": {
+    "slug": "divine-minions",
+    "git_blob": "6c217769ee212a6ea1078ae029f39e32d36115f7",
+    "sha256": "bb0026111fc840ccfdbece152a3a62dc0d32b24649066c76756d8b649760f54c"
+  },
+  "Legal": {
+    "slug": "legal-information",
+    "git_blob": "6ea85c080bc59f7e8fca44cf5c1b09cd82739bcd",
+    "sha256": "ca2f95c723c1e7c0cc7c46ec11a1ab026cc4a4a3be05d2b7beac38a42c9e81c4"
+  }
+}

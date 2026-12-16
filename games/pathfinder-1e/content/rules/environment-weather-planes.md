@@ -7,7 +7,7 @@ published: true
 
 ## Weather, Planes & Environmental Rules
 
-This page covers weather (wind, precipitation, temperature extremes), the cosmology of the Great Beyond (the Inner Sea, the Outer Planes, and how travel between planes works), and general environmental hazards like falling, drowning, and starvation. See Dungeons & Traps and Wilderness & Urban Adventures for other environment rules.
+This page covers weather (wind, precipitation, temperature extremes), the cosmology of the Great Beyond (the Inner Planes, the Outer Planes, and how travel between planes works), and general environmental hazards like falling, drowning, and starvation. See Dungeons & Traps and Wilderness & Urban Adventures for other environment rules.
 
 ### Weather
 

@@ -1,0 +1,6555 @@
+{
+  "name": "Pathfinder 1e: Random Magic Item Generation",
+  "usage_note": "The Core Rulebook's d% tables for generating magic items. Roll on the table for the item type (armor, weapons, potions, rings, rods, scrolls, staves, wands or wondrous items) at the minor, medium or major grade; special ability tables chain from the armor and weapon results. Full item descriptions are on the Magic Items pages.",
+  "game": "pathfinder-1e",
+  "licence": "OGL 1.0a",
+  "attribution": "Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Open Game Content under OGL 1.0a; see the hub's Open Game License appendix.",
+  "tables": [
+    {
+      "id": "random-magic-item-generation-minor",
+      "name": "Random Magic Item Generation (Minor)",
+      "section": "Magic Items > Using Items > Random Magic Item Generation",
+      "roll_type": "d%",
+      "page": "magic-items",
+      "entries": [
+        {
+          "min": 1,
+          "max": 4,
+          "result": "Armor and shields"
+        },
+        {
+          "min": 5,
+          "max": 9,
+          "result": "Weapons"
+        },
+        {
+          "min": 10,
+          "max": 44,
+          "result": "Potions"
+        },
+        {
+          "min": 45,
+          "max": 46,
+          "result": "Rings"
+        },
+        {
+          "min": 47,
+          "max": 81,
+          "result": "Scrolls"
+        },
+        {
+          "min": 82,
+          "max": 91,
+          "result": "Wands"
+        },
+        {
+          "min": 92,
+          "max": 100,
+          "result": "Wondrous items"
+        }
+      ]
+    },
+    {
+      "id": "random-magic-item-generation-medium",
+      "name": "Random Magic Item Generation (Medium)",
+      "section": "Magic Items > Using Items > Random Magic Item Generation",
+      "roll_type": "d%",
+      "page": "magic-items",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Armor and shields"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "result": "Weapons"
+        },
+        {
+          "min": 21,
+          "max": 30,
+          "result": "Potions"
+        },
+        {
+          "min": 31,
+          "max": 40,
+          "result": "Rings"
+        },
+        {
+          "min": 41,
+          "max": 50,
+          "result": "Rods"
+        },
+        {
+          "min": 51,
+          "max": 65,
+          "result": "Scrolls"
+        },
+        {
+          "min": 66,
+          "max": 68,
+          "result": "Staves"
+        },
+        {
+          "min": 69,
+          "max": 83,
+          "result": "Wands"
+        },
+        {
+          "min": 84,
+          "max": 100,
+          "result": "Wondrous items"
+        }
+      ]
+    },
+    {
+      "id": "random-magic-item-generation-major",
+      "name": "Random Magic Item Generation (Major)",
+      "section": "Magic Items > Using Items > Random Magic Item Generation",
+      "roll_type": "d%",
+      "page": "magic-items",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Armor and shields"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "result": "Weapons"
+        },
+        {
+          "min": 21,
+          "max": 25,
+          "result": "Potions"
+        },
+        {
+          "min": 26,
+          "max": 35,
+          "result": "Rings"
+        },
+        {
+          "min": 36,
+          "max": 45,
+          "result": "Rods"
+        },
+        {
+          "min": 46,
+          "max": 55,
+          "result": "Scrolls"
+        },
+        {
+          "min": 56,
+          "max": 75,
+          "result": "Staves"
+        },
+        {
+          "min": 76,
+          "max": 80,
+          "result": "Wands"
+        },
+        {
+          "min": 81,
+          "max": 100,
+          "result": "Wondrous items"
+        }
+      ]
+    },
+    {
+      "id": "armor-and-shields-minor",
+      "name": "Armor and Shields (Minor)",
+      "section": "Armor > Armor and Shields",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 60,
+          "result": "*+1 shield*",
+          "base_price": "1,000 gp"
+        },
+        {
+          "min": 61,
+          "max": 80,
+          "result": "*+1 armor*",
+          "base_price": "1,000 gp"
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "result": "*+2 shield*",
+          "base_price": "4,000 gp"
+        },
+        {
+          "min": 86,
+          "max": 87,
+          "result": "*+2 armor*",
+          "base_price": "4,000 gp"
+        },
+        {
+          "min": 88,
+          "max": 89,
+          "result": "Specific armor<sup>2</sup>"
+        },
+        {
+          "min": 90,
+          "max": 91,
+          "result": "Specific shield<sup>3</sup>"
+        },
+        {
+          "min": 92,
+          "max": 100,
+          "result": "Special ability and roll again<sup>2,3</sup>"
+        }
+      ],
+      "notes": [
+        "1 Armor and shields can't have enhancement bonuses higher than +5. Use these lines to determine price when special abilities are added in.",
+        "2 Roll on Table: Specific Armors.",
+        "3 Roll on Table: Specific Shields."
+      ]
+    },
+    {
+      "id": "armor-and-shields-medium",
+      "name": "Armor and Shields (Medium)",
+      "section": "Armor > Armor and Shields",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "*+1 shield*",
+          "base_price": "1,000 gp"
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "result": "*+1 armor*",
+          "base_price": "1,000 gp"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "result": "*+2 shield*",
+          "base_price": "4,000 gp"
+        },
+        {
+          "min": 21,
+          "max": 30,
+          "result": "*+2 armor*",
+          "base_price": "4,000 gp"
+        },
+        {
+          "min": 31,
+          "max": 40,
+          "result": "*+3 shield*",
+          "base_price": "9,000 gp"
+        },
+        {
+          "min": 41,
+          "max": 50,
+          "result": "*+3 armor*",
+          "base_price": "9,000 gp"
+        },
+        {
+          "min": 51,
+          "max": 55,
+          "result": "*+4 shield*",
+          "base_price": "16,000 gp"
+        },
+        {
+          "min": 56,
+          "max": 57,
+          "result": "*+4 armor*",
+          "base_price": "16,000 gp"
+        },
+        {
+          "min": 58,
+          "max": 60,
+          "result": "Specific armor<sup>2</sup>"
+        },
+        {
+          "min": 61,
+          "max": 63,
+          "result": "Specific shield<sup>3</sup>"
+        },
+        {
+          "min": 64,
+          "max": 100,
+          "result": "Special ability and roll again<sup>2,3</sup>"
+        }
+      ],
+      "notes": [
+        "1 Armor and shields can't have enhancement bonuses higher than +5. Use these lines to determine price when special abilities are added in.",
+        "2 Roll on Table: Specific Armors.",
+        "3 Roll on Table: Specific Shields."
+      ]
+    },
+    {
+      "id": "armor-and-shields-major",
+      "name": "Armor and Shields (Major)",
+      "section": "Armor > Armor and Shields",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 8,
+          "result": "*+3 shield*",
+          "base_price": "9,000 gp"
+        },
+        {
+          "min": 9,
+          "max": 16,
+          "result": "*+3 armor*",
+          "base_price": "9,000 gp"
+        },
+        {
+          "min": 17,
+          "max": 27,
+          "result": "*+4 shield*",
+          "base_price": "16,000 gp"
+        },
+        {
+          "min": 28,
+          "max": 38,
+          "result": "*+4 armor*",
+          "base_price": "16,000 gp"
+        },
+        {
+          "min": 39,
+          "max": 49,
+          "result": "*+5 shield*",
+          "base_price": "25,000 gp"
+        },
+        {
+          "min": 50,
+          "max": 57,
+          "result": "*+5 armor*",
+          "base_price": "25,000 gp"
+        },
+        {
+          "min": 58,
+          "max": 60,
+          "result": "Specific armor<sup>2</sup>"
+        },
+        {
+          "min": 61,
+          "max": 63,
+          "result": "Specific shield<sup>3</sup>"
+        },
+        {
+          "min": 64,
+          "max": 100,
+          "result": "Special ability and roll again<sup>2,3</sup>"
+        }
+      ],
+      "notes": [
+        "1 Armor and shields can't have enhancement bonuses higher than +5. Use these lines to determine price when special abilities are added in.",
+        "2 Roll on Table: Specific Armors.",
+        "3 Roll on Table: Specific Shields."
+      ]
+    },
+    {
+      "id": "armor-special-abilities-minor",
+      "name": "Armor Special Abilities (Minor)",
+      "section": "Armor > Armor Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 25,
+          "result": "*Glamered*",
+          "base_price_modifier": "+2,700 gp"
+        },
+        {
+          "min": 26,
+          "max": 32,
+          "result": "*Fortification, light*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 33,
+          "max": 52,
+          "result": "*Slick*",
+          "base_price_modifier": "+3,750 gp"
+        },
+        {
+          "min": 53,
+          "max": 92,
+          "result": "*Shadow*",
+          "base_price_modifier": "+3,750 gp"
+        },
+        {
+          "min": 93,
+          "max": 96,
+          "result": "*Spell resistance (13)*",
+          "base_price_modifier": "+2 bonus<sup>1</sup>"
+        },
+        {
+          "min": 97,
+          "max": 97,
+          "result": "*Slick, improved*",
+          "base_price_modifier": "+15,000 gp"
+        },
+        {
+          "min": 98,
+          "max": 99,
+          "result": "*Shadow, improved*",
+          "base_price_modifier": "+15,000 gp"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Roll twice again<sup>2</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
+        "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
+      ]
+    },
+    {
+      "id": "armor-special-abilities-medium",
+      "name": "Armor Special Abilities (Medium)",
+      "section": "Armor > Armor Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "*Glamered*",
+          "base_price_modifier": "+2,700 gp"
+        },
+        {
+          "min": 6,
+          "max": 8,
+          "result": "*Fortification, light*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 9,
+          "max": 11,
+          "result": "*Slick*",
+          "base_price_modifier": "+3,750 gp"
+        },
+        {
+          "min": 12,
+          "max": 17,
+          "result": "*Shadow*",
+          "base_price_modifier": "+3,750 gp"
+        },
+        {
+          "min": 18,
+          "max": 19,
+          "result": "*Spell resistance (13)*",
+          "base_price_modifier": "+2 bonus<sup>1</sup>"
+        },
+        {
+          "min": 20,
+          "max": 29,
+          "result": "*Slick, improved*",
+          "base_price_modifier": "+15,000 gp"
+        },
+        {
+          "min": 30,
+          "max": 49,
+          "result": "*Shadow, improved*",
+          "base_price_modifier": "+15,000 gp"
+        },
+        {
+          "min": 50,
+          "max": 74,
+          "result": "*Energy resistance*",
+          "base_price_modifier": "+18,000 gp"
+        },
+        {
+          "min": 75,
+          "max": 79,
+          "result": "*Ghost touch*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 80,
+          "max": 84,
+          "result": "*Invulnerability*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 85,
+          "max": 89,
+          "result": "*Fortification, moderate*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 90,
+          "max": 94,
+          "result": "*Spell resistance (15)*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 95,
+          "max": 99,
+          "result": "*Wild*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Roll twice again<sup>2</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
+        "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
+      ]
+    },
+    {
+      "id": "armor-special-abilities-major",
+      "name": "Armor Special Abilities (Major)",
+      "section": "Armor > Armor Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 3,
+          "result": "*Glamered*",
+          "base_price_modifier": "+2,700 gp"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "result": "*Fortification, light*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 5,
+          "max": 7,
+          "result": "*Slick, improved*",
+          "base_price_modifier": "+15,000 gp"
+        },
+        {
+          "min": 8,
+          "max": 13,
+          "result": "*Shadow, improved*",
+          "base_price_modifier": "+15,000 gp"
+        },
+        {
+          "min": 14,
+          "max": 28,
+          "result": "*Energy resistance*",
+          "base_price_modifier": "+18,000 gp"
+        },
+        {
+          "min": 29,
+          "max": 33,
+          "result": "*Ghost touch*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 34,
+          "max": 35,
+          "result": "*Invulnerability*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 36,
+          "max": 40,
+          "result": "*Fortification, moderate*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 41,
+          "max": 42,
+          "result": "*Spell resistance (15)*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 43,
+          "max": 43,
+          "result": "*Wild*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 44,
+          "max": 48,
+          "result": "*Slick, greater*",
+          "base_price_modifier": "+33,750 gp"
+        },
+        {
+          "min": 49,
+          "max": 58,
+          "result": "*Shadow, greater*",
+          "base_price_modifier": "+33,750 gp"
+        },
+        {
+          "min": 59,
+          "max": 83,
+          "result": "*Energy resistance, improved*",
+          "base_price_modifier": "+42,000 gp"
+        },
+        {
+          "min": 84,
+          "max": 88,
+          "result": "*Spell resistance (17)*",
+          "base_price_modifier": "+4 bonus<sup>1</sup>"
+        },
+        {
+          "min": 89,
+          "max": 89,
+          "result": "*Etherealness*",
+          "base_price_modifier": "+49,000 gp"
+        },
+        {
+          "min": 90,
+          "max": 90,
+          "result": "*Undead controlling*",
+          "base_price_modifier": "+49,000 gp"
+        },
+        {
+          "min": 91,
+          "max": 92,
+          "result": "*Fortification, heavy*",
+          "base_price_modifier": "+5 bonus<sup>1</sup>"
+        },
+        {
+          "min": 93,
+          "max": 94,
+          "result": "*Spell resistance (19)*",
+          "base_price_modifier": "+5 bonus<sup>1</sup>"
+        },
+        {
+          "min": 95,
+          "max": 99,
+          "result": "*Energy resistance, greater*",
+          "base_price_modifier": "+66,000 gp"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Roll twice again<sup>2</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
+        "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
+      ]
+    },
+    {
+      "id": "shield-special-abilities-minor",
+      "name": "Shield Special Abilities (Minor)",
+      "section": "Armor > Shield Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 20,
+          "result": "*Arrow catching*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 21,
+          "max": 40,
+          "result": "*Bashing*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 41,
+          "max": 50,
+          "result": "*Blinding*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 51,
+          "max": 75,
+          "result": "*Fortification, light*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 76,
+          "max": 92,
+          "result": "*Arrow deflection*",
+          "base_price_modifier": "+2 bonus<sup>1</sup>"
+        },
+        {
+          "min": 93,
+          "max": 97,
+          "result": "*Animated*",
+          "base_price_modifier": "+2 bonus<sup>1</sup>"
+        },
+        {
+          "min": 98,
+          "max": 99,
+          "result": "*Spell resistance (13)*",
+          "base_price_modifier": "+2 bonus<sup>1</sup>"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Roll twice again<sup>2</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
+        "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
+      ]
+    },
+    {
+      "id": "shield-special-abilities-medium",
+      "name": "Shield Special Abilities (Medium)",
+      "section": "Armor > Shield Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "*Arrow catching*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "result": "*Bashing*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 21,
+          "max": 25,
+          "result": "*Blinding*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 26,
+          "max": 40,
+          "result": "*Fortification, light*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 41,
+          "max": 50,
+          "result": "*Arrow deflection*",
+          "base_price_modifier": "+2 bonus<sup>1</sup>"
+        },
+        {
+          "min": 51,
+          "max": 57,
+          "result": "*Animated*",
+          "base_price_modifier": "+2 bonus<sup>1</sup>"
+        },
+        {
+          "min": 58,
+          "max": 59,
+          "result": "*Spell resistance (13)*",
+          "base_price_modifier": "+2 bonus<sup>1</sup>"
+        },
+        {
+          "min": 60,
+          "max": 79,
+          "result": "*Energy resistance*",
+          "base_price_modifier": "+18,000 gp"
+        },
+        {
+          "min": 80,
+          "max": 85,
+          "result": "*Ghost touch*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 86,
+          "max": 95,
+          "result": "*Fortification, moderate*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 96,
+          "max": 98,
+          "result": "*Spell resistance (15)*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 99,
+          "max": 99,
+          "result": "*Wild*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Roll twice again<sup>2</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
+        "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
+      ]
+    },
+    {
+      "id": "shield-special-abilities-major",
+      "name": "Shield Special Abilities (Major)",
+      "section": "Armor > Shield Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "*Arrow catching*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 6,
+          "max": 8,
+          "result": "*Bashing*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "result": "*Blinding*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 11,
+          "max": 15,
+          "result": "*Fortification, light*",
+          "base_price_modifier": "+1 bonus<sup>1</sup>"
+        },
+        {
+          "min": 16,
+          "max": 20,
+          "result": "*Arrow deflection*",
+          "base_price_modifier": "+2 bonus<sup>1</sup>"
+        },
+        {
+          "min": 21,
+          "max": 25,
+          "result": "*Animated*",
+          "base_price_modifier": "+2 bonus<sup>1</sup>"
+        },
+        {
+          "min": 26,
+          "max": 41,
+          "result": "*Energy resistance*",
+          "base_price_modifier": "+18,000 gp"
+        },
+        {
+          "min": 42,
+          "max": 46,
+          "result": "*Ghost touch*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 47,
+          "max": 56,
+          "result": "*Fortification, moderate*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 57,
+          "max": 58,
+          "result": "*Spell resistance (15)*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 59,
+          "max": 59,
+          "result": "*Wild*",
+          "base_price_modifier": "+3 bonus<sup>1</sup>"
+        },
+        {
+          "min": 60,
+          "max": 84,
+          "result": "*Energy resistance, improved*",
+          "base_price_modifier": "+42,000 gp"
+        },
+        {
+          "min": 85,
+          "max": 86,
+          "result": "*Spell resistance (17)*",
+          "base_price_modifier": "+4 bonus<sup>1</sup>"
+        },
+        {
+          "min": 87,
+          "max": 87,
+          "result": "*Undead controlling*",
+          "base_price_modifier": "+49,000 gp"
+        },
+        {
+          "min": 88,
+          "max": 91,
+          "result": "*Fortification, heavy*",
+          "base_price_modifier": "+5 bonus<sup>1</sup>"
+        },
+        {
+          "min": 92,
+          "max": 93,
+          "result": "*Reflecting*",
+          "base_price_modifier": "+5 bonus<sup>1</sup>"
+        },
+        {
+          "min": 94,
+          "max": 94,
+          "result": "*Spell resistance (19)*",
+          "base_price_modifier": "+5 bonus<sup>1</sup>"
+        },
+        {
+          "min": 95,
+          "max": 99,
+          "result": "*Energy resistance, greater*",
+          "base_price_modifier": "+66,000 gp"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Roll twice again<sup>2</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
+        "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
+      ]
+    },
+    {
+      "id": "specific-armors-minor",
+      "name": "Specific Armors (Minor)",
+      "section": "Armor > Specific Armors",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 50,
+          "result": "Mithral shirt",
+          "market_price": "1,100 gp"
+        },
+        {
+          "min": 51,
+          "max": 80,
+          "result": "Dragonhide plate",
+          "market_price": "3,300 gp"
+        },
+        {
+          "min": 81,
+          "max": 100,
+          "result": "Elven chain",
+          "market_price": "5,150 gp"
+        }
+      ]
+    },
+    {
+      "id": "specific-armors-medium",
+      "name": "Specific Armors (Medium)",
+      "section": "Armor > Specific Armors",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 25,
+          "result": "Mithral shirt",
+          "market_price": "1,100 gp"
+        },
+        {
+          "min": 26,
+          "max": 45,
+          "result": "Dragonhide plate",
+          "market_price": "3,300 gp"
+        },
+        {
+          "min": 46,
+          "max": 57,
+          "result": "Elven chain",
+          "market_price": "5,150 gp"
+        },
+        {
+          "min": 58,
+          "max": 67,
+          "result": "*Rhino hide*",
+          "market_price": "5,165 gp"
+        },
+        {
+          "min": 68,
+          "max": 82,
+          "result": "Adamantine breastplate",
+          "market_price": "10,200 gp"
+        },
+        {
+          "min": 83,
+          "max": 97,
+          "result": "Dwarven plate",
+          "market_price": "16,500 gp"
+        },
+        {
+          "min": 98,
+          "max": 100,
+          "result": "*Banded mail of luck*",
+          "market_price": "18,900 gp"
+        }
+      ]
+    },
+    {
+      "id": "specific-armors-major",
+      "name": "Specific Armors (Major)",
+      "section": "Armor > Specific Armors",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Adamantine breastplate",
+          "market_price": "10,200 gp"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "result": "Dwarven plate",
+          "market_price": "16,500 gp"
+        },
+        {
+          "min": 21,
+          "max": 32,
+          "result": "*Banded mail of luck*",
+          "market_price": "18,900 gp"
+        },
+        {
+          "min": 33,
+          "max": 50,
+          "result": "*Celestial armor*",
+          "market_price": "22,400 gp"
+        },
+        {
+          "min": 51,
+          "max": 60,
+          "result": "*Plate armor of the deep*",
+          "market_price": "24,650 gp"
+        },
+        {
+          "min": 61,
+          "max": 75,
+          "result": "*Breastplate of command*",
+          "market_price": "25,400 gp"
+        },
+        {
+          "min": 76,
+          "max": 90,
+          "result": "*Mithral full plate of speed*",
+          "market_price": "26,500 gp"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "*Demon armor*",
+          "market_price": "52,260 gp"
+        }
+      ]
+    },
+    {
+      "id": "specific-shields-minor",
+      "name": "Specific Shields (Minor)",
+      "section": "Armor > Specific Shields",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 30,
+          "result": "Darkwood buckler",
+          "market_price": "203 gp"
+        },
+        {
+          "min": 31,
+          "max": 80,
+          "result": "Darkwood shield",
+          "market_price": "257 gp"
+        },
+        {
+          "min": 81,
+          "max": 95,
+          "result": "Mithral heavy shield",
+          "market_price": "1,020 gp"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "*Caster's shield*",
+          "market_price": "3,153 gp"
+        }
+      ]
+    },
+    {
+      "id": "specific-shields-medium",
+      "name": "Specific Shields (Medium)",
+      "section": "Armor > Specific Shields",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 20,
+          "result": "Darkwood buckler",
+          "market_price": "203 gp"
+        },
+        {
+          "min": 21,
+          "max": 45,
+          "result": "Darkwood shield",
+          "market_price": "257 gp"
+        },
+        {
+          "min": 46,
+          "max": 70,
+          "result": "Mithral heavy shield",
+          "market_price": "1,020 gp"
+        },
+        {
+          "min": 71,
+          "max": 85,
+          "result": "*Caster's shield*",
+          "market_price": "3,153 gp"
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "result": "*Spined shield*",
+          "market_price": "5,580 gp"
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "result": "*Lion's shield*",
+          "market_price": "9,170 gp"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "*Winged shield*",
+          "market_price": "17,257 gp"
+        }
+      ]
+    },
+    {
+      "id": "specific-shields-major",
+      "name": "Specific Shields (Major)",
+      "section": "Armor > Specific Shields",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 20,
+          "result": "*Caster's shield*",
+          "market_price": "3,153 gp"
+        },
+        {
+          "min": 21,
+          "max": 40,
+          "result": "*Spined shield*",
+          "market_price": "5,580 gp"
+        },
+        {
+          "min": 41,
+          "max": 60,
+          "result": "*Lion's shield*",
+          "market_price": "9,170 gp"
+        },
+        {
+          "min": 61,
+          "max": 90,
+          "result": "*Winged shield*",
+          "market_price": "17,257 gp"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "*Absorbing shield*",
+          "market_price": "50,170 gp"
+        }
+      ]
+    },
+    {
+      "id": "weapons-minor",
+      "name": "Weapons (Minor)",
+      "section": "Weapons > Weapons",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 70,
+          "result": "+1",
+          "bonus_base_price": "2,000 gp"
+        },
+        {
+          "min": 71,
+          "max": 85,
+          "result": "+2",
+          "bonus_base_price": "8,000 gp"
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "result": "Specific weapon<sup>3</sup>"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Special ability and roll again<sup>4</sup>"
+        }
+      ],
+      "notes": [
+        "1 For ammunition, this price is for 50 arrows, bolts, or bullets.",
+        "2 A weapon can't have an enhancement bonus higher than +5. Use these lines to determine price when special abilities are added in.",
+        "3 See Table: Specific Weapons.",
+        "4 See Table: Melee Weapon Special Abilities for melee weapons and Table: Ranged Weapon Special Abilities for ranged weapons."
+      ]
+    },
+    {
+      "id": "weapons-medium",
+      "name": "Weapons (Medium)",
+      "section": "Weapons > Weapons",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "+1",
+          "bonus_base_price": "2,000 gp"
+        },
+        {
+          "min": 11,
+          "max": 29,
+          "result": "+2",
+          "bonus_base_price": "8,000 gp"
+        },
+        {
+          "min": 30,
+          "max": 58,
+          "result": "+3",
+          "bonus_base_price": "18,000 gp"
+        },
+        {
+          "min": 59,
+          "max": 62,
+          "result": "+4",
+          "bonus_base_price": "32,000 gp"
+        },
+        {
+          "min": 63,
+          "max": 68,
+          "result": "Specific weapon<sup>3</sup>"
+        },
+        {
+          "min": 69,
+          "max": 100,
+          "result": "Special ability and roll again<sup>4</sup>"
+        }
+      ],
+      "notes": [
+        "1 For ammunition, this price is for 50 arrows, bolts, or bullets.",
+        "2 A weapon can't have an enhancement bonus higher than +5. Use these lines to determine price when special abilities are added in.",
+        "3 See Table: Specific Weapons.",
+        "4 See Table: Melee Weapon Special Abilities for melee weapons and Table: Ranged Weapon Special Abilities for ranged weapons."
+      ]
+    },
+    {
+      "id": "weapons-major",
+      "name": "Weapons (Major)",
+      "section": "Weapons > Weapons",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 20,
+          "result": "+3",
+          "bonus_base_price": "18,000 gp"
+        },
+        {
+          "min": 21,
+          "max": 38,
+          "result": "+4",
+          "bonus_base_price": "32,000 gp"
+        },
+        {
+          "min": 39,
+          "max": 49,
+          "result": "+5",
+          "bonus_base_price": "50,000 gp"
+        },
+        {
+          "min": 50,
+          "max": 63,
+          "result": "Specific weapon<sup>3</sup>"
+        },
+        {
+          "min": 64,
+          "max": 100,
+          "result": "Special ability and roll again<sup>4</sup>"
+        }
+      ],
+      "notes": [
+        "1 For ammunition, this price is for 50 arrows, bolts, or bullets.",
+        "2 A weapon can't have an enhancement bonus higher than +5. Use these lines to determine price when special abilities are added in.",
+        "3 See Table: Specific Weapons.",
+        "4 See Table: Melee Weapon Special Abilities for melee weapons and Table: Ranged Weapon Special Abilities for ranged weapons."
+      ]
+    },
+    {
+      "id": "melee-weapon-special-abilities-minor",
+      "name": "Melee Weapon Special Abilities (Minor)",
+      "section": "Weapons > Melee Weapon Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "*Bane*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 11,
+          "max": 17,
+          "result": "*Defending*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 18,
+          "max": 27,
+          "result": "*Flaming*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 28,
+          "max": 37,
+          "result": "*Frost*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 38,
+          "max": 47,
+          "result": "*Shock*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 48,
+          "max": 56,
+          "result": "*Ghost touch*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 57,
+          "max": 67,
+          "result": "*Keen*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 68,
+          "max": 71,
+          "result": "*Ki Focus*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 72,
+          "max": 75,
+          "result": "*Merciful*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 76,
+          "max": 82,
+          "result": "*Mighty cleaving*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 83,
+          "max": 87,
+          "result": "*Spell storing*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 88,
+          "max": 91,
+          "result": "*Throwing*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 92,
+          "max": 95,
+          "result": "*Thundering*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 96,
+          "max": 99,
+          "result": "*Vicious*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Roll again twice<sup>4</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Weapons to determine total market price.",
+        "2 Piercing or slashing weapons only (slashing only for vorpal). Reroll if randomly generated for a bludgeoning weapon.",
+        "3 Bludgeoning weapons only. Reroll if randomly generated for a piercing or slashing weapon.",
+        "4 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
+      ]
+    },
+    {
+      "id": "melee-weapon-special-abilities-medium",
+      "name": "Melee Weapon Special Abilities (Medium)",
+      "section": "Weapons > Melee Weapon Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 6,
+          "result": "*Bane*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 7,
+          "max": 12,
+          "result": "*Defending*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 13,
+          "max": 19,
+          "result": "*Flaming*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 20,
+          "max": 26,
+          "result": "*Frost*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 27,
+          "max": 33,
+          "result": "*Shock*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 34,
+          "max": 38,
+          "result": "*Ghost touch*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 39,
+          "max": 44,
+          "result": "*Keen*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 45,
+          "max": 48,
+          "result": "*Ki Focus*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 49,
+          "max": 50,
+          "result": "*Merciful*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 51,
+          "max": 54,
+          "result": "*Mighty cleaving*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 55,
+          "max": 59,
+          "result": "*Spell storing*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 60,
+          "max": 63,
+          "result": "*Throwing*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 64,
+          "max": 65,
+          "result": "*Thundering*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 66,
+          "max": 69,
+          "result": "*Vicious*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 70,
+          "max": 72,
+          "result": "*Anarchic*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 73,
+          "max": 75,
+          "result": "*Axiomatic*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 76,
+          "max": 78,
+          "result": "*Disruption*<sup>3</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 79,
+          "max": 81,
+          "result": "*Flaming burst*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 82,
+          "max": 84,
+          "result": "*Icy burst*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 85,
+          "max": 87,
+          "result": "*Holy*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 88,
+          "max": 90,
+          "result": "*Shocking burst*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 91,
+          "max": 93,
+          "result": "*Unholy*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 94,
+          "max": 95,
+          "result": "*Wounding*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Roll again twice<sup>4</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Weapons to determine total market price.",
+        "2 Piercing or slashing weapons only (slashing only for vorpal). Reroll if randomly generated for a bludgeoning weapon.",
+        "3 Bludgeoning weapons only. Reroll if randomly generated for a piercing or slashing weapon.",
+        "4 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
+      ]
+    },
+    {
+      "id": "melee-weapon-special-abilities-major",
+      "name": "Melee Weapon Special Abilities (Major)",
+      "section": "Weapons > Melee Weapon Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 3,
+          "result": "*Bane*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 4,
+          "max": 6,
+          "result": "*Flaming*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 7,
+          "max": 9,
+          "result": "*Frost*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 10,
+          "max": 12,
+          "result": "*Shock*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 13,
+          "max": 15,
+          "result": "*Ghost touch*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 16,
+          "max": 19,
+          "result": "*Ki Focus*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 20,
+          "max": 21,
+          "result": "*Mighty cleaving*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 22,
+          "max": 24,
+          "result": "*Spell storing*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 25,
+          "max": 28,
+          "result": "*Throwing*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 29,
+          "max": 32,
+          "result": "*Thundering*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 33,
+          "max": 36,
+          "result": "*Vicious*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 37,
+          "max": 41,
+          "result": "*Anarchic*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 42,
+          "max": 46,
+          "result": "*Axiomatic*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 47,
+          "max": 49,
+          "result": "*Disruption*<sup>3</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 50,
+          "max": 54,
+          "result": "*Flaming burst*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 55,
+          "max": 59,
+          "result": "*Icy burst*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 60,
+          "max": 64,
+          "result": "*Holy*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 65,
+          "max": 69,
+          "result": "*Shocking burst*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 70,
+          "max": 74,
+          "result": "*Unholy*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 75,
+          "max": 78,
+          "result": "*Wounding*",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 79,
+          "max": 83,
+          "result": "*Speed*",
+          "base_price_modifier": "+3 bonus"
+        },
+        {
+          "min": 84,
+          "max": 86,
+          "result": "*Brilliant energy*",
+          "base_price_modifier": "+4 bonus"
+        },
+        {
+          "min": 87,
+          "max": 88,
+          "result": "*Dancing*",
+          "base_price_modifier": "+4 bonus"
+        },
+        {
+          "min": 89,
+          "max": 90,
+          "result": "*Vorpal*<sup>2</sup>",
+          "base_price_modifier": "+5 bonus"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Roll again twice<sup>4</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Weapons to determine total market price.",
+        "2 Piercing or slashing weapons only (slashing only for vorpal). Reroll if randomly generated for a bludgeoning weapon.",
+        "3 Bludgeoning weapons only. Reroll if randomly generated for a piercing or slashing weapon.",
+        "4 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
+      ]
+    },
+    {
+      "id": "ranged-weapon-special-abilities-minor",
+      "name": "Ranged Weapon Special Abilities (Minor)",
+      "section": "Weapons > Ranged Weapon Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 12,
+          "result": "*Bane*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 13,
+          "max": 25,
+          "result": "*Distance*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 26,
+          "max": 40,
+          "result": "*Flaming*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 41,
+          "max": 55,
+          "result": "*Frost*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 56,
+          "max": 60,
+          "result": "*Merciful*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 61,
+          "max": 68,
+          "result": "*Returning*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 69,
+          "max": 83,
+          "result": "*Shock*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 84,
+          "max": 93,
+          "result": "*Seeking*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 94,
+          "max": 99,
+          "result": "*Thundering*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Roll again twice<sup>2</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Weapons to determine total market price.",
+        "2 Bows, crossbows, and slings crafted with this ability bestow this power upon their ammunition.",
+        "3 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
+      ]
+    },
+    {
+      "id": "ranged-weapon-special-abilities-medium",
+      "name": "Ranged Weapon Special Abilities (Medium)",
+      "section": "Weapons > Ranged Weapon Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 8,
+          "result": "*Bane*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 9,
+          "max": 16,
+          "result": "*Distance*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 17,
+          "max": 28,
+          "result": "*Flaming*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 29,
+          "max": 40,
+          "result": "*Frost*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 41,
+          "max": 42,
+          "result": "*Merciful*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 43,
+          "max": 47,
+          "result": "*Returning*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 48,
+          "max": 59,
+          "result": "*Shock*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 60,
+          "max": 64,
+          "result": "*Seeking*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 65,
+          "max": 68,
+          "result": "*Thundering*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 69,
+          "max": 71,
+          "result": "*Anarchic*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 72,
+          "max": 74,
+          "result": "*Axiomatic*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 75,
+          "max": 79,
+          "result": "*Flaming burst*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 80,
+          "max": 82,
+          "result": "*Holy*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 83,
+          "max": 87,
+          "result": "*Icy burst*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 88,
+          "max": 92,
+          "result": "*Shocking burst*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 93,
+          "max": 95,
+          "result": "*Unholy*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Roll again twice<sup>2</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Weapons to determine total market price.",
+        "2 Bows, crossbows, and slings crafted with this ability bestow this power upon their ammunition.",
+        "3 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
+      ]
+    },
+    {
+      "id": "ranged-weapon-special-abilities-major",
+      "name": "Ranged Weapon Special Abilities (Major)",
+      "section": "Weapons > Ranged Weapon Special Abilities",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 4,
+          "result": "*Bane*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 5,
+          "max": 8,
+          "result": "*Distance*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 9,
+          "max": 12,
+          "result": "*Flaming*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 13,
+          "max": 16,
+          "result": "*Frost*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 17,
+          "max": 21,
+          "result": "*Returning*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 22,
+          "max": 25,
+          "result": "*Shock*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 26,
+          "max": 27,
+          "result": "*Seeking*",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 28,
+          "max": 29,
+          "result": "*Thundering*<sup>2</sup>",
+          "base_price_modifier": "+1 bonus"
+        },
+        {
+          "min": 30,
+          "max": 34,
+          "result": "*Anarchic*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 35,
+          "max": 39,
+          "result": "*Axiomatic*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 40,
+          "max": 49,
+          "result": "*Flaming burst*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 50,
+          "max": 54,
+          "result": "*Holy*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 55,
+          "max": 64,
+          "result": "*Icy burst*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 65,
+          "max": 74,
+          "result": "*Shocking burst*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 75,
+          "max": 79,
+          "result": "*Unholy*<sup>2</sup>",
+          "base_price_modifier": "+2 bonus"
+        },
+        {
+          "min": 80,
+          "max": 84,
+          "result": "*Speed*",
+          "base_price_modifier": "+3 bonus"
+        },
+        {
+          "min": 85,
+          "max": 90,
+          "result": "*Brilliant energy*",
+          "base_price_modifier": "+4 bonus"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Roll again twice<sup>2</sup>"
+        }
+      ],
+      "notes": [
+        "1 Add to enhancement bonus on Table: Weapons to determine total market price.",
+        "2 Bows, crossbows, and slings crafted with this ability bestow this power upon their ammunition.",
+        "3 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
+      ]
+    },
+    {
+      "id": "specific-weapons-minor",
+      "name": "Specific Weapons (Minor)",
+      "section": "Weapons > Specific Weapons",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 15,
+          "result": "*Sleep arrow*",
+          "market_price": "132 gp"
+        },
+        {
+          "min": 16,
+          "max": 25,
+          "result": "*Screaming bolt*",
+          "market_price": "267 gp"
+        },
+        {
+          "min": 26,
+          "max": 45,
+          "result": "Silver dagger, masterwork",
+          "market_price": "322 gp"
+        },
+        {
+          "min": 46,
+          "max": 65,
+          "result": "Cold iron longsword, masterwork",
+          "market_price": "330 gp"
+        },
+        {
+          "min": 66,
+          "max": 75,
+          "result": "*Javelin of lightning*",
+          "market_price": "1,500 gp"
+        },
+        {
+          "min": 76,
+          "max": 80,
+          "result": "*Slaying arrow*",
+          "market_price": "2,282 gp"
+        },
+        {
+          "min": 81,
+          "max": 90,
+          "result": "Adamantine dagger",
+          "market_price": "3,002 gp"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Adamantine battleaxe",
+          "market_price": "3,010 gp"
+        }
+      ]
+    },
+    {
+      "id": "specific-weapons-medium",
+      "name": "Specific Weapons (Medium)",
+      "section": "Weapons > Specific Weapons",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 9,
+          "result": "*Javelin of lightning*",
+          "market_price": "1,500 gp"
+        },
+        {
+          "min": 10,
+          "max": 15,
+          "result": "*Slaying arrow*",
+          "market_price": "2,282 gp"
+        },
+        {
+          "min": 16,
+          "max": 24,
+          "result": "Adamantine dagger",
+          "market_price": "3,002 gp"
+        },
+        {
+          "min": 25,
+          "max": 33,
+          "result": "Adamantine battleaxe",
+          "market_price": "3,010 gp"
+        },
+        {
+          "min": 34,
+          "max": 37,
+          "result": "*Slaying arrow (greater)*",
+          "market_price": "4,057 gp"
+        },
+        {
+          "min": 38,
+          "max": 40,
+          "result": "*Shatterspike*",
+          "market_price": "4,315 gp"
+        },
+        {
+          "min": 41,
+          "max": 46,
+          "result": "*Dagger of venom*",
+          "market_price": "8,302 gp"
+        },
+        {
+          "min": 47,
+          "max": 51,
+          "result": "*Trident of warning*",
+          "market_price": "10,115 gp"
+        },
+        {
+          "min": 52,
+          "max": 57,
+          "result": "*Assassin's dagger*",
+          "market_price": "10,302 gp"
+        },
+        {
+          "min": 58,
+          "max": 62,
+          "result": "*Shifter's sorrow*",
+          "market_price": "12,780 gp"
+        },
+        {
+          "min": 63,
+          "max": 66,
+          "result": "*Trident of fish command*",
+          "market_price": "18,650 gp"
+        },
+        {
+          "min": 67,
+          "max": 74,
+          "result": "*Flame tongue*",
+          "market_price": "20,715 gp"
+        },
+        {
+          "min": 75,
+          "max": 79,
+          "result": "*Luck blade (0 wishes)*",
+          "market_price": "22,060 gp"
+        },
+        {
+          "min": 80,
+          "max": 86,
+          "result": "*Sword of subtlety*",
+          "market_price": "22,310 gp"
+        },
+        {
+          "min": 87,
+          "max": 91,
+          "result": "*Sword of the planes*",
+          "market_price": "22,315 gp"
+        },
+        {
+          "min": 92,
+          "max": 95,
+          "result": "*Nine lives stealer*",
+          "market_price": "23,057 gp"
+        },
+        {
+          "min": 96,
+          "max": 98,
+          "result": "*Oathbow*",
+          "market_price": "25,600 gp"
+        },
+        {
+          "min": 99,
+          "max": 100,
+          "result": "*Sword of life stealing*",
+          "market_price": "25,715 gp"
+        }
+      ]
+    },
+    {
+      "id": "specific-weapons-major",
+      "name": "Specific Weapons (Major)",
+      "section": "Weapons > Specific Weapons",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 4,
+          "result": "*Assassin's dagger*",
+          "market_price": "10,302 gp"
+        },
+        {
+          "min": 5,
+          "max": 7,
+          "result": "*Shifter's sorrow*",
+          "market_price": "12,780 gp"
+        },
+        {
+          "min": 8,
+          "max": 9,
+          "result": "*Trident of fish command*",
+          "market_price": "18,650 gp"
+        },
+        {
+          "min": 10,
+          "max": 13,
+          "result": "*Flame tongue*",
+          "market_price": "20,715 gp"
+        },
+        {
+          "min": 14,
+          "max": 17,
+          "result": "*Luck blade (0 wishes)*",
+          "market_price": "22,060 gp"
+        },
+        {
+          "min": 18,
+          "max": 24,
+          "result": "*Sword of subtlety*",
+          "market_price": "22,310 gp"
+        },
+        {
+          "min": 25,
+          "max": 31,
+          "result": "*Sword of the planes*",
+          "market_price": "22,315 gp"
+        },
+        {
+          "min": 32,
+          "max": 37,
+          "result": "*Nine lives stealer*",
+          "market_price": "23,057 gp"
+        },
+        {
+          "min": 38,
+          "max": 42,
+          "result": "*Oathbow*",
+          "market_price": "25,600 gp"
+        },
+        {
+          "min": 43,
+          "max": 46,
+          "result": "*Sword of life stealing*",
+          "market_price": "25,715 gp"
+        },
+        {
+          "min": 47,
+          "max": 51,
+          "result": "*Mace of terror*",
+          "market_price": "38,552 gp"
+        },
+        {
+          "min": 52,
+          "max": 57,
+          "result": "*Life-drinker*",
+          "market_price": "40,320 gp"
+        },
+        {
+          "min": 58,
+          "max": 62,
+          "result": "*Sylvan scimitar*",
+          "market_price": "47,315 gp"
+        },
+        {
+          "min": 63,
+          "max": 67,
+          "result": "*Rapier of puncturing*",
+          "market_price": "50,320 gp"
+        },
+        {
+          "min": 68,
+          "max": 73,
+          "result": "*Sun blade*",
+          "market_price": "50,335 gp"
+        },
+        {
+          "min": 74,
+          "max": 79,
+          "result": "*Frost brand*",
+          "market_price": "54,475 gp"
+        },
+        {
+          "min": 80,
+          "max": 84,
+          "result": "*Dwarven thrower*",
+          "market_price": "60,312 gp"
+        },
+        {
+          "min": 85,
+          "max": 91,
+          "result": "*Luck blade (1 wish)*",
+          "market_price": "62,360 gp"
+        },
+        {
+          "min": 92,
+          "max": 95,
+          "result": "*Mace of smiting*",
+          "market_price": "75,312 gp"
+        },
+        {
+          "min": 96,
+          "max": 97,
+          "result": "*Luck blade (2 wishes)*",
+          "market_price": "102,660 gp"
+        },
+        {
+          "min": 98,
+          "max": 99,
+          "result": "*Holy avenger*",
+          "market_price": "120,630 gp"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "*Luck blade (3 wishes)*",
+          "market_price": "142,960 gp"
+        }
+      ]
+    },
+    {
+      "id": "bane",
+      "name": "Bane",
+      "section": "Weapons > Magic Weapon Special Ability Descriptions > Bane > d%",
+      "roll_type": "d%",
+      "page": "magic-items-armor-weapons",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "Aberrations"
+        },
+        {
+          "min": 6,
+          "max": 9,
+          "result": "Animals"
+        },
+        {
+          "min": 10,
+          "max": 16,
+          "result": "Constructs"
+        },
+        {
+          "min": 17,
+          "max": 22,
+          "result": "Dragons"
+        },
+        {
+          "min": 23,
+          "max": 27,
+          "result": "Fey"
+        },
+        {
+          "min": 28,
+          "max": 60,
+          "result": "Humanoids (pick one subtype)"
+        },
+        {
+          "min": 61,
+          "max": 65,
+          "result": "Magical beasts"
+        },
+        {
+          "min": 66,
+          "max": 70,
+          "result": "Monstrous humanoids"
+        },
+        {
+          "min": 71,
+          "max": 72,
+          "result": "Oozes"
+        },
+        {
+          "min": 73,
+          "max": 88,
+          "result": "Outsiders (pick one subtype)"
+        },
+        {
+          "min": 89,
+          "max": 90,
+          "result": "Plants"
+        },
+        {
+          "min": 91,
+          "max": 98,
+          "result": "Undead"
+        },
+        {
+          "min": 99,
+          "max": 100,
+          "result": "Vermin"
+        }
+      ]
+    },
+    {
+      "id": "potions-minor",
+      "name": "Potions (Minor)",
+      "section": "Potions > Potions",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 20,
+          "result": "0",
+          "caster_level": "1st"
+        },
+        {
+          "min": 21,
+          "max": 60,
+          "result": "1st",
+          "caster_level": "1st"
+        },
+        {
+          "min": 61,
+          "max": 100,
+          "result": "2nd",
+          "caster_level": "3rd"
+        }
+      ]
+    },
+    {
+      "id": "potions-medium",
+      "name": "Potions (Medium)",
+      "section": "Potions > Potions",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 20,
+          "result": "1st",
+          "caster_level": "1st"
+        },
+        {
+          "min": 21,
+          "max": 60,
+          "result": "2nd",
+          "caster_level": "3rd"
+        },
+        {
+          "min": 61,
+          "max": 100,
+          "result": "3rd",
+          "caster_level": "5th"
+        }
+      ]
+    },
+    {
+      "id": "potions-major",
+      "name": "Potions (Major)",
+      "section": "Potions > Potions",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 20,
+          "result": "2nd",
+          "caster_level": "3rd"
+        },
+        {
+          "min": 21,
+          "max": 100,
+          "result": "3rd",
+          "caster_level": "5th"
+        }
+      ]
+    },
+    {
+      "id": "rings-minor",
+      "name": "Rings (Minor)",
+      "section": "Rings > Special Qualities > Rings",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 18,
+          "result": "*Protection +1*",
+          "market_price": "2,000 gp"
+        },
+        {
+          "min": 19,
+          "max": 28,
+          "result": "*Feather falling*",
+          "market_price": "2,200 gp"
+        },
+        {
+          "min": 29,
+          "max": 36,
+          "result": "*Sustenance*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 37,
+          "max": 44,
+          "result": "*Climbing*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 45,
+          "max": 52,
+          "result": "*Jumping*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 53,
+          "max": 60,
+          "result": "*Swimming*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 61,
+          "max": 70,
+          "result": "*Counterspells*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 71,
+          "max": 75,
+          "result": "*Mind shielding*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 76,
+          "max": 80,
+          "result": "*Protection +2*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "result": "*Force shield*",
+          "market_price": "8,500 gp"
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "result": "*Ram, the*",
+          "market_price": "8,600 gp"
+        },
+        {
+          "min": 91,
+          "max": 93,
+          "result": "*Animal friendship*",
+          "market_price": "10,800 gp"
+        },
+        {
+          "min": 94,
+          "max": 96,
+          "result": "*Energy resistance, minor*",
+          "market_price": "12,000 gp"
+        },
+        {
+          "min": 97,
+          "max": 98,
+          "result": "*Chameleon power*",
+          "market_price": "12,700 gp"
+        },
+        {
+          "min": 99,
+          "max": 100,
+          "result": "*Water walking*",
+          "market_price": "15,000 gp"
+        }
+      ]
+    },
+    {
+      "id": "rings-medium",
+      "name": "Rings (Medium)",
+      "section": "Rings > Special Qualities > Rings",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "*Counterspells*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 6,
+          "max": 8,
+          "result": "*Mind shielding*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 9,
+          "max": 18,
+          "result": "*Protection +2*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 19,
+          "max": 23,
+          "result": "*Force shield*",
+          "market_price": "8,500 gp"
+        },
+        {
+          "min": 24,
+          "max": 28,
+          "result": "*Ram, the*",
+          "market_price": "8,600 gp"
+        },
+        {
+          "min": 29,
+          "max": 34,
+          "result": "*Climbing, improved*",
+          "market_price": "10,000 gp"
+        },
+        {
+          "min": 35,
+          "max": 40,
+          "result": "*Jumping, improved*",
+          "market_price": "10,000 gp"
+        },
+        {
+          "min": 41,
+          "max": 46,
+          "result": "*Swimming, improved*",
+          "market_price": "10,000 gp"
+        },
+        {
+          "min": 47,
+          "max": 50,
+          "result": "*Animal friendship*",
+          "market_price": "10,800 gp"
+        },
+        {
+          "min": 51,
+          "max": 56,
+          "result": "*Energy resistance, minor*",
+          "market_price": "12,000 gp"
+        },
+        {
+          "min": 57,
+          "max": 61,
+          "result": "*Chameleon power*",
+          "market_price": "12,700 gp"
+        },
+        {
+          "min": 62,
+          "max": 66,
+          "result": "*Water walking*",
+          "market_price": "15,000 gp"
+        },
+        {
+          "min": 67,
+          "max": 71,
+          "result": "*Protection +3*",
+          "market_price": "18,000 gp"
+        },
+        {
+          "min": 72,
+          "max": 76,
+          "result": "*Spell storing, minor*",
+          "market_price": "18,000 gp"
+        },
+        {
+          "min": 77,
+          "max": 81,
+          "result": "*Invisibility*",
+          "market_price": "20,000 gp"
+        },
+        {
+          "min": 82,
+          "max": 85,
+          "result": "*Wizardry (I)*",
+          "market_price": "20,000 gp"
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "result": "*Evasion*",
+          "market_price": "25,000 gp"
+        },
+        {
+          "min": 91,
+          "max": 93,
+          "result": "*X-ray vision*",
+          "market_price": "25,000 gp"
+        },
+        {
+          "min": 94,
+          "max": 97,
+          "result": "*Blinking*",
+          "market_price": "27,000 gp"
+        },
+        {
+          "min": 98,
+          "max": 100,
+          "result": "*Energy resistance, major*",
+          "market_price": "28,000 gp"
+        }
+      ]
+    },
+    {
+      "id": "rings-major",
+      "name": "Rings (Major)",
+      "section": "Rings > Special Qualities > Rings",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 2,
+          "result": "*Energy resistance, minor*",
+          "market_price": "12,000 gp"
+        },
+        {
+          "min": 3,
+          "max": 7,
+          "result": "*Protection +3*",
+          "market_price": "18,000 gp"
+        },
+        {
+          "min": 8,
+          "max": 10,
+          "result": "*Spell storing, minor*",
+          "market_price": "18,000 gp"
+        },
+        {
+          "min": 11,
+          "max": 15,
+          "result": "*Invisibility*",
+          "market_price": "20,000 gp"
+        },
+        {
+          "min": 16,
+          "max": 19,
+          "result": "*Wizardry (I)*",
+          "market_price": "20,000 gp"
+        },
+        {
+          "min": 20,
+          "max": 25,
+          "result": "*Evasion*",
+          "market_price": "25,000 gp"
+        },
+        {
+          "min": 26,
+          "max": 28,
+          "result": "*X-ray vision*",
+          "market_price": "25,000 gp"
+        },
+        {
+          "min": 29,
+          "max": 32,
+          "result": "*Blinking*",
+          "market_price": "27,000 gp"
+        },
+        {
+          "min": 33,
+          "max": 39,
+          "result": "*Energy resistance, major*",
+          "market_price": "28,000 gp"
+        },
+        {
+          "min": 40,
+          "max": 49,
+          "result": "*Protection +4*",
+          "market_price": "32,000 gp"
+        },
+        {
+          "min": 50,
+          "max": 55,
+          "result": "*Wizardry (II)*",
+          "market_price": "40,000 gp"
+        },
+        {
+          "min": 56,
+          "max": 60,
+          "result": "*Freedom of movement*",
+          "market_price": "40,000 gp"
+        },
+        {
+          "min": 61,
+          "max": 63,
+          "result": "*Energy resistance, greater*",
+          "market_price": "44,000 gp"
+        },
+        {
+          "min": 64,
+          "max": 65,
+          "result": "*Friend shield* (pair)",
+          "market_price": "50,000 gp"
+        },
+        {
+          "min": 66,
+          "max": 70,
+          "result": "*Protection +5*",
+          "market_price": "50,000 gp"
+        },
+        {
+          "min": 71,
+          "max": 74,
+          "result": "*Shooting stars*",
+          "market_price": "50,000 gp"
+        },
+        {
+          "min": 75,
+          "max": 79,
+          "result": "*Spell storing*",
+          "market_price": "50,000 gp"
+        },
+        {
+          "min": 80,
+          "max": 83,
+          "result": "*Wizardry (III)*",
+          "market_price": "70,000 gp"
+        },
+        {
+          "min": 84,
+          "max": 86,
+          "result": "*Telekinesis*",
+          "market_price": "75,000 gp"
+        },
+        {
+          "min": 87,
+          "max": 88,
+          "result": "*Regeneration*",
+          "market_price": "90,000 gp"
+        },
+        {
+          "min": 89,
+          "max": 91,
+          "result": "*Spell turning*",
+          "market_price": "100,000 gp"
+        },
+        {
+          "min": 92,
+          "max": 93,
+          "result": "*Wizardry (IV)*",
+          "market_price": "100,000 gp"
+        },
+        {
+          "min": 94,
+          "max": 94,
+          "result": "*Three wishes*",
+          "market_price": "120,000 gp"
+        },
+        {
+          "min": 95,
+          "max": 95,
+          "result": "*Djinni calling*",
+          "market_price": "125,000 gp"
+        },
+        {
+          "min": 96,
+          "max": 96,
+          "result": "*Elemental command (air)*",
+          "market_price": "200,000 gp"
+        },
+        {
+          "min": 97,
+          "max": 97,
+          "result": "*Elemental command (earth)*",
+          "market_price": "200,000 gp"
+        },
+        {
+          "min": 98,
+          "max": 98,
+          "result": "*Elemental command (fire)*",
+          "market_price": "200,000 gp"
+        },
+        {
+          "min": 99,
+          "max": 99,
+          "result": "*Elemental command (water)*",
+          "market_price": "200,000 gp"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "*Spell storing, major*",
+          "market_price": "200,000 gp"
+        }
+      ]
+    },
+    {
+      "id": "rods-medium",
+      "name": "Rods (Medium)",
+      "section": "Rods > Rods",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 7,
+          "result": "Metamagic, *Enlarge, lesser*",
+          "market_price": "3,000 gp"
+        },
+        {
+          "min": 8,
+          "max": 14,
+          "result": "Metamagic, *Extend, lesser*",
+          "market_price": "3,000 gp"
+        },
+        {
+          "min": 15,
+          "max": 21,
+          "result": "Metamagic, *Silent, lesser*",
+          "market_price": "3,000 gp"
+        },
+        {
+          "min": 22,
+          "max": 28,
+          "result": "*Immovable*",
+          "market_price": "5,000 gp"
+        },
+        {
+          "min": 29,
+          "max": 35,
+          "result": "Metamagic, *Empower, lesser*",
+          "market_price": "9,000 gp"
+        },
+        {
+          "min": 36,
+          "max": 42,
+          "result": "*Metal and mineral detection*",
+          "market_price": "10,500 gp"
+        },
+        {
+          "min": 43,
+          "max": 53,
+          "result": "*Cancellation*",
+          "market_price": "11,000 gp"
+        },
+        {
+          "min": 54,
+          "max": 57,
+          "result": "Metamagic, *Enlarge*",
+          "market_price": "11,000 gp"
+        },
+        {
+          "min": 58,
+          "max": 61,
+          "result": "Metamagic, *Extend*",
+          "market_price": "11,000 gp"
+        },
+        {
+          "min": 62,
+          "max": 65,
+          "result": "Metamagic, *Silent*",
+          "market_price": "11,000 gp"
+        },
+        {
+          "min": 66,
+          "max": 71,
+          "result": "*Wonder*",
+          "market_price": "12,000 gp"
+        },
+        {
+          "min": 72,
+          "max": 79,
+          "result": "*Python*",
+          "market_price": "13,000 gp"
+        },
+        {
+          "min": 80,
+          "max": 83,
+          "result": "Metamagic, *Maximize, lesser*",
+          "market_price": "14,000 gp"
+        },
+        {
+          "min": 84,
+          "max": 89,
+          "result": "*Flame extinguishing*",
+          "market_price": "15,000 gp"
+        },
+        {
+          "min": 90,
+          "max": 97,
+          "result": "*Viper*",
+          "market_price": "19,000 gp"
+        },
+        {
+          "min": 98,
+          "max": 99,
+          "result": "Metamagic, *Empower*",
+          "market_price": "32,500 gp"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Metamagic, *Quicken, lesser*",
+          "market_price": "35,000 gp"
+        }
+      ]
+    },
+    {
+      "id": "rods-major",
+      "name": "Rods (Major)",
+      "section": "Rods > Rods",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 4,
+          "result": "*Cancellation*",
+          "market_price": "11,000 gp"
+        },
+        {
+          "min": 5,
+          "max": 6,
+          "result": "Metamagic, *Enlarge*",
+          "market_price": "11,000 gp"
+        },
+        {
+          "min": 7,
+          "max": 8,
+          "result": "Metamagic, *Extend*",
+          "market_price": "11,000 gp"
+        },
+        {
+          "min": 9,
+          "max": 10,
+          "result": "Metamagic, *Silent*",
+          "market_price": "11,000 gp"
+        },
+        {
+          "min": 11,
+          "max": 14,
+          "result": "*Wonder*",
+          "market_price": "12,000 gp"
+        },
+        {
+          "min": 15,
+          "max": 19,
+          "result": "*Python*",
+          "market_price": "13,000 gp"
+        },
+        {
+          "min": 20,
+          "max": 21,
+          "result": "*Flame extinguishing*",
+          "market_price": "15,000 gp"
+        },
+        {
+          "min": 22,
+          "max": 25,
+          "result": "*Viper*",
+          "market_price": "19,000 gp"
+        },
+        {
+          "min": 26,
+          "max": 30,
+          "result": "*Enemy detection*",
+          "market_price": "23,500 gp"
+        },
+        {
+          "min": 31,
+          "max": 36,
+          "result": "Metamagic, *Enlarge, greater*",
+          "market_price": "24,500 gp"
+        },
+        {
+          "min": 37,
+          "max": 42,
+          "result": "Metamagic, *Extend, greater*",
+          "market_price": "24,500 gp"
+        },
+        {
+          "min": 43,
+          "max": 48,
+          "result": "Metamagic, *Silent, greater*",
+          "market_price": "24,500 gp"
+        },
+        {
+          "min": 49,
+          "max": 53,
+          "result": "*Splendor*",
+          "market_price": "25,000 gp"
+        },
+        {
+          "min": 54,
+          "max": 58,
+          "result": "*Withering*",
+          "market_price": "25,000 gp"
+        },
+        {
+          "min": 59,
+          "max": 64,
+          "result": "Metamagic, *Empower*",
+          "market_price": "32,500 gp"
+        },
+        {
+          "min": 65,
+          "max": 69,
+          "result": "*Thunder and lightning*",
+          "market_price": "33,000 gp"
+        },
+        {
+          "min": 70,
+          "max": 73,
+          "result": "Metamagic, *Quicken, lesser*",
+          "market_price": "35,000 gp"
+        },
+        {
+          "min": 74,
+          "max": 77,
+          "result": "*Negation*",
+          "market_price": "37,000 gp"
+        },
+        {
+          "min": 78,
+          "max": 80,
+          "result": "*Absorption*",
+          "market_price": "50,000 gp"
+        },
+        {
+          "min": 81,
+          "max": 84,
+          "result": "*Flailing*",
+          "market_price": "50,000 gp"
+        },
+        {
+          "min": 85,
+          "max": 86,
+          "result": "Metamagic, *Maximize*",
+          "market_price": "54,000 gp"
+        },
+        {
+          "min": 87,
+          "max": 88,
+          "result": "*Rulership*",
+          "market_price": "60,000 gp"
+        },
+        {
+          "min": 89,
+          "max": 90,
+          "result": "*Security*",
+          "market_price": "61,000 gp"
+        },
+        {
+          "min": 91,
+          "max": 92,
+          "result": "*Lordly might*",
+          "market_price": "70,000 gp"
+        },
+        {
+          "min": 93,
+          "max": 94,
+          "result": "Metamagic, *Empower, greater*",
+          "market_price": "73,000 gp"
+        },
+        {
+          "min": 95,
+          "max": 96,
+          "result": "Metamagic, *Quicken*",
+          "market_price": "75,500 gp"
+        },
+        {
+          "min": 97,
+          "max": 98,
+          "result": "*Alertness*",
+          "market_price": "85,000 gp"
+        },
+        {
+          "min": 99,
+          "max": 99,
+          "result": "Metamagic, *Maximize, greater*",
+          "market_price": "121,500 gp"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Metamagic, *Quicken, greater*",
+          "market_price": "170,000 gp"
+        }
+      ]
+    },
+    {
+      "id": "rod-of-wonder",
+      "name": "Rod of Wonder",
+      "section": "Rods > Rod of Wonder > Description > d%",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "*Slow* target for 10 rounds (Will DC 15 negates)."
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "result": "*Faerie fire* surrounds the target."
+        },
+        {
+          "min": 11,
+          "max": 15,
+          "result": "Deludes wielder for 1 round into believing the rod functions as indicated by a second die roll (no save)."
+        },
+        {
+          "min": 16,
+          "max": 20,
+          "result": "*Gust of wind*, but at windstorm force (Fortitude DC 14 negates)."
+        },
+        {
+          "min": 21,
+          "max": 25,
+          "result": "Wielder learns target's surface thoughts (as with *detect thoughts)* for 1d4 rounds (no save)."
+        },
+        {
+          "min": 26,
+          "max": 30,
+          "result": "*Stinking cloud* appears at 30-ft. range (Fortitude DC 15 negates)."
+        },
+        {
+          "min": 31,
+          "max": 33,
+          "result": "Heavy rain falls for 1 round in 60-ft. radius centered on rod wielder."
+        },
+        {
+          "min": 34,
+          "max": 36,
+          "result": "Summon an animal—a rhino (01–25 on d%), elephant (26–50), or mouse (51–100)."
+        },
+        {
+          "min": 37,
+          "max": 46,
+          "result": "*Lightning bolt* (70 ft. long, 5 ft. wide), 6d6 damage (Reflex DC 15 half)."
+        },
+        {
+          "min": 47,
+          "max": 49,
+          "result": "A stream of 600 large butterflies pours forth and flutters around for 2 rounds, blinding everyone within 25 ft. (Reflex DC 14 negates)."
+        },
+        {
+          "min": 50,
+          "max": 53,
+          "result": "*Enlarge person* on target if within 60 ft. of rod (Fortitude DC 13 negates)."
+        },
+        {
+          "min": 54,
+          "max": 58,
+          "result": "*Darkness*, 30-ft.-diameter hemisphere, centered 30 ft. away from rod."
+        },
+        {
+          "min": 59,
+          "max": 62,
+          "result": "Grass grows in 160-square-ft. area before the rod, or grass existing there grows to 10 times normal size."
+        },
+        {
+          "min": 63,
+          "max": 65,
+          "result": "Turn ethereal any nonliving object of up to 1,000 lbs. mass and up to 30 cubic ft. in size."
+        },
+        {
+          "min": 66,
+          "max": 69,
+          "result": "Reduce wielder two size categories (no save) for 1 day."
+        },
+        {
+          "min": 70,
+          "max": 79,
+          "result": "*Fireball* at target or 100 ft. straight ahead, 6d6 damage (Reflex DC 15 half)."
+        },
+        {
+          "min": 80,
+          "max": 84,
+          "result": "*Invisibility* covers rod wielder."
+        },
+        {
+          "min": 85,
+          "max": 87,
+          "result": "Leaves grow from target if within 60 ft. of rod. These last 24 hours."
+        },
+        {
+          "min": 88,
+          "max": 90,
+          "result": "10–40 gems, value 1 gp each, shoot forth in a 30-ft.-long stream. Each gem deals 1 point of damage to any creature in its path: roll 5d4 for the number of hits and divide them among the available targets."
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "result": "Shimmering colors dance and play over a 40-ft.-by-30-ft. area in front of rod. Creatures therein are blinded for 1d6 rounds (Fortitude DC 15 negates)."
+        },
+        {
+          "min": 96,
+          "max": 97,
+          "result": "Wielder (50% chance) or target (50% chance) turns permanently blue, green, or purple (no save)."
+        },
+        {
+          "min": 98,
+          "max": 100,
+          "result": "*Flesh to stone* (or *stone to flesh* if target is stone already) if target is within 60 ft. (Fortitude DC 18 negates)."
+        }
+      ]
+    },
+    {
+      "id": "scrolls-minor",
+      "name": "Scrolls (Minor)",
+      "section": "Scrolls > Scrolls",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "0",
+          "caster_level": "1st"
+        },
+        {
+          "min": 6,
+          "max": 50,
+          "result": "1st",
+          "caster_level": "1st"
+        },
+        {
+          "min": 51,
+          "max": 95,
+          "result": "2nd",
+          "caster_level": "3rd"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "3rd",
+          "caster_level": "5th"
+        }
+      ]
+    },
+    {
+      "id": "scrolls-medium",
+      "name": "Scrolls (Medium)",
+      "section": "Scrolls > Scrolls",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "2nd",
+          "caster_level": "3rd"
+        },
+        {
+          "min": 6,
+          "max": 65,
+          "result": "3rd",
+          "caster_level": "5th"
+        },
+        {
+          "min": 66,
+          "max": 95,
+          "result": "4th",
+          "caster_level": "7th"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "5th",
+          "caster_level": "9th"
+        }
+      ]
+    },
+    {
+      "id": "scrolls-major",
+      "name": "Scrolls (Major)",
+      "section": "Scrolls > Scrolls",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "4th",
+          "caster_level": "7th"
+        },
+        {
+          "min": 6,
+          "max": 50,
+          "result": "5th",
+          "caster_level": "9th"
+        },
+        {
+          "min": 51,
+          "max": 70,
+          "result": "6th",
+          "caster_level": "11th"
+        },
+        {
+          "min": 71,
+          "max": 85,
+          "result": "7th",
+          "caster_level": "13th"
+        },
+        {
+          "min": 86,
+          "max": 95,
+          "result": "8th",
+          "caster_level": "15th"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "9th",
+          "caster_level": "17th"
+        }
+      ]
+    },
+    {
+      "id": "staves-medium",
+      "name": "Staves (Medium)",
+      "section": "Staves > Staves",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 15,
+          "result": "*Charming*",
+          "market_price": "17,600 gp"
+        },
+        {
+          "min": 16,
+          "max": 30,
+          "result": "*Fire*",
+          "market_price": "18,950 gp"
+        },
+        {
+          "min": 31,
+          "max": 40,
+          "result": "*Swarming insects*",
+          "market_price": "22,800 gp"
+        },
+        {
+          "min": 41,
+          "max": 55,
+          "result": "*Size alteration*",
+          "market_price": "26,150 gp"
+        },
+        {
+          "min": 56,
+          "max": 75,
+          "result": "*Healing*",
+          "market_price": "29,600 gp"
+        },
+        {
+          "min": 76,
+          "max": 90,
+          "result": "*Frost*",
+          "market_price": "41,400 gp"
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "result": "*Illumination*",
+          "market_price": "51,500 gp"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "*Defense*",
+          "market_price": "62,000 gp"
+        }
+      ]
+    },
+    {
+      "id": "staves-major",
+      "name": "Staves (Major)",
+      "section": "Staves > Staves",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 3,
+          "result": "*Charming*",
+          "market_price": "17,600 gp"
+        },
+        {
+          "min": 4,
+          "max": 9,
+          "result": "*Fire*",
+          "market_price": "18,950 gp"
+        },
+        {
+          "min": 10,
+          "max": 11,
+          "result": "*Swarming insects*",
+          "market_price": "22,800 gp"
+        },
+        {
+          "min": 12,
+          "max": 13,
+          "result": "*Size alteration*",
+          "market_price": "26,150 gp"
+        },
+        {
+          "min": 14,
+          "max": 19,
+          "result": "*Healing*",
+          "market_price": "29,600 gp"
+        },
+        {
+          "min": 20,
+          "max": 24,
+          "result": "*Frost*",
+          "market_price": "41,400 gp"
+        },
+        {
+          "min": 25,
+          "max": 31,
+          "result": "*Illumination*",
+          "market_price": "51,500 gp"
+        },
+        {
+          "min": 32,
+          "max": 38,
+          "result": "*Defense*",
+          "market_price": "62,000 gp"
+        },
+        {
+          "min": 39,
+          "max": 45,
+          "result": "*Abjuration*",
+          "market_price": "82,000 gp"
+        },
+        {
+          "min": 46,
+          "max": 50,
+          "result": "*Conjuration*",
+          "market_price": "82,000 gp"
+        },
+        {
+          "min": 51,
+          "max": 55,
+          "result": "*Divination*",
+          "market_price": "82,000 gp"
+        },
+        {
+          "min": 56,
+          "max": 60,
+          "result": "*Enchantment*",
+          "market_price": "82,000 gp"
+        },
+        {
+          "min": 61,
+          "max": 65,
+          "result": "*Evocation*",
+          "market_price": "82,000 gp"
+        },
+        {
+          "min": 66,
+          "max": 70,
+          "result": "*Illusion*",
+          "market_price": "82,000 gp"
+        },
+        {
+          "min": 71,
+          "max": 75,
+          "result": "*Necromancy*",
+          "market_price": "82,000 gp"
+        },
+        {
+          "min": 76,
+          "max": 80,
+          "result": "*Transmutation*",
+          "market_price": "82,000 gp"
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "result": "*Earth and stone*",
+          "market_price": "85,800 gp"
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "result": "*Woodlands*",
+          "market_price": "100,400 gp"
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "result": "*Life*",
+          "market_price": "109,400 gp"
+        },
+        {
+          "min": 96,
+          "max": 98,
+          "result": "*Passage*",
+          "market_price": "206,900 gp"
+        },
+        {
+          "min": 99,
+          "max": 100,
+          "result": "*Power*",
+          "market_price": "235,000 gp"
+        }
+      ]
+    },
+    {
+      "id": "wands-minor",
+      "name": "Wands (Minor)",
+      "section": "Wands > Wands",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "0",
+          "caster_level": "1st"
+        },
+        {
+          "min": 6,
+          "max": 60,
+          "result": "1st",
+          "caster_level": "1st"
+        },
+        {
+          "min": 61,
+          "max": 100,
+          "result": "2nd",
+          "caster_level": "3rd"
+        }
+      ]
+    },
+    {
+      "id": "wands-medium",
+      "name": "Wands (Medium)",
+      "section": "Wands > Wands",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 60,
+          "result": "2nd",
+          "caster_level": "3rd"
+        },
+        {
+          "min": 61,
+          "max": 100,
+          "result": "3rd",
+          "caster_level": "5th"
+        }
+      ]
+    },
+    {
+      "id": "wands-major",
+      "name": "Wands (Major)",
+      "section": "Wands > Wands",
+      "roll_type": "d%",
+      "page": "magic-items-potions-rings-rods",
+      "entries": [
+        {
+          "min": 1,
+          "max": 60,
+          "result": "3rd",
+          "caster_level": "5th"
+        },
+        {
+          "min": 61,
+          "max": 100,
+          "result": "4th",
+          "caster_level": "7th"
+        }
+      ]
+    },
+    {
+      "id": "minor-wondrous-items",
+      "name": "Minor Wondrous Items",
+      "section": "Wondrous Items > Minor Wondrous Items",
+      "roll_type": "d%",
+      "page": "magic-items-wondrous",
+      "entries": [
+        {
+          "min": 1,
+          "max": 1,
+          "result": "*Feather token, anchor*",
+          "market_price": "50 gp"
+        },
+        {
+          "min": 2,
+          "max": 2,
+          "result": "*Universal solvent*",
+          "market_price": "50 gp"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "result": "*Elixir of love*",
+          "market_price": "150 gp"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "result": "*Unguent of timelessness*",
+          "market_price": "150 gp"
+        },
+        {
+          "min": 5,
+          "max": 5,
+          "result": "*Feather token, fan*",
+          "market_price": "200 gp"
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "result": "*Dust of tracelessness*",
+          "market_price": "250 gp"
+        },
+        {
+          "min": 7,
+          "max": 7,
+          "result": "*Elixir of hiding*",
+          "market_price": "250 gp"
+        },
+        {
+          "min": 8,
+          "max": 8,
+          "result": "*Elixir of tumbling*",
+          "market_price": "250 gp"
+        },
+        {
+          "min": 9,
+          "max": 9,
+          "result": "*Elixir of swimming*",
+          "market_price": "250 gp"
+        },
+        {
+          "min": 10,
+          "max": 10,
+          "result": "*Elixir of vision*",
+          "market_price": "250 gp"
+        },
+        {
+          "min": 11,
+          "max": 11,
+          "result": "*Silversheen*",
+          "market_price": "250 gp"
+        },
+        {
+          "min": 12,
+          "max": 12,
+          "result": "*Feather token, bird*",
+          "market_price": "300 gp"
+        },
+        {
+          "min": 13,
+          "max": 13,
+          "result": "*Feather token, tree*",
+          "market_price": "400 gp"
+        },
+        {
+          "min": 14,
+          "max": 14,
+          "result": "*Feather token, swan boat*",
+          "market_price": "450 gp"
+        },
+        {
+          "min": 15,
+          "max": 15,
+          "result": "*Elixir of truth*",
+          "market_price": "500 gp"
+        },
+        {
+          "min": 16,
+          "max": 16,
+          "result": "*Feather token, whip*",
+          "market_price": "500 gp"
+        },
+        {
+          "min": 17,
+          "max": 17,
+          "result": "*Dust of dryness*",
+          "market_price": "850 gp"
+        },
+        {
+          "min": 18,
+          "max": 18,
+          "result": "*Hand of the mage*",
+          "market_price": "900 gp"
+        },
+        {
+          "min": 19,
+          "max": 19,
+          "result": "*Bracers of armor +1*",
+          "market_price": "1,000 gp"
+        },
+        {
+          "min": 20,
+          "max": 20,
+          "result": "*Cloak of resistance +1*",
+          "market_price": "1,000 gp"
+        },
+        {
+          "min": 21,
+          "max": 21,
+          "result": "*Pearl of power, 1st-level spell*",
+          "market_price": "1,000 gp"
+        },
+        {
+          "min": 22,
+          "max": 22,
+          "result": "*Phylactery of faithfulness*",
+          "market_price": "1,000 gp"
+        },
+        {
+          "min": 23,
+          "max": 23,
+          "result": "*Salve of slipperiness*",
+          "market_price": "1,000 gp"
+        },
+        {
+          "min": 24,
+          "max": 24,
+          "result": "*Elixir of fire breath*",
+          "market_price": "1,100 gp"
+        },
+        {
+          "min": 25,
+          "max": 25,
+          "result": "*Pipes of the sewers*",
+          "market_price": "1,150 gp"
+        },
+        {
+          "min": 26,
+          "max": 26,
+          "result": "*Dust of illusion*",
+          "market_price": "1,200 gp"
+        },
+        {
+          "min": 27,
+          "max": 27,
+          "result": "*Brooch of shielding*",
+          "market_price": "1,500 gp"
+        },
+        {
+          "min": 28,
+          "max": 28,
+          "result": "*Necklace of fireballs type I*",
+          "market_price": "1,650 gp"
+        },
+        {
+          "min": 29,
+          "max": 29,
+          "result": "*Dust of appearance*",
+          "market_price": "1,800 gp"
+        },
+        {
+          "min": 30,
+          "max": 30,
+          "result": "*Hat of disguise*",
+          "market_price": "1,800 gp"
+        },
+        {
+          "min": 31,
+          "max": 31,
+          "result": "*Pipes of sounding*",
+          "market_price": "1,800 gp"
+        },
+        {
+          "min": 32,
+          "max": 32,
+          "result": "*Efficient quiver*",
+          "market_price": "1,800 gp"
+        },
+        {
+          "min": 33,
+          "max": 33,
+          "result": "*Amulet of natural armor +1*",
+          "market_price": "2,000 gp"
+        },
+        {
+          "min": 34,
+          "max": 34,
+          "result": "*Handy haversack*",
+          "market_price": "2,000 gp"
+        },
+        {
+          "min": 35,
+          "max": 35,
+          "result": "*Horn of fog*",
+          "market_price": "2,000 gp"
+        },
+        {
+          "min": 36,
+          "max": 36,
+          "result": "*Elemental gem*",
+          "market_price": "2,250 gp"
+        },
+        {
+          "min": 37,
+          "max": 37,
+          "result": "*Robe of bones*",
+          "market_price": "2,400 gp"
+        },
+        {
+          "min": 38,
+          "max": 38,
+          "result": "*Sovereign glue*",
+          "market_price": "2,400 gp"
+        },
+        {
+          "min": 39,
+          "max": 39,
+          "result": "*Bag of holding type I*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 40,
+          "max": 40,
+          "result": "*Boots of elvenkind*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 41,
+          "max": 41,
+          "result": "*Boots of the winterlands*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 42,
+          "max": 42,
+          "result": "*Candle of truth*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 43,
+          "max": 43,
+          "result": "*Cloak of elvenkind*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 44,
+          "max": 44,
+          "result": "*Eyes of the eagle*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 45,
+          "max": 45,
+          "result": "*Goggles of minute seeing*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 46,
+          "max": 46,
+          "result": "*Scarab, golembane*",
+          "market_price": "2,500 gp"
+        },
+        {
+          "min": 47,
+          "max": 47,
+          "result": "*Necklace of fireballs type II*",
+          "market_price": "2,700 gp"
+        },
+        {
+          "min": 48,
+          "max": 48,
+          "result": "*Stone of alarm*",
+          "market_price": "2,700 gp"
+        },
+        {
+          "min": 49,
+          "max": 49,
+          "result": "*Bead of force*",
+          "market_price": "3,000 gp"
+        },
+        {
+          "min": 50,
+          "max": 50,
+          "result": "*Chime of opening*",
+          "market_price": "3,000 gp"
+        },
+        {
+          "min": 51,
+          "max": 51,
+          "result": "*Horseshoes of speed*",
+          "market_price": "3,000 gp"
+        },
+        {
+          "min": 52,
+          "max": 52,
+          "result": "*Rope of climbing*",
+          "market_price": "3,000 gp"
+        },
+        {
+          "min": 53,
+          "max": 53,
+          "result": "*Bag of tricks, gray*",
+          "market_price": "3,400 gp"
+        },
+        {
+          "min": 54,
+          "max": 54,
+          "result": "*Dust of disappearance*",
+          "market_price": "3,500 gp"
+        },
+        {
+          "min": 55,
+          "max": 55,
+          "result": "*Lens of detection*",
+          "market_price": "3,500 gp"
+        },
+        {
+          "min": 56,
+          "max": 56,
+          "result": "*Vestment, druid's*",
+          "market_price": "3,750 gp"
+        },
+        {
+          "min": 57,
+          "max": 57,
+          "result": "*Figurine of wondrous power, silver raven*",
+          "market_price": "3,800 gp"
+        },
+        {
+          "min": 58,
+          "max": 58,
+          "result": "*Amulet of mighty fists +1*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 59,
+          "max": 59,
+          "result": "*Belt of giant strength +2*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 60,
+          "max": 60,
+          "result": "*Belt of incredible dexterity +2*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 61,
+          "max": 61,
+          "result": "*Belt of mighty constitution +2*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 62,
+          "max": 62,
+          "result": "*Bracers of armor +2*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 63,
+          "max": 63,
+          "result": "*Cloak of resistance +2*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 64,
+          "max": 64,
+          "result": "*Gloves of arrow snaring*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 65,
+          "max": 65,
+          "result": "*Headband of alluring charisma +2*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 66,
+          "max": 66,
+          "result": "*Headband of inspired wisdom +2*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 67,
+          "max": 67,
+          "result": "*Headband of vast intelligence +2*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 68,
+          "max": 68,
+          "result": "*Ioun stone, clear spindle*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 69,
+          "max": 69,
+          "result": "*Restorative ointment*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 70,
+          "max": 70,
+          "result": "*Marvelous pigments*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 71,
+          "max": 71,
+          "result": "*Pearl of power, 2nd-level spell*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 72,
+          "max": 72,
+          "result": "*Stone salve*",
+          "market_price": "4,000 gp"
+        },
+        {
+          "min": 73,
+          "max": 73,
+          "result": "*Necklace of fireballs type III*",
+          "market_price": "4,350 gp"
+        },
+        {
+          "min": 74,
+          "max": 74,
+          "result": "*Circlet of persuasion*",
+          "market_price": "4,500 gp"
+        },
+        {
+          "min": 75,
+          "max": 75,
+          "result": "*Slippers of spider climbing*",
+          "market_price": "4,800 gp"
+        },
+        {
+          "min": 76,
+          "max": 76,
+          "result": "*Incense of meditation*",
+          "market_price": "4,900 gp"
+        },
+        {
+          "min": 77,
+          "max": 77,
+          "result": "*Bag of holding type II*",
+          "market_price": "5,000 gp"
+        },
+        {
+          "min": 78,
+          "max": 78,
+          "result": "*Bracers of archery, lesser*",
+          "market_price": "5,000 gp"
+        },
+        {
+          "min": 79,
+          "max": 79,
+          "result": "*Ioun stone, dusty rose prism*",
+          "market_price": "5,000 gp"
+        },
+        {
+          "min": 80,
+          "max": 80,
+          "result": "*Helm of comprehend languages and read magic*",
+          "market_price": "5,200 gp"
+        },
+        {
+          "min": 81,
+          "max": 81,
+          "result": "*Vest of escape*",
+          "market_price": "5,200 gp"
+        },
+        {
+          "min": 82,
+          "max": 82,
+          "result": "*Eversmoking bottle*",
+          "market_price": "5,400 gp"
+        },
+        {
+          "min": 83,
+          "max": 83,
+          "result": "*Sustaining spoon*",
+          "market_price": "5,400 gp"
+        },
+        {
+          "min": 84,
+          "max": 84,
+          "result": "*Necklace of fireballs type IV*",
+          "market_price": "5,400 gp"
+        },
+        {
+          "min": 85,
+          "max": 85,
+          "result": "*Boots of striding and springing*",
+          "market_price": "5,500 gp"
+        },
+        {
+          "min": 86,
+          "max": 86,
+          "result": "*Wind fan*",
+          "market_price": "5,500 gp"
+        },
+        {
+          "min": 87,
+          "max": 87,
+          "result": "*Necklace of fireballs type V*",
+          "market_price": "5,850 gp"
+        },
+        {
+          "min": 88,
+          "max": 88,
+          "result": "*Horseshoes of a zephyr*",
+          "market_price": "6,000 gp"
+        },
+        {
+          "min": 89,
+          "max": 89,
+          "result": "*Pipes of haunting*",
+          "market_price": "6,000 gp"
+        },
+        {
+          "min": 90,
+          "max": 90,
+          "result": "*Gloves of swimming and climbing*",
+          "market_price": "6,250 gp"
+        },
+        {
+          "min": 91,
+          "max": 91,
+          "result": "*Crown of blasting, minor*",
+          "market_price": "6,480 gp"
+        },
+        {
+          "min": 92,
+          "max": 92,
+          "result": "*Horn of goodness/evil*",
+          "market_price": "6,500 gp"
+        },
+        {
+          "min": 93,
+          "max": 93,
+          "result": "*Robe of useful items*",
+          "market_price": "7,000 gp"
+        },
+        {
+          "min": 94,
+          "max": 94,
+          "result": "*Boat, folding*",
+          "market_price": "7,200 gp"
+        },
+        {
+          "min": 95,
+          "max": 95,
+          "result": "*Cloak of the manta ray*",
+          "market_price": "7,200 gp"
+        },
+        {
+          "min": 96,
+          "max": 96,
+          "result": "*Bottle of air*",
+          "market_price": "7,250 gp"
+        },
+        {
+          "min": 97,
+          "max": 97,
+          "result": "*Bag of holding type III*",
+          "market_price": "7,400 gp"
+        },
+        {
+          "min": 98,
+          "max": 98,
+          "result": "*Periapt of health*",
+          "market_price": "7,400 gp"
+        },
+        {
+          "min": 99,
+          "max": 99,
+          "result": "*Boots of levitation*",
+          "market_price": "7,500 gp"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "*Harp of charming*",
+          "market_price": "7,500 gp"
+        }
+      ]
+    },
+    {
+      "id": "medium-wondrous-items",
+      "name": "Medium Wondrous Items",
+      "section": "Wondrous Items > Medium Wondrous Items",
+      "roll_type": "d%",
+      "page": "magic-items-wondrous",
+      "entries": [
+        {
+          "min": 1,
+          "max": 1,
+          "result": "*Amulet of natural armor +2*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 2,
+          "max": 2,
+          "result": "*Golem manual, flesh*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "result": "*Hand of glory*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "result": "*Ioun stone, deep red sphere*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 5,
+          "max": 5,
+          "result": "*Ioun stone, incandescent blue sphere*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "result": "*Ioun stone, pale blue rhomboid*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 7,
+          "max": 7,
+          "result": "*Ioun stone, pink and green sphere*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 8,
+          "max": 8,
+          "result": "*Ioun stone, pink rhomboid*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 9,
+          "max": 9,
+          "result": "*Ioun stone, scarlet and blue sphere*",
+          "market_price": "8,000 gp"
+        },
+        {
+          "min": 10,
+          "max": 10,
+          "result": "*Deck of illusions*",
+          "market_price": "8,100 gp"
+        },
+        {
+          "min": 11,
+          "max": 11,
+          "result": "*Necklace of fireballs type VI*",
+          "market_price": "8,100 gp"
+        },
+        {
+          "min": 12,
+          "max": 12,
+          "result": "*Candle of invocation*",
+          "market_price": "8,400 gp"
+        },
+        {
+          "min": 13,
+          "max": 13,
+          "result": "*Robe of blending*",
+          "market_price": "8,400 gp"
+        },
+        {
+          "min": 14,
+          "max": 14,
+          "result": "*Bag of tricks, rust*",
+          "market_price": "8,500 gp"
+        },
+        {
+          "min": 15,
+          "max": 15,
+          "result": "*Necklace of fireballs type VII*",
+          "market_price": "8,700 gp"
+        },
+        {
+          "min": 16,
+          "max": 16,
+          "result": "*Bracers of armor +3*",
+          "market_price": "9,000 gp"
+        },
+        {
+          "min": 17,
+          "max": 17,
+          "result": "*Cloak of resistance +3*",
+          "market_price": "9,000 gp"
+        },
+        {
+          "min": 18,
+          "max": 18,
+          "result": "*Decanter of endless water*",
+          "market_price": "9,000 gp"
+        },
+        {
+          "min": 19,
+          "max": 19,
+          "result": "*Necklace of adaptation*",
+          "market_price": "9,000 gp"
+        },
+        {
+          "min": 20,
+          "max": 20,
+          "result": "*Pearl of power, 3rd-level spell*",
+          "market_price": "9,000 gp"
+        },
+        {
+          "min": 21,
+          "max": 21,
+          "result": "*Figurine of wondrous power, serpentine owl*",
+          "market_price": "9,100 gp"
+        },
+        {
+          "min": 22,
+          "max": 22,
+          "result": "*Strand of prayer beads, lesser*",
+          "market_price": "9,600 gp"
+        },
+        {
+          "min": 23,
+          "max": 23,
+          "result": "*Bag of holding type IV*",
+          "market_price": "10,000 gp"
+        },
+        {
+          "min": 24,
+          "max": 24,
+          "result": "*Belt of physical might +2*",
+          "market_price": "10,000 gp"
+        },
+        {
+          "min": 25,
+          "max": 25,
+          "result": "*Figurine of wondrous power, bronze griffon*",
+          "market_price": "10,000 gp"
+        },
+        {
+          "min": 26,
+          "max": 26,
+          "result": "*Figurine of wondrous power, ebony fly*",
+          "market_price": "10,000 gp"
+        },
+        {
+          "min": 27,
+          "max": 27,
+          "result": "*Glove of storing*",
+          "market_price": "10,000 gp"
+        },
+        {
+          "min": 28,
+          "max": 28,
+          "result": "*Headband of mental prowess +2*",
+          "market_price": "10,000 gp"
+        },
+        {
+          "min": 29,
+          "max": 29,
+          "result": "*Ioun stone, dark blue rhomboid*",
+          "market_price": "10,000 gp"
+        },
+        {
+          "min": 30,
+          "max": 30,
+          "result": "*Cape of the mountebank*",
+          "market_price": "10,800 gp"
+        },
+        {
+          "min": 31,
+          "max": 31,
+          "result": "*Phylactery of negative channeling*",
+          "market_price": "11,000 gp"
+        },
+        {
+          "min": 32,
+          "max": 32,
+          "result": "*Phylactery of positive channeling*",
+          "market_price": "11,000 gp"
+        },
+        {
+          "min": 33,
+          "max": 33,
+          "result": "*Gauntlet of rust*",
+          "market_price": "11,500 gp"
+        },
+        {
+          "min": 34,
+          "max": 34,
+          "result": "*Boots of speed*",
+          "market_price": "12,000 gp"
+        },
+        {
+          "min": 35,
+          "max": 35,
+          "result": "*Goggles of night*",
+          "market_price": "12,000 gp"
+        },
+        {
+          "min": 36,
+          "max": 36,
+          "result": "*Golem manual, clay*",
+          "market_price": "12,000 gp"
+        },
+        {
+          "min": 37,
+          "max": 37,
+          "result": "*Medallion of thoughts*",
+          "market_price": "12,000 gp"
+        },
+        {
+          "min": 38,
+          "max": 38,
+          "result": "*Blessed book*",
+          "market_price": "12,500 gp"
+        },
+        {
+          "min": 39,
+          "max": 39,
+          "result": "*Gem of brightness*",
+          "market_price": "13,000 gp"
+        },
+        {
+          "min": 40,
+          "max": 40,
+          "result": "*Lyre of building*",
+          "market_price": "13,000 gp"
+        },
+        {
+          "min": 41,
+          "max": 41,
+          "result": "*Robe, Monk's*",
+          "market_price": "13,000 gp"
+        },
+        {
+          "min": 42,
+          "max": 42,
+          "result": "*Cloak of arachnida*",
+          "market_price": "14,000 gp"
+        },
+        {
+          "min": 43,
+          "max": 43,
+          "result": "*Belt of dwarvenkind*",
+          "market_price": "14,900 gp"
+        },
+        {
+          "min": 44,
+          "max": 44,
+          "result": "*Periapt of wound closure*",
+          "market_price": "15,000 gp"
+        },
+        {
+          "min": 45,
+          "max": 45,
+          "result": "*Pearl of the sirines*",
+          "market_price": "15,300 gp"
+        },
+        {
+          "min": 46,
+          "max": 46,
+          "result": "*Figurine of wondrous power, onyx dog*",
+          "market_price": "15,500 gp"
+        },
+        {
+          "min": 47,
+          "max": 47,
+          "result": "*Amulet of mighty fists +2*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 48,
+          "max": 48,
+          "result": "*Bag of tricks, tan*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 49,
+          "max": 49,
+          "result": "*Belt of giant strength +4*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 50,
+          "max": 50,
+          "result": "*Belt of incredible dexterity +4*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 51,
+          "max": 51,
+          "result": "*Belt of mighty constitution +4*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 52,
+          "max": 52,
+          "result": "*Belt of physical perfection +2*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 53,
+          "max": 53,
+          "result": "*Boots, winged*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 54,
+          "max": 54,
+          "result": "*Bracers of armor +4*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 55,
+          "max": 55,
+          "result": "*Cloak of resistance +4*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 56,
+          "max": 56,
+          "result": "*Headband of alluring charisma +4*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 57,
+          "max": 57,
+          "result": "*Headband of inspired wisdom +4*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 58,
+          "max": 58,
+          "result": "*Headband of mental superiority +2*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 59,
+          "max": 59,
+          "result": "*Headband of vast intelligence +4*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 60,
+          "max": 60,
+          "result": "*Pearl of power, 4th-level spell*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 61,
+          "max": 61,
+          "result": "*Scabbard of keen edges*",
+          "market_price": "16,000 gp"
+        },
+        {
+          "min": 62,
+          "max": 62,
+          "result": "*Figurine of wondrous power, golden lions*",
+          "market_price": "16,500 gp"
+        },
+        {
+          "min": 63,
+          "max": 63,
+          "result": "*Chime of interruption*",
+          "market_price": "16,800 gp"
+        },
+        {
+          "min": 64,
+          "max": 64,
+          "result": "*Broom of flying*",
+          "market_price": "17,000 gp"
+        },
+        {
+          "min": 65,
+          "max": 65,
+          "result": "*Figurine of wondrous power, marble elephant*",
+          "market_price": "17,000 gp"
+        },
+        {
+          "min": 66,
+          "max": 66,
+          "result": "*Amulet of natural armor +3*",
+          "market_price": "18,000 gp"
+        },
+        {
+          "min": 67,
+          "max": 67,
+          "result": "*Ioun stone, iridescent spindle*",
+          "market_price": "18,000 gp"
+        },
+        {
+          "min": 68,
+          "max": 68,
+          "result": "*Bracelet of friends*",
+          "market_price": "19,000 gp"
+        },
+        {
+          "min": 69,
+          "max": 69,
+          "result": "*Carpet of flying,* 5 ft. by 5 ft.",
+          "market_price": "20,000 gp"
+        },
+        {
+          "min": 70,
+          "max": 70,
+          "result": "*Horn of blasting*",
+          "market_price": "20,000 gp"
+        },
+        {
+          "min": 71,
+          "max": 71,
+          "result": "*Ioun stone, pale lavender ellipsoid*",
+          "market_price": "20,000 gp"
+        },
+        {
+          "min": 72,
+          "max": 72,
+          "result": "*Ioun stone, pearly white spindle*",
+          "market_price": "20,000 gp"
+        },
+        {
+          "min": 73,
+          "max": 73,
+          "result": "*Portable hole*",
+          "market_price": "20,000 gp"
+        },
+        {
+          "min": 74,
+          "max": 74,
+          "result": "*Stone of good luck (luckstone)*",
+          "market_price": "20,000 gp"
+        },
+        {
+          "min": 75,
+          "max": 75,
+          "result": "*Figurine of wondrous power, ivory goats*",
+          "market_price": "21,000 gp"
+        },
+        {
+          "min": 76,
+          "max": 76,
+          "result": "*Rope of entanglement*",
+          "market_price": "21,000 gp"
+        },
+        {
+          "min": 77,
+          "max": 77,
+          "result": "*Golem manual, stone*",
+          "market_price": "22,000 gp"
+        },
+        {
+          "min": 78,
+          "max": 78,
+          "result": "*Mask of the skull*",
+          "market_price": "22,000 gp"
+        },
+        {
+          "min": 79,
+          "max": 79,
+          "result": "*Mattock of the titans*",
+          "market_price": "23,348 gp"
+        },
+        {
+          "min": 80,
+          "max": 80,
+          "result": "*Crown of blasting, major*",
+          "market_price": "23,760 gp"
+        },
+        {
+          "min": 81,
+          "max": 81,
+          "result": "*Cloak of displacement, minor*",
+          "market_price": "24,000 gp"
+        },
+        {
+          "min": 82,
+          "max": 82,
+          "result": "*Helm of underwater action*",
+          "market_price": "24,000 gp"
+        },
+        {
+          "min": 83,
+          "max": 83,
+          "result": "*Bracers of archery, greater*",
+          "market_price": "25,000 gp"
+        },
+        {
+          "min": 84,
+          "max": 84,
+          "result": "*Bracers of armor +5*",
+          "market_price": "25,000 gp"
+        },
+        {
+          "min": 85,
+          "max": 85,
+          "result": "*Cloak of resistance +5*",
+          "market_price": "25,000 gp"
+        },
+        {
+          "min": 86,
+          "max": 86,
+          "result": "*Eyes of doom*",
+          "market_price": "25,000 gp"
+        },
+        {
+          "min": 87,
+          "max": 87,
+          "result": "*Pearl of power, 5th-level spell*",
+          "market_price": "25,000 gp"
+        },
+        {
+          "min": 88,
+          "max": 88,
+          "result": "*Maul of the titans*",
+          "market_price": "25,305 gp"
+        },
+        {
+          "min": 89,
+          "max": 89,
+          "result": "*Cloak of the bat*",
+          "market_price": "26,000 gp"
+        },
+        {
+          "min": 90,
+          "max": 90,
+          "result": "*Iron bands of binding*",
+          "market_price": "26,000 gp"
+        },
+        {
+          "min": 91,
+          "max": 91,
+          "result": "*Cube of frost resistance*",
+          "market_price": "27,000 gp"
+        },
+        {
+          "min": 92,
+          "max": 92,
+          "result": "*Helm of telepathy*",
+          "market_price": "27,000 gp"
+        },
+        {
+          "min": 93,
+          "max": 93,
+          "result": "*Periapt of proof against poison*",
+          "market_price": "27,000 gp"
+        },
+        {
+          "min": 94,
+          "max": 94,
+          "result": "*Robe of scintillating colors*",
+          "market_price": "27,000 gp"
+        },
+        {
+          "min": 95,
+          "max": 95,
+          "result": "*Manual of bodily health +1*",
+          "market_price": "27,500 gp"
+        },
+        {
+          "min": 96,
+          "max": 96,
+          "result": "*Manual of gainful exercise +1*",
+          "market_price": "27,500 gp"
+        },
+        {
+          "min": 97,
+          "max": 97,
+          "result": "*Manual of quickness in action +1*",
+          "market_price": "27,500 gp"
+        },
+        {
+          "min": 98,
+          "max": 98,
+          "result": "*Tome of clear thought +1*",
+          "market_price": "27,500 gp"
+        },
+        {
+          "min": 99,
+          "max": 99,
+          "result": "*Tome of leadership and influence +1*",
+          "market_price": "27,500 gp"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "*Tome of understanding +1*",
+          "market_price": "27,500 gp"
+        }
+      ]
+    },
+    {
+      "id": "major-wondrous-items",
+      "name": "Major Wondrous Items",
+      "section": "Wondrous Items > Major Wondrous Items",
+      "roll_type": "d%",
+      "page": "magic-items-wondrous",
+      "entries": [
+        {
+          "min": 1,
+          "max": 1,
+          "result": "*Dimensional shackles*",
+          "market_price": "28,000 gp"
+        },
+        {
+          "min": 2,
+          "max": 2,
+          "result": "*Figurine of wondrous power, obsidian steed*",
+          "market_price": "28,500 gp"
+        },
+        {
+          "min": 3,
+          "max": 3,
+          "result": "*Drums of panic*",
+          "market_price": "30,000 gp"
+        },
+        {
+          "min": 4,
+          "max": 4,
+          "result": "*Ioun stone, orange prism*",
+          "market_price": "30,000 gp"
+        },
+        {
+          "min": 5,
+          "max": 5,
+          "result": "*Ioun stone, pale green prism*",
+          "market_price": "30,000 gp"
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "result": "*Lantern of revealing*",
+          "market_price": "30,000 gp"
+        },
+        {
+          "min": 7,
+          "max": 7,
+          "result": "*Amulet of natural armor +4*",
+          "market_price": "32,000 gp"
+        },
+        {
+          "min": 8,
+          "max": 8,
+          "result": "*Amulet of proof against detection and location*",
+          "market_price": "35,000 gp"
+        },
+        {
+          "min": 9,
+          "max": 9,
+          "result": "*Carpet of flying,* 5 ft. by 10 ft.",
+          "market_price": "35,000 gp"
+        },
+        {
+          "min": 10,
+          "max": 10,
+          "result": "*Golem manual, iron*",
+          "market_price": "35,000 gp"
+        },
+        {
+          "min": 11,
+          "max": 11,
+          "result": "*Amulet of mighty fists +3*",
+          "market_price": "36,000 gp"
+        },
+        {
+          "min": 12,
+          "max": 12,
+          "result": "*Belt of giant strength +6*",
+          "market_price": "36,000 gp"
+        },
+        {
+          "min": 13,
+          "max": 13,
+          "result": "*Belt of incredible dexterity +6*",
+          "market_price": "36,000 gp"
+        },
+        {
+          "min": 14,
+          "max": 14,
+          "result": "*Belt of mighty constitution +6*",
+          "market_price": "36,000 gp"
+        },
+        {
+          "min": 15,
+          "max": 15,
+          "result": "*Bracers of armor +6*",
+          "market_price": "36,000 gp"
+        },
+        {
+          "min": 16,
+          "max": 16,
+          "result": "*Headband of alluring charisma +6*",
+          "market_price": "36,000 gp"
+        },
+        {
+          "min": 17,
+          "max": 17,
+          "result": "*Headband of inspired wisdom +6*",
+          "market_price": "36,000 gp"
+        },
+        {
+          "min": 18,
+          "max": 18,
+          "result": "*Headband of vast intelligence +6*",
+          "market_price": "36,000 gp"
+        },
+        {
+          "min": 19,
+          "max": 19,
+          "result": "*Ioun stone, vibrant purple prism*",
+          "market_price": "36,000 gp"
+        },
+        {
+          "min": 20,
+          "max": 20,
+          "result": "*Pearl of power, 6th-level spell*",
+          "market_price": "36,000 gp"
+        },
+        {
+          "min": 21,
+          "max": 21,
+          "result": "*Scarab of protection*",
+          "market_price": "38,000 gp"
+        },
+        {
+          "min": 22,
+          "max": 22,
+          "result": "*Belt of physical might +4*",
+          "market_price": "40,000 gp"
+        },
+        {
+          "min": 23,
+          "max": 23,
+          "result": "*Headband of mental prowess +4*",
+          "market_price": "40,000 gp"
+        },
+        {
+          "min": 24,
+          "max": 24,
+          "result": "*Ioun stone, lavender and green ellipsoid*",
+          "market_price": "40,000 gp"
+        },
+        {
+          "min": 25,
+          "max": 25,
+          "result": "*Ring gates*",
+          "market_price": "40,000 gp"
+        },
+        {
+          "min": 26,
+          "max": 26,
+          "result": "*Crystal ball*",
+          "market_price": "42,000 gp"
+        },
+        {
+          "min": 27,
+          "max": 27,
+          "result": "*Golem manual, stone guardian*",
+          "market_price": "44,000 gp"
+        },
+        {
+          "min": 28,
+          "max": 28,
+          "result": "*Strand of prayer beads*",
+          "market_price": "45,800 gp"
+        },
+        {
+          "min": 29,
+          "max": 29,
+          "result": "*Orb of storms*",
+          "market_price": "48,000 gp"
+        },
+        {
+          "min": 30,
+          "max": 30,
+          "result": "*Boots of teleportation*",
+          "market_price": "49,000 gp"
+        },
+        {
+          "min": 31,
+          "max": 31,
+          "result": "*Bracers of armor +7*",
+          "market_price": "49,000 gp"
+        },
+        {
+          "min": 32,
+          "max": 32,
+          "result": "*Pearl of power, 7th-level spell*",
+          "market_price": "49,000 gp"
+        },
+        {
+          "min": 33,
+          "max": 33,
+          "result": "*Amulet of natural armor +5*",
+          "market_price": "50,000 gp"
+        },
+        {
+          "min": 34,
+          "max": 34,
+          "result": "*Cloak of displacement, major*",
+          "market_price": "50,000 gp"
+        },
+        {
+          "min": 35,
+          "max": 35,
+          "result": "*Crystal ball with see invisibility*",
+          "market_price": "50,000 gp"
+        },
+        {
+          "min": 36,
+          "max": 36,
+          "result": "*Horn of Valhalla*",
+          "market_price": "50,000 gp"
+        },
+        {
+          "min": 37,
+          "max": 37,
+          "result": "*Crystal ball with detect thoughts*",
+          "market_price": "51,000 gp"
+        },
+        {
+          "min": 38,
+          "max": 38,
+          "result": "*Wings of flying*",
+          "market_price": "54,000 gp"
+        },
+        {
+          "min": 39,
+          "max": 39,
+          "result": "*Cloak of etherealness*",
+          "market_price": "55,000 gp"
+        },
+        {
+          "min": 40,
+          "max": 40,
+          "result": "*Instant fortress*",
+          "market_price": "55,000 gp"
+        },
+        {
+          "min": 41,
+          "max": 41,
+          "result": "*Manual of bodily health +2*",
+          "market_price": "55,000 gp"
+        },
+        {
+          "min": 42,
+          "max": 42,
+          "result": "*Manual of gainful exercise +2*",
+          "market_price": "55,000 gp"
+        },
+        {
+          "min": 43,
+          "max": 43,
+          "result": "*Manual of quickness in action +2*",
+          "market_price": "55,000 gp"
+        },
+        {
+          "min": 44,
+          "max": 44,
+          "result": "*Tome of clear thought +2*",
+          "market_price": "55,000 gp"
+        },
+        {
+          "min": 45,
+          "max": 45,
+          "result": "*Tome of leadership and influence +2*",
+          "market_price": "55,000 gp"
+        },
+        {
+          "min": 46,
+          "max": 46,
+          "result": "*Tome of understanding +2*",
+          "market_price": "55,000 gp"
+        },
+        {
+          "min": 47,
+          "max": 47,
+          "result": "*Eyes of charming*",
+          "market_price": "56,000 gp"
+        },
+        {
+          "min": 48,
+          "max": 48,
+          "result": "*Robe of stars*",
+          "market_price": "58,000 gp"
+        },
+        {
+          "min": 49,
+          "max": 49,
+          "result": "*Carpet of flying,* 10 ft. by 10 ft.",
+          "market_price": "60,000 gp"
+        },
+        {
+          "min": 50,
+          "max": 50,
+          "result": "*Darkskull*",
+          "market_price": "60,000 gp"
+        },
+        {
+          "min": 51,
+          "max": 51,
+          "result": "*Cube of force*",
+          "market_price": "62,000 gp"
+        },
+        {
+          "min": 52,
+          "max": 52,
+          "result": "*Amulet of mighty fists +4*",
+          "market_price": "64,000 gp"
+        },
+        {
+          "min": 53,
+          "max": 53,
+          "result": "*Belt of physical perfection +4*",
+          "market_price": "64,000 gp"
+        },
+        {
+          "min": 54,
+          "max": 54,
+          "result": "*Bracers of armor +8*",
+          "market_price": "64,000 gp"
+        },
+        {
+          "min": 55,
+          "max": 55,
+          "result": "*Headband of mental superiority +4*",
+          "market_price": "64,000 gp"
+        },
+        {
+          "min": 56,
+          "max": 56,
+          "result": "*Pearl of power, 8th-level spell*",
+          "market_price": "64,000 gp"
+        },
+        {
+          "min": 57,
+          "max": 57,
+          "result": "*Crystal ball with telepathy*",
+          "market_price": "70,000 gp"
+        },
+        {
+          "min": 58,
+          "max": 58,
+          "result": "*Horn of blasting, greater*",
+          "market_price": "70,000 gp"
+        },
+        {
+          "min": 59,
+          "max": 59,
+          "result": "*Pearl of power, two spells*",
+          "market_price": "70,000 gp"
+        },
+        {
+          "min": 60,
+          "max": 60,
+          "result": "*Helm of teleportation*",
+          "market_price": "73,500 gp"
+        },
+        {
+          "min": 61,
+          "max": 61,
+          "result": "*Gem of seeing*",
+          "market_price": "75,000 gp"
+        },
+        {
+          "min": 62,
+          "max": 62,
+          "result": "*Robe of the archmagi*",
+          "market_price": "75,000 gp"
+        },
+        {
+          "min": 63,
+          "max": 63,
+          "result": "*Mantle of faith*",
+          "market_price": "76,000 gp"
+        },
+        {
+          "min": 64,
+          "max": 64,
+          "result": "*Crystal ball with true seeing*",
+          "market_price": "80,000 gp"
+        },
+        {
+          "min": 65,
+          "max": 65,
+          "result": "*Pearl of power, 9th-level spell*",
+          "market_price": "81,000 gp"
+        },
+        {
+          "min": 66,
+          "max": 66,
+          "result": "*Well of many worlds*",
+          "market_price": "82,000 gp"
+        },
+        {
+          "min": 67,
+          "max": 67,
+          "result": "*Manual of bodily health +3*",
+          "market_price": "82,500 gp"
+        },
+        {
+          "min": 68,
+          "max": 68,
+          "result": "*Manual of gainful exercise +3*",
+          "market_price": "82,500 gp"
+        },
+        {
+          "min": 69,
+          "max": 69,
+          "result": "*Manual of quickness in action +3*",
+          "market_price": "82,500 gp"
+        },
+        {
+          "min": 70,
+          "max": 70,
+          "result": "*Tome of clear thought +3*",
+          "market_price": "82,500 gp"
+        },
+        {
+          "min": 71,
+          "max": 71,
+          "result": "*Tome of leadership and influence +3*",
+          "market_price": "82,500 gp"
+        },
+        {
+          "min": 72,
+          "max": 72,
+          "result": "*Tome of understanding +3*",
+          "market_price": "82,500 gp"
+        },
+        {
+          "min": 73,
+          "max": 73,
+          "result": "*Apparatus of the crab*",
+          "market_price": "90,000 gp"
+        },
+        {
+          "min": 74,
+          "max": 74,
+          "result": "*Belt of physical might +6*",
+          "market_price": "90,000 gp"
+        },
+        {
+          "min": 75,
+          "max": 75,
+          "result": "*Headband of mental prowess +6*",
+          "market_price": "90,000 gp"
+        },
+        {
+          "min": 76,
+          "max": 76,
+          "result": "*Mantle of spell resistance*",
+          "market_price": "90,000 gp"
+        },
+        {
+          "min": 77,
+          "max": 77,
+          "result": "*Mirror of opposition*",
+          "market_price": "92,000 gp"
+        },
+        {
+          "min": 78,
+          "max": 78,
+          "result": "*Strand of prayer beads, greater*",
+          "market_price": "95,800 gp"
+        },
+        {
+          "min": 79,
+          "max": 79,
+          "result": "*Amulet of mighty fists +5*",
+          "market_price": "100,000 gp"
+        },
+        {
+          "min": 80,
+          "max": 80,
+          "result": "*Manual of bodily health +4*",
+          "market_price": "110,000 gp"
+        },
+        {
+          "min": 81,
+          "max": 81,
+          "result": "*Manual of gainful exercise +4*",
+          "market_price": "110,000 gp"
+        },
+        {
+          "min": 82,
+          "max": 82,
+          "result": "*Manual of quickness in action +4*",
+          "market_price": "110,000 gp"
+        },
+        {
+          "min": 83,
+          "max": 83,
+          "result": "*Tome of clear thought +4*",
+          "market_price": "110,000 gp"
+        },
+        {
+          "min": 84,
+          "max": 84,
+          "result": "*Tome of leadership and influence +4*",
+          "market_price": "110,000 gp"
+        },
+        {
+          "min": 85,
+          "max": 85,
+          "result": "*Tome of understanding +4*",
+          "market_price": "110,000 gp"
+        },
+        {
+          "min": 86,
+          "max": 86,
+          "result": "*Amulet of the planes*",
+          "market_price": "120,000 gp"
+        },
+        {
+          "min": 87,
+          "max": 87,
+          "result": "*Robe of eyes*",
+          "market_price": "120,000 gp"
+        },
+        {
+          "min": 88,
+          "max": 88,
+          "result": "*Helm of Brilliance*",
+          "market_price": "125,000 gp"
+        },
+        {
+          "min": 89,
+          "max": 89,
+          "result": "*Manual of bodily health +5*",
+          "market_price": "137,500 gp"
+        },
+        {
+          "min": 90,
+          "max": 90,
+          "result": "*Manual of gainful exercise +5*",
+          "market_price": "137,500 gp"
+        },
+        {
+          "min": 91,
+          "max": 91,
+          "result": "*Manual of quickness in action +5*",
+          "market_price": "137,500 gp"
+        },
+        {
+          "min": 92,
+          "max": 92,
+          "result": "*Tome of clear thought +5*",
+          "market_price": "137,500 gp"
+        },
+        {
+          "min": 93,
+          "max": 93,
+          "result": "*Tome of leadership and influence +5*",
+          "market_price": "137,500 gp"
+        },
+        {
+          "min": 94,
+          "max": 94,
+          "result": "*Tome of understanding +5*",
+          "market_price": "137,500 gp"
+        },
+        {
+          "min": 95,
+          "max": 95,
+          "result": "*Belt of physical perfection +6*",
+          "market_price": "144,000 gp"
+        },
+        {
+          "min": 96,
+          "max": 96,
+          "result": "*Headband of mental superiority +6*",
+          "market_price": "144,000 gp"
+        },
+        {
+          "min": 97,
+          "max": 97,
+          "result": "*Efreeti bottle*",
+          "market_price": "145,000 gp"
+        },
+        {
+          "min": 98,
+          "max": 98,
+          "result": "*Cubic gate*",
+          "market_price": "164,000 gp"
+        },
+        {
+          "min": 99,
+          "max": 99,
+          "result": "*Iron flask*",
+          "market_price": "170,000 gp"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "*Mirror of life trapping*",
+          "market_price": "200,000 gp"
+        }
+      ]
+    },
+    {
+      "id": "horn-of-valhalla",
+      "name": "Horn of Valhalla",
+      "section": "Wondrous Items > Horn of Valhalla > Description > Horn of Valhalla",
+      "roll_type": "d%",
+      "page": "magic-items-wondrous",
+      "entries": [
+        {
+          "min": 1,
+          "max": 40,
+          "result": "Silver",
+          "barbarians_summoned": "2d4+2, 2nd-level",
+          "prerequisite": "None"
+        },
+        {
+          "min": 41,
+          "max": 75,
+          "result": "Brass",
+          "barbarians_summoned": "2d4+1, 3rd-level",
+          "prerequisite": "Spellcaster level 1st"
+        },
+        {
+          "min": 76,
+          "max": 90,
+          "result": "Bronze",
+          "barbarians_summoned": "2d4, 4th-level",
+          "prerequisite": "Proficiency with all martial weapons or bardic performance ability"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Iron",
+          "barbarians_summoned": "1d4+1, 5th-level",
+          "prerequisite": "Proficiency with all martial weapons or bardic performance ability"
+        }
+      ]
+    },
+    {
+      "id": "iron-flask",
+      "name": "Iron Flask",
+      "section": "Wondrous Items > Iron Flask > Description > d%",
+      "roll_type": "d%",
+      "page": "magic-items-wondrous",
+      "entries": [
+        {
+          "min": 1,
+          "max": 50,
+          "result": "Empty"
+        },
+        {
+          "min": 51,
+          "max": 54,
+          "result": "Large air elemental"
+        },
+        {
+          "min": 55,
+          "max": 58,
+          "result": "Invisible stalker"
+        },
+        {
+          "min": 59,
+          "max": 62,
+          "result": "Large earth elemental"
+        },
+        {
+          "min": 63,
+          "max": 66,
+          "result": "Xorn"
+        },
+        {
+          "min": 67,
+          "max": 70,
+          "result": "Large fire elemental"
+        },
+        {
+          "min": 71,
+          "max": 74,
+          "result": "Salamander 95"
+        },
+        {
+          "min": 75,
+          "max": 78,
+          "result": "Large water elemental"
+        },
+        {
+          "min": 79,
+          "max": 82,
+          "result": "Xill"
+        },
+        {
+          "min": 83,
+          "max": 85,
+          "result": "Yeth hound"
+        },
+        {
+          "min": 86,
+          "max": 86,
+          "result": "Demon (shadow)"
+        },
+        {
+          "min": 87,
+          "max": 87,
+          "result": "Demon (vrock)"
+        },
+        {
+          "min": 88,
+          "max": 88,
+          "result": "Demon (hezrou)"
+        },
+        {
+          "min": 89,
+          "max": 89,
+          "result": "Demon (glabrezu)"
+        },
+        {
+          "min": 90,
+          "max": 90,
+          "result": "Demon (succubus)"
+        },
+        {
+          "min": 91,
+          "max": 91,
+          "result": "Devil (osyluth)"
+        },
+        {
+          "min": 92,
+          "max": 92,
+          "result": "Devil (barbazu)"
+        },
+        {
+          "min": 93,
+          "max": 93,
+          "result": "Devil (erinyes)"
+        },
+        {
+          "min": 94,
+          "max": 94,
+          "result": "Devil (cornugon)"
+        },
+        {
+          "min": 95,
+          "max": 95,
+          "result": "Agathion (avoral)"
+        },
+        {
+          "min": 96,
+          "max": 96,
+          "result": "Azata (ghaele)"
+        },
+        {
+          "min": 97,
+          "max": 97,
+          "result": "Archon (trumpet)"
+        },
+        {
+          "min": 98,
+          "max": 98,
+          "result": "Rakshasa"
+        },
+        {
+          "min": 99,
+          "max": 99,
+          "result": "Demon (balor)"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Devil (pit fiend)"
+        }
+      ]
+    },
+    {
+      "id": "robe-of-useful-items",
+      "name": "Robe of Useful Items",
+      "section": "Wondrous Items > Robe of Useful Items > Description > d%",
+      "roll_type": "d%",
+      "page": "magic-items-wondrous",
+      "entries": [
+        {
+          "min": 1,
+          "max": 8,
+          "result": "Bag of 100 gold pieces"
+        },
+        {
+          "min": 9,
+          "max": 15,
+          "result": "Coffer, silver (6 in. by 6 in. by 1 ft.), 500 gp value"
+        },
+        {
+          "min": 16,
+          "max": 22,
+          "result": "Door, iron (up to 10 ft. wide and 10 ft. high and barred on one side—must be placed upright, attaches and hinges itself)"
+        },
+        {
+          "min": 23,
+          "max": 30,
+          "result": "Gems, 10 (100 gp value each)"
+        },
+        {
+          "min": 31,
+          "max": 44,
+          "result": "Ladder, wooden (24 ft. long)"
+        },
+        {
+          "min": 45,
+          "max": 51,
+          "result": "Mule (with saddle bags)"
+        },
+        {
+          "min": 52,
+          "max": 59,
+          "result": "Pit, open (10 ft. by 10 ft. by 10 ft.)"
+        },
+        {
+          "min": 60,
+          "max": 68,
+          "result": "*Potion of cure serious wounds*"
+        },
+        {
+          "min": 69,
+          "max": 75,
+          "result": "Rowboat (12 ft. long)"
+        },
+        {
+          "min": 76,
+          "max": 83,
+          "result": "Minor scroll of one randomly determined spell"
+        },
+        {
+          "min": 84,
+          "max": 90,
+          "result": "War dogs, pair (treat as riding dogs)"
+        },
+        {
+          "min": 91,
+          "max": 96,
+          "result": "Window (2 ft. by 4 ft., up to 2 ft. deep)"
+        },
+        {
+          "min": 97,
+          "max": 100,
+          "result": "Portable ram"
+        }
+      ]
+    },
+    {
+      "id": "intelligent-item-alignment",
+      "name": "Intelligent Item Alignment",
+      "section": "Intelligent Items > Intelligent Item Alignment",
+      "roll_type": "d%",
+      "page": "magic-items-cursed-artifacts",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Chaotic good"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "result": "Chaotic neutral\\*"
+        },
+        {
+          "min": 21,
+          "max": 35,
+          "result": "Chaotic evil"
+        },
+        {
+          "min": 36,
+          "max": 45,
+          "result": "Neutral evil\\*"
+        },
+        {
+          "min": 46,
+          "max": 55,
+          "result": "Lawful evil"
+        },
+        {
+          "min": 56,
+          "max": 70,
+          "result": "Lawful good"
+        },
+        {
+          "min": 71,
+          "max": 80,
+          "result": "Lawful neutral\\*"
+        },
+        {
+          "min": 81,
+          "max": 90,
+          "result": "Neutral good\\*"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Neutral"
+        }
+      ],
+      "notes": [
+        "\\* The item can also be used by any character whose alignment corresponds to the non-neutral portion of the item's alignment."
+      ]
+    },
+    {
+      "id": "intelligent-item-powers",
+      "name": "Intelligent Item Powers",
+      "section": "Intelligent Items > Intelligent Item Powers",
+      "roll_type": "d%",
+      "page": "magic-items-cursed-artifacts",
+      "entries": [
+        {
+          "min": 1,
+          "max": 10,
+          "result": "Item can cast a 0-level spell at will",
+          "base_price_modifier": "+1,000 gp",
+          "ego_modifier": "+1"
+        },
+        {
+          "min": 11,
+          "max": 20,
+          "result": "Item can cast a 1st-level spell 3/day",
+          "base_price_modifier": "+1,200 gp",
+          "ego_modifier": "+1"
+        },
+        {
+          "min": 21,
+          "max": 25,
+          "result": "Item can use *magic aura* on itself at will",
+          "base_price_modifier": "+2,000 gp",
+          "ego_modifier": "+1"
+        },
+        {
+          "min": 26,
+          "max": 35,
+          "result": "Item can cast a 2nd-level spell 1/day",
+          "base_price_modifier": "+2,400 gp",
+          "ego_modifier": "+1"
+        },
+        {
+          "min": 36,
+          "max": 45,
+          "result": "Item has 5 ranks in one skill\\*",
+          "base_price_modifier": "+2,500 gp",
+          "ego_modifier": "+1"
+        },
+        {
+          "min": 46,
+          "max": 50,
+          "result": "Item can sprout limbs and move with a speed of 10 feet",
+          "base_price_modifier": "+5,000 gp",
+          "ego_modifier": "+1"
+        },
+        {
+          "min": 51,
+          "max": 55,
+          "result": "Item can cast a 3rd-level spell 1/day",
+          "base_price_modifier": "+6,000 gp",
+          "ego_modifier": "+1"
+        },
+        {
+          "min": 56,
+          "max": 60,
+          "result": "Item can cast a 2nd-level spell 3/day",
+          "base_price_modifier": "+7,200 gp",
+          "ego_modifier": "+1"
+        },
+        {
+          "min": 61,
+          "max": 70,
+          "result": "Item has 10 ranks in one skill\\*",
+          "base_price_modifier": "+10,000 gp",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 71,
+          "max": 75,
+          "result": "Item can change shape into one other form of the same size",
+          "base_price_modifier": "+10,000 gp",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 76,
+          "max": 80,
+          "result": "Item can *fly*, as per the spell, at a speed of 30 feet",
+          "base_price_modifier": "+10,000 gp",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "result": "Item can cast a 4th-level spell 1/day",
+          "base_price_modifier": "+11,200 gp",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "result": "Item can *teleport* itself 1/day",
+          "base_price_modifier": "+15,000 gp",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "result": "Item can cast a 3rd-level spell 3/day",
+          "base_price_modifier": "+18,000 gp",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Item can cast a 4th-level spell 3/day",
+          "base_price_modifier": "+33,600 gp",
+          "ego_modifier": "+2"
+        }
+      ],
+      "notes": [
+        "\\* Intelligent items can only possess Intelligence-, Wisdom-, or Charisma-based skills, unless they also possess some form of ability to move."
+      ]
+    },
+    {
+      "id": "intelligent-item-purpose",
+      "name": "Intelligent Item Purpose",
+      "section": "Intelligent Items > Intelligent Item Purpose",
+      "roll_type": "d%",
+      "page": "magic-items-cursed-artifacts",
+      "entries": [
+        {
+          "min": 1,
+          "max": 20,
+          "result": "Defeat/slay diametrically opposed alignment\\*",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 21,
+          "max": 30,
+          "result": "Defeat/slay arcane spellcasters (including spellcasting monsters and those that use spell-like abilities)",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 31,
+          "max": 40,
+          "result": "Defeat/slay divine spellcasters (including divine entities and servitors)",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 41,
+          "max": 50,
+          "result": "Defeat/slay non-spellcasters",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 51,
+          "max": 55,
+          "result": "Defeat/slay a particular creature type (see the *bane* special ability for choices)",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 56,
+          "max": 60,
+          "result": "Defeat/slay a particular race or kind of creature",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 61,
+          "max": 70,
+          "result": "Defend a particular race or kind of creature",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 71,
+          "max": 80,
+          "result": "Defeat/slay the servants of a specific deity",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 81,
+          "max": 90,
+          "result": "Defend the servants and interests of a specific deity",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "result": "Defeat/slay all (other than the item and the wielder)",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Choose one",
+          "ego_modifier": "+2"
+        }
+      ],
+      "notes": [
+        "\\* The purpose of the neutral (N) version of this item is to preserve the balance by defeating/slaying powerful beings of the extreme alignments (LG, LE, CG, CE)."
+      ]
+    },
+    {
+      "id": "special-purpose-item-dedicated-powers",
+      "name": "Special Purpose Item Dedicated Powers",
+      "section": "Intelligent Items > Special Purpose Item Dedicated Powers",
+      "roll_type": "d%",
+      "page": "magic-items-cursed-artifacts",
+      "entries": [
+        {
+          "min": 1,
+          "max": 20,
+          "result": "Item can detect any special purpose foes within 60 feet",
+          "base_price_modifier": "+10,000 gp",
+          "ego_modifier": "+1"
+        },
+        {
+          "min": 21,
+          "max": 35,
+          "result": "Item can use a 4th-level spell at will",
+          "base_price_modifier": "+56,000 gp",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 36,
+          "max": 50,
+          "result": "Wielder gets +2 luck bonus on attacks, saves, and checks",
+          "base_price_modifier": "+80,000 gp",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 51,
+          "max": 65,
+          "result": "Item can use a 5th-level spell at will",
+          "base_price_modifier": "+90,000 gp",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 66,
+          "max": 80,
+          "result": "Item can use a 6th-level spell at will",
+          "base_price_modifier": "+132,000 gp",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 81,
+          "max": 95,
+          "result": "Item can use a 7th-level spell at will",
+          "base_price_modifier": "+182,000 gp",
+          "ego_modifier": "+2"
+        },
+        {
+          "min": 96,
+          "max": 100,
+          "result": "Item can use *true resurrection* on wielder, once per month",
+          "base_price_modifier": "+200,000 gp",
+          "ego_modifier": "+2"
+        }
+      ]
+    },
+    {
+      "id": "common-item-curses",
+      "name": "Common Item Curses",
+      "section": "Cursed Items > Common Item Curses",
+      "roll_type": "d%",
+      "page": "magic-items-cursed-artifacts",
+      "entries": [
+        {
+          "min": 1,
+          "max": 15,
+          "result": "Delusion"
+        },
+        {
+          "min": 16,
+          "max": 35,
+          "result": "Opposite effect or target"
+        },
+        {
+          "min": 36,
+          "max": 45,
+          "result": "Intermittent functioning"
+        },
+        {
+          "min": 46,
+          "max": 60,
+          "result": "Requirement"
+        },
+        {
+          "min": 61,
+          "max": 75,
+          "result": "Drawback"
+        },
+        {
+          "min": 76,
+          "max": 90,
+          "result": "Completely different effect"
+        },
+        {
+          "min": 91,
+          "max": 100,
+          "result": "Substitute specific cursed item on Table: Specific Cursed Items"
+        }
+      ]
+    },
+    {
+      "id": "dependent",
+      "name": "Dependent",
+      "section": "Cursed Items > Common Cursed Item Effects > Intermittent Functioning > Dependent > d%",
+      "roll_type": "d%",
+      "page": "magic-items-cursed-artifacts",
+      "entries": [
+        {
+          "min": 1,
+          "max": 3,
+          "result": "Temperature below freezing"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "result": "Temperature above freezing"
+        },
+        {
+          "min": 6,
+          "max": 10,
+          "result": "During the day"
+        },
+        {
+          "min": 11,
+          "max": 15,
+          "result": "During the night"
+        },
+        {
+          "min": 16,
+          "max": 20,
+          "result": "In direct sunlight"
+        },
+        {
+          "min": 21,
+          "max": 25,
+          "result": "Out of direct sunlight"
+        },
+        {
+          "min": 26,
+          "max": 34,
+          "result": "Underwater"
+        },
+        {
+          "min": 35,
+          "max": 37,
+          "result": "Out of water"
+        },
+        {
+          "min": 38,
+          "max": 45,
+          "result": "Underground"
+        },
+        {
+          "min": 46,
+          "max": 55,
+          "result": "Aboveground"
+        },
+        {
+          "min": 56,
+          "max": 60,
+          "result": "Within 10 feet of a random creature type"
+        },
+        {
+          "min": 61,
+          "max": 64,
+          "result": "Within 10 feet of a random race or kind of creature"
+        },
+        {
+          "min": 65,
+          "max": 72,
+          "result": "Within 10 feet of an arcane spellcaster"
+        },
+        {
+          "min": 73,
+          "max": 80,
+          "result": "Within 10 feet of a divine spellcaster"
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "result": "In the hands of a nonspellcaster"
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "result": "In the hands of a spellcaster"
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "result": "In the hands of a creature of a particular alignment"
+        },
+        {
+          "min": 96,
+          "max": 96,
+          "result": "In the hands of a creature of a particular gender"
+        },
+        {
+          "min": 97,
+          "max": 99,
+          "result": "On holy days or during particular astrological events"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "More than 100 miles from a particular site"
+        }
+      ]
+    },
+    {
+      "id": "drawback",
+      "name": "Drawback",
+      "section": "Cursed Items > Common Cursed Item Effects > Drawback > d%",
+      "roll_type": "d%",
+      "page": "magic-items-cursed-artifacts",
+      "entries": [
+        {
+          "min": 1,
+          "max": 4,
+          "result": "Character's hair grows 1 inch longer every hour."
+        },
+        {
+          "min": 5,
+          "max": 9,
+          "result": "Character either shrinks 6 inches (01–50 on d%) or grows that much taller (51–100). Only happens once."
+        },
+        {
+          "min": 10,
+          "max": 13,
+          "result": "Temperature around item is 10° F cooler than normal."
+        },
+        {
+          "min": 14,
+          "max": 17,
+          "result": "Temperature around item is 10° F warmer than normal."
+        },
+        {
+          "min": 18,
+          "max": 21,
+          "result": "Character's hair color changes."
+        },
+        {
+          "min": 22,
+          "max": 25,
+          "result": "Character's skin color changes."
+        },
+        {
+          "min": 26,
+          "max": 29,
+          "result": "Character now bears some identifying mark (tattoo, weird glow, or the like)."
+        },
+        {
+          "min": 30,
+          "max": 32,
+          "result": "Character's gender changes."
+        },
+        {
+          "min": 33,
+          "max": 34,
+          "result": "Character's race or kind changes."
+        },
+        {
+          "min": 35,
+          "max": 35,
+          "result": "Character is afflicted with a random disease that cannot be cured."
+        },
+        {
+          "min": 36,
+          "max": 39,
+          "result": "Item continually emits a disturbing sound (moaning, weeping, screaming, cursing, insults)."
+        },
+        {
+          "min": 40,
+          "max": 40,
+          "result": "Item looks ridiculous (garishly colored, silly shape, glows bright pink)."
+        },
+        {
+          "min": 41,
+          "max": 45,
+          "result": "Character becomes selfishly possessive."
+        },
+        {
+          "min": 46,
+          "max": 49,
+          "result": "Character becomes paranoid about losing the item and afraid of damage occurring to it."
+        },
+        {
+          "min": 50,
+          "max": 51,
+          "result": "Character's alignment changes."
+        },
+        {
+          "min": 52,
+          "max": 54,
+          "result": "Character must attack nearest creature (5% chance [01–05 on d%] each day)."
+        },
+        {
+          "min": 55,
+          "max": 57,
+          "result": "Character is stunned for 1d4 rounds once item function is finished (or randomly, 1/day)."
+        },
+        {
+          "min": 58,
+          "max": 60,
+          "result": "Character's vision is blurry (–2 penalty on attack rolls, saves, and skill checks requiring vision)."
+        },
+        {
+          "min": 61,
+          "max": 64,
+          "result": "Character gains one negative level."
+        },
+        {
+          "min": 65,
+          "max": 65,
+          "result": "Character gains two negative levels."
+        },
+        {
+          "min": 66,
+          "max": 70,
+          "result": "Character must make a Will save each day or take 1 point of Intelligence damage."
+        },
+        {
+          "min": 71,
+          "max": 75,
+          "result": "Character must make a Will save each day or take 1 point of Wisdom damage."
+        },
+        {
+          "min": 76,
+          "max": 80,
+          "result": "Character must make a Will save each day or take 1 point of Charisma damage."
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "result": "Character must make a Fortitude save each day or take 1 point of Constitution damage."
+        },
+        {
+          "min": 86,
+          "max": 90,
+          "result": "Character must make a Fortitude save each day or take 1 point of Strength damage."
+        },
+        {
+          "min": 91,
+          "max": 95,
+          "result": "Character must make a Fortitude save each day or take 1 point of Dexterity damage."
+        },
+        {
+          "min": 96,
+          "max": 96,
+          "result": "Character is polymorphed into a specific creature (5% chance [01–05 on d%] each day)."
+        },
+        {
+          "min": 97,
+          "max": 97,
+          "result": "Character cannot cast arcane spells."
+        },
+        {
+          "min": 98,
+          "max": 98,
+          "result": "Character cannot cast divine spells."
+        },
+        {
+          "min": 99,
+          "max": 99,
+          "result": "Character cannot cast any spells."
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "Either pick one of the above that's appropriate or create a drawback specifically for that item."
+        }
+      ]
+    },
+    {
+      "id": "specific-cursed-items",
+      "name": "Specific Cursed Items",
+      "section": "Specific Cursed Items > Specific Cursed Items",
+      "roll_type": "d%",
+      "page": "magic-items-cursed-artifacts",
+      "entries": [
+        {
+          "min": 1,
+          "max": 5,
+          "result": "*Incense of obsession*"
+        },
+        {
+          "min": 6,
+          "max": 15,
+          "result": "*Ring of clumsiness*"
+        },
+        {
+          "min": 16,
+          "max": 20,
+          "result": "*Amulet of inescapable location*"
+        },
+        {
+          "min": 21,
+          "max": 25,
+          "result": "*Stone of weight*"
+        },
+        {
+          "min": 26,
+          "max": 30,
+          "result": "*Bracers of defenselessness*"
+        },
+        {
+          "min": 31,
+          "max": 35,
+          "result": "*Gauntlets of fumbling*"
+        },
+        {
+          "min": 36,
+          "max": 40,
+          "result": "*–2 sword, cursed*"
+        },
+        {
+          "min": 41,
+          "max": 43,
+          "result": "*Armor of rage*"
+        },
+        {
+          "min": 44,
+          "max": 46,
+          "result": "*Medallion of thought projection*"
+        },
+        {
+          "min": 47,
+          "max": 52,
+          "result": "*Flask of curses*"
+        },
+        {
+          "min": 53,
+          "max": 54,
+          "result": "*Dust of sneezing and choking*"
+        },
+        {
+          "min": 55,
+          "max": 55,
+          "result": "*Helm of opposite alignment*"
+        },
+        {
+          "min": 56,
+          "max": 60,
+          "result": "*Potion of poison*"
+        },
+        {
+          "min": 61,
+          "max": 61,
+          "result": "*Broom of animated attack*"
+        },
+        {
+          "min": 62,
+          "max": 63,
+          "result": "*Robe of powerlessness*"
+        },
+        {
+          "min": 64,
+          "max": 64,
+          "result": "*Vacuous grimoire*"
+        },
+        {
+          "min": 65,
+          "max": 68,
+          "result": "*Spear, cursed backbiter*"
+        },
+        {
+          "min": 69,
+          "max": 70,
+          "result": "*Armor of arrow attraction*"
+        },
+        {
+          "min": 71,
+          "max": 72,
+          "result": "*Net of snaring*"
+        },
+        {
+          "min": 73,
+          "max": 75,
+          "result": "*Bag of devouring*"
+        },
+        {
+          "min": 76,
+          "max": 80,
+          "result": "*Mace of blood*"
+        },
+        {
+          "min": 81,
+          "max": 85,
+          "result": "*Robe of vermin*"
+        },
+        {
+          "min": 86,
+          "max": 88,
+          "result": "*Periapt of foul rotting*"
+        },
+        {
+          "min": 89,
+          "max": 92,
+          "result": "*Sword, berserking*"
+        },
+        {
+          "min": 93,
+          "max": 96,
+          "result": "*Boots of dancing*"
+        },
+        {
+          "min": 97,
+          "max": 97,
+          "result": "*Crystal hypnosis ball*"
+        },
+        {
+          "min": 98,
+          "max": 98,
+          "result": "*Necklace of strangulation*"
+        },
+        {
+          "min": 99,
+          "max": 99,
+          "result": "*Poisonous cloak*"
+        },
+        {
+          "min": 100,
+          "max": 100,
+          "result": "*Scarab of death*"
+        }
+      ]
+    }
+  ]
+}

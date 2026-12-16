@@ -7,8 +7,8 @@
   "tagline": "Paizo's fork of D&D 3.5, the most complete open ruleset in existence",
   "type": "rpg",
   "status": "live",
-  "updated": "2026-09-27",
-  "version": "0.1.1",
+  "updated": "2026-12-16",
+  "version": "0.2.2",
   "mechanics": [
     "character-building",
     "dice-rolling",
@@ -17,7 +17,7 @@
     "combat"
   ],
   "complexity": "complex",
-  "how_to_play": "Create characters from 11 classes and 7 races. Roll d20 + modifiers for skill checks, attacks, and saves. Build characters through feats, spells, and equipment. The most complete open ruleset in existence, evolved from D&D 3.5.",
+  "how_to_play": "Create characters from the eleven core classes and seven core races, or from the new classes, archetypes and races of the Advanced Player's Guide and Advanced Race Guide. Roll d20 + modifiers for skill checks, attacks, and saves. Build characters through feats, spells, and equipment. The most complete open ruleset in existence, evolved from D&D 3.5.",
   "related": [
     "dnd-5e",
     "dungeon-world",
@@ -29,8 +29,483 @@
   "pages": [
     {
       "section": "rules",
+      "slug": "acg-arcanist",
+      "title": "Arcanist"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-bloodrager",
+      "title": "Bloodrager"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-brawler",
+      "title": "Brawler"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-class-options-1",
+      "title": "Class Options: Advanced Class Guide (Alchemist, Arcanist, Barbarian, Bard, Bloodrager)"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-class-options-2",
+      "title": "Class Options: Advanced Class Guide (Brawler, Cavalier, Cleric, Druid, Fighter, Gunslinger)"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-class-options-3",
+      "title": "Class Options: Advanced Class Guide (Hunter, Inquisitor, Investigator, Magus, Monk)"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-class-options-4",
+      "title": "Class Options: Advanced Class Guide (Oracle, Paladin, Ranger, Rogue, Shaman)"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-class-options-5",
+      "title": "Class Options: Advanced Class Guide (Skald, Slayer, Sorcerer, Summoner)"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-class-options-6",
+      "title": "Class Options: Advanced Class Guide (Swashbuckler, Warpriest, Witch, Wizard)"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-designing-classes",
+      "title": "Designing Classes"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-feats-a-l",
+      "title": "Feats A to L: Advanced Class Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-feats-m-z",
+      "title": "Feats M to Z: Advanced Class Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-gear",
+      "title": "Gear: Advanced Class Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-hunter",
+      "title": "Hunter"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-hybrid-classes",
+      "title": "Hybrid Classes"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-investigator",
+      "title": "Investigator"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-magic-items",
+      "title": "Magic Items: Advanced Class Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-shaman",
+      "title": "Shaman"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-skald",
+      "title": "Skald"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-slayer",
+      "title": "Slayer"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-spells-a-k",
+      "title": "Spells A to K: Advanced Class Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-spells-l-z",
+      "title": "Spells L to Z: Advanced Class Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-swashbuckler",
+      "title": "Swashbuckler"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-warpriest",
+      "title": "Warpriest"
+    },
+    {
+      "section": "rules",
+      "slug": "acg-wondrous-items",
+      "title": "Wondrous Items: Advanced Class Guide"
+    },
+    {
+      "section": "rules",
       "slug": "additional-rules",
       "title": "Additional Rules"
+    },
+    {
+      "section": "rules",
+      "slug": "afflictions",
+      "title": "Afflictions: Curses, Diseases and Poisons"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-alchemist",
+      "title": "Alchemist"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-antipaladin",
+      "title": "Antipaladin"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-cavalier",
+      "title": "Cavalier"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-class-options-1",
+      "title": "Class Options: Barbarian, Bard and Cleric"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-class-options-2",
+      "title": "Class Options: Druid, Fighter and Monk"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-class-options-3",
+      "title": "Class Options: Paladin, Ranger and Rogue"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-class-options-4",
+      "title": "Class Options: Sorcerer and Wizard"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-feats",
+      "title": "Feats: Advanced Player's Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-gear",
+      "title": "Equipment: Advanced Player's Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-inquisitor",
+      "title": "Inquisitor"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-magic-items",
+      "title": "Magic Items: Advanced Player's Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-new-rules",
+      "title": "Combat Maneuvers and Hero Points"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-oracle",
+      "title": "Oracle"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-prestige-classes",
+      "title": "Prestige Classes: Advanced Player's Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-races",
+      "title": "Races: Advanced Player's Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-spells-a-d",
+      "title": "Spells A to D: Advanced Player's Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-spells-e-o",
+      "title": "Spells E to O: Advanced Player's Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-spells-p-z",
+      "title": "Spells P to Z: Advanced Player's Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-summoner",
+      "title": "Summoner"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-traits",
+      "title": "Traits: Advanced Player's Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-witch",
+      "title": "Witch"
+    },
+    {
+      "section": "rules",
+      "slug": "apg-wondrous-items",
+      "title": "Wondrous Items, Cursed Items and Artifacts: Advanced Player's Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "appendix-ogl",
+      "title": "Appendix: Open Game License"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-aasimars",
+      "title": "Aasimars"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-age-height-weight",
+      "title": "Age, Height and Weight"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-catfolk",
+      "title": "Catfolk"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-changelings",
+      "title": "Changelings"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-dhampirs",
+      "title": "Dhampirs"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-drow",
+      "title": "Drow"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-duergar",
+      "title": "Duergar"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-dwarves",
+      "title": "Dwarves"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-elves",
+      "title": "Elves"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-equipment",
+      "title": "Equipment and Magic Items: Advanced Race Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-feats",
+      "title": "Feats: Advanced Race Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-fetchlings",
+      "title": "Fetchlings"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-gillmen",
+      "title": "Gillmen"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-gnomes",
+      "title": "Gnomes"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-goblins",
+      "title": "Goblins"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-gripplis",
+      "title": "Gripplis"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-half-elves",
+      "title": "Half-Elves"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-half-orcs",
+      "title": "Half-Orcs"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-halflings",
+      "title": "Halflings"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-hobgoblins",
+      "title": "Hobgoblins"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-humans",
+      "title": "Humans"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-ifrits",
+      "title": "Ifrits"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-kitsune",
+      "title": "Kitsune"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-kobolds",
+      "title": "Kobolds"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-merfolk",
+      "title": "Merfolk"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-nagaji",
+      "title": "Nagaji"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-orcs",
+      "title": "Orcs"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-oreads",
+      "title": "Oreads"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-race-builder",
+      "title": "Race Builder"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-races",
+      "title": "Races: Advanced Race Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-ratfolk",
+      "title": "Ratfolk"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-samsarans",
+      "title": "Samsarans"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-spells",
+      "title": "Spells: Advanced Race Guide"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-strix",
+      "title": "Strix"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-sulis",
+      "title": "Sulis"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-svirfneblin",
+      "title": "Svirfneblin"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-sylphs",
+      "title": "Sylphs"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-tengus",
+      "title": "Tengus"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-tieflings",
+      "title": "Tieflings"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-undines",
+      "title": "Undines"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-vanaras",
+      "title": "Vanaras"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-vishkanyas",
+      "title": "Vishkanyas"
+    },
+    {
+      "section": "rules",
+      "slug": "arg-wayangs",
+      "title": "Wayangs"
+    },
+    {
+      "section": "rules",
+      "slug": "background-generator-conflicts",
+      "title": "Background Generator: Conflicts, Relationships and Drawbacks"
+    },
+    {
+      "section": "rules",
+      "slug": "background-generator-training",
+      "title": "Background Generator: Adolescence and Training"
+    },
+    {
+      "section": "rules",
+      "slug": "background-generator",
+      "title": "Background Generator: Homeland, Family and Childhood"
     },
     {
       "section": "rules",
@@ -44,8 +519,263 @@
     },
     {
       "section": "rules",
+      "slug": "bestiary-2-ac-ax",
+      "title": "Bestiary 2: Achaierai to Axiomite"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-2-afflictions",
+      "title": "Bestiary 2: Poisons and Diseases"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-2-az-d",
+      "title": "Bestiary 2: Azata to D'ziriak"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-2-construction",
+      "title": "Bestiary 2: Construction"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-2-da-di",
+      "title": "Bestiary 2: Daemon to Dinosaur"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-2-dr-fr",
+      "title": "Bestiary 2: Dragon Horse to Frost Worm"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-2-fu-if",
+      "title": "Bestiary 2: Fungal Crawler to Ifrit"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-2-in-mu",
+      "title": "Bestiary 2: Inevitable to Mu Spore"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-2-ne-ql",
+      "title": "Bestiary 2: Necrophidius to Qlippoth"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-2-qu-sp",
+      "title": "Bestiary 2: Quickling to Spriggan"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-2-sw-zo",
+      "title": "Bestiary 2: Swarm to Zombie"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-ad-ba",
+      "title": "Bestiary 3: Adaro to Baykok"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-afflictions",
+      "title": "Bestiary 3: Poisons and Diseases"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-be-da",
+      "title": "Bestiary 3: Behemoth to Daemon"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-construction",
+      "title": "Bestiary 3: Construction"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-de-di",
+      "title": "Bestiary 3: Deathtrap Ooze to Div"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-dr-fo",
+      "title": "Bestiary 3: Dragon to Foo Lion"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-ga-ja",
+      "title": "Bestiary 3: Garden Ooze to Jackalwere"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-je-lu",
+      "title": "Bestiary 3: Jellyfish to Lukwata"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-ma-pl",
+      "title": "Bestiary 3: Maftet to Plasma Ooze"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-po-sl",
+      "title": "Bestiary 3: Popobala to Sleipnir"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-sp-tz",
+      "title": "Bestiary 3: Sphinx to Tzitzimitl"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-3-va-zu",
+      "title": "Bestiary 3: Valkyrie to Zuvembie"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-4-ab-cl",
+      "title": "Bestiary 4: Abaia to Clockwork Steed"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-4-co-do",
+      "title": "Bestiary 4: Colour Out of Space to Dossenus"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-4-construction",
+      "title": "Bestiary 4: Construction"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-4-dr-fe",
+      "title": "Bestiary 4: Dragon to Festering Spirit"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-4-fl-gi",
+      "title": "Bestiary 4: Flesh Colossus to Giant"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-4-go-ji",
+      "title": "Bestiary 4: Golem to Jinmenju"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-4-ju-ma",
+      "title": "Bestiary 4: Juggernaut to Manitou"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-4-mi-po",
+      "title": "Bestiary 4: Mi-Go to Pooka"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-4-ps-sn",
+      "title": "Bestiary 4: Psychopomp to Snallygaster"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-4-so-wa",
+      "title": "Bestiary 4: Soulbound Mannequin to Wayang"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-4-we-zo",
+      "title": "Bestiary 4: Weasel to Zomok"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-a-b",
+      "title": "Bestiary: A to B"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-c-dem",
+      "title": "Bestiary: C to Demons"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-der-dq",
+      "title": "Bestiary: Derro to Dolphins"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-dr",
+      "title": "Bestiary: Dragons and Dr"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-du-f",
+      "title": "Bestiary: Duergar to F"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-g",
+      "title": "Bestiary: G"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-h-l",
+      "title": "Bestiary: H to L"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-m-o",
+      "title": "Bestiary: M to O"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-p-r",
+      "title": "Bestiary: P to R"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-s",
+      "title": "Bestiary: S"
+    },
+    {
+      "section": "rules",
+      "slug": "bestiary-t-z",
+      "title": "Bestiary: T to Z"
+    },
+    {
+      "section": "rules",
       "slug": "bestiary",
       "title": "Bestiary"
+    },
+    {
+      "section": "rules",
+      "slug": "campaign-alignment-companions",
+      "title": "Campaign Systems: Alignment, Bargaining and Companions"
+    },
+    {
+      "section": "rules",
+      "slug": "campaign-contacts-exploration",
+      "title": "Campaign Systems: Contacts, Exploration and Honor"
+    },
+    {
+      "section": "rules",
+      "slug": "campaign-investment-lineage",
+      "title": "Campaign Systems: Investment, Lineage and Magic Item Creation"
+    },
+    {
+      "section": "rules",
+      "slug": "campaign-relationships-reputation",
+      "title": "Campaign Systems: Relationships, Reputation and Retirement"
+    },
+    {
+      "section": "rules",
+      "slug": "campaign-retraining-taxation",
+      "title": "Campaign Systems: Retraining, Taxation and Young Characters"
+    },
+    {
+      "section": "rules",
+      "slug": "character-background",
+      "title": "Character Background"
     },
     {
       "section": "rules",
@@ -76,6 +806,56 @@
       "section": "rules",
       "slug": "combat",
       "title": "Combat"
+    },
+    {
+      "section": "rules",
+      "slug": "core-spells-a-b",
+      "title": "Spells A to B: Core Rulebook"
+    },
+    {
+      "section": "rules",
+      "slug": "core-spells-c-d",
+      "title": "Spells C to D: Core Rulebook"
+    },
+    {
+      "section": "rules",
+      "slug": "core-spells-e-g",
+      "title": "Spells E to G: Core Rulebook"
+    },
+    {
+      "section": "rules",
+      "slug": "core-spells-h-m",
+      "title": "Spells H to M: Core Rulebook"
+    },
+    {
+      "section": "rules",
+      "slug": "core-spells-n-r",
+      "title": "Spells N to R: Core Rulebook"
+    },
+    {
+      "section": "rules",
+      "slug": "core-spells-s",
+      "title": "Spells S: Core Rulebook"
+    },
+    {
+      "section": "rules",
+      "slug": "core-spells-t-z",
+      "title": "Spells T to Z: Core Rulebook"
+    },
+    {
+      "section": "rules",
+      "slug": "downtime-buildings",
+      "title": "Downtime: Buildings, Organizations, Rooms and Teams"
+    },
+    {
+      "section": "rules",
+      "slug": "downtime-events",
+      "title": "Downtime Events"
+    },
+    {
+      "section": "rules",
+      "slug": "downtime",
+      "title": "Downtime"
     },
     {
       "section": "rules",
@@ -164,6 +944,101 @@
     },
     {
       "section": "rules",
+      "slug": "gmg-chases",
+      "title": "Chases"
+    },
+    {
+      "section": "rules",
+      "slug": "gmg-disasters",
+      "title": "Disasters"
+    },
+    {
+      "section": "rules",
+      "slug": "gmg-drugs-addiction",
+      "title": "Drugs and Addiction"
+    },
+    {
+      "section": "rules",
+      "slug": "gmg-haunts",
+      "title": "Haunts"
+    },
+    {
+      "section": "rules",
+      "slug": "gmg-hazards",
+      "title": "Hazards"
+    },
+    {
+      "section": "rules",
+      "slug": "gmg-npc-gallery-a-k",
+      "title": "NPC Gallery: A to K"
+    },
+    {
+      "section": "rules",
+      "slug": "gmg-npc-gallery-l-z",
+      "title": "NPC Gallery: L to Z"
+    },
+    {
+      "section": "rules",
+      "slug": "gmg-npcs",
+      "title": "NPC Boons and Naming NPCs"
+    },
+    {
+      "section": "rules",
+      "slug": "gmg-planar-adventures",
+      "title": "Planar Adventures"
+    },
+    {
+      "section": "rules",
+      "slug": "gmg-sanity-madness",
+      "title": "Sanity and Madness"
+    },
+    {
+      "section": "rules",
+      "slug": "gmg-settlements",
+      "title": "Settlements"
+    },
+    {
+      "section": "rules",
+      "slug": "gmg-ship-combat",
+      "title": "Aquatic Adventures and Fast-Play Ship Combat"
+    },
+    {
+      "section": "rules",
+      "slug": "kingdom-building",
+      "title": "Kingdom Building"
+    },
+    {
+      "section": "rules",
+      "slug": "kingdom-turn",
+      "title": "Kingdom Turn Sequence"
+    },
+    {
+      "section": "rules",
+      "slug": "magic-items-armor-weapons",
+      "title": "Magic Armor and Weapons"
+    },
+    {
+      "section": "rules",
+      "slug": "magic-items-cursed-artifacts",
+      "title": "Intelligent Items, Cursed Items and Artifacts"
+    },
+    {
+      "section": "rules",
+      "slug": "magic-items-potions-rings-rods",
+      "title": "Potions, Rings, Rods, Scrolls, Staves and Wands"
+    },
+    {
+      "section": "rules",
+      "slug": "magic-items-wondrous",
+      "title": "Wondrous Items"
+    },
+    {
+      "section": "rules",
+      "slug": "magic-items",
+      "title": "Magic Items"
+    },
+    {
+      "section": "rules",
       "slug": "magic-spell-statistics",
       "title": "Spell Statistics"
     },
@@ -174,8 +1049,278 @@
     },
     {
       "section": "rules",
+      "slug": "mass-combat",
+      "title": "Mass Combat"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-boggards",
+      "title": "Monster Codex: Boggards"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-bugbears",
+      "title": "Monster Codex: Bugbears"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-drow",
+      "title": "Monster Codex: Drow"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-duergar",
+      "title": "Monster Codex: Duergar"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-fire-giants",
+      "title": "Monster Codex: Fire Giants"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-frost-giants",
+      "title": "Monster Codex: Frost Giants"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-ghouls",
+      "title": "Monster Codex: Ghouls"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-gnolls",
+      "title": "Monster Codex: Gnolls"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-goblins",
+      "title": "Monster Codex: Goblins"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-hobgoblins",
+      "title": "Monster Codex: Hobgoblins"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-kobolds",
+      "title": "Monster Codex: Kobolds"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-lizardfolk",
+      "title": "Monster Codex: Lizardfolk"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-modifying-monsters",
+      "title": "Monster Codex: Modifying Monsters"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-ogres",
+      "title": "Monster Codex: Ogres"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-orcs",
+      "title": "Monster Codex: Orcs"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-ratfolk",
+      "title": "Monster Codex: Ratfolk"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-sahuagin",
+      "title": "Monster Codex: Sahuagin"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-serpentfolk",
+      "title": "Monster Codex: Serpentfolk"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-troglodytes",
+      "title": "Monster Codex: Troglodytes"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-trolls",
+      "title": "Monster Codex: Trolls"
+    },
+    {
+      "section": "rules",
+      "slug": "mc-vampires",
+      "title": "Monster Codex: Vampires"
+    },
+    {
+      "section": "rules",
       "slug": "monk",
       "title": "Monk"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-archmage-champion",
+      "title": "Mythic Paths: Archmage and Champion"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-artifacts-legendary",
+      "title": "Mythic Artifacts and Legendary Items"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-bestiary-a-d",
+      "title": "Mythic Bestiary: A to D"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-bestiary-e-l",
+      "title": "Mythic Bestiary: E to L"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-bestiary-m-z",
+      "title": "Mythic Bestiary: M to Z"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-feats-a-h",
+      "title": "Mythic Feats A to H"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-feats-i-z",
+      "title": "Mythic Feats I to Z"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-game-1",
+      "title": "Running a Mythic Game"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-game-2",
+      "title": "Mythic Trials, Boons, Flaws and Adventure Ideas"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-guardian-hierophant",
+      "title": "Mythic Paths: Guardian and Hierophant"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-heroes",
+      "title": "Mythic Heroes"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-items",
+      "title": "Mythic Magic Items"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-marshal-trickster",
+      "title": "Mythic Paths: Marshal and Trickster"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-monsters",
+      "title": "Mythic Monsters"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-spells-a-d",
+      "title": "Mythic Spells A to D"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-spells-e-m",
+      "title": "Mythic Spells E to M"
+    },
+    {
+      "section": "rules",
+      "slug": "myth-spells-n-z",
+      "title": "Mythic Spells N to Z"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-barbarian",
+      "title": "NPC Codex: Barbarians"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-bard",
+      "title": "NPC Codex: Bards"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-cleric",
+      "title": "NPC Codex: Clerics"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-druid",
+      "title": "NPC Codex: Druids"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-fighter",
+      "title": "NPC Codex: Fighters"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-monk",
+      "title": "NPC Codex: Monks"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-npc-classes",
+      "title": "NPC Codex: Adepts, Aristocrats, Commoners, Experts and Warriors"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-paladin",
+      "title": "NPC Codex: Paladins"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-prestige-1",
+      "title": "NPC Codex: Arcane Archers to Eldritch Knights"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-prestige-2",
+      "title": "NPC Codex: Loremasters to Shadowdancers"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-ranger",
+      "title": "NPC Codex: Rangers"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-rogue",
+      "title": "NPC Codex: Rogues"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-sorcerer",
+      "title": "NPC Codex: Sorcerers"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex-wizard",
+      "title": "NPC Codex: Wizards"
+    },
+    {
+      "section": "rules",
+      "slug": "npc-codex",
+      "title": "NPC Codex: Using the NPCs"
     },
     {
       "section": "rules",
@@ -199,6 +1344,11 @@
     },
     {
       "section": "rules",
+      "slug": "sample-traps",
+      "title": "Sample Traps"
+    },
+    {
+      "section": "rules",
       "slug": "skills-2",
       "title": "Skills (Knowledge–Use Magic Device)"
     },
@@ -219,22 +1369,422 @@
     },
     {
       "section": "rules",
+      "slug": "tg-archetypes-technomancer",
+      "title": "Technology Archetypes and the Technomancer"
+    },
+    {
+      "section": "rules",
+      "slug": "tg-armor-pharmaceuticals",
+      "title": "Technological Armor and Pharmaceuticals"
+    },
+    {
+      "section": "rules",
+      "slug": "tg-artifacts",
+      "title": "Technological Artifacts and Power Generators"
+    },
+    {
+      "section": "rules",
+      "slug": "tg-cybertech",
+      "title": "Cybertech"
+    },
+    {
+      "section": "rules",
+      "slug": "tg-feats-spells",
+      "title": "Technology Feats and Spells"
+    },
+    {
+      "section": "rules",
+      "slug": "tg-gear",
+      "title": "Technological Gear"
+    },
+    {
+      "section": "rules",
+      "slug": "tg-hazards-ai",
+      "title": "Technological Hazards and Artificial Intelligences"
+    },
+    {
+      "section": "rules",
+      "slug": "tg-technology",
+      "title": "Technology in the World"
+    },
+    {
+      "section": "rules",
+      "slug": "tg-weapons",
+      "title": "Technological Weapons"
+    },
+    {
+      "section": "rules",
+      "slug": "traits",
+      "title": "Traits and Drawbacks"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-archetypes-1",
+      "title": "Class Options: Ultimate Combat (Alchemist, Bard, Cleric, Druid)"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-archetypes-2",
+      "title": "Class Options: Ultimate Combat (Barbarian, Cavalier)"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-archetypes-3",
+      "title": "Class Options: Ultimate Combat (Fighter, Gunslinger, Inquisitor)"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-archetypes-4",
+      "title": "Class Options: Ultimate Combat (Magus, Monk)"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-archetypes-5",
+      "title": "Class Options: Ultimate Combat (Paladin, Ranger, Rogue, Wizard)"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-duels-performance",
+      "title": "Duels and Performance Combat"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-eastern-arms",
+      "title": "Eastern Armor and Weapons"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-feats-a-l",
+      "title": "Feats A to L: Ultimate Combat"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-feats-m-z",
+      "title": "Feats M to Z: Ultimate Combat"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-firearms",
+      "title": "Firearms"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-gladiator-primitive",
+      "title": "Gladiator Weapons and Primitive Arms"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-gunslinger",
+      "title": "Gunslinger"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-ninja",
+      "title": "Ninja"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-samurai",
+      "title": "Samurai"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-siege-engines",
+      "title": "Siege Engines"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-spells-a-k",
+      "title": "Spells A to K: Ultimate Combat"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-spells-l-z",
+      "title": "Spells L to Z: Ultimate Combat"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-variant-rules-1",
+      "title": "Variant Rules: Armor as Damage Reduction and Called Shots"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-variant-rules-2",
+      "title": "Variant Rules: Piecemeal Armor and Wounds and Vigor"
+    },
+    {
+      "section": "rules",
+      "slug": "ucb-vehicles",
+      "title": "Vehicles"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-alchemy",
+      "title": "Alchemical Items and Poisons"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-armor-abilities",
+      "title": "Magic Armor and Shield Special Abilities"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-armor",
+      "title": "Armor and Special Materials: Ultimate Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-artifacts",
+      "title": "Artifacts: Ultimate Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-clothing-food-services",
+      "title": "Clothing, Trade Goods, Food and Services"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-cursed-items",
+      "title": "Cursed Items: Ultimate Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-gear-a-f",
+      "title": "Adventuring Gear A to F: Ultimate Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-gear-g-z",
+      "title": "Adventuring Gear G to Z: Ultimate Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-intelligent-items",
+      "title": "Intelligent Items: Ultimate Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-rings",
+      "title": "Rings: Ultimate Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-rods",
+      "title": "Rods: Ultimate Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-slotless-a-c",
+      "title": "Slotless Wondrous Items A to C"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-slotless-d-g",
+      "title": "Slotless Wondrous Items D to G"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-slotless-h-m",
+      "title": "Slotless Wondrous Items H to M"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-slotless-n-z",
+      "title": "Slotless Wondrous Items N to Z"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-specific-armor",
+      "title": "Specific Magic Armor and Shields"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-specific-weapons",
+      "title": "Specific Magic Weapons"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-staves",
+      "title": "Staves: Ultimate Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-tools-animals",
+      "title": "Tools, Skill Kits, Animals and Mounts"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-treasure-generator",
+      "title": "Treasure Generator"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-weapon-abilities",
+      "title": "Magic Weapon Special Abilities"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-weapons-a-h",
+      "title": "Weapons A to H: Ultimate Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-weapons-i-z",
+      "title": "Weapons I to Z: Ultimate Equipment"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-wondrous-belt-body",
+      "title": "Wondrous Items: Belt and Body"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-wondrous-chest-feet",
+      "title": "Wondrous Items: Chest, Eyes and Feet"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-wondrous-hands-head",
+      "title": "Wondrous Items: Hands and Head"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-wondrous-headband-neck",
+      "title": "Wondrous Items: Headband and Neck"
+    },
+    {
+      "section": "rules",
+      "slug": "ue-wondrous-shoulders-wrists",
+      "title": "Wondrous Items: Shoulders and Wrists"
+    },
+    {
+      "section": "rules",
+      "slug": "um-binding-outsiders",
+      "title": "Binding Outsiders"
+    },
+    {
+      "section": "rules",
+      "slug": "um-class-options-1",
+      "title": "Class Options: Ultimate Magic (Alchemist, Bard)"
+    },
+    {
+      "section": "rules",
+      "slug": "um-class-options-2",
+      "title": "Class Options: Ultimate Magic (Cleric, Druid)"
+    },
+    {
+      "section": "rules",
+      "slug": "um-class-options-3",
+      "title": "Class Options: Ultimate Magic (Inquisitor, Magus, Monk, Paladin)"
+    },
+    {
+      "section": "rules",
+      "slug": "um-class-options-4",
+      "title": "Class Options: Ultimate Magic (Oracle, Ranger, Sorcerer)"
+    },
+    {
+      "section": "rules",
+      "slug": "um-class-options-5",
+      "title": "Class Options: Ultimate Magic (Summoner, Witch, Wizard)"
+    },
+    {
+      "section": "rules",
+      "slug": "um-constructs",
+      "title": "Building and Modifying Constructs"
+    },
+    {
+      "section": "rules",
+      "slug": "um-designing-spells",
+      "title": "Designing Spells"
+    },
+    {
+      "section": "rules",
+      "slug": "um-familiars",
+      "title": "New Familiars"
+    },
+    {
+      "section": "rules",
+      "slug": "um-feats",
+      "title": "Feats: Ultimate Magic"
+    },
+    {
+      "section": "rules",
+      "slug": "um-magus",
+      "title": "Magus"
+    },
+    {
+      "section": "rules",
+      "slug": "um-spellblights-duels",
+      "title": "Spellblights and Spell Duels"
+    },
+    {
+      "section": "rules",
+      "slug": "um-spellbooks",
+      "title": "Spellbooks and Preparation Rituals"
+    },
+    {
+      "section": "rules",
+      "slug": "um-spells-a-c",
+      "title": "Spells A to C: Ultimate Magic"
+    },
+    {
+      "section": "rules",
+      "slug": "um-spells-d-l",
+      "title": "Spells D to L: Ultimate Magic"
+    },
+    {
+      "section": "rules",
+      "slug": "um-spells-m-r",
+      "title": "Spells M to R: Ultimate Magic"
+    },
+    {
+      "section": "rules",
+      "slug": "um-spells-s-z",
+      "title": "Spells S to Z: Ultimate Magic"
+    },
+    {
+      "section": "rules",
+      "slug": "um-words-of-power-1",
+      "title": "Words of Power"
+    },
+    {
+      "section": "rules",
+      "slug": "um-words-of-power-2",
+      "title": "Words of Power: Effect, Meta and Target Words"
+    },
+    {
+      "section": "rules",
       "slug": "wizard",
       "title": "Wizard"
     }
   ],
   "data": [
     "ability-scores",
+    "afflictions",
+    "archetypes",
+    "armies",
     "classes",
     "conditions",
+    "downtime-resources",
     "equipment",
     "feats",
+    "haunts",
+    "kingdom-buildings",
+    "magic-items",
     "monsters",
+    "mythic-path-abilities",
+    "mythic-spells",
     "races",
+    "racial-traits",
+    "settlements",
     "skills",
-    "spells"
+    "spells",
+    "technology",
+    "traits",
+    "traps",
+    "vehicles"
   ],
-  "oracleCount": 0,
+  "oracleCount": 222,
   "sections": [
     "Pathfinder 1st Edition"
   ],
@@ -242,6 +1792,7 @@
     "rulebook": "/api/rules/pathfinder-1e/rulebook.md",
     "meta": "/api/rules/pathfinder-1e/meta.json",
     "pages": "/api/rules/pathfinder-1e/pages/",
-    "data": "/api/rules/pathfinder-1e/data/"
+    "data": "/api/rules/pathfinder-1e/data/",
+    "oracles": "/api/rules/pathfinder-1e/oracles.json"
   }
 }

@@ -71,5 +71,67 @@ if (toc) {
     links.forEach(({ a, id }) => {
       a.addEventListener('click', () => setActive(id));
     });
+
+    buildCompactContents(list);
   }
+}
+
+// Below the width where the sidebar fits, the same contents open from a
+// floating button into a dialog (Esc, the close button or the backdrop close it).
+function buildCompactContents(list) {
+  const dialog = document.createElement('dialog');
+  dialog.className = 'toc-dialog';
+  dialog.setAttribute('aria-label', 'On this page');
+
+  const header = document.createElement('div');
+  header.className = 'toc-dialog-header';
+
+  const title = document.createElement('div');
+  title.className = 'toc-title';
+  title.textContent = 'On this page';
+
+  const close = document.createElement('button');
+  close.type = 'button';
+  close.className = 'toc-dialog-close';
+  close.setAttribute('aria-label', 'Close');
+  close.textContent = '\u00d7';
+  close.addEventListener('click', () => dialog.close());
+
+  header.append(title, close);
+
+  const copy = list.cloneNode(true);
+  copy.addEventListener('click', (event) => {
+    if (event.target.closest('a')) dialog.close();
+  });
+
+  dialog.append(header, copy);
+
+  // A click on the backdrop lands on the dialog element itself
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+
+  const toggle = document.createElement('button');
+  toggle.type = 'button';
+  toggle.className = 'toc-toggle';
+  toggle.setAttribute('aria-label', 'On this page');
+  toggle.setAttribute('aria-haspopup', 'dialog');
+  for (let i = 0; i < 3; i++) {
+    const bar = document.createElement('span');
+    bar.className = 'toc-toggle-bar';
+    toggle.appendChild(bar);
+  }
+  toggle.addEventListener('click', () => {
+    const current = document.querySelector('.toc a.active');
+    copy.querySelectorAll('a.active').forEach(a => a.classList.remove('active'));
+    if (current) {
+      const match = copy.querySelector('a[href="' + current.getAttribute('href') + '"]');
+      if (match) match.classList.add('active');
+    }
+    dialog.showModal();
+    const active = copy.querySelector('a.active');
+    if (active) active.scrollIntoView({ block: 'center' });
+  });
+
+  document.body.append(toggle, dialog);
 }

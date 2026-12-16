@@ -1,0 +1,46 @@
+{
+  "label": "Fate Condensed",
+  "version": "2",
+  "dataPath": "games/fate-condensed/data/",
+  "rulesUrl": "fate-condensed/",
+  "categories": [
+    {
+      "id": "skills",
+      "label": "Skills",
+      "file": "skills.json",
+      "color": "#3949ab",
+      "dataType": "entity",
+      "arrayKey": "skills",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "ladder",
+      "label": "The Ladder",
+      "file": "ladder.json",
+      "color": "#8e44ad",
+      "dataType": "entity",
+      "arrayKey": "ladder",
+      "displayField": "adjective",
+      "searchFields": [
+        "adjective"
+      ],
+      "cardFields": {
+        "title": "adjective",
+        "meta": [
+          "{rating}"
+        ]
+      },
+      "linkPath": null
+    }
+  ]
+}
