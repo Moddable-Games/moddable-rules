@@ -36,7 +36,7 @@ body{background:var(--bg-page-outer);font-family:var(--serif);color:var(--text-p
 
 /* Table of Contents — sidebar on wide screens */
 .toc{display:none;}
-@media (min-width: 1280px) {
+@media (min-width: 1380px) {  /* page 900 + sidebar 220 each side + 20 margin; below this the fixed sidebar runs off the left edge */
   .toc{display:block;position:fixed;top:80px;left:calc(50% - 450px - 220px);width:180px;font-family:var(--sans);font-size:11px;letter-spacing:.02em;}
   .toc-title{font-size:9px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:12px;}
   .toc ul{list-style:none;padding:0;margin:0;}
