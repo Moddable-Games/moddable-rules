@@ -223,7 +223,8 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
-- RPG data records with no rules page of their own now have one: each data category without a `linkPath` gets `{hub}/data/{category}/`, printed from its data file (Knave's 100 spells, Cairn's bestiary, Dungeon World's monster settings, the Ironsworn and Starforged oracles, 83 pages in 12 hubs). Every search result and data card for those 9,114 records links to its own heading, on a rules page for its category or on the data page, instead of to the hub
+- RPG data records with no rules page of their own now have one: each data category without a `linkPath` gets `{hub}/data/{category}/`, printed from its data file (Knave's 100 spells, Cairn's bestiary, Dungeon World's monster settings, the Ironsworn and Starforged oracles). Records already printed on the rules pages get no copy: a category whose every record has a heading there, and a table that names its source page, as the Pathfinder generators do. Every search result and data card for those 9,114 records links to its own heading, on a rules page for its category or on the data page, instead of to the hub
+- The data pages have PDFs too, and each hub's complete PDF now ends with them: Knave's and Cairn's printed rulebooks carry their spells, bestiary and tables
 - Each RPG hub has a sub-page search file, `/api/rules/{slug}/search.json`: every heading of its pages with the text beneath it. The rules text of the RPG hubs was not searchable; it stays out of the site-wide index, which every client downloads whole
 - Ironsworn's moves and assets reach the search index: their categories were typed as tables, and their files key records by id, so both were skipped
 - Search results for Chaupar's rules pointed at a variant page that single-variant games do not have

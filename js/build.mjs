@@ -1,4 +1,4 @@
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync } from 'fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync, rmSync } from 'fs';
 import { resolve, basename } from 'path';
 import matter from 'gray-matter';
 import { pdfUrl } from '../scripts/lib/pdf-release.mjs';
@@ -950,8 +950,9 @@ function buildPages(slug) {
   const md = createMarkdownRenderer();
   let totalPages = 0;
 
-  // One page: `markdownPath` is the source the header's Markdown link opens;
-  // with no `pdfPath` (generated pages have no PDF) the PDF link is left out.
+  // One page: `markdownPath` is the source the header's Markdown link opens
+  // (a data page's JSON file, labelled as such); with no `pdfPath` the PDF link
+  // is left out.
   function renderPage(section, pageSlug, meta, content, markdownPath, pdfPath) {
     const withSvgs = content.replace(
       /\{\{svg:([^\s"]+)\s*"([^"]*)"\}\}/g,
@@ -992,8 +993,8 @@ function buildPages(slug) {
       output = output.replace(/\{\{pdf_path\}\}/g, pdfPath);
     } else {
       output = output.replace(/<a href="\{\{pdf_path\}\}"[^>]*>PDF<\/a>/g, '');
-      if (markdownPath.endsWith('.json')) output = output.replace(/(class="hdr-link">)Markdown(<\/a>)/, '$1JSON$2');
     }
+    if (markdownPath.endsWith('.json')) output = output.replace(/(class="hdr-link">)Markdown(<\/a>)/, '$1JSON$2');
     output = output.replace('{{PREV_LINK}}', '<span class="variant-pager-spacer"></span>');
     output = output.replace('{{NEXT_LINK}}', '<span class="variant-pager-spacer"></span>');
 
@@ -1026,9 +1027,13 @@ function buildPages(slug) {
     }
   }
 
-  // Data records with no rules page of their own (js/rpg-data-pages.mjs)
+  // Data records with no rules page of their own (js/rpg-data-pages.mjs).
+  // The build owns {slug}/data/: cleared first, so a category that no longer
+  // gets a page leaves none behind
+  rmSync(resolve(DIST_DIR, slug, 'data'), { recursive: true, force: true });
   for (const page of rpgDataPages(ROOT, slug)) {
-    renderPage('data', page.slug, { title: page.title }, page.markdown, page.sourcePath, null);
+    renderPage('data', page.slug, { title: page.title }, page.markdown, page.sourcePath,
+      pdfUrl(slug, `${slug}--data--${page.slug}.pdf`));
   }
 
   if (totalPages > 0) {

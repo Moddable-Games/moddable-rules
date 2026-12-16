@@ -6,14 +6,21 @@
  * Starforged oracles. Search results and data cards for those records had
  * nowhere to link but the hub, and a reader had nothing to read but raw JSON.
  *
- * Each category without a `linkPath` (whose records are not already written up
- * on a rules page) gets `{hub}/data/{category}/`, built from the data file as
- * it stands. Nothing here is written by hand: every word comes from the record.
+ * Each category without a `linkPath` gets `{hub}/data/{category}/`, built from
+ * the data file as it stands, unless its records are already printed on the
+ * rules pages: a category whose every record has a heading on a rules page for
+ * it (Fate Core's skills), a table whose name heads a rules page for it, and a
+ * table that names its source `page` (the Pathfinder generators, transcribed
+ * from their rules pages) get no copy.
+ * Runs after the hub's rules pages are built, since it reads their headings. Nothing here is written by hand: every word comes from the record.
  * Every record has its own heading, so it has an anchor to link to.
+ * js/pdf.mjs prints each page as `pdf/data/{category}.pdf` and appends them,
+ * in manifest order, to the hub's complete PDF.
  */
-import { readFileSync, existsSync } from 'fs'
+import { readFileSync, existsSync, readdirSync } from 'fs'
 import { resolve, relative } from 'path'
 import { resolveArrayKey } from './rpg-data.mjs'
+import { rpgSections, pageSections, headingFinder } from './rpg-sections.mjs'
 
 // Fields that identify or place a record rather than describe it
 const HIDDEN = new Set(['name', 'index', 'id', 'page', 'anchor', 'url', 'slug', 'source', 'game', 'licence', 'license', 'attribution'])
@@ -126,6 +133,7 @@ export function rpgDataPages(root, slug) {
   const manifestPath = resolve(root, 'games', slug, 'rpg-manifest.json')
   if (!existsSync(manifestPath)) return []
   const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'))
+  const findOnRules = headingFinder(rpgSections(resolve(root, 'games'), resolve(root, 'dist'), slug))
   const pages = []
   for (const cat of manifest.categories) {
     if (cat.linkPath) continue
@@ -135,10 +143,12 @@ export function rpgDataPages(root, slug) {
     const title = `${cat.label}`
     let body = ''
     if (cat.dataType === 'oracle' || cat.dataType === 'table') {
-      const tables = (raw.tables || []).filter(t => (t.entries || []).length)
+      const tables = (raw.tables || []).filter(t => (t.entries || []).length && !tableSourcePage(root, slug, t) && !findOnRules(t.name || t.id, cat.id))
       body = tables.map(tableMarkdown).join('\n')
     } else {
       const records = resolveArrayKey(raw, cat.arrayKey)
+      const named = records.filter(r => r.name || r.index)
+      if (named.length && named.every(r => findOnRules(r.name || r.index, cat.id))) continue
       if (records.some(r => r.name || r.index)) body = records.filter(r => r.name || r.index).map(recordMarkdown).join('\n')
       else if (records.length) body = recordTable(records)
     }
@@ -154,3 +164,25 @@ export function rpgDataPages(root, slug) {
   }
   return pages
 }
+
+/**
+ * The rules page a table was transcribed from, when its data names one
+ * (`page`) and the hub has that page: `{section}/{page}`. Its rows are printed
+ * there, so the table links there and is not printed again.
+ */
+export function tableSourcePage(root, slug, table) {
+  if (!table?.page) return null
+  const contentDir = resolve(root, 'games', slug, 'content')
+  if (!existsSync(contentDir)) return null
+  for (const section of readdirSync(contentDir)) {
+    if (existsSync(resolve(root, 'dist', slug, section, String(table.page), 'index.html'))) return `${section}/${table.page}`
+  }
+  return null
+}
+
+/** The headings of the hub's data pages, as rpgSections gives the rules pages' */
+export function dataPageSections(root, slug) {
+  return rpgDataPages(root, slug).flatMap(page =>
+    pageSections(`data/${page.slug}`, page.title, resolve(root, 'dist', slug, 'data', page.slug, 'index.html')))
+}
+

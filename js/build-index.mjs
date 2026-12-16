@@ -3,7 +3,8 @@ import { resolve } from 'path';
 import matter from 'gray-matter';
 import { listComponentGames } from './component-games.mjs';
 import { resolveArrayKey } from './rpg-data.mjs';
-import { rpgSections, headingFinder } from './rpg-sections.mjs';
+import { rpgSections, headingFinder, slugify } from './rpg-sections.mjs';
+import { dataPageSections, tableSourcePage } from './rpg-data-pages.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const GAMES_DIR = resolve(ROOT, 'games');
@@ -294,10 +295,19 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
   const gameTitle = manifest.label;
   // Records whose category has no linkPath link to the heading their name
   // matches: on a rules page for the category, or on its generated data page
-  const findHeading = headingFinder(rpgSections(GAMES_DIR, DIST_DIR, slug, { dataPages: true }));
+  const rulesSections = rpgSections(GAMES_DIR, DIST_DIR, slug);
+  const findHeading = headingFinder([...rulesSections, ...dataPageSections(ROOT, slug)]);
   const headingUrl = (name, category) => {
     const path = findHeading(name, category);
     return path ? `${slug}/${path}` : null;
+  };
+  // A table transcribed from a rules page (it names the page) links there,
+  // to its own heading when the page has one
+  const tableUrl = (table, tableName, category) => {
+    const source = tableSourcePage(ROOT, slug, table);
+    if (!source) return headingUrl(tableName, category);
+    const heading = rulesSections.find(s => s.page === source && s.anchor === slugify(tableName));
+    return `${slug}/${source}/${heading ? `#${heading.anchor}` : ''}`;
   };
 
   for (const cat of manifest.categories) {
@@ -345,7 +355,7 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
           const result = entry.result || '';
           if (!result) continue;
           const desc = entry.description || '';
-          const variantUrl = headingUrl(tableName, cat.id);
+          const variantUrl = tableUrl(table, tableName, cat.id);
           index.push({
             game: slug,
             gameTitle,
@@ -366,7 +376,7 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
       for (const table of tables) {
         const tableName = table.name || table.id || '';
         const entries = table.entries || [];
-        const variantUrl = headingUrl(tableName, cat.id);
+        const variantUrl = tableUrl(table, tableName, cat.id);
         index.push({
           game: slug,
           gameTitle,

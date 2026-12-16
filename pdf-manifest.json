@@ -1,14 +1,14 @@
 {
   "generated": "2026-12-16",
-  "total": 1291,
-  "totalPages": 43012,
+  "total": 1354,
+  "totalPages": 47056,
   "families": 56,
   "byType": {
     "rulebook": 112,
     "library": 34,
     "variant": 284,
     "complete": 44,
-    "subPage": 777,
+    "subPage": 840,
     "componentGame": 40
   },
   "files": [
@@ -682,13 +682,13 @@
       "path": "brp/pdf/brp-complete-v0.1.0.pdf",
       "family": "brp",
       "type": "complete",
-      "pages": 33
+      "pages": 57
     },
     {
       "path": "brp/pdf/brp-complete.pdf",
       "family": "brp",
       "type": "complete",
-      "pages": 33
+      "pages": 57
     },
     {
       "path": "brp/pdf/brp-rulebook-v0.1.0.pdf",
@@ -701,6 +701,36 @@
       "family": "brp",
       "type": "rulebook",
       "pages": 3
+    },
+    {
+      "path": "brp/pdf/data/armor.pdf",
+      "family": "brp",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "brp/pdf/data/professions.pdf",
+      "family": "brp",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "brp/pdf/data/shields.pdf",
+      "family": "brp",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "brp/pdf/data/skills.pdf",
+      "family": "brp",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "brp/pdf/data/weapons.pdf",
+      "family": "brp",
+      "type": "subPage",
+      "pages": 5
     },
     {
       "path": "brp/pdf/rules/character-creation.pdf",
@@ -754,13 +784,13 @@
       "path": "cairn/pdf/cairn-complete-v0.1.1.pdf",
       "family": "cairn",
       "type": "complete",
-      "pages": 114
+      "pages": 275
     },
     {
       "path": "cairn/pdf/cairn-complete.pdf",
       "family": "cairn",
       "type": "complete",
-      "pages": 114
+      "pages": 275
     },
     {
       "path": "cairn/pdf/cairn-rulebook-v0.1.1.pdf",
@@ -773,6 +803,66 @@
       "family": "cairn",
       "type": "rulebook",
       "pages": 4
+    },
+    {
+      "path": "cairn/pdf/data/backgrounds.pdf",
+      "family": "cairn",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "cairn/pdf/data/bestiary.pdf",
+      "family": "cairn",
+      "type": "subPage",
+      "pages": 41
+    },
+    {
+      "path": "cairn/pdf/data/dungeon-seeds.pdf",
+      "family": "cairn",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "cairn/pdf/data/forest-seeds.pdf",
+      "family": "cairn",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "cairn/pdf/data/monster-creation.pdf",
+      "family": "cairn",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "cairn/pdf/data/naming.pdf",
+      "family": "cairn",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "cairn/pdf/data/npcs.pdf",
+      "family": "cairn",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "cairn/pdf/data/reliquary.pdf",
+      "family": "cairn",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "cairn/pdf/data/setting-seeds.pdf",
+      "family": "cairn",
+      "type": "subPage",
+      "pages": 16
+    },
+    {
+      "path": "cairn/pdf/data/spellbooks.pdf",
+      "family": "cairn",
+      "type": "subPage",
+      "pages": 21
     },
     {
       "path": "cairn/pdf/rules/bibliography.pdf",
@@ -2347,16 +2437,22 @@
       "pages": 6
     },
     {
+      "path": "dnd-5e/pdf/data/equipment.pdf",
+      "family": "dnd-5e",
+      "type": "subPage",
+      "pages": 79
+    },
+    {
       "path": "dnd-5e/pdf/dnd-5e-complete-v0.1.1.pdf",
       "family": "dnd-5e",
       "type": "complete",
-      "pages": 745
+      "pages": 824
     },
     {
       "path": "dnd-5e/pdf/dnd-5e-complete.pdf",
       "family": "dnd-5e",
       "type": "complete",
-      "pages": 745
+      "pages": 824
     },
     {
       "path": "dnd-5e/pdf/dnd-5e-rulebook-v0.1.1.pdf",
@@ -2815,16 +2911,76 @@
       "pages": 18
     },
     {
+      "path": "dungeon-world/pdf/data/cavern-dwellers.pdf",
+      "family": "dungeon-world",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "dungeon-world/pdf/data/dark-woods.pdf",
+      "family": "dungeon-world",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "dungeon-world/pdf/data/folk-of-the-realm.pdf",
+      "family": "dungeon-world",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "dungeon-world/pdf/data/lower-depths.pdf",
+      "family": "dungeon-world",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "dungeon-world/pdf/data/planar-powers.pdf",
+      "family": "dungeon-world",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "dungeon-world/pdf/data/ravenous-hordes.pdf",
+      "family": "dungeon-world",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "dungeon-world/pdf/data/steading-tags.pdf",
+      "family": "dungeon-world",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "dungeon-world/pdf/data/swamp-denizens.pdf",
+      "family": "dungeon-world",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "dungeon-world/pdf/data/twisted-experiments.pdf",
+      "family": "dungeon-world",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "dungeon-world/pdf/data/undead-legions.pdf",
+      "family": "dungeon-world",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
       "path": "dungeon-world/pdf/dungeon-world-complete-v0.1.1.pdf",
       "family": "dungeon-world",
       "type": "complete",
-      "pages": 126
+      "pages": 203
     },
     {
       "path": "dungeon-world/pdf/dungeon-world-complete.pdf",
       "family": "dungeon-world",
       "type": "complete",
-      "pages": 126
+      "pages": 203
     },
     {
       "path": "dungeon-world/pdf/dungeon-world-rulebook-v0.1.1.pdf",
@@ -3025,16 +3181,22 @@
       "pages": 5
     },
     {
+      "path": "fate-accelerated/pdf/data/ladder.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
       "path": "fate-accelerated/pdf/fate-accelerated-complete-v0.1.2.pdf",
       "family": "fate-accelerated",
       "type": "complete",
-      "pages": 40
+      "pages": 41
     },
     {
       "path": "fate-accelerated/pdf/fate-accelerated-complete.pdf",
       "family": "fate-accelerated",
       "type": "complete",
-      "pages": 40
+      "pages": 41
     },
     {
       "path": "fate-accelerated/pdf/fate-accelerated-rulebook-v0.1.2.pdf",
@@ -3121,16 +3283,22 @@
       "pages": 4
     },
     {
+      "path": "fate-condensed/pdf/data/ladder.pdf",
+      "family": "fate-condensed",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
       "path": "fate-condensed/pdf/fate-condensed-complete-v0.1.2.pdf",
       "family": "fate-condensed",
       "type": "complete",
-      "pages": 53
+      "pages": 54
     },
     {
       "path": "fate-condensed/pdf/fate-condensed-complete.pdf",
       "family": "fate-condensed",
       "type": "complete",
-      "pages": 53
+      "pages": 54
     },
     {
       "path": "fate-condensed/pdf/fate-condensed-rulebook-v0.1.2.pdf",
@@ -3205,16 +3373,22 @@
       "pages": 1
     },
     {
+      "path": "fate-core/pdf/data/ladder.pdf",
+      "family": "fate-core",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
       "path": "fate-core/pdf/fate-core-complete-v0.1.2.pdf",
       "family": "fate-core",
       "type": "complete",
-      "pages": 101
+      "pages": 102
     },
     {
       "path": "fate-core/pdf/fate-core-complete.pdf",
       "family": "fate-core",
       "type": "complete",
-      "pages": 101
+      "pages": 102
     },
     {
       "path": "fate-core/pdf/fate-core-rulebook-v0.1.2.pdf",
@@ -3823,16 +3997,82 @@
       "pages": 18
     },
     {
+      "path": "ironsworn/pdf/data/action.pdf",
+      "family": "ironsworn",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "ironsworn/pdf/data/assets-combat-talent.pdf",
+      "family": "ironsworn",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "ironsworn/pdf/data/assets-companion.pdf",
+      "family": "ironsworn",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "ironsworn/pdf/data/assets-path.pdf",
+      "family": "ironsworn",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "ironsworn/pdf/data/assets-ritual.pdf",
+      "family": "ironsworn",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "ironsworn/pdf/data/challenge-rank.pdf",
+      "family": "ironsworn",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "ironsworn/pdf/data/combat-action.pdf",
+      "family": "ironsworn",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "ironsworn/pdf/data/major-plot-twist.pdf",
+      "family": "ironsworn",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "ironsworn/pdf/data/moves.pdf",
+      "family": "ironsworn",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "ironsworn/pdf/data/pay-the-price.pdf",
+      "family": "ironsworn",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "ironsworn/pdf/data/theme.pdf",
+      "family": "ironsworn",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
       "path": "ironsworn/pdf/ironsworn-complete-v0.1.0.pdf",
       "family": "ironsworn",
       "type": "complete",
-      "pages": 80
+      "pages": 135
     },
     {
       "path": "ironsworn/pdf/ironsworn-complete.pdf",
       "family": "ironsworn",
       "type": "complete",
-      "pages": 80
+      "pages": 135
     },
     {
       "path": "ironsworn/pdf/ironsworn-rulebook-v0.1.0.pdf",
@@ -3883,16 +4123,34 @@
       "pages": 10
     },
     {
+      "path": "knave/pdf/data/spells.pdf",
+      "family": "knave",
+      "type": "subPage",
+      "pages": 17
+    },
+    {
+      "path": "knave/pdf/data/starting-gear.pdf",
+      "family": "knave",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "knave/pdf/data/traits.pdf",
+      "family": "knave",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
       "path": "knave/pdf/knave-complete-v0.1.1.pdf",
       "family": "knave",
       "type": "complete",
-      "pages": 20
+      "pages": 51
     },
     {
       "path": "knave/pdf/knave-complete.pdf",
       "family": "knave",
       "type": "complete",
-      "pages": 20
+      "pages": 51
     },
     {
       "path": "knave/pdf/knave-rulebook-v0.1.1.pdf",
@@ -4165,16 +4423,58 @@
       "pages": 3
     },
     {
+      "path": "maze-rats/pdf/data/characters.pdf",
+      "family": "maze-rats",
+      "type": "subPage",
+      "pages": 48
+    },
+    {
+      "path": "maze-rats/pdf/data/city.pdf",
+      "family": "maze-rats",
+      "type": "subPage",
+      "pages": 30
+    },
+    {
+      "path": "maze-rats/pdf/data/magic.pdf",
+      "family": "maze-rats",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "maze-rats/pdf/data/maze.pdf",
+      "family": "maze-rats",
+      "type": "subPage",
+      "pages": 24
+    },
+    {
+      "path": "maze-rats/pdf/data/monsters-animals.pdf",
+      "family": "maze-rats",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "maze-rats/pdf/data/treasure-equipment.pdf",
+      "family": "maze-rats",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "maze-rats/pdf/data/wild.pdf",
+      "family": "maze-rats",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
       "path": "maze-rats/pdf/maze-rats-complete-v0.1.1.pdf",
       "family": "maze-rats",
       "type": "complete",
-      "pages": 13
+      "pages": 189
     },
     {
       "path": "maze-rats/pdf/maze-rats-complete.pdf",
       "family": "maze-rats",
       "type": "complete",
-      "pages": 13
+      "pages": 189
     },
     {
       "path": "maze-rats/pdf/maze-rats-rulebook-v0.1.1.pdf",
@@ -4375,16 +4675,22 @@
       "pages": 3
     },
     {
+      "path": "pathfinder-1e/pdf/data/equipment.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 607
+    },
+    {
       "path": "pathfinder-1e/pdf/pathfinder-1e-complete-v0.2.3.pdf",
       "family": "pathfinder-1e",
       "type": "complete",
-      "pages": 7818
+      "pages": 8425
     },
     {
       "path": "pathfinder-1e/pdf/pathfinder-1e-complete.pdf",
       "family": "pathfinder-1e",
       "type": "complete",
-      "pages": 7818
+      "pages": 8425
     },
     {
       "path": "pathfinder-1e/pdf/pathfinder-1e-rulebook-v0.2.3.pdf",
@@ -7453,6 +7759,78 @@
       "pages": 3
     },
     {
+      "path": "starforged/pdf/data/characters.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 22
+    },
+    {
+      "path": "starforged/pdf/data/core.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 16
+    },
+    {
+      "path": "starforged/pdf/data/creatures.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "starforged/pdf/data/derelicts.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "starforged/pdf/data/factions.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 16
+    },
+    {
+      "path": "starforged/pdf/data/misc.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "starforged/pdf/data/moves.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "starforged/pdf/data/planets.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "starforged/pdf/data/settlements.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "starforged/pdf/data/space.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "starforged/pdf/data/starships.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "starforged/pdf/data/vaults.pdf",
+      "family": "starforged",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
       "path": "starforged/pdf/rules/assets-companion.pdf",
       "family": "starforged",
       "type": "subPage",
@@ -7528,13 +7906,13 @@
       "path": "starforged/pdf/starforged-complete-v0.1.0.pdf",
       "family": "starforged",
       "type": "complete",
-      "pages": 109
+      "pages": 244
     },
     {
       "path": "starforged/pdf/starforged-complete.pdf",
       "family": "starforged",
       "type": "complete",
-      "pages": 109
+      "pages": 244
     },
     {
       "path": "starforged/pdf/starforged-rulebook-v0.1.0.pdf",

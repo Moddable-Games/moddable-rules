@@ -13,7 +13,6 @@
 import { readFileSync, existsSync, readdirSync } from 'fs'
 import { resolve } from 'path'
 import matter from 'gray-matter'
-import { rpgDataPages } from './rpg-data-pages.mjs'
 
 const SKIP = new Set(['variants', 'games'])
 
@@ -40,34 +39,36 @@ function toText(html) {
     .trim()
 }
 
+/** Every heading with an id in one built page's <main>, with the text beneath it */
+export function pageSections(page, title, htmlPath) {
+  if (!existsSync(htmlPath)) return []
+  const main = (readFileSync(htmlPath, 'utf8').match(/<main\b[\s\S]*?<\/main>/i) || [''])[0]
+  const found = [...main.matchAll(/<h([1-6])\s+id="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/gi)]
+  return found.map((m, i) => {
+    const end = i + 1 < found.length ? found[i + 1].index : main.length
+    return {
+      page,
+      title,
+      heading: toText(m[3]),
+      anchor: m[2],
+      level: Number(m[1]),
+      content: toText(main.slice(m.index + m[0].length, end)),
+    }
+  })
+}
+
 /**
- * @param {object} [opts]
- * @param {boolean} [opts.dataPages] also read the generated data pages
- *   (js/rpg-data-pages.mjs), after every rules page
+ * The generated data pages are read by js/rpg-data-pages.mjs (dataPageSections),
+ * which decides which exist.
+ *
  * @returns {Array<{page: string, title: string, heading: string, anchor: string, level: number, content: string}>}
  *   in page order; `page` is `{section}/{page}` relative to the hub
  */
-export function rpgSections(gamesDir, distDir, slug, opts = {}) {
+export function rpgSections(gamesDir, distDir, slug) {
   const contentDir = resolve(gamesDir, slug, 'content')
   if (!existsSync(contentDir)) return []
   const out = []
-  const read = (page, title, htmlPath) => {
-    if (!existsSync(htmlPath)) return
-    const main = (readFileSync(htmlPath, 'utf8').match(/<main\b[\s\S]*?<\/main>/i) || [''])[0]
-    // Split the page body at every heading that carries an id
-    const found = [...main.matchAll(/<h([1-6])\s+id="([^"]+)"[^>]*>([\s\S]*?)<\/h\1>/gi)]
-    found.forEach((m, i) => {
-      const end = i + 1 < found.length ? found[i + 1].index : main.length
-      out.push({
-        page,
-        title,
-        heading: toText(m[3]),
-        anchor: m[2],
-        level: Number(m[1]),
-        content: toText(main.slice(m.index + m[0].length, end)),
-      })
-    })
-  }
+  const read = (page, title, htmlPath) => out.push(...pageSections(page, title, htmlPath))
   const sections = readdirSync(contentDir, { withFileTypes: true })
     .filter(d => d.isDirectory() && !SKIP.has(d.name))
     .map(d => d.name)
@@ -79,11 +80,6 @@ export function rpgSections(gamesDir, distDir, slug, opts = {}) {
       if (meta.published === false) continue
       const pageSlug = meta.slug || file.replace(/\.md$/, '')
       read(`${section}/${pageSlug}`, meta.title || pageSlug, resolve(distDir, slug, section, pageSlug, 'index.html'))
-    }
-  }
-  if (opts.dataPages) {
-    for (const page of rpgDataPages(resolve(gamesDir, '..'), slug)) {
-      read(`data/${page.slug}`, page.title, resolve(distDir, slug, 'data', page.slug, 'index.html'))
     }
   }
   return out
