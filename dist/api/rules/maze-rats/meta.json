@@ -7,8 +7,8 @@
   "tagline": "A minimalist toolkit for old-school-style sandbox adventuring",
   "type": "rpg",
   "status": "live",
-  "updated": "2026-07-21",
-  "version": "0.1.0",
+  "updated": "2026-12-16",
+  "version": "0.1.1",
   "mechanics": [
     "dice-rolling",
     "procedural-generation",
@@ -60,6 +60,7 @@
     "rulebook": "/api/rules/maze-rats/rulebook.md",
     "meta": "/api/rules/maze-rats/meta.json",
     "pages": "/api/rules/maze-rats/pages/",
+    "search": "/api/rules/maze-rats/search.json",
     "data": "/api/rules/maze-rats/data/",
     "oracles": "/api/rules/maze-rats/oracles.json"
   }

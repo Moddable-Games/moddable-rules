@@ -1,6 +1,6 @@
 ---
 title: "Maze Rats"
-version: "0.1.0"
+version: "0.1.1"
 slug: "maze-rats"
 players: "2–5"
 duration: "60–180 min"
@@ -8,7 +8,7 @@ age: "12+"
 tagline: "A minimalist toolkit for old-school-style sandbox adventuring"
 type: "rpg"
 status: "live"
-updated: "2026-07-21"
+updated: "2026-12-16"
 published: true
 variants: false
 theme:

@@ -223,6 +223,11 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
+- RPG data records with no rules page of their own now have one: each data category without a `linkPath` gets `{hub}/data/{category}/`, printed from its data file (Knave's 100 spells, Cairn's bestiary, Dungeon World's monster settings, the Ironsworn and Starforged oracles, 83 pages in 12 hubs). Every search result and data card for those 9,114 records links to its own heading, on a rules page for its category or on the data page, instead of to the hub
+- Each RPG hub has a sub-page search file, `/api/rules/{slug}/search.json`: every heading of its pages with the text beneath it. The rules text of the RPG hubs was not searchable; it stays out of the site-wide index, which every client downloads whole
+- Ironsworn's moves and assets reach the search index: their categories were typed as tables, and their files key records by id, so both were skipped
+- Search results for Chaupar's rules pointed at a variant page that single-variant games do not have
+- Eleven broken links in the Maze Rats, Dungeon World, Cairn and D&D 5e pages fixed; Maze Rats and Knave link their tables and spell list to the new pages instead of raw JSON
 - PDFs are split across releases: each RPG hub's go to its own (`pdfs-{slug}`), every other game's stay in `pdfs`. One release holds at most 1,000 assets, and `pdfs` had reached it, so GitHub refused every upload past that and new hubs' PDF links went nowhere
 - Character sheets for Basic Fantasy, D100 Fantasy, the 3.5 SRD, Fate Condensed, Fate Accelerated and Forged in the Dark, each laid out from its own rules text. Where the Forged in the Dark SRD sets no number (stress and xp track lengths), the sheet leaves it to write in
 - Fate Core's sheet shows its aspects, skill pyramid, stress and consequences: the renderer skipped those section types without a word, so the published sheet had only a name, refresh, stunts and notes. Its stress note now gives the SRD's rule (box 3 at Average or Fair), not "+1 box at Fair"

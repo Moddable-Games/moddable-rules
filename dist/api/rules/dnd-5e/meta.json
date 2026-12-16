@@ -7,8 +7,8 @@
   "tagline": "The open core rules for the world's most popular roleplaying game",
   "type": "rpg",
   "status": "live",
-  "updated": "2026-07-04",
-  "version": "0.1.0",
+  "updated": "2026-12-16",
+  "version": "0.1.1",
   "mechanics": [
     "dice",
     "combat",
@@ -298,6 +298,7 @@
     "rulebook": "/api/rules/dnd-5e/rulebook.md",
     "meta": "/api/rules/dnd-5e/meta.json",
     "pages": "/api/rules/dnd-5e/pages/",
+    "search": "/api/rules/dnd-5e/search.json",
     "data": "/api/rules/dnd-5e/data/"
   }
 }

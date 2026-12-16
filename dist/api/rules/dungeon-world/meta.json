@@ -7,8 +7,8 @@
   "tagline": "Powered by the Apocalypse fantasy dungeon-crawling, fiction-first play",
   "type": "rpg",
   "status": "live",
-  "updated": "2026-07-22",
-  "version": "0.1.0",
+  "updated": "2026-12-16",
+  "version": "0.1.1",
   "mechanics": [
     "dice",
     "narrative",
@@ -178,6 +178,7 @@
     "rulebook": "/api/rules/dungeon-world/rulebook.md",
     "meta": "/api/rules/dungeon-world/meta.json",
     "pages": "/api/rules/dungeon-world/pages/",
+    "search": "/api/rules/dungeon-world/search.json",
     "data": "/api/rules/dungeon-world/data/",
     "oracles": "/api/rules/dungeon-world/oracles.json"
   }

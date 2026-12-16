@@ -13,5 +13,8 @@ export function resolveArrayKey(data, arrayKey) {
     const indexMatch = part.match(/^\[(\d+)\]$/);
     result = indexMatch ? result[parseInt(indexMatch[1])] : result[part];
   }
-  return Array.isArray(result) ? result : [];
+  if (Array.isArray(result)) return result;
+  // Some files key their records by id ({ face_danger: {...} }) rather than listing them
+  if (result && typeof result === 'object') return Object.values(result).filter(v => v && typeof v === 'object');
+  return [];
 }

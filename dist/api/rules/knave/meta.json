@@ -7,8 +7,8 @@
   "tagline": "A classless OSR rules toolkit for running old-school fantasy adventures",
   "type": "rpg",
   "status": "live",
-  "updated": "2026-07-22",
-  "version": "0.1.0",
+  "updated": "2026-12-16",
+  "version": "0.1.1",
   "mechanics": [
     "dice",
     "combat",
@@ -67,6 +67,7 @@
     "rulebook": "/api/rules/knave/rulebook.md",
     "meta": "/api/rules/knave/meta.json",
     "pages": "/api/rules/knave/pages/",
+    "search": "/api/rules/knave/search.json",
     "data": "/api/rules/knave/data/",
     "oracles": "/api/rules/knave/oracles.json"
   }

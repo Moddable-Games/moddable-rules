@@ -68,27 +68,27 @@ Characters have a base armor rating of 6. Wearing light armor increases it to 7,
 
 ### 6. Roll or create appearance
 
-See `appearances` in [characters.json](../../../games/maze-rats/tables/characters.json).
+See `appearances` in [the Characters tables](../../data/characters/#appearances).
 
 ### 7. Roll or create physical detail
 
-See `physical-details` in [characters.json](../../../games/maze-rats/tables/characters.json).
+See `physical-details` in [the Characters tables](../../data/characters/#physical-details).
 
 ### 8. Roll or create background
 
-A PC's background does not have any particular mechanical effects. The GM may take it into account, however, when deciding what the PC knows or who their contacts are. Roll on the `underworld-npcs`, `civilized-npcs`, or `wilderness-npcs` tables in [characters.json](../../../games/maze-rats/tables/characters.json).
+A PC's background does not have any particular mechanical effects. The GM may take it into account, however, when deciding what the PC knows or who their contacts are. Roll on the `underworld-npcs`, `civilized-npcs`, or `wilderness-npcs` tables in [the Characters tables](../../data/characters/).
 
 ### 9. Roll or create clothing
 
-See `clothing` in [characters.json](../../../games/maze-rats/tables/characters.json).
+See `clothing` in [the Characters tables](../../data/characters/#clothing).
 
 ### 10. Roll or create personality
 
-See `personalities` in [characters.json](../../../games/maze-rats/tables/characters.json).
+See `personalities` in [the Characters tables](../../data/characters/#personalities).
 
 ### 11. Roll or create mannerism
 
-See `mannerisms` in [characters.json](../../../games/maze-rats/tables/characters.json).
+See `mannerisms` in [the Characters tables](../../data/characters/#mannerisms).
 
 ### 12. Record name, level, and XP
 
@@ -102,7 +102,7 @@ Keep your name short and memorable. You begin at level 1 and with zero XP.
 
 If a PC has spell slots, its player must generate spells to fill them. This is done during character creation and every morning in-game after the PC gets a full night of rest. Spells in spell slots cannot be removed except by casting them.
 
-To generate a spell, the player first rolls 2d on the spell formula table (`spells` in [magic.json](../../../games/maze-rats/tables/magic.json)) to find which two tables to combine. One die indicates the row, the other the column. Once the player has found the spell formula, they roll on the two indicated magic tables (Physical/Ethereal Effects, Elements, and Forms) to create the spell's name. The GM then tells the player the spell's general effects, based on its name.
+To generate a spell, the player first rolls 2d on the spell formula table (`spells` in [the Magic tables](../../data/magic/#spells-formula)) to find which two tables to combine. One die indicates the row, the other the column. Once the player has found the spell formula, they roll on the two indicated magic tables (Physical/Ethereal Effects, Elements, and Forms) to create the spell's name. The GM then tells the player the spell's general effects, based on its name.
 
 Offensive spells typically allow their targets a danger roll to resist or avoid the effects. If the spell includes damage, the GM can either set a flat damage rating, or rate the damage as a number of dice from 1 to 6.
 

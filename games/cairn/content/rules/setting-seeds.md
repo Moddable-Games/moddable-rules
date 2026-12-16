@@ -143,7 +143,7 @@ Points of Interest on a map (or POIs) are generally divided into the following c
 
 > Some POIs may allow the PCs to see more of the world than what appears on their map.
 
-Roll on `poi-settlements`, `poi-waypoints`, `poi-curiosities`, `poi-lairs`, or `poi-dungeons` as appropriate to the POI type rolled. See the [Dungeon Seeds](dungeon-seeds/) chapter for how to flesh out each Dungeon POI for your setting.
+Roll on `poi-settlements`, `poi-waypoints`, `poi-curiosities`, `poi-lairs`, or `poi-dungeons` as appropriate to the POI type rolled. See the [Dungeon Seeds](../dungeon-seeds/) chapter for how to flesh out each Dungeon POI for your setting.
 
 ### Paths
 

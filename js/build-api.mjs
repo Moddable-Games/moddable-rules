@@ -3,6 +3,7 @@ import { resolve } from 'path';
 import matter from 'gray-matter';
 import { listComponentGames } from './component-games.mjs';
 import { resolveArrayKey } from './rpg-data.mjs';
+import { rpgSections } from './rpg-sections.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const GAMES_DIR = resolve(ROOT, 'games');
@@ -171,6 +172,29 @@ for (const slug of allSlugs) {
     }
   }
 
+  // --- Sub-page search: every heading of the hub's pages with the text under it ---
+  // Kept per hub rather than in the site-wide search index, which every client
+  // downloads whole: the RPG pages' text would more than double it. A client
+  // loads a hub's file only when that hub is searched.
+  let searchCount = 0;
+  if (pages.length > 0) {
+    const entries = rpgSections(GAMES_DIR, DIST_DIR, slug).map(s => ({
+      page: s.page,
+      title: s.title,
+      heading: s.heading,
+      anchor: s.anchor,
+      level: s.level,
+      url: `${slug}/${s.page}/#${s.anchor}`,
+      content: s.content,
+    }));
+    if (entries.length > 0) {
+      // Compact: Pathfinder's text alone is several megabytes
+      writeFileSync(resolve(gameApiDir, 'search.json'), JSON.stringify({ game: slug, entries }));
+      trackEndpoint(`/api/rules/${slug}/search.json`, `${gameTitle} sub-page search (${entries.length} sections)`, 'json');
+      searchCount = entries.length;
+    }
+  }
+
   // --- Data files (passthrough) ---
   const dataDir = resolve(GAMES_DIR, slug, 'data');
   const dataFiles = [];
@@ -265,6 +289,7 @@ for (const slug of allSlugs) {
       ...(variants.length > 0 ? { variants: `/api/rules/${slug}/variants/` } : {}),
       ...(games.length > 0 ? { games: `/api/rules/${slug}/games/` } : {}),
       ...(pages.length > 0 ? { pages: `/api/rules/${slug}/pages/` } : {}),
+      ...(searchCount > 0 ? { search: `/api/rules/${slug}/search.json` } : {}),
       ...(dataFiles.length > 0 ? { data: `/api/rules/${slug}/data/` } : {}),
       ...(oracleCount > 0 ? { oracles: `/api/rules/${slug}/oracles.json` } : {}),
     },

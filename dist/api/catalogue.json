@@ -504,6 +504,7 @@
         "rulebook": "/api/rules/srd-35/rulebook.md",
         "meta": "/api/rules/srd-35/meta.json",
         "pages": "/api/rules/srd-35/pages/",
+        "search": "/api/rules/srd-35/search.json",
         "data": "/api/rules/srd-35/data/"
       }
     },
@@ -1164,6 +1165,7 @@
         "rulebook": "/api/rules/basic-fantasy/rulebook.md",
         "meta": "/api/rules/basic-fantasy/meta.json",
         "pages": "/api/rules/basic-fantasy/pages/",
+        "search": "/api/rules/basic-fantasy/search.json",
         "data": "/api/rules/basic-fantasy/data/"
       }
     },
@@ -1253,6 +1255,7 @@
         "rulebook": "/api/rules/brp/rulebook.md",
         "meta": "/api/rules/brp/meta.json",
         "pages": "/api/rules/brp/pages/",
+        "search": "/api/rules/brp/search.json",
         "data": "/api/rules/brp/data/"
       }
     },
@@ -1317,8 +1320,8 @@
       "tagline": "A classless OSR adventure game about exploring a dark and mysterious Wood",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-07-22",
-      "version": "0.1.0",
+      "updated": "2026-12-16",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "narrative",
@@ -1428,6 +1431,7 @@
         "rulebook": "/api/rules/cairn/rulebook.md",
         "meta": "/api/rules/cairn/meta.json",
         "pages": "/api/rules/cairn/pages/",
+        "search": "/api/rules/cairn/search.json",
         "oracles": "/api/rules/cairn/oracles.json"
       }
     },
@@ -3157,6 +3161,7 @@
         "rulebook": "/api/rules/d100-fantasy/rulebook.md",
         "meta": "/api/rules/d100-fantasy/meta.json",
         "pages": "/api/rules/d100-fantasy/pages/",
+        "search": "/api/rules/d100-fantasy/search.json",
         "data": "/api/rules/d100-fantasy/data/"
       }
     },
@@ -3557,8 +3562,8 @@
       "tagline": "Powered by the Apocalypse fantasy dungeon-crawling, fiction-first play",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-07-22",
-      "version": "0.1.0",
+      "updated": "2026-12-16",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "narrative",
@@ -3728,6 +3733,7 @@
         "rulebook": "/api/rules/dungeon-world/rulebook.md",
         "meta": "/api/rules/dungeon-world/meta.json",
         "pages": "/api/rules/dungeon-world/pages/",
+        "search": "/api/rules/dungeon-world/search.json",
         "data": "/api/rules/dungeon-world/data/",
         "oracles": "/api/rules/dungeon-world/oracles.json"
       }
@@ -3741,8 +3747,8 @@
       "tagline": "The open core rules for the world's most popular roleplaying game",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-07-04",
-      "version": "0.1.0",
+      "updated": "2026-12-16",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "combat",
@@ -4032,6 +4038,7 @@
         "rulebook": "/api/rules/dnd-5e/rulebook.md",
         "meta": "/api/rules/dnd-5e/meta.json",
         "pages": "/api/rules/dnd-5e/pages/",
+        "search": "/api/rules/dnd-5e/search.json",
         "data": "/api/rules/dnd-5e/data/"
       }
     },
@@ -4249,6 +4256,7 @@
         "rulebook": "/api/rules/fate-accelerated/rulebook.md",
         "meta": "/api/rules/fate-accelerated/meta.json",
         "pages": "/api/rules/fate-accelerated/pages/",
+        "search": "/api/rules/fate-accelerated/search.json",
         "data": "/api/rules/fate-accelerated/data/"
       }
     },
@@ -4344,6 +4352,7 @@
         "rulebook": "/api/rules/fate-condensed/rulebook.md",
         "meta": "/api/rules/fate-condensed/meta.json",
         "pages": "/api/rules/fate-condensed/pages/",
+        "search": "/api/rules/fate-condensed/search.json",
         "data": "/api/rules/fate-condensed/data/"
       }
     },
@@ -4457,6 +4466,7 @@
         "rulebook": "/api/rules/fate-core/rulebook.md",
         "meta": "/api/rules/fate-core/meta.json",
         "pages": "/api/rules/fate-core/pages/",
+        "search": "/api/rules/fate-core/search.json",
         "data": "/api/rules/fate-core/data/"
       }
     },
@@ -4741,6 +4751,7 @@
         "rulebook": "/api/rules/forged-in-the-dark/rulebook.md",
         "meta": "/api/rules/forged-in-the-dark/meta.json",
         "pages": "/api/rules/forged-in-the-dark/pages/",
+        "search": "/api/rules/forged-in-the-dark/search.json",
         "data": "/api/rules/forged-in-the-dark/data/",
         "oracles": "/api/rules/forged-in-the-dark/oracles.json"
       }
@@ -5193,6 +5204,7 @@
         "rulebook": "/api/rules/ironsworn/rulebook.md",
         "meta": "/api/rules/ironsworn/meta.json",
         "pages": "/api/rules/ironsworn/pages/",
+        "search": "/api/rules/ironsworn/search.json",
         "oracles": "/api/rules/ironsworn/oracles.json"
       }
     },
@@ -5205,8 +5217,8 @@
       "tagline": "A classless OSR rules toolkit for running old-school fantasy adventures",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-07-22",
-      "version": "0.1.0",
+      "updated": "2026-12-16",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "combat",
@@ -5265,6 +5277,7 @@
         "rulebook": "/api/rules/knave/rulebook.md",
         "meta": "/api/rules/knave/meta.json",
         "pages": "/api/rules/knave/pages/",
+        "search": "/api/rules/knave/search.json",
         "data": "/api/rules/knave/data/",
         "oracles": "/api/rules/knave/oracles.json"
       }
@@ -5526,8 +5539,8 @@
       "tagline": "A minimalist toolkit for old-school-style sandbox adventuring",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-07-21",
-      "version": "0.1.0",
+      "updated": "2026-12-16",
+      "version": "0.1.1",
       "mechanics": [
         "dice-rolling",
         "procedural-generation",
@@ -5579,6 +5592,7 @@
         "rulebook": "/api/rules/maze-rats/rulebook.md",
         "meta": "/api/rules/maze-rats/meta.json",
         "pages": "/api/rules/maze-rats/pages/",
+        "search": "/api/rules/maze-rats/search.json",
         "data": "/api/rules/maze-rats/data/",
         "oracles": "/api/rules/maze-rats/oracles.json"
       }
@@ -7669,6 +7683,7 @@
         "rulebook": "/api/rules/pathfinder-1e/rulebook.md",
         "meta": "/api/rules/pathfinder-1e/meta.json",
         "pages": "/api/rules/pathfinder-1e/pages/",
+        "search": "/api/rules/pathfinder-1e/search.json",
         "data": "/api/rules/pathfinder-1e/data/",
         "oracles": "/api/rules/pathfinder-1e/oracles.json"
       }
@@ -8386,6 +8401,7 @@
         "rulebook": "/api/rules/starforged/rulebook.md",
         "meta": "/api/rules/starforged/meta.json",
         "pages": "/api/rules/starforged/pages/",
+        "search": "/api/rules/starforged/search.json",
         "oracles": "/api/rules/starforged/oracles.json"
       }
     },

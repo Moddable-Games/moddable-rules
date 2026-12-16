@@ -17,7 +17,7 @@
     },
     {
       "path": "/api/entities.json",
-      "description": "All RPG entities (13 games)",
+      "description": "All RPG entities (14 games)",
       "type": "json"
     },
     {
@@ -116,6 +116,11 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/basic-fantasy/search.json",
+      "description": "Basic Fantasy Role-Playing Game sub-page search (1311 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/bavarian-32/data.json",
       "description": "Bavarian 32-Card Games enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -164,6 +169,11 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/brp/search.json",
+      "description": "Basic Roleplaying sub-page search (56 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/cairn/data.json",
       "description": "Cairn enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -188,6 +198,11 @@
       "path": "/api/rules/cairn/rulebook.md",
       "description": "Cairn hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/cairn/search.json",
+      "description": "Cairn sub-page search (332 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/chaupar/data.json",
@@ -259,6 +274,11 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/d100-fantasy/search.json",
+      "description": "D100 Fantasy System Resource Document sub-page search (551 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/dnd-5e/data.json",
       "description": "Dungeons & Dragons 5th Edition SRD enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -284,6 +304,11 @@
       "path": "/api/rules/dnd-5e/rulebook.md",
       "description": "Dungeons & Dragons 5th Edition SRD hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/dnd-5e/search.json",
+      "description": "Dungeons & Dragons 5th Edition SRD sub-page search (1988 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/dou-shou-qi/data.json",
@@ -402,6 +427,11 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/dungeon-world/search.json",
+      "description": "Dungeon World sub-page search (238 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/econopoly/data.json",
       "description": "Econopoly enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -471,6 +501,11 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/fate-accelerated/search.json",
+      "description": "Fate Accelerated sub-page search (68 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/fate-condensed/data.json",
       "description": "Fate Condensed enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -498,6 +533,11 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/fate-condensed/search.json",
+      "description": "Fate Condensed sub-page search (126 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/fate-core/data.json",
       "description": "Fate Core enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -523,6 +563,11 @@
       "path": "/api/rules/fate-core/rulebook.md",
       "description": "Fate Core hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/fate-core/search.json",
+      "description": "Fate Core sub-page search (244 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/flower-48/data.json",
@@ -576,6 +621,11 @@
       "path": "/api/rules/forged-in-the-dark/rulebook.md",
       "description": "Forged in the Dark hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/forged-in-the-dark/search.json",
+      "description": "Forged in the Dark sub-page search (277 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/go/data.json",
@@ -682,6 +732,11 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/ironsworn/search.json",
+      "description": "Ironsworn sub-page search (212 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/knave/data.json",
       "description": "Knave enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -712,6 +767,11 @@
       "path": "/api/rules/knave/rulebook.md",
       "description": "Knave hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/knave/search.json",
+      "description": "Knave sub-page search (34 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/landlords-game/data.json",
@@ -836,6 +896,11 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/maze-rats/search.json",
+      "description": "Maze Rats sub-page search (30 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/morris/data.json",
       "description": "Nine Men's Morris enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -952,6 +1017,11 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/pathfinder-1e/search.json",
+      "description": "Pathfinder 1st Edition (PFSRD) sub-page search (29556 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/reversi/data.json",
       "description": "Reversi enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1063,6 +1133,11 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/srd-35/search.json",
+      "description": "3.5 System Reference Document sub-page search (3487 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/standard-52/data.json",
       "description": "Standard 52-Card Deck enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1129,6 +1204,11 @@
       "path": "/api/rules/starforged/rulebook.md",
       "description": "Starforged hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/starforged/search.json",
+      "description": "Starforged sub-page search (282 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/stern-halma/data.json",
@@ -1263,7 +1343,7 @@
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 15710
+    "totalEntities": 15823
   },
   "deprecations": [
     {
