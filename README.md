@@ -223,6 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
+- Social previews fixed for every sub-page: rules pages and component games named a /variants/ URL and an image that did not exist; they now give their own URL and fall back to the hub's image. Hub titles no longer carry a literal <br> in their meta tags
 - New RPG hub: System Reference Document 3.5 (OGL 1.0a), all 86 files of the 2003 SRD as 86 pages: core rules, spells, magic items, monsters, psionics, epic and divine rules. Data for tools: 605 spells, 387 feats, 534 monster stat blocks, 286 psionic powers and 37 conditions
 - The Product Identity check can exempt a hub's legal page and the copyright notice the licence requires word for word
 - Fate Condensed and Fate Accelerated gain their social preview images

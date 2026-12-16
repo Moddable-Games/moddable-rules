@@ -12,6 +12,26 @@ const THEMES_DIR = resolve(SHARED_DIR, 'themes');
 const ENGINE_BASE = 'https://engine.moddable.games/play/';
 const PDF_BASE = 'https://github.com/Moddable-Games/moddable-rules/releases/download/pdfs';
 
+/**
+ * Canonical URL and social image for a page built from variant-shell.html.
+ * Variants, component games and sub-pages live at different paths; a page
+ * without its own og-variants image shares its hub's, so no preview points
+ * at a missing file.
+ */
+function subPageMeta(slug, path, pageSlug, version, projectVersion) {
+  const own = resolve(ROOT, 'games', slug, 'og-variants', `${pageSlug}.png`);
+  return {
+    page_url: `https://rules.moddable.games/${slug}/${path}/`,
+    og_image: existsSync(own)
+      ? `https://rules.moddable.games/games/${slug}/og-variants/${pageSlug}.png?v=${version}`
+      : `https://rules.moddable.games/games/${slug}/og-image.png?v=${projectVersion}`,
+  };
+}
+
+function fillSubPageMeta(output, meta) {
+  return output.replace(/\{\{page_url\}\}/g, meta.page_url).replace(/\{\{og_image\}\}/g, meta.og_image);
+}
+
 function renderSvgBlock(svg, caption, family, variant, playable) {
   let captionHtml = caption ? `<p class="diagram-caption">${caption}</p>` : '';
   if (playable) {
@@ -382,6 +402,8 @@ function buildGame(slug) {
     slug: slug,
     game_slug: slug,
     game_title: meta.display_title || (meta.title || slug).replace(/ — Official Rulebook$/, ''),
+    // display_title may carry markup (<br>); titles and social tags take plain text
+    meta_title: (meta.display_title || (meta.title || slug).replace(/ — Official Rulebook$/, '')).replace(/<br\s*\/?>/g, ' ').replace(/<[^>]+>/g, ''),
     game_nav_title: meta.short_title || (meta.title || slug).replace(/ — Official Rulebook$/, '').replace(/ — Component Hub$/, ''),
     tagline: meta.tagline || '',
     players: meta.players || '',
@@ -589,6 +611,8 @@ function buildVariants(slug) {
 
     let output = template.replace('{{CONTENT}}', rendered);
     output = output.replace(/\{\{variant_title\}\}/g, meta.title || variantSlug);
+    output = fillSubPageMeta(output, subPageMeta(slug, `variants/${variantSlug}`, variantSlug, parentMeta.version || '',
+      readFileSync(resolve(ROOT, 'version.txt'), 'utf8').trim()));
     output = output.replace(/\{\{variant_slug\}\}/g, variantSlug);
     output = output.replace(/\{\{cover_label\}\}/g, coverLabel);
     output = output.replace('{{cover_stats}}', coverStats);
@@ -867,6 +891,8 @@ function buildComponentGames(slug) {
 
     let output = template.replace('{{CONTENT}}', rendered);
     output = output.replace(/\{\{variant_title\}\}/g, meta.title || gameSlug);
+    output = fillSubPageMeta(output, subPageMeta(slug, `games/${gameSlug}`, gameSlug, parentMeta.version || '',
+      readFileSync(resolve(ROOT, 'version.txt'), 'utf8').trim()));
     output = output.replace(/\{\{variant_slug\}\}/g, gameSlug);
     output = output.replace(/\{\{cover_label\}\}/g, coverLabel);
     output = output.replace('{{cover_stats}}', coverStats);
@@ -953,6 +979,8 @@ function buildPages(slug) {
 
       let output = template.replace('{{CONTENT}}', rendered);
       output = output.replace(/\{\{variant_title\}\}/g, meta.title || pageSlug);
+      output = fillSubPageMeta(output, subPageMeta(slug, `${subdir.name}/${pageSlug}`, pageSlug, parentMeta.version || '',
+        readFileSync(resolve(ROOT, 'version.txt'), 'utf8').trim()));
       output = output.replace(/\{\{variant_slug\}\}/g, pageSlug);
       output = output.replace(/\{\{cover_label\}\}/g, coverLabel);
       output = output.replace('{{cover_stats}}', '');

@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-07",
-  "total": 667,
-  "totalPages": 10162,
-  "families": 50,
+  "generated": "2026-12-16",
+  "total": 1129,
+  "totalPages": 39578,
+  "families": 54,
   "byType": {
-    "rulebook": 100,
+    "rulebook": 108,
     "library": 34,
     "variant": 284,
-    "complete": 32,
+    "complete": 40,
     "componentGame": 40,
-    "subPage": 177
+    "subPage": 623
   },
   "files": [
     {
@@ -2077,6 +2077,174 @@
       "pages": 5
     },
     {
+      "path": "fate-accelerated/pdf/fate-accelerated-complete-v0.1.0.pdf",
+      "family": "fate-accelerated",
+      "type": "complete",
+      "pages": 37
+    },
+    {
+      "path": "fate-accelerated/pdf/fate-accelerated-complete.pdf",
+      "family": "fate-accelerated",
+      "type": "complete",
+      "pages": 37
+    },
+    {
+      "path": "fate-accelerated/pdf/fate-accelerated-rulebook-v0.1.0.pdf",
+      "family": "fate-accelerated",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "fate-accelerated/pdf/fate-accelerated-rulebook.pdf",
+      "family": "fate-accelerated",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/aspects-and-fate-points.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/being-the-gm.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/challenges-contests-and-conflicts.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/example-characters.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/get-started.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/getting-better-at-doing-stuff-character-advancement.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/how-to-do-stuff-outcomes-actions-and-approaches.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/ouch-damage-stress-and-consequences.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/stunts.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/telling-stories-together.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "fate-accelerated/pdf/rules/who-do-you-want-to-be.pdf",
+      "family": "fate-accelerated",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "fate-condensed/pdf/fate-condensed-complete-v0.1.0.pdf",
+      "family": "fate-condensed",
+      "type": "complete",
+      "pages": 51
+    },
+    {
+      "path": "fate-condensed/pdf/fate-condensed-complete.pdf",
+      "family": "fate-condensed",
+      "type": "complete",
+      "pages": 51
+    },
+    {
+      "path": "fate-condensed/pdf/fate-condensed-rulebook-v0.1.0.pdf",
+      "family": "fate-condensed",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "fate-condensed/pdf/fate-condensed-rulebook.pdf",
+      "family": "fate-condensed",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "fate-condensed/pdf/rules/advancement.pdf",
+      "family": "fate-condensed",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "fate-condensed/pdf/rules/being-the-game-master.pdf",
+      "family": "fate-condensed",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "fate-condensed/pdf/rules/challenges-conflicts-and-contests.pdf",
+      "family": "fate-condensed",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "fate-condensed/pdf/rules/credits.pdf",
+      "family": "fate-condensed",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "fate-condensed/pdf/rules/getting-started.pdf",
+      "family": "fate-condensed",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "fate-condensed/pdf/rules/introduction.pdf",
+      "family": "fate-condensed",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "fate-condensed/pdf/rules/optional-rules.pdf",
+      "family": "fate-condensed",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "fate-condensed/pdf/rules/taking-action-rolling-the-dice.pdf",
+      "family": "fate-condensed",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "fate-condensed/pdf/rules/what-version-is-this.pdf",
+      "family": "fate-condensed",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
       "path": "fate-core/pdf/fate-core-complete-v0.1.0.pdf",
       "family": "fate-core",
       "type": "complete",
@@ -2225,6 +2393,228 @@
       "family": "flower-48",
       "type": "componentGame",
       "pages": 3
+    },
+    {
+      "path": "forged-in-the-dark/pdf/forged-in-the-dark-complete-v0.1.0.pdf",
+      "family": "forged-in-the-dark",
+      "type": "complete",
+      "pages": 99
+    },
+    {
+      "path": "forged-in-the-dark/pdf/forged-in-the-dark-complete.pdf",
+      "family": "forged-in-the-dark",
+      "type": "complete",
+      "pages": 99
+    },
+    {
+      "path": "forged-in-the-dark/pdf/forged-in-the-dark-rulebook-v0.1.0.pdf",
+      "family": "forged-in-the-dark",
+      "type": "rulebook",
+      "pages": 5
+    },
+    {
+      "path": "forged-in-the-dark/pdf/forged-in-the-dark-rulebook.pdf",
+      "family": "forged-in-the-dark",
+      "type": "rulebook",
+      "pages": 5
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/action-roll.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/actions-attributes.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/advancement.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/basics.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/character-creation.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/character-playbook.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/characters.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/coin-stash.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/consequences-harm.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/core-system.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/crafting.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/crew-playbook.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/crew.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/downtime-activities-play.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/downtime-activities.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/downtime.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/effect.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/entanglements.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/faction-game.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/fortune-roll.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/gathering-information.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/heat.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/magnitude.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/payoff.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/planning-engagement.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/progress-clocks.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/resistance-armor.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/rituals.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/score.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/setting-position-effect.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/stress-trauma.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/teamwork.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "forged-in-the-dark/pdf/rules/vice.pdf",
+      "family": "forged-in-the-dark",
+      "type": "subPage",
+      "pages": 2
     },
     {
       "path": "go/pdf/go-rulebook-v0.3.1.pdf",
@@ -3019,34 +3409,604 @@
       "pages": 3
     },
     {
-      "path": "pathfinder-1e/pdf/pathfinder-1e-complete-v0.1.1.pdf",
+      "path": "pathfinder-1e/pdf/pathfinder-1e-complete-v0.2.2.pdf",
       "family": "pathfinder-1e",
       "type": "complete",
-      "pages": 560
+      "pages": 7818
     },
     {
       "path": "pathfinder-1e/pdf/pathfinder-1e-complete.pdf",
       "family": "pathfinder-1e",
       "type": "complete",
-      "pages": 560
+      "pages": 7818
     },
     {
-      "path": "pathfinder-1e/pdf/pathfinder-1e-rulebook-v0.1.1.pdf",
+      "path": "pathfinder-1e/pdf/pathfinder-1e-rulebook-v0.2.2.pdf",
       "family": "pathfinder-1e",
       "type": "rulebook",
-      "pages": 5
+      "pages": 12
     },
     {
       "path": "pathfinder-1e/pdf/pathfinder-1e-rulebook.pdf",
       "family": "pathfinder-1e",
       "type": "rulebook",
-      "pages": 5
+      "pages": 12
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-arcanist.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-bloodrager.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-brawler.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-class-options-1.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-class-options-2.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 16
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-class-options-3.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-class-options-4.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-class-options-5.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-class-options-6.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-designing-classes.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-feats-a-l.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-feats-m-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-gear.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-hunter.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-hybrid-classes.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-investigator.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-magic-items.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 26
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-shaman.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 31
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-skald.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-slayer.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-spells-a-k.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-spells-l-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-swashbuckler.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-warpriest.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/acg-wondrous-items.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 28
     },
     {
       "path": "pathfinder-1e/pdf/rules/additional-rules.pdf",
       "family": "pathfinder-1e",
       "type": "subPage",
       "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/afflictions.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-alchemist.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-antipaladin.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-cavalier.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-class-options-1.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 53
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-class-options-2.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-class-options-3.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 40
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-class-options-4.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-feats.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 44
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-gear.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 31
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-inquisitor.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-magic-items.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 31
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-new-rules.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-oracle.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-prestige-classes.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 43
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-races.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-spells-a-d.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-spells-e-o.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-spells-p-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 44
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-summoner.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-traits.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-witch.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/apg-wondrous-items.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 30
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/appendix-ogl.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-aasimars.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-age-height-weight.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-catfolk.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-changelings.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-dhampirs.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-drow.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-duergar.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-dwarves.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-elves.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-equipment.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 47
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-feats.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 42
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-fetchlings.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-gillmen.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-gnomes.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-goblins.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-gripplis.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-half-elves.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-half-orcs.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-halflings.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-hobgoblins.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-humans.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-ifrits.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-kitsune.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-kobolds.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-merfolk.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-nagaji.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-orcs.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-oreads.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-race-builder.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 75
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-races.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-ratfolk.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-samsarans.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-spells.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 37
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-strix.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-sulis.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-svirfneblin.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-sylphs.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-tengus.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-tieflings.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-undines.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-vanaras.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-vishkanyas.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/arg-wayangs.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/background-generator-conflicts.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/background-generator-training.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 24
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/background-generator.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 17
     },
     {
       "path": "pathfinder-1e/pdf/rules/barbarian.pdf",
@@ -3061,10 +4021,316 @@
       "pages": 8
     },
     {
+      "path": "pathfinder-1e/pdf/rules/bestiary-2-ac-ax.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 34
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-2-afflictions.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-2-az-d.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-2-construction.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-2-da-di.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-2-dr-fr.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 47
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-2-fu-if.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 44
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-2-in-mu.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 41
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-2-ne-ql.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 40
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-2-qu-sp.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 43
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-2-sw-zo.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 57
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-ad-ba.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 36
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-afflictions.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-be-da.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-construction.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-de-di.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-dr-fo.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 43
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-ga-ja.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 43
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-je-lu.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 36
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-ma-pl.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 39
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-po-sl.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 36
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-sp-tz.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-3-va-zu.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-4-ab-cl.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 39
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-4-co-do.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 31
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-4-construction.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-4-dr-fe.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 38
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-4-fl-gi.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 38
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-4-go-ji.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 36
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-4-ju-ma.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 39
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-4-mi-po.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-4-ps-sn.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 40
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-4-so-wa.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 40
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-4-we-zo.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-a-b.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 39
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-c-dem.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-der-dq.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-dr.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 46
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-du-f.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 36
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-g.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 39
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-h-l.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 41
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-m-o.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 38
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-p-r.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-s.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/bestiary-t-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 39
+    },
+    {
       "path": "pathfinder-1e/pdf/rules/bestiary.pdf",
       "family": "pathfinder-1e",
       "type": "subPage",
       "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/campaign-alignment-companions.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 22
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/campaign-contacts-exploration.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 28
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/campaign-investment-lineage.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/campaign-relationships-reputation.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/campaign-retraining-taxation.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/character-background.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 12
     },
     {
       "path": "pathfinder-1e/pdf/rules/character-sheet.pdf",
@@ -3101,6 +4367,66 @@
       "family": "pathfinder-1e",
       "type": "subPage",
       "pages": 10
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/core-spells-a-b.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 28
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/core-spells-c-d.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 53
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/core-spells-e-g.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 38
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/core-spells-h-m.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 52
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/core-spells-n-r.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 43
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/core-spells-s.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 94
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/core-spells-t-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 30
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/downtime-buildings.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 39
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/downtime-events.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 40
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/downtime.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 21
     },
     {
       "path": "pathfinder-1e/pdf/rules/druid.pdf",
@@ -3205,6 +4531,120 @@
       "pages": 17
     },
     {
+      "path": "pathfinder-1e/pdf/rules/gmg-chases.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/gmg-disasters.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/gmg-drugs-addiction.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/gmg-haunts.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/gmg-hazards.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/gmg-npc-gallery-a-k.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 43
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/gmg-npc-gallery-l-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 38
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/gmg-npcs.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/gmg-planar-adventures.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/gmg-sanity-madness.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/gmg-settlements.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/gmg-ship-combat.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/kingdom-building.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 26
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/kingdom-turn.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 41
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/magic-items-armor-weapons.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 32
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/magic-items-cursed-artifacts.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 36
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/magic-items-potions-rings-rods.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 43
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/magic-items-wondrous.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 73
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/magic-items.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
       "path": "pathfinder-1e/pdf/rules/magic-spell-statistics.pdf",
       "family": "pathfinder-1e",
       "type": "subPage",
@@ -3217,10 +4657,334 @@
       "pages": 14
     },
     {
+      "path": "pathfinder-1e/pdf/rules/mass-combat.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-boggards.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-bugbears.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-drow.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-duergar.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-fire-giants.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 17
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-frost-giants.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-ghouls.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-gnolls.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-goblins.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-hobgoblins.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-kobolds.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-lizardfolk.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-modifying-monsters.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-ogres.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-orcs.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-ratfolk.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-sahuagin.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-serpentfolk.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 17
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-troglodytes.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-trolls.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/mc-vampires.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
       "path": "pathfinder-1e/pdf/rules/monk.pdf",
       "family": "pathfinder-1e",
       "type": "subPage",
       "pages": 8
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-archmage-champion.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-artifacts-legendary.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 29
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-bestiary-a-d.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 16
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-bestiary-e-l.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 16
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-bestiary-m-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-feats-a-h.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 27
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-feats-i-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-game-1.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-game-2.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-guardian-hierophant.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-heroes.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-items.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-marshal-trickster.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 22
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-monsters.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 17
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-spells-a-d.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 29
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-spells-e-m.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 29
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/myth-spells-n-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-barbarian.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 24
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-bard.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-cleric.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-druid.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 24
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-fighter.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-monk.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-npc-classes.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 45
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-paladin.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-prestige-1.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 29
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-prestige-2.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 22
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-ranger.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-rogue.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-sorcerer.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex-wizard.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/npc-codex.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 10
     },
     {
       "path": "pathfinder-1e/pdf/rules/paladin.pdf",
@@ -3247,6 +5011,12 @@
       "pages": 7
     },
     {
+      "path": "pathfinder-1e/pdf/rules/sample-traps.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
       "path": "pathfinder-1e/pdf/rules/skills-2.pdf",
       "family": "pathfinder-1e",
       "type": "subPage",
@@ -3269,6 +5039,468 @@
       "family": "pathfinder-1e",
       "type": "subPage",
       "pages": 35
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/tg-archetypes-technomancer.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/tg-armor-pharmaceuticals.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/tg-artifacts.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/tg-cybertech.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/tg-feats-spells.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/tg-gear.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 30
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/tg-hazards-ai.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/tg-technology.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/tg-weapons.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/traits.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 28
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-archetypes-1.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-archetypes-2.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-archetypes-3.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-archetypes-4.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 16
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-archetypes-5.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 26
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-duels-performance.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 15
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-eastern-arms.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-feats-a-l.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 56
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-feats-m-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 32
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-firearms.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-gladiator-primitive.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-gunslinger.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-ninja.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-samurai.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-siege-engines.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-spells-a-k.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-spells-l-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-variant-rules-1.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 15
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-variant-rules-2.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ucb-vehicles.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-alchemy.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 29
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-armor-abilities.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 32
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-armor.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 34
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-artifacts.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-clothing-food-services.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 38
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-cursed-items.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 27
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-gear-a-f.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 30
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-gear-g-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-intelligent-items.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-rings.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 27
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-rods.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-slotless-a-c.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 32
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-slotless-d-g.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-slotless-h-m.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 17
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-slotless-n-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-specific-armor.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-specific-weapons.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 28
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-staves.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-tools-animals.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-treasure-generator.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 88
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-weapon-abilities.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-weapons-a-h.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 42
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-weapons-i-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 27
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-wondrous-belt-body.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 27
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-wondrous-chest-feet.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 27
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-wondrous-hands-head.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-wondrous-headband-neck.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/ue-wondrous-shoulders-wrists.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 26
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-binding-outsiders.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-class-options-1.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 32
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-class-options-2.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 27
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-class-options-3.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 31
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-class-options-4.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 39
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-class-options-5.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 30
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-constructs.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-designing-spells.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 22
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-familiars.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-feats.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 37
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-magus.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-spellblights-duels.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-spellbooks.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-spells-a-c.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-spells-d-l.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 24
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-spells-m-r.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 17
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-spells-s-z.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 28
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-words-of-power-1.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "pathfinder-1e/pdf/rules/um-words-of-power-2.pdf",
+      "family": "pathfinder-1e",
+      "type": "subPage",
+      "pages": 57
     },
     {
       "path": "pathfinder-1e/pdf/rules/wizard.pdf",
@@ -3358,13 +5590,13 @@
       "path": "shogi/pdf/shogi-variant-library-v1.2.0.pdf",
       "family": "shogi",
       "type": "library",
-      "pages": 122
+      "pages": 123
     },
     {
       "path": "shogi/pdf/shogi-variant-library.pdf",
       "family": "shogi",
       "type": "library",
-      "pages": 122
+      "pages": 123
     },
     {
       "path": "shogi/pdf/variants/annan-shogi.pdf",
@@ -3472,7 +5704,7 @@
       "path": "shogi/pdf/variants/standard.pdf",
       "family": "shogi",
       "type": "variant",
-      "pages": 4
+      "pages": 5
     },
     {
       "path": "shogi/pdf/variants/tai-shogi.pdf",
@@ -3509,6 +5741,546 @@
       "family": "shogi",
       "type": "variant",
       "pages": 5
+    },
+    {
+      "path": "srd-35/pdf/rules/abilities-and-conditions.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 24
+    },
+    {
+      "path": "srd-35/pdf/rules/carrying-and-exploration.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 15
+    },
+    {
+      "path": "srd-35/pdf/rules/classes-i.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "srd-35/pdf/rules/classes-ii.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 22
+    },
+    {
+      "path": "srd-35/pdf/rules/combat-i.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "srd-35/pdf/rules/combat-ii.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "srd-35/pdf/rules/description.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "srd-35/pdf/rules/divine-abilities-and-feats.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 40
+    },
+    {
+      "path": "srd-35/pdf/rules/divine-domains-and-spells.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "srd-35/pdf/rules/divine-minions.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "srd-35/pdf/rules/divine-ranks-and-powers.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "srd-35/pdf/rules/epic-classes.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 16
+    },
+    {
+      "path": "srd-35/pdf/rules/epic-feats.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 38
+    },
+    {
+      "path": "srd-35/pdf/rules/epic-level-basics.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "srd-35/pdf/rules/epic-magic-items-i.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "srd-35/pdf/rules/epic-magic-items-ii.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 30
+    },
+    {
+      "path": "srd-35/pdf/rules/epic-monsters-a-e.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 48
+    },
+    {
+      "path": "srd-35/pdf/rules/epic-monsters-g-w.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 56
+    },
+    {
+      "path": "srd-35/pdf/rules/epic-obstacles.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "srd-35/pdf/rules/epic-prestige-classes.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 28
+    },
+    {
+      "path": "srd-35/pdf/rules/epic-skills.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 16
+    },
+    {
+      "path": "srd-35/pdf/rules/epic-spells.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 53
+    },
+    {
+      "path": "srd-35/pdf/rules/equipment.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 37
+    },
+    {
+      "path": "srd-35/pdf/rules/feats.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 31
+    },
+    {
+      "path": "srd-35/pdf/rules/improving-monsters.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "srd-35/pdf/rules/legal-information.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "srd-35/pdf/rules/magic-items-i.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "srd-35/pdf/rules/magic-items-ii.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 37
+    },
+    {
+      "path": "srd-35/pdf/rules/magic-items-iii.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "srd-35/pdf/rules/magic-items-iv.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 45
+    },
+    {
+      "path": "srd-35/pdf/rules/magic-items-v.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 50
+    },
+    {
+      "path": "srd-35/pdf/rules/magic-items-vi.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 27
+    },
+    {
+      "path": "srd-35/pdf/rules/magic-overview.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "srd-35/pdf/rules/monster-feats.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-animals.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 58
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-as-races.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-b-c.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 28
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-d-de.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 50
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-di-do.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 22
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-dr-dw.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 45
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-e-f.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-g.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 53
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-h-i.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 36
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-intro-a.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 38
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-k-l.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 36
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-m-n.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 43
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-o-r.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 39
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-s.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 44
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-t-z.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 46
+    },
+    {
+      "path": "srd-35/pdf/rules/monsters-vermin.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "srd-35/pdf/rules/npc-classes.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "srd-35/pdf/rules/planes.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "srd-35/pdf/rules/prestige-classes.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 29
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-classes.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 38
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-feats.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 22
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-items.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 41
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-monsters.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 53
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-power-list.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-powers-a-c.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 35
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-powers-d-f.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 47
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-powers-g-p.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 45
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-powers-overview.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-powers-q-w.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 33
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-races.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-skills.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "srd-35/pdf/rules/psionic-spells.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "srd-35/pdf/rules/races.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "srd-35/pdf/rules/skills-i.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "srd-35/pdf/rules/skills-ii.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "srd-35/pdf/rules/special-materials.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "srd-35/pdf/rules/spell-list-i.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 23
+    },
+    {
+      "path": "srd-35/pdf/rules/spell-list-ii.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 24
+    },
+    {
+      "path": "srd-35/pdf/rules/spells-a-b.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 30
+    },
+    {
+      "path": "srd-35/pdf/rules/spells-c.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 29
+    },
+    {
+      "path": "srd-35/pdf/rules/spells-d-e.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 37
+    },
+    {
+      "path": "srd-35/pdf/rules/spells-f-g.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 30
+    },
+    {
+      "path": "srd-35/pdf/rules/spells-h-l.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 34
+    },
+    {
+      "path": "srd-35/pdf/rules/spells-m-o.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 30
+    },
+    {
+      "path": "srd-35/pdf/rules/spells-p-r.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 43
+    },
+    {
+      "path": "srd-35/pdf/rules/spells-s.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 56
+    },
+    {
+      "path": "srd-35/pdf/rules/spells-t-z.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 34
+    },
+    {
+      "path": "srd-35/pdf/rules/the-basics.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "srd-35/pdf/rules/traps.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "srd-35/pdf/rules/treasure.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "srd-35/pdf/rules/types-subtypes-abilities.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 22
+    },
+    {
+      "path": "srd-35/pdf/rules/wilderness-and-environment.pdf",
+      "family": "srd-35",
+      "type": "subPage",
+      "pages": 41
+    },
+    {
+      "path": "srd-35/pdf/srd-35-complete-v0.1.0.pdf",
+      "family": "srd-35",
+      "type": "complete",
+      "pages": 2356
+    },
+    {
+      "path": "srd-35/pdf/srd-35-complete.pdf",
+      "family": "srd-35",
+      "type": "complete",
+      "pages": 2356
+    },
+    {
+      "path": "srd-35/pdf/srd-35-rulebook-v0.1.0.pdf",
+      "family": "srd-35",
+      "type": "rulebook",
+      "pages": 6
+    },
+    {
+      "path": "srd-35/pdf/srd-35-rulebook.pdf",
+      "family": "srd-35",
+      "type": "rulebook",
+      "pages": 6
     },
     {
       "path": "standard-52/pdf/games/big2.pdf",
