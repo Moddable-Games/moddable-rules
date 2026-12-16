@@ -1,0 +1,65 @@
+{
+  "label": "Fate Accelerated",
+  "version": "2",
+  "dataPath": "games/fate-accelerated/data/",
+  "rulesUrl": "fate-accelerated/",
+  "categories": [
+    {
+      "id": "approaches",
+      "label": "Approaches",
+      "file": "approaches.json",
+      "color": "#e67e22",
+      "dataType": "entity",
+      "arrayKey": "approaches",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "example-characters",
+      "label": "Example Characters",
+      "file": "example-characters.json",
+      "color": "#16a085",
+      "dataType": "entity",
+      "arrayKey": "characters",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "ladder",
+      "label": "The Ladder",
+      "file": "ladder.json",
+      "color": "#8e44ad",
+      "dataType": "entity",
+      "arrayKey": "ladder",
+      "displayField": "adjective",
+      "searchFields": [
+        "adjective"
+      ],
+      "cardFields": {
+        "title": "adjective",
+        "meta": [
+          "{rating}"
+        ]
+      },
+      "linkPath": null
+    }
+  ]
+}

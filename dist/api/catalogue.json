@@ -1,24 +1,24 @@
 {
   "generated": "2026-12-16",
   "stats": {
-    "totalGames": 47,
+    "totalGames": 49,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 517,
+    "totalPages": 537,
     "totalOracleTables": 693,
-    "totalDataFiles": 73,
+    "totalDataFiles": 78,
     "byType": {
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "rpg": 11,
+      "rpg": 13,
       "component": 6,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 42,
+      "live": 44,
       "alpha": 2,
       "playtest": 3
     }
@@ -2816,6 +2816,196 @@
       }
     },
     {
+      "slug": "fate-accelerated",
+      "title": "Fate Accelerated",
+      "players": "3-5",
+      "duration": "varies",
+      "age": "13+",
+      "tagline": "Fate in a few pages: six approaches instead of skills, aspects, stunts and fate points",
+      "type": "rpg",
+      "status": "live",
+      "updated": "2026-12-16",
+      "version": "0.1.0",
+      "mechanics": [
+        "dice",
+        "narrative",
+        "aspects",
+        "combat"
+      ],
+      "complexity": "light",
+      "how_to_play": "Roll four Fate dice and add one of six approaches (Careful, Clever, Flashy, Forceful, Quick, Sneaky), read against the ladder. Characters have a high concept, a trouble and further aspects, rated approaches and a stunt or more. Invoke aspects with fate points for +2 or a reroll, and accept compels to earn them. Four actions: create an advantage, overcome, attack and defend.",
+      "related": [
+        "fate-core",
+        "fate-condensed",
+        "dungeon-world"
+      ],
+      "hub_type": null,
+      "variants": [],
+      "games": [],
+      "pages": [
+        {
+          "section": "rules",
+          "slug": "aspects-and-fate-points",
+          "title": "Aspects and Fate Points"
+        },
+        {
+          "section": "rules",
+          "slug": "being-the-gm",
+          "title": "Being the GM"
+        },
+        {
+          "section": "rules",
+          "slug": "challenges-contests-and-conflicts",
+          "title": "Challenges, Contests, and Conflicts"
+        },
+        {
+          "section": "rules",
+          "slug": "example-characters",
+          "title": "Example Characters"
+        },
+        {
+          "section": "rules",
+          "slug": "get-started",
+          "title": "Get Started!"
+        },
+        {
+          "section": "rules",
+          "slug": "getting-better-at-doing-stuff-character-advancement",
+          "title": "Getting Better at Doing Stuff: Character Advancement"
+        },
+        {
+          "section": "rules",
+          "slug": "how-to-do-stuff-outcomes-actions-and-approaches",
+          "title": "How To Do Stuff: Outcomes, Actions, and Approaches"
+        },
+        {
+          "section": "rules",
+          "slug": "ouch-damage-stress-and-consequences",
+          "title": "Ouch! Damage, Stress, and Consequences"
+        },
+        {
+          "section": "rules",
+          "slug": "stunts",
+          "title": "Stunts"
+        },
+        {
+          "section": "rules",
+          "slug": "telling-stories-together",
+          "title": "Telling Stories Together"
+        },
+        {
+          "section": "rules",
+          "slug": "who-do-you-want-to-be",
+          "title": "Who Do You Want To Be?"
+        }
+      ],
+      "data": [
+        "approaches",
+        "example-characters",
+        "ladder"
+      ],
+      "oracleCount": 0,
+      "sections": [
+        "Fate Accelerated"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/fate-accelerated/rulebook.md",
+        "meta": "/api/rules/fate-accelerated/meta.json",
+        "pages": "/api/rules/fate-accelerated/pages/",
+        "data": "/api/rules/fate-accelerated/data/"
+      }
+    },
+    {
+      "slug": "fate-condensed",
+      "title": "Fate Condensed",
+      "players": "3-5",
+      "duration": "varies",
+      "age": "13+",
+      "tagline": "The whole Fate system in a compact book: aspects, skills, stunts, fate points and the four actions",
+      "type": "rpg",
+      "status": "live",
+      "updated": "2026-12-16",
+      "version": "0.1.0",
+      "mechanics": [
+        "dice",
+        "narrative",
+        "aspects",
+        "combat",
+        "exploration"
+      ],
+      "complexity": "light",
+      "how_to_play": "Roll four Fate dice and add a skill rating, read against the adjective ladder. Characters have five aspects, a skill pyramid and stunts; invoke aspects with fate points for +2 or a reroll, and accept compels to earn them. Four actions: overcome, create an advantage, attack and defend. Conflicts use stress and consequences; turn order passes from character to character.",
+      "related": [
+        "fate-core",
+        "fate-accelerated",
+        "dungeon-world"
+      ],
+      "hub_type": null,
+      "variants": [],
+      "games": [],
+      "pages": [
+        {
+          "section": "rules",
+          "slug": "advancement",
+          "title": "Advancement"
+        },
+        {
+          "section": "rules",
+          "slug": "being-the-game-master",
+          "title": "Being the Game Master"
+        },
+        {
+          "section": "rules",
+          "slug": "challenges-conflicts-and-contests",
+          "title": "Challenges, Conflicts, and Contests"
+        },
+        {
+          "section": "rules",
+          "slug": "credits",
+          "title": "Credits"
+        },
+        {
+          "section": "rules",
+          "slug": "getting-started",
+          "title": "Getting Started"
+        },
+        {
+          "section": "rules",
+          "slug": "introduction",
+          "title": "Introduction"
+        },
+        {
+          "section": "rules",
+          "slug": "optional-rules",
+          "title": "Optional Rules"
+        },
+        {
+          "section": "rules",
+          "slug": "taking-action-rolling-the-dice",
+          "title": "Taking Action, Rolling the Dice"
+        },
+        {
+          "section": "rules",
+          "slug": "what-version-is-this",
+          "title": "What Version Is This?"
+        }
+      ],
+      "data": [
+        "ladder",
+        "skills"
+      ],
+      "oracleCount": 0,
+      "sections": [
+        "Fate Condensed"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/fate-condensed/rulebook.md",
+        "meta": "/api/rules/fate-condensed/meta.json",
+        "pages": "/api/rules/fate-condensed/pages/",
+        "data": "/api/rules/fate-condensed/data/"
+      }
+    },
+    {
       "slug": "fate-core",
       "title": "Fate Core",
       "players": "3-5",
@@ -2836,6 +3026,8 @@
       "complexity": "moderate",
       "how_to_play": "Roll 4 Fate dice plus skill against the ladder. Characters defined by aspects (story phrases). Invoke aspects for bonuses, accept compels for fate points. Four actions: overcome, create advantage, attack, defend.",
       "related": [
+        "fate-condensed",
+        "fate-accelerated",
         "dungeon-world",
         "ironsworn",
         "brp",

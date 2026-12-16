@@ -2,12 +2,12 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (47 games)",
+      "description": "Game catalogue (49 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (47 families, 296 variants)",
+      "description": "Global enriched data (49 families, 296 variants)",
       "type": "json"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "path": "/api/entities.json",
-      "description": "All RPG entities (8 games)",
+      "description": "All RPG entities (10 games)",
       "type": "json"
     },
     {
@@ -369,6 +369,56 @@
       "path": "/api/rules/fanorona/variants/",
       "description": "Fanorona variant files (1 md + json)",
       "type": "directory"
+    },
+    {
+      "path": "/api/rules/fate-accelerated/data.json",
+      "description": "Fate Accelerated enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/fate-accelerated/data/",
+      "description": "Fate Accelerated data files (3)",
+      "type": "directory"
+    },
+    {
+      "path": "/api/rules/fate-accelerated/meta.json",
+      "description": "Fate Accelerated metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/fate-accelerated/pages/",
+      "description": "Fate Accelerated sub-pages (11)",
+      "type": "directory"
+    },
+    {
+      "path": "/api/rules/fate-accelerated/rulebook.md",
+      "description": "Fate Accelerated hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/fate-condensed/data.json",
+      "description": "Fate Condensed enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/fate-condensed/data/",
+      "description": "Fate Condensed data files (2)",
+      "type": "directory"
+    },
+    {
+      "path": "/api/rules/fate-condensed/meta.json",
+      "description": "Fate Condensed metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/fate-condensed/pages/",
+      "description": "Fate Condensed sub-pages (9)",
+      "type": "directory"
+    },
+    {
+      "path": "/api/rules/fate-condensed/rulebook.md",
+      "description": "Fate Condensed hub rulebook",
+      "type": "markdown"
     },
     {
       "path": "/api/rules/fate-core/data.json",
@@ -1053,28 +1103,28 @@
   ],
   "generated": "2026-12-16",
   "stats": {
-    "totalGames": 47,
+    "totalGames": 49,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 517,
+    "totalPages": 537,
     "totalOracleTables": 693,
-    "totalDataFiles": 73,
+    "totalDataFiles": 78,
     "byType": {
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "rpg": 11,
+      "rpg": 13,
       "component": 6,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 42,
+      "live": 44,
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 12414
+    "totalEntities": 12467
   },
   "deprecations": [
     {

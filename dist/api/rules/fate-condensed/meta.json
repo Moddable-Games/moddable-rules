@@ -1,0 +1,90 @@
+{
+  "slug": "fate-condensed",
+  "title": "Fate Condensed",
+  "players": "3-5",
+  "duration": "varies",
+  "age": "13+",
+  "tagline": "The whole Fate system in a compact book: aspects, skills, stunts, fate points and the four actions",
+  "type": "rpg",
+  "status": "live",
+  "updated": "2026-12-16",
+  "version": "0.1.0",
+  "mechanics": [
+    "dice",
+    "narrative",
+    "aspects",
+    "combat",
+    "exploration"
+  ],
+  "complexity": "light",
+  "how_to_play": "Roll four Fate dice and add a skill rating, read against the adjective ladder. Characters have five aspects, a skill pyramid and stunts; invoke aspects with fate points for +2 or a reroll, and accept compels to earn them. Four actions: overcome, create an advantage, attack and defend. Conflicts use stress and consequences; turn order passes from character to character.",
+  "related": [
+    "fate-core",
+    "fate-accelerated",
+    "dungeon-world"
+  ],
+  "hub_type": null,
+  "variants": [],
+  "games": [],
+  "pages": [
+    {
+      "section": "rules",
+      "slug": "advancement",
+      "title": "Advancement"
+    },
+    {
+      "section": "rules",
+      "slug": "being-the-game-master",
+      "title": "Being the Game Master"
+    },
+    {
+      "section": "rules",
+      "slug": "challenges-conflicts-and-contests",
+      "title": "Challenges, Conflicts, and Contests"
+    },
+    {
+      "section": "rules",
+      "slug": "credits",
+      "title": "Credits"
+    },
+    {
+      "section": "rules",
+      "slug": "getting-started",
+      "title": "Getting Started"
+    },
+    {
+      "section": "rules",
+      "slug": "introduction",
+      "title": "Introduction"
+    },
+    {
+      "section": "rules",
+      "slug": "optional-rules",
+      "title": "Optional Rules"
+    },
+    {
+      "section": "rules",
+      "slug": "taking-action-rolling-the-dice",
+      "title": "Taking Action, Rolling the Dice"
+    },
+    {
+      "section": "rules",
+      "slug": "what-version-is-this",
+      "title": "What Version Is This?"
+    }
+  ],
+  "data": [
+    "ladder",
+    "skills"
+  ],
+  "oracleCount": 0,
+  "sections": [
+    "Fate Condensed"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/fate-condensed/rulebook.md",
+    "meta": "/api/rules/fate-condensed/meta.json",
+    "pages": "/api/rules/fate-condensed/pages/",
+    "data": "/api/rules/fate-condensed/data/"
+  }
+}

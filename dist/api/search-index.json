@@ -1460,6 +1460,66 @@
     "anchor": "attribution"
   },
   {
+    "game": "fate-accelerated",
+    "gameTitle": "Fate Accelerated",
+    "type": "section",
+    "sectionType": "general",
+    "section": "Fate Accelerated",
+    "heading": "Fate Accelerated",
+    "content": "Fate Accelerated Edition FAE is the shortest form of Evil Hat's Fate system. Characters are described by aspects and by how they act rather than what they know: six approaches Careful, Clever, Flashy, Forceful, Quick and Sneaky replace Fate Core's skill list. The rest of the game, from the four actions and fate points to stress, consequences and milestones, follows Fate Core in a lighter form. Licence: Creative Commons Attribution 3.0 Unported CC BY 3.0. Attribution: This work is based on Fate Core System and Fate Accelerated Edition found at http://www.faterpg.com/, products of Evil Hat Productions, LLC, developed, authored, and edited by Leonard Balsera, Brian Engard, Jeremy Keller, Ryan Macklin, Mike Olson, Clark Valentine, Amanda Valentine, Fred Hicks, and Rob Donoghue, and licensed for our use under the Creative Commons Attribution 3.0 Unported license http://creativecommons.org/licenses/by/3.0/. Source: the official CC BY SRD files linked from Evil Hat's licensing page fate-srd.com, transcribed 2026-12-16. Where the file's export dropped the space between two words at a formatting boundary, the space is put back. One of the four dice examples reads \"+-00 =\" with no total in the SRD, and is kept as published.",
+    "anchor": "fate-accelerated"
+  },
+  {
+    "game": "fate-accelerated",
+    "gameTitle": "Fate Accelerated",
+    "type": "section",
+    "sectionType": "overview",
+    "section": "Fate Accelerated",
+    "heading": "Rules",
+    "content": "- Get Started!rules/get-started/ — What you need to play - Telling Stories Togetherrules/telling-stories-together/ — What telling stories together means, and how play works - Who Do You Want To Be?rules/who-do-you-want-to-be/ — Making a character: high concept, trouble and other aspects, approaches, the ladder, stunts and refresh - How To Do Stuff: Outcomes, Actions, and Approachesrules/how-to-do-stuff-outcomes-actions-and-approaches/ — Dice or cards, the four outcomes and four actions, choosing an approach, rolling and modifying the roll - Challenges, Contests, and Conflictsrules/challenges-contests-and-conflicts/ — Challenges, contests, and conflicts with zones, turn order and exchanges - Ouch! Damage, Stress, and Consequencesrules/ouch-damage-stress-and-consequences/ — Stress, consequences, being taken out, giving in and recovering - Aspects and Fate Pointsrules/aspects-and-fate-points/ — The kinds of aspects, invoking and compelling, and composing good aspects - Stuntsrules/stunts/ — Writing stunts - Getting Better at Doing Stuff: Character Advancementrules/getting-better-at-doing-stuff-character-advancement/ — Milestones - Being the GMrules/being-the-gm/ — Building campaigns and scenarios, setting difficulty, and bad guys - Example Charactersrules/example-characters/ — Four ready-to-play characters",
+    "anchor": "rules"
+  },
+  {
+    "game": "fate-accelerated",
+    "gameTitle": "Fate Accelerated",
+    "type": "section",
+    "sectionType": "general",
+    "section": "Fate Accelerated",
+    "heading": "Data",
+    "content": "- approaches.json — The six approaches, each with its description - ladder.json — The ladder from Terrible −2 to Legendary +8 - example-characters.json — The four example characters: aspects, approach ratings, stunts, stress and refresh",
+    "anchor": "data"
+  },
+  {
+    "game": "fate-condensed",
+    "gameTitle": "Fate Condensed",
+    "type": "section",
+    "sectionType": "general",
+    "section": "Fate Condensed",
+    "heading": "Fate Condensed",
+    "content": "Fate Condensed is Evil Hat's compact edition of the Fate Core System 2020: the complete rules for play in a short book, with character creation, the four actions, aspects and fate points, challenges, contests and conflicts, advancement, advice for the GM and a chapter of optional rules. It changes a few things from Fate Core, which its introduction lists for veterans: one-point stress boxes, elective turn order and reworked advancement among them. Licence: Creative Commons Attribution 3.0 Unported CC BY 3.0. Attribution: This work is based on Fate Condensed found at http://www.faterpg.com/, a product of Evil Hat Productions, LLC, developed, authored, and edited by PK Sullivan, Lara Turner, Leonard Balsera, Fred Hicks, Richard Bellingham, Robert Hanz, Ryan Macklin, and Sophie Lagacé, and licensed for our use under the Creative Commons Attribution 3.0 Unported license http://creativecommons.org/licenses/by/3.0/. Source: the official CC BY SRD files linked from Evil Hat's licensing page fate-srd.com, transcribed 2026-12-16. The SRD's stress boxes are printed as 1, the glyph the source uses for one box, and its cross-references read \"page XX\" as published. Where the file's export dropped the space between two words at a formatting boundary, the space is put back.",
+    "anchor": "fate-condensed"
+  },
+  {
+    "game": "fate-condensed",
+    "gameTitle": "Fate Condensed",
+    "type": "section",
+    "sectionType": "overview",
+    "section": "Fate Condensed",
+    "heading": "Rules",
+    "content": "- Introductionrules/introduction/ — What you need to play, and changes from Fate Core for veterans - Getting Startedrules/getting-started/ — Defining the setting and creating characters: aspects, the adjective ladder, the skill list, refresh, stunts, stress and consequences - Taking Action, Rolling the Dicerules/taking-action-rolling-the-dice/ — Difficulty and opposition, invoking aspects and using stunts, the four outcomes and four actions, and everything about aspects - Challenges, Conflicts, and Contestsrules/challenges-conflicts-and-contests/ — Zones, situation aspects and turn order, teamwork, challenges, contests, conflicts, taking harm and recovering - Advancementrules/advancement/ — Milestones, breakthroughs, sessions and arcs - Being the Game Masterrules/being-the-game-master/ — Setting difficulty and opposition, NPCs, the GM's fate points and safety tools - Optional Rulesrules/optional-rules/ — Conditions, alternative skill lists, countdowns, extreme consequences, faster contests, full defense, obstacles, scale, time shifts, big bads, multiple targets, weapon and armor ratings - What Version Is This?rules/what-version-is-this/ — Where Fate Condensed comes from, and its licensing - Creditsrules/credits/ — The book's credits",
+    "anchor": "rules"
+  },
+  {
+    "game": "fate-condensed",
+    "gameTitle": "Fate Condensed",
+    "type": "section",
+    "sectionType": "general",
+    "section": "Fate Condensed",
+    "heading": "Data",
+    "content": "- skills.json — The 19 skills of the default list, each with its description - ladder.json — The adjective ladder from Horrifying −4 to Legendary +8",
+    "anchor": "data"
+  },
+  {
     "game": "fate-core",
     "gameTitle": "Fate Core",
     "type": "section",

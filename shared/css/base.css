@@ -19,14 +19,14 @@ body{background:var(--bg-page-outer);font-family:var(--serif);color:var(--text-p
 [data-surface="dark"] .page{box-shadow:0 0 60px rgba(0,0,0,.4);}
 
 /* Header */
-.doc-header{background:var(--bg-dark);background-image:repeating-linear-gradient(90deg,transparent,transparent 6px,rgba(255,255,255,.022) 6px,rgba(255,255,255,.022) 7px);border-bottom:3px solid var(--accent);padding:0 var(--space-xl);height:52px;display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:100;}
-.hdr-brand{display:flex;align-items:center;height:100%;}
+.doc-header{background:var(--bg-dark);background-image:repeating-linear-gradient(90deg,transparent,transparent 6px,rgba(255,255,255,.022) 6px,rgba(255,255,255,.022) 7px);border-bottom:3px solid var(--accent);padding:0 var(--space-xl);height:52px;display:flex;align-items:center;justify-content:space-between;gap:16px;position:sticky;top:0;z-index:100;}
+.hdr-brand{display:flex;align-items:center;height:100%;flex-shrink:0;}
 .hdr-brand img{height:28px;width:auto;display:block;}
-.hdr-links{display:flex;gap:10px;align-items:center;}
-.hdr-link{font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);text-decoration:none;padding:4px 10px;border:1px solid var(--accent-trans);border-radius:var(--radius-sm);transition:border-color .2s,color .2s;}
+.hdr-links{display:flex;gap:10px;align-items:center;flex-shrink:0;}
+.hdr-link{white-space:nowrap;font-family:var(--sans);font-size:10px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);text-decoration:none;padding:4px 10px;border:1px solid var(--accent-trans);border-radius:var(--radius-sm);transition:border-color .2s,color .2s;}
 .hdr-link:hover{border-color:var(--accent);color:#fff;}
 .surface-toggle{background:none;cursor:pointer;font-size:14px;line-height:1;padding:4px 8px;}
-.hdr-meta{font-family:var(--mono);font-size:12px;color:var(--accent-light, rgba(232,213,160,.7));opacity:.7;letter-spacing:.14em;}
+.hdr-meta{font-family:var(--mono);font-size:12px;color:var(--accent-light, rgba(232,213,160,.7));opacity:.7;letter-spacing:.14em;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}  /* a long page title truncates instead of squeezing the links */
 
 /* Footer */
 .doc-footer{background:var(--bg-dark);background-image:repeating-linear-gradient(90deg,transparent,transparent 6px,rgba(255,255,255,.022) 6px,rgba(255,255,255,.022) 7px);border-top:3px solid var(--accent);padding:0 var(--space-xl);height:52px;display:flex;align-items:center;justify-content:space-between;}

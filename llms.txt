@@ -1,6 +1,6 @@
 # Moddable Rules Library
 
-> Board game rules, variants, oracle tables, and RPG entity data. 47 games, 296 variants, 12,414 searchable entities.
+> Board game rules, variants, oracle tables, and RPG entity data. 49 games, 296 variants, 12,467 searchable entities.
 
 This site serves game rulebooks in markdown format. Agents can consume pages directly without content negotiation.
 
@@ -13,7 +13,7 @@ All structured data is available at predictable URLs under `/api/`:
 - Enriched data (all families): https://rules.moddable.games/api/data.json
 - Board diagrams: https://rules.moddable.games/api/diagrams.json
 - Oracle tables (693): https://rules.moddable.games/api/oracles.json
-- RPG entities (12,414): https://rules.moddable.games/api/entities.json
+- RPG entities (12,467): https://rules.moddable.games/api/entities.json
 - Full-text search: https://rules.moddable.games/api/search-index.json
 - Lightweight search (autocomplete): https://rules.moddable.games/api/search-index-lite.json
 

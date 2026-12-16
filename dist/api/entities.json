@@ -93928,6 +93928,460 @@
       }
     }
   },
+  "fate-accelerated": {
+    "label": "Fate Accelerated",
+    "categories": {
+      "approaches": {
+        "label": "Approaches",
+        "color": "#e67e22",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "description"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "name",
+          "meta": [],
+          "description": "description"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 6,
+        "items": [
+          {
+            "name": "Careful",
+            "description": "A Careful action is when you pay close attention to detail and take your time to do the job right. Lining up a long-range arrow shot. Attentively standing watch. Disarming a bank’s alarm system.",
+            "page": "how-to-do-stuff-outcomes-actions-and-approaches",
+            "anchor": "choose-your-approach"
+          },
+          {
+            "name": "Clever",
+            "description": "A Clever action requires that you think fast, solve problems, or account for complex variables. Finding the weakness in an enemy swordsman’s style. Finding the weak point in a fortress wall. Fixing a computer.",
+            "page": "how-to-do-stuff-outcomes-actions-and-approaches",
+            "anchor": "choose-your-approach"
+          },
+          {
+            "name": "Flashy",
+            "description": "A Flashy action draws attention to you; it’s full of style and panache. Delivering an inspiring speech to your army. Embarrassing your opponent in a duel. Producing a magical fireworks display.",
+            "page": "how-to-do-stuff-outcomes-actions-and-approaches",
+            "anchor": "choose-your-approach"
+          },
+          {
+            "name": "Forceful",
+            "description": "A Forceful action isn’t subtle—it’s brute strength. Wrestling a bear. Staring down a thug. Casting a big, powerful magic spell.",
+            "page": "how-to-do-stuff-outcomes-actions-and-approaches",
+            "anchor": "choose-your-approach"
+          },
+          {
+            "name": "Quick",
+            "description": "A Quick action requires that you move quickly and with dexterity. Dodging an arrow. Getting in the first punch. Disarming a bomb as it ticks 3… 2… 1…",
+            "page": "how-to-do-stuff-outcomes-actions-and-approaches",
+            "anchor": "choose-your-approach"
+          },
+          {
+            "name": "Sneaky",
+            "description": "A Sneaky action is done with an emphasis on misdirection, stealth, or deceit. Talking your way out of getting arrested. Picking a pocket. Feinting in a sword fight.",
+            "page": "how-to-do-stuff-outcomes-actions-and-approaches",
+            "anchor": "choose-your-approach"
+          }
+        ]
+      },
+      "example-characters": {
+        "label": "Example Characters",
+        "color": "#16a085",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "description"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "name",
+          "meta": [],
+          "description": "description"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 4,
+        "items": [
+          {
+            "name": "Reth of the Andrali Resistance",
+            "description": "Reth is 14 years of age. He has dark brown skin and dark hair that he wears in thick dreadlocks. He wears light, loose-fitting clothing and sandals, and he’s a skilled martial artist. He’s the most powerful Suncaller to be born in generations; he can magically call forth the power of fire. Originally from a town in the vast Andral Desert, he and his friends took a stand against the invading Steel Empire and have been living on the run since.",
+            "high_concept": "Suncaller of the Andral Desert",
+            "trouble": "Steel Assassins Want Me Dead",
+            "other_aspects": [
+              "My Kung Fu Is The Strongest",
+              "Crush On Avasa",
+              "I Can Learn from Serio’s Experience"
+            ],
+            "approaches": {
+              "Careful": 2,
+              "Clever": 1,
+              "Flashy": 0,
+              "Forceful": 3,
+              "Quick": 2,
+              "Sneaky": 1
+            },
+            "stunts": [
+              "Stance of the Defiant Sun: Because I have perfected the Stance of the Defiant Sun, I gain a +2 to Forcefully defend in hand-to-hand combat. (May take two more stunts without reducing refresh!)"
+            ],
+            "stress_boxes": 3,
+            "refresh": 3,
+            "page": "example-characters",
+            "anchor": "reth-of-the-andrali-resistance"
+          },
+          {
+            "name": "Voltaire",
+            "description": "Voltaire is captain of the Cirrus Skimmer, a skyship that roams a vast sea of clouds. She’s a cat person, her body a blend of human and feline features. She wears an ostentatious assortment of piratey clothes including a long brown jacket, knee-high boots, a feathered cap, and a basket-hilted cutlass. Being a cat person, she does have the tendency to nod off at odd moments…",
+            "high_concept": "Feline Captain of Cirrus Skimmer",
+            "trouble": "*Yawn*",
+            "other_aspects": [
+              "That? Oh, That’s a Decoy",
+              "Martin Is a Big Cheat",
+              "Sanchez Is the Best First Mate a Ship Could Have"
+            ],
+            "approaches": {
+              "Careful": 1,
+              "Clever": 1,
+              "Flashy": 3,
+              "Forceful": 0,
+              "Quick": 2,
+              "Sneaky": 2
+            },
+            "stunts": [
+              "Swashbuckling Swordswoman: Because I am a Swashbuckling Swordswoman, I gain a +2 to Flashy attacks when crossing blades with a single opponent. (May take two more stunts without reducing refresh!)"
+            ],
+            "stress_boxes": 3,
+            "refresh": 3,
+            "page": "example-characters",
+            "anchor": "voltaire"
+          },
+          {
+            "name": "Abigail Zhao",
+            "description": "Abigail is a student at the School of Sorcery, and a member of Hippogriff House. She has light skin and long black hair with a pink streak. She pushes her luck with her school uniform, adding jewelry, studded belts, and dyed designs to the regulation blouse, trousers, and tie. She’s especially adept at enchantments. While she loves showing up those goons in Cyclops House, she does have a tendency to act before thinking.",
+            "high_concept": "Enchantment Specialist of Hippogriff House",
+            "trouble": "Cast Now, Ask Questions Later",
+            "other_aspects": [
+              "I Hate Those Guys in"
+            ],
+            "approaches": {
+              "Careful": 0,
+              "Clever": 2,
+              "Flashy": 1,
+              "Forceful": 2,
+              "Quick": 1,
+              "Sneaky": 3
+            },
+            "stunts": [
+              "Teacher’s Favorite: Because I am a Teacher’s Favorite, once per session I may declare that a helpful teacher arrives in the scene. (May take two more stunts without reducing refresh!)"
+            ],
+            "stress_boxes": 3,
+            "refresh": 3,
+            "page": "example-characters",
+            "anchor": "abigail-zhao"
+          },
+          {
+            "name": "Bethesda Flushing, PhD",
+            "description": "Dr. Flushing is a fellow at the Institute for Gravitical and Electro-Mechanical Advancement (IGEMA), and is one of IGEMA’s lead test engineers and field agents. IGEMA is frequently in conflict with agents of various international organizations who seek to steal their technology, take over the world, or both. Gustaf von Stendahl, leader of a shadowy spy agency of uncertain affiliation, is frequently a thorn in her side. Dr. Flushing has bright red hair and is never without several gadgets, including her helicopter pack.",
+            "high_concept": "Chief Field Agent of IGEMA",
+            "trouble": "I’ll Get You, von Stendahl!",
+            "other_aspects": [
+              "My Inventions Almost Always Work. Almost.",
+              "My Grad Students Come Through, Just Not How I Expect Them To",
+              "I Trust Dr. Alemieda’s Genius"
+            ],
+            "approaches": {
+              "Careful": 2,
+              "Clever": 3,
+              "Flashy": 1,
+              "Forceful": 2,
+              "Quick": 1,
+              "Sneaky": 0
+            },
+            "stunts": [
+              "Experimental Helo Pack: When I use my Experimental Helo Pack, I gain a +2 bonus to Quickly create an advantage or overcome an obstacle if flying would be both possible and helpful.",
+              "Gadgeteer: Because I am a Gadgeteer, once per session I may declare that I have an especially useful device that lets me eliminate one situation aspect. (May take one more stunt without reducing refresh!)"
+            ],
+            "stress_boxes": 3,
+            "refresh": 3,
+            "page": "example-characters",
+            "anchor": "bethesda-flushing-phd"
+          }
+        ]
+      },
+      "ladder": {
+        "label": "The Ladder",
+        "color": "#8e44ad",
+        "displayField": "adjective",
+        "searchFields": [
+          "adjective"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "adjective",
+          "meta": [
+            "{rating}"
+          ]
+        },
+        "linkPath": null,
+        "count": 11,
+        "items": [
+          {
+            "rating": 8,
+            "adjective": "Legendary"
+          },
+          {
+            "rating": 7,
+            "adjective": "Epic"
+          },
+          {
+            "rating": 6,
+            "adjective": "Fantastic"
+          },
+          {
+            "rating": 5,
+            "adjective": "Superb"
+          },
+          {
+            "rating": 4,
+            "adjective": "Great"
+          },
+          {
+            "rating": 3,
+            "adjective": "Good"
+          },
+          {
+            "rating": 2,
+            "adjective": "Fair"
+          },
+          {
+            "rating": 1,
+            "adjective": "Average"
+          },
+          {
+            "rating": 0,
+            "adjective": "Mediocre"
+          },
+          {
+            "rating": -1,
+            "adjective": "Poor"
+          },
+          {
+            "rating": -2,
+            "adjective": "Terrible"
+          }
+        ]
+      }
+    }
+  },
+  "fate-condensed": {
+    "label": "Fate Condensed",
+    "categories": {
+      "skills": {
+        "label": "Skills",
+        "color": "#3949ab",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "description"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "name",
+          "meta": [],
+          "description": "description"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 19,
+        "items": [
+          {
+            "name": "Academics",
+            "description": "Mundane, everyday human knowledge and education, including history, sciences, and medicine. Academics stunts often refer to specialized areas of knowledge and medical skills.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Athletics",
+            "description": "A measurement of physical potential. Athletics stunts focus on movement—running, jumping, parkour—and dodging attacks.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Burglary",
+            "description": "Knowledge of and ability to bypass security systems, pick pockets, and generally commit crimes. Burglary stunts give bonuses to the various stages of committing a crime, from the planning to the execution and escape.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Contacts",
+            "description": "Knowledge of the right people and connections that can help you. Contacts stunts give you ready allies and an information network wherever you go in the world.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Crafts",
+            "description": "Ability to make or break machinery, build contraptions, and pull off MacGyver-esque feats of ingenuity. Crafts stunts let you have the gizmo on hand, give bonuses to building and breaking things, and provide justification for using Crafts in place of skills like Burglary or Academics under certain circumstances.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Deceive",
+            "description": "Ability to lie and cheat convincingly and with aplomb. Deceive stunts might improve your ability to tell a particular breed of lie or help invent false identities.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Drive",
+            "description": "Controlling vehicles under the most grueling circumstances, pulling wicked maneuvers, and simply getting the most out of your ride. Drive stunts can be signature maneuvers, a special vehicle of your own, or the ability to use Drive in place of a skill like Burglary or Academics under certain circumstances.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Empathy",
+            "description": "Ability to accurately judge someone’s mood and intentions. Empathy stunts can be about judging a crowd, picking up on lies, or helping others recover from mental consequences.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Fight",
+            "description": "Ability to excel at hand-to-hand combat, whether with weapons or fists. Fight stunts include signature weapons and special techniques.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Investigate",
+            "description": "Deliberate, careful study and puzzling out mysteries. Use this to piece together clues or reconstruct a crime scene. Investigate stunts help you form brilliant deductions or piece together information more quickly.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Lore",
+            "description": "Specialized, arcane knowledge that falls outside of the scope of Academics, including supernatural topics of one sort or another. This is where the weird stuff happens. Lore stunts often support practical applications of your arcane knowledge, such as casting spells. Some settings may remove Lore, replace it with a different skill, or combine it with Academics.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Notice",
+            "description": "Ability to pick up details in the moment, spot trouble before it happens, and generally be perceptive. It contrasts Investigate, which is for slow, deliberate observation. Notice stunts sharpen your senses, improve your reaction time, or make you harder to sneak up on.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Physique",
+            "description": "Raw power and durability. Physique stunts let you perform superhuman feats of strength, throw your weight around while wrestling, and shrug off physical consequences. In addition, a high Physique rating gives you more physical stress or consequence slots (**page XX**).",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Provoke",
+            "description": "Ability to push people to act the way you want them to. It’s coarse and manipulative, not a positive interaction. Provoke stunts let you push opponents into foolhardy action, draw aggression toward you, or scare enemies (assuming they can feel fear).",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Rapport",
+            "description": "Building connections with others and working together. Where Provoke is manipulation, Rapport is sincerity, trust, and goodwill. Rapport stunts let you sway the crowd, improve relationships, or build contacts.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Resources",
+            "description": "Access to material things, not just money or direct ownership. It might reflect your ability to borrow from friends or dip into an organization’s armory. Resources stunts let you use Resources in place of Rapport or Contacts or give you extra free invokes when you pay for the best.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Shoot",
+            "description": "All forms of ranged combat, whether guns, throwing knives, or bow and arrow. Shoot stunts let you make called shots, quick-draw, or always have a gun handy.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Stealth",
+            "description": "Staying unseen or unheard and escaping when you need to hide. Stealth stunts let you vanish in plain sight, blend into crowds, or advance through shadows unseen.",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          },
+          {
+            "name": "Will",
+            "description": "Mental fortitude, the ability to overcome temptation and to withstand trauma. Will stunts let you ignore mental consequences, withstand the mental agony of strange powers, and hold steady against enemies who provoke you. In addition, a high Will rating gives you more mental stress or consequence slots (**page XX**).",
+            "page": "getting-started",
+            "anchor": "skill-list"
+          }
+        ]
+      },
+      "ladder": {
+        "label": "The Ladder",
+        "color": "#8e44ad",
+        "displayField": "adjective",
+        "searchFields": [
+          "adjective"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "adjective",
+          "meta": [
+            "{rating}"
+          ]
+        },
+        "linkPath": null,
+        "count": 13,
+        "items": [
+          {
+            "rating": 8,
+            "adjective": "Legendary"
+          },
+          {
+            "rating": 7,
+            "adjective": "Epic"
+          },
+          {
+            "rating": 6,
+            "adjective": "Fantastic"
+          },
+          {
+            "rating": 5,
+            "adjective": "Superb"
+          },
+          {
+            "rating": 4,
+            "adjective": "Great"
+          },
+          {
+            "rating": 3,
+            "adjective": "Good"
+          },
+          {
+            "rating": 2,
+            "adjective": "Fair"
+          },
+          {
+            "rating": 1,
+            "adjective": "Average"
+          },
+          {
+            "rating": 0,
+            "adjective": "Mediocre"
+          },
+          {
+            "rating": -1,
+            "adjective": "Poor"
+          },
+          {
+            "rating": -2,
+            "adjective": "Terrible"
+          },
+          {
+            "rating": -3,
+            "adjective": "Catastrophic"
+          },
+          {
+            "rating": -4,
+            "adjective": "Horrifying"
+          }
+        ]
+      }
+    }
+  },
   "fate-core": {
     "label": "Fate Core",
     "categories": {

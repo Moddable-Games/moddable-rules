@@ -24,6 +24,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "build" / "psrd"))
 from html_to_md import html_to_md  # noqa: E402
 from ingest import heading_anchors  # noqa: E402  (build/psrd/ingest.py: ids as js/build.mjs makes them)
+sys.path.insert(0, str(ROOT / "build" / "srd"))
+from markup import drop_images, mark_headings, tidy_markdown  # noqa: E402
 
 GAME = ROOT / "games" / "forged-in-the-dark"
 SOURCE_URL = "https://bladesinthedark.com"
@@ -122,22 +124,6 @@ def fit_title_rows(fragment):
     return re.sub(r"<table.*?</table>", fix, fragment, flags=re.S)
 
 
-def mark_headings(fragment):
-    """Site h2-h4 become markdown headings one level down (the page title is ##)."""
-    def heading(match):
-        level = int(match.group(1)) + 1
-        text = re.sub(r"<[^>]+>", "", match.group(2)).replace("&nbsp;", " ").strip()
-        return f"<p>{'#' * level} {text}</p>" if text else ""
-    return re.sub(r"<h([234])[^>]*>(.*?)</h\1>", heading, fragment, flags=re.S)
-
-
-def drop_images(fragment):
-    """Images and figure wrappers go; a figure's caption stays as its own paragraph."""
-    fragment = re.sub(r"<img[^>]*>", "", fragment)
-    fragment = re.sub(r"</?figure[^>]*>", "", fragment)
-    return re.sub(r"<figcaption>(.*?)</figcaption>", r"<p>\1</p>", fragment, flags=re.S)
-
-
 # Heading tags the site's page gets wrong, put right before conversion (layout
 # only; no words change). "Fortitude" is one of the sample special abilities,
 # tagged as a page section, which would cut the list of abilities in two.
@@ -150,13 +136,7 @@ def to_markdown(body):
     for wrong, right in MARKUP_FIXES.items():
         body = body.replace(wrong, right)
     body = drop_images(mark_headings(fit_title_rows(draw_dots(body))))
-    md = html_to_md(body)
-    md = md.replace("\u200c", "").replace("\u00ad", "").replace("\u00a0", " ")
-    # A heading the converter emphasised ("### **Short description**") keeps its words only.
-    md = re.sub(r"(?m)^(#{3,6}) \*\*(.*?)\*\*\s*$", r"\1 \2", md)
-    # The converter escapes "#" at the start of a paragraph; headings marked above are real.
-    md = re.sub(r"(?m)^\\(#{3,6} )", r"\1", md)
-    return re.sub(r"\n{3,}", "\n\n", md).strip()
+    return tidy_markdown(html_to_md(body))
 
 
 def page_markdown(slug, title, body):

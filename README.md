@@ -223,6 +223,8 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
+- New RPG hubs: Fate Condensed (9 pages) and Fate Accelerated (11 pages), transcribed from Evil Hat's official CC BY SRD files. Data for tools: Condensed's 19 skills and ladder; Accelerated's six approaches, ladder and four ready-to-play example characters
+- Page headers keep their buttons on one line when a page title is long: the title now truncates instead
 - New RPG hub: Forged in the Dark, the Blades in the Dark system reference document (CC BY 3.0), transcribed from the publisher's own SRD pages: 33 rules pages covering the core system, characters and crews, the score, downtime and the supernatural. Data for tools: the twelve actions with their attributes, sample special abilities, crew upgrades and claims, downtime activities, entanglements, trauma conditions and vices, plus oracle tables for every roll's results and the entanglement tables by heat
 - Quoted examples in RPG rules (worked examples, designer notes) are now set off by an accent rule instead of running into the next paragraph
 - Pathfinder 1e's NPC Codex leaves out the named sample characters attached to its stat blocks (personal names, backstories, combat and roleplaying notes), and Ultimate Equipment's Horns of Naraga become the Horns of the Undead Tyrant: Paizo declares characters' proper names Product Identity. Every stat block stays

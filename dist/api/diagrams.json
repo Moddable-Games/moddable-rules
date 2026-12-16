@@ -1,15 +1,15 @@
 {
   "generated": "2026-12-16",
-  "total": 360,
+  "total": 362,
   "rendered": 346,
-  "missing": 14,
-  "families": 48,
+  "missing": 16,
+  "families": 50,
   "topologies": {
     "hex": 23,
     "graph": 15,
     "track": 14,
     "tableau": 40,
-    "rpg": 21,
+    "rpg": 23,
     "grid": 236,
     "hexagonal-trisection": 2,
     "pit": 8,
@@ -4325,6 +4325,28 @@
       "status": "generator",
       "reason": "hex-generator",
       "generator": "endless"
+    },
+    {
+      "family": "fate-accelerated",
+      "familyTitle": "Fate Accelerated",
+      "variant": "reference",
+      "variantTitle": "Fate Accelerated",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "fate-accelerated/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
+      "family": "fate-condensed",
+      "familyTitle": "Fate Condensed",
+      "variant": "reference",
+      "variantTitle": "Fate Condensed",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "fate-condensed/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
     },
     {
       "family": "fate-core",
