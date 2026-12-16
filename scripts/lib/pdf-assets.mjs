@@ -16,6 +16,7 @@
 import { readdirSync, statSync, existsSync } from 'fs'
 import { join, relative, dirname } from 'path'
 import { fileURLToPath } from 'url'
+import { releaseFor } from './pdf-release.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..')
 const VERSIONED = /-v\d[\d.]*\.pdf$/
@@ -40,13 +41,13 @@ export function pdfAssets(root = ROOT) {
     for (const path of walk(pdfDir).sort()) {
       const rest = relative(pdfDir, path)
       if (VERSIONED.test(rest)) continue
-      out.push({ path, asset: `${slug}--${rest.split('/').join('--')}` })
+      out.push({ path, asset: `${slug}--${rest.split('/').join('--')}`, release: releaseFor(slug, root) })
     }
   }
   return out
 }
 
-// `node scripts/lib/pdf-assets.mjs [game ...]` prints "localPath<TAB>assetName"
+// `node scripts/lib/pdf-assets.mjs [game ...]` prints "localPath<TAB>assetName<TAB>release"
 // per line, which is what the shell uploader consumes. Naming games narrows it
 // to those games: a release asset is replaced individually, so re-publishing one
 // changed rulebook never needed all 582 files and 168MB to go up with it.
@@ -77,6 +78,6 @@ if (process.argv[1] && process.argv[1].endsWith('pdf-assets.mjs')) {
       const carriesIt = isHub(asset) && games.has(parts[0])
       if (!named && !carriesIt) continue
     }
-    console.log(`${path}\t${asset}`)
+    console.log(`${path}\t${asset}\t${releaseFor(asset.split('--')[0])}`)
   }
 }

@@ -1,6 +1,10 @@
 #!/bin/bash
-# Upload generated PDFs to the 'pdfs' GitHub Release.
-# Creates the release if it doesn't exist, replaces the assets it uploads.
+# Upload generated PDFs to their GitHub Releases.
+# Each RPG hub's PDFs go to its own release (pdfs-{slug}); every other game's
+# go to 'pdfs', which also carries the source record. A release holds at most
+# 1,000 assets, and one release for everything had reached it. The rule lives in
+# scripts/lib/pdf-release.mjs. Creates a release if it doesn't exist, and
+# replaces the assets it uploads.
 # Run after npm run pdf to upload the generated files.
 #
 #   ./scripts/upload-pdfs.sh              every game
@@ -69,18 +73,22 @@ if [ "$CHANGED" -eq 1 ] || [ "$#" -eq 0 ]; then
   export RELEASE_COMMIT="$(git -C "$ROOT" rev-parse HEAD)"
 fi
 
+# The source record's release. PDFs go to the release pdf-release.mjs names.
 TAG="pdfs"
 REPO="Moddable-Games/moddable-rules"
 STAGING="/tmp/pdf-upload-staging"
 
-echo "Uploading PDFs to release: $TAG"
-
-# Create release if it doesn't exist
-if [ "$DRY_RUN" -eq 0 ] && ! gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1; then
-  echo "Creating release $TAG..."
-  gh release create "$TAG" --repo "$REPO" --title "PDF Downloads" \
-    --notes "Automatically updated PDF downloads for all rulebooks, variants, and sub-pages. Links from the live site point here." \
+ensure_release() {
+  local tag="$1"
+  gh release view "$tag" --repo "$REPO" >/dev/null 2>&1 && return 0
+  echo "Creating release $tag..."
+  gh release create "$tag" --repo "$REPO" --title "PDF Downloads${tag#pdfs}" \
+    --notes "Automatically updated PDF downloads. Links from the live site point here." \
     --latest=false
+}
+
+if [ "$DRY_RUN" -eq 0 ]; then
+  ensure_release "$TAG"
 fi
 
 # Stage files with flattened names.
@@ -102,10 +110,12 @@ if [ "$RECORD_ONLY" -eq 1 ]; then
   exit 0
 fi
 
+# Each PDF is staged in a folder named for its release.
 count=0
-while IFS=$'\t' read -r pdf asset_name; do
+while IFS=$'\t' read -r pdf asset_name release; do
   [ -f "$pdf" ] || continue
-  cp "$pdf" "$STAGING/$asset_name"
+  mkdir -p "$STAGING/$release"
+  cp "$pdf" "$STAGING/$release/$asset_name"
   count=$((count + 1))
 done < <(node "$ROOT/scripts/lib/pdf-assets.mjs" "$@")
 
@@ -124,6 +134,9 @@ fi
 node "$ROOT/scripts/build-release-manifest.mjs" "$STAGING/release-manifest.json" "$@"
 
 echo "Staged $count PDFs for upload${*:+ (games: $*)}"
+for dir in "$STAGING"/*/; do
+  echo "  $(basename "$dir"): $(find "$dir" -name '*.pdf' | wc -l | tr -d ' ')"
+done
 
 if [ "$DRY_RUN" -eq 1 ]; then
   rm -rf "$STAGING"
@@ -139,8 +152,8 @@ fi
 # longer each time, rather than failing the whole publish; the pause between
 # files keeps an ordinary push well under the limit.
 upload_one() {
-  local file="$1" attempt=1 wait
-  until gh release upload "$TAG" --repo "$REPO" --clobber "$file"; do
+  local tag="$1" file="$2" attempt=1 wait
+  until gh release upload "$tag" --repo "$REPO" --clobber "$file"; do
     if [ "$attempt" -ge 8 ]; then
       echo "Gave up on $file after $attempt attempts" >&2
       return 1
@@ -152,20 +165,23 @@ upload_one() {
   done
 }
 
-cd "$STAGING"
 done_count=0
-while IFS= read -r -d '' file; do
-  upload_one "$file"
-  done_count=$((done_count + 1))
-  [ $((done_count % 50)) -eq 0 ] && echo "  $done_count of $count uploaded"
-  sleep 1
-done < <(find . -name "*.pdf" -print0 | sort -z)
+for dir in "$STAGING"/*/; do
+  release="$(basename "$dir")"
+  ensure_release "$release"
+  while IFS= read -r -d '' file; do
+    upload_one "$release" "$file"
+    done_count=$((done_count + 1))
+    [ $((done_count % 50)) -eq 0 ] && echo "  $done_count of $count uploaded"
+    sleep 1
+  done < <(find "$dir" -name "*.pdf" -print0 | sort -z)
+done
 
 # The record goes up with them, and separately: it is not a .pdf, so the find
 # above never saw it and the release carried a source record that no ordinary
 # upload ever refreshed. It goes last, so a publish that dies part way leaves
 # the old record, and the next run publishes those games again.
-upload_one "$STAGING/release-manifest.json"
+upload_one "$TAG" "$STAGING/release-manifest.json"
 
 rm -rf "$STAGING"
-echo "Done: $count PDFs uploaded to https://github.com/$REPO/releases/tag/$TAG"
+echo "Done: $count PDFs uploaded to https://github.com/$REPO/releases"

@@ -223,6 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
+- PDFs are split across releases: each RPG hub's go to its own (`pdfs-{slug}`), every other game's stay in `pdfs`. One release holds at most 1,000 assets, and `pdfs` had reached it, so GitHub refused every upload past that and new hubs' PDF links went nowhere
 - Character sheets for Basic Fantasy, D100 Fantasy, the 3.5 SRD, Fate Condensed, Fate Accelerated and Forged in the Dark, each laid out from its own rules text. Where the Forged in the Dark SRD sets no number (stress and xp track lengths), the sheet leaves it to write in
 - Fate Core's sheet shows its aspects, skill pyramid, stress and consequences: the renderer skipped those section types without a word, so the published sheet had only a name, refresh, stunts and notes. Its stress note now gives the SRD's rule (box 3 at Average or Fair), not "+1 box at Fair"
 - `npm run sync:chargen` exports again: its file stub resolved every manifest two folders above the repo, so each sheet was skipped while the run reported success

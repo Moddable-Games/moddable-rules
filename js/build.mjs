@@ -1,6 +1,7 @@
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync } from 'fs';
 import { resolve, basename } from 'path';
 import matter from 'gray-matter';
+import { pdfUrl } from '../scripts/lib/pdf-release.mjs';
 import markdownIt from 'markdown-it';
 import { listComponentGames } from './component-games.mjs';
 
@@ -10,7 +11,7 @@ const SHARED_DIR = resolve(ROOT, 'shared');
 const DIST_DIR = resolve(ROOT, 'dist');
 const THEMES_DIR = resolve(SHARED_DIR, 'themes');
 const ENGINE_BASE = 'https://engine.moddable.games/play/';
-const PDF_BASE = 'https://github.com/Moddable-Games/moddable-rules/releases/download/pdfs';
+// Each game's PDFs sit in the release scripts/lib/pdf-release.mjs names (one per RPG hub, `pdfs` for the rest)
 
 /**
  * Canonical URL and social image for a page built from variant-shell.html.
@@ -385,7 +386,7 @@ function buildGame(slug) {
   const pdfName = isVariantHub ? `${slug}-variant-library.pdf`
     : isComponentHub ? `${slug}-complete.pdf`
     : `${slug}-rulebook.pdf`;
-  const pdfLink = `<a href="${PDF_BASE}/${slug}--${pdfName}" class="hdr-link" target="_blank" rel="noopener">PDF</a>`;
+  const pdfLink = `<a href="${pdfUrl(slug, `${slug}--${pdfName}`)}" class="hdr-link" target="_blank" rel="noopener">PDF</a>`;
 
   // Cover stats: variant hubs show Variants/Players/Age, rulebooks show Players/Duration/Age
   const coverStats = isVariantHub
@@ -624,7 +625,7 @@ function buildVariants(slug) {
     output = output.replace(/\{\{slug\}\}/g, slug);
     output = output.replace(/\{\{hub_label\}\}/g, 'All Variants');
     output = output.replace(/\{\{markdown_path\}\}/g, `games/${slug}/content/variants/${variantSlug}.md`);
-    output = output.replace(/\{\{pdf_path\}\}/g, `${PDF_BASE}/${slug}--variants--${variantSlug}.pdf`);
+    output = output.replace(/\{\{pdf_path\}\}/g, pdfUrl(slug, `${slug}--variants--${variantSlug}.pdf`));
     output = output.replace('{{PREV_LINK}}', prevLink);
     output = output.replace('{{NEXT_LINK}}', nextLink);
 
@@ -904,7 +905,7 @@ function buildComponentGames(slug) {
     output = output.replace(/\{\{slug\}\}/g, slug);
     output = output.replace(/\{\{hub_label\}\}/g, 'All Games');
     output = output.replace(/\{\{markdown_path\}\}/g, `games/${slug}/content/games/${gameDirName}/${gameFile}`);
-    output = output.replace(/\{\{pdf_path\}\}/g, `${PDF_BASE}/${slug}--games--${gameSlug}.pdf`);
+    output = output.replace(/\{\{pdf_path\}\}/g, pdfUrl(slug, `${slug}--games--${gameSlug}.pdf`));
     output = output.replace('{{PREV_LINK}}', prevLink);
     output = output.replace('{{NEXT_LINK}}', nextLink);
 
@@ -992,7 +993,7 @@ function buildPages(slug) {
       output = output.replace(/\{\{slug\}\}/g, slug);
       output = output.replace(/\{\{hub_label\}\}/g, 'Contents');
       output = output.replace(/\{\{markdown_path\}\}/g, `games/${slug}/content/${subdir.name}/${file}`);
-      output = output.replace(/\{\{pdf_path\}\}/g, `${PDF_BASE}/${slug}--${subdir.name}--${pageSlug}.pdf`);
+      output = output.replace(/\{\{pdf_path\}\}/g, pdfUrl(slug, `${slug}--${subdir.name}--${pageSlug}.pdf`));
       output = output.replace('{{PREV_LINK}}', '<span class="variant-pager-spacer"></span>');
       output = output.replace('{{NEXT_LINK}}', '<span class="variant-pager-spacer"></span>');
 
