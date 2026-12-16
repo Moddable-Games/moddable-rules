@@ -224,6 +224,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 #### 2026-12-16
 - The contents sidebar no longer runs off the left edge of windows between 1280 and 1340px wide: it now appears from 1380px, where it fits beside the page
+- On windows too narrow for the contents sidebar (including phones), a floating button in the bottom-right corner opens the same section list as a dialog
 
 #### 2026-12-15
 - Pathfinder 1e gains the Core Rulebook's Magic Items chapter (five pages, every item as a stat block), the sample traps, and the sample curses, diseases and poisons, all of which were missing

@@ -246,7 +246,7 @@ ol li strong{color:var(--text-primary);}
 @media print {
   @page { size: A4 portrait; }
 
-  .toc{display:none !important;}
+  .toc,.toc-toggle,.toc-dialog{display:none !important;}
 
   .designer-note{display:block;margin:60px auto 0;max-width:70%;text-align:center;padding:0;}
   .designer-note::before{content:'';display:block;width:60%;height:1px;margin:0 auto 60px;background:linear-gradient(to right, transparent, var(--accent), transparent);opacity:0.6;}
