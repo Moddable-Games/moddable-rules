@@ -223,6 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
+- Pathfinder 1e's class data grows from the 11 core classes to 31: the base, alternate and hybrid classes of the Advanced Player's Guide, Ultimate Combat, Ultimate Magic and the Advanced Class Guide, each with hit die, skill ranks, save and base attack progressions read from its own progression table and a link to its page. The swashbuckler is left out because its source table has lost its column labels
 - Pathfinder 1e gains the Advanced Class Guide: the ten hybrid classes (arcanist, bloodrager, brawler, hunter, investigator, shaman, skald, slayer, swashbuckler, warpriest), class options and archetypes for 29 classes, feats, spells, gear and magic items, and its class design guidance, over 25 pages. The source ships this book only as a database, so a new exporter rebuilds its entries; it reproduces seven other books' published files exactly
 - The contents sidebar no longer runs off the left edge of windows between 1280 and 1340px wide: it now appears from 1380px, where it fits beside the page
 - On windows too narrow for the contents sidebar (including phones), a floating button in the bottom-right corner opens the same section list as a dialog

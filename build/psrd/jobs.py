@@ -345,6 +345,8 @@ JOBS["advanced-players-guide"] = {
          "sections": [(APG, "core_classes", [c], c.lower()) for c in CORE_CLASSES]},
     ],
     "entities": [
+        {"file": "classes.json", "mapper": "class", "entities": [(APG, "class")],
+         "link_pages": [f"apg-{c}" for c in APG_BASE] + ["apg-antipaladin"]},
         {"file": "feats.json", "mapper": "feat", "entities": [("core_rulebook", "feat"), (APG, "feat")],
          "replaces_sources": ["Pathfinder 1e Core Rulebook (PFSRD)"],
          "link_pages": ["apg-feats", "feats-combat", "feats-general", "feats-other"]},
@@ -787,6 +789,8 @@ JOBS["ultimate-combat"] = {
          "sections": [(UCB, "vehicles", ALL, None)]},
     ],
     "entities": [
+        {"file": "classes.json", "mapper": "class", "entities": [(UCB, "class")],
+         "link_pages": ["ucb-gunslinger", "ucb-ninja", "ucb-samurai"]},
         {"file": "feats.json", "mapper": "feat", "entities": [(UCB, "feat")],
          "link_pages": ["ucb-feats-a-l", "ucb-feats-m-z", "ucb-variant-rules-1", "ucb-variant-rules-2"]},
         {"file": "spells.json", "mapper": "spell", "entities": [(UCB, "spell")],
@@ -870,6 +874,7 @@ JOBS["ultimate-magic"] = {
          "sections": [(UM, "spellcasting_class_options", ["Ranger"], None)]},
     ],
     "entities": [
+        {"file": "classes.json", "mapper": "class", "entities": [(UM, "class")], "link_pages": ["um-magus"]},
         {"file": "feats.json", "mapper": "feat", "entities": [(UM, "feat")], "link_pages": ["um-feats", "um-words-of-power-1"]},
         {"file": "spells.json", "mapper": "spell", "entities": [(UM, "spell")],
          "link_pages": [s for s in UM_LINKS if s.startswith("um-spells-")]},
@@ -1139,6 +1144,8 @@ JOBS["advanced-class-guide"] = {
          "sections": [(ACG, "class_options", [c], c.lower()) for c in ACG_OPTION_CLASSES]},
     ],
     "entities": [
+        {"file": "classes.json", "mapper": "class", "entities": [(ACG, "class")],
+         "link_pages": [f"acg-{c}" for c in ACG_CLASSES]},
         {"file": "feats.json", "mapper": "feat", "entities": [(ACG, "feat")], "link_pages": ["acg-feats-a-l", "acg-feats-m-z"]},
         {"file": "spells.json", "mapper": "spell", "entities": [(ACG, "spell")],
          "link_pages": ["acg-spells-a-k", "acg-spells-l-z"]},

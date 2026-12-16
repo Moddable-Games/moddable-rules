@@ -306,7 +306,7 @@ Structured JSON, sourced from `devonjones/PSRD-Data` (OGL 1.0a).
 - [ability-scores.json](../../games/pathfinder-1e/data/ability-scores.json) — The six abilities and their effects
 - [races.json](../../games/pathfinder-1e/data/races.json) — Every race from the Core Rulebook and Advanced Race Guide, with description, racial traits and alternate traits, linked to its page
 - [skills.json](../../games/pathfinder-1e/data/skills.json) — Every skill with key ability and training requirements
-- [classes.json](../../games/pathfinder-1e/data/classes.json) — The core classes with hit die, BAB, saves, and skill ranks
+- [classes.json](../../games/pathfinder-1e/data/classes.json) — Every 20-level class (core, base, alternate and hybrid) with hit die, BAB, saves, skill ranks and a link to its page
 - [conditions.json](../../games/pathfinder-1e/data/conditions.json) — The standard conditions
 - [feats.json](../../games/pathfinder-1e/data/feats.json) — Every feat from the Core Rulebook, Advanced Player's Guide and Advanced Race Guide, with prerequisites, benefit, normal and special, linked to its entry
 - [spells.json](../../games/pathfinder-1e/data/spells.json) — Every spell from the Core Rulebook, Advanced Player's Guide and Advanced Race Guide with school, class levels, components and full description, linked to its entry

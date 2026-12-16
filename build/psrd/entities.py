@@ -210,3 +210,86 @@ def creature_row(record):
 
 
 MAPPERS["creature"] = creature_row
+
+
+# --- Classes: the shape of the core classes already in classes.json -------------------------
+# Every field is read from the class's own record: hit die, skill ranks, and from the
+# progression table, saves (+2 at 1st level is good, +0 poor) and base attack bonus
+# progression (+20 at 20th level is full, +15 three-quarter, +10 half).
+
+from html_to_md import parse_tables  # noqa: E402
+from render import plain_text  # noqa: E402
+
+BAB_AT_20 = {"+20": "full", "+15": "three-quarter", "+10": "half"}
+SAVE_AT_1 = {"+2": "good", "+0": "poor"}
+
+
+def walk(section):
+    yield section
+    for child in section.get("sections") or []:
+        yield from walk(child)
+
+
+def first_bonus(cell):
+    """'+20/+15/+10/+5' -> '+20'."""
+    return cell.split("/")[0].strip()
+
+
+def hit_die(record):
+    """The class record's hit_die field, or its "Hit Die" section ("d10.") where the field is missing."""
+    text = record.get("hit_die")
+    if not text:
+        section = next((s for s in walk(record) if s.get("name") == "Hit Die"), None)
+        text = plain_text(html_to_md(section.get("body") or "")) if section else ""
+    found = re.match(r"\s*d(\d+)", text)
+    if not found:
+        raise ValueError(f"{record['name']}: no hit die")
+    return int(found.group(1))
+
+
+def class_row(record):
+    """A 20-level class as a classes.json row; None for prestige classes and others without one."""
+    table = None
+    for section in walk(record):
+        if section.get("type") == "table":
+            for parsed in parse_tables(section.get("body") or ""):
+                header = [h.lower() for h in parsed["header"]]
+                if "base attack bonus" in header and "fort save" in header:
+                    table = parsed
+                    break
+        if table:
+            break
+    ranks = next((s for s in walk(record) if (s.get("name") or "").lower() == "skill ranks per level"), None)
+    if not table or not ranks:
+        return None
+    header = [h.lower() for h in table["header"]]
+    levels = {row[0].strip(): row for row in table["rows"]}
+    if "1st" not in levels or "20th" not in levels:
+        return None
+    first, last = levels["1st"], levels["20th"]
+
+    def column(name):
+        # Brawler and hunter tables say "Reflex Save" where the rest say "Ref Save"
+        return header.index(name) if name in header else header.index(name.replace("ref ", "reflex "))
+
+    ranks_match = re.match(r"\s*(\d+)", plain_text(html_to_md(ranks.get("body") or "")))
+    bab = BAB_AT_20.get(first_bonus(last[column("base attack bonus")]))
+    saves = {s: SAVE_AT_1.get(first[column(f"{s} save")].strip()) for s in ("fort", "ref", "will")}
+    if not ranks_match or bab is None or None in saves.values():
+        raise ValueError(f"{record['name']}: progression not recognised")
+    prose = " ".join(plain_text(html_to_md(record.get("body") or "")).split())
+    return {
+        "index": slug(record["name"]),
+        "name": record["name"],
+        "hit_die": hit_die(record),
+        "skill_ranks_per_level": int(ranks_match.group(1)),
+        "bab_progression": bab,
+        "fort_save": saves["fort"],
+        "ref_save": saves["ref"],
+        "will_save": saves["will"],
+        "description": prose[:300],
+        "source": record["source"],
+    }
+
+
+MAPPERS["class"] = class_row
