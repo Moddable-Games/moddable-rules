@@ -223,6 +223,10 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
+- New RPG hub: System Reference Document 3.5 (OGL 1.0a), all 86 files of the 2003 SRD as 86 pages: core rules, spells, magic items, monsters, psionics, epic and divine rules. Data for tools: 605 spells, 387 feats, 534 monster stat blocks, 286 psionic powers and 37 conditions
+- The Product Identity check can exempt a hub's legal page and the copyright notice the licence requires word for word
+- Fate Condensed and Fate Accelerated gain their social preview images
+- Forged in the Dark gets a logo of its own (it shared Knave's); its hub, and the two Fate hubs, link each data and oracle file
 - New RPG hubs: Fate Condensed (9 pages) and Fate Accelerated (11 pages), transcribed from Evil Hat's official CC BY SRD files. Data for tools: Condensed's 19 skills and ladder; Accelerated's six approaches, ladder and four ready-to-play example characters
 - Page headers keep their buttons on one line when a page title is long: the title now truncates instead
 - New RPG hub: Forged in the Dark, the Blades in the Dark system reference document (CC BY 3.0), transcribed from the publisher's own SRD pages: 33 rules pages covering the core system, characters and crews, the score, downtime and the supernatural. Data for tools: the twelve actions with their attributes, sample special abilities, crew upgrades and claims, downtime activities, entanglements, trauma conditions and vices, plus oracle tables for every roll's results and the entanglement tables by heat

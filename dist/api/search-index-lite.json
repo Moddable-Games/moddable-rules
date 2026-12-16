@@ -1486,7 +1486,7 @@
     "sectionType": "general",
     "section": "Fate Accelerated",
     "heading": "Data",
-    "content": "- approaches.json — The six approaches, each with its description - ladder.json — The ladder from Terrible −2 to Legendary +8 - example-characters.json — The four example characters: aspects, approach",
+    "content": "- approaches.json../../games/fate-accelerated/data/approaches.json — The six approaches, each with its description - ladder.json../../games/fate-accelerated/data/ladder.json — The ladder from Terrible",
     "anchor": "data"
   },
   {
@@ -1516,7 +1516,7 @@
     "sectionType": "general",
     "section": "Fate Condensed",
     "heading": "Data",
-    "content": "- skills.json — The 19 skills of the default list, each with its description - ladder.json — The adjective ladder from Horrifying −4 to Legendary +8",
+    "content": "- skills.json../../games/fate-condensed/data/skills.json — The 19 skills of the default list, each with its description - ladder.json../../games/fate-condensed/data/ladder.json — The adjective ladder ",
     "anchor": "data"
   },
   {
@@ -1616,7 +1616,7 @@
     "sectionType": "general",
     "section": "Forged in the Dark",
     "heading": "Data",
-    "content": "- actions.json — The twelve actions, each with its attribute, what it does and the SRD's examples - special-abilities.json — The SRD's sample special abilities for character and crew playbooks - crew-",
+    "content": "- actions.json../../games/forged-in-the-dark/data/actions.json — The twelve actions, each with its attribute, what it does and the SRD's examples - special-abilities.json../../games/forged-in-the-dark",
     "anchor": "data"
   },
   {
@@ -1626,7 +1626,7 @@
     "sectionType": "general",
     "section": "Forged in the Dark",
     "heading": "Oracles",
-    "content": "- roll-results.json — What each result means for action rolls by position, fortune, engagement, incarceration, crafting, acquire asset, long-term project and reduce heat rolls - entanglements.json — T",
+    "content": "- roll-results.json../../games/forged-in-the-dark/oracles/roll-results.json — What each result means for action rolls by position, fortune, engagement, incarceration, crafting, acquire asset, long-ter",
     "anchor": "oracles"
   },
   {
@@ -3268,6 +3268,36 @@
     "heading": "Attribution",
     "content": "Shogi. Modern rules are those of the Japan Shogi Association www.shogi.or.jp. Historical development and the large historical variants are documented in Murray, A History of Chess 1913, and at chessva",
     "anchor": "attribution"
+  },
+  {
+    "game": "srd-35",
+    "gameTitle": "System Reference Document 3.5",
+    "type": "section",
+    "sectionType": "general",
+    "section": "System Reference Document 3.5",
+    "heading": "System Reference Document 3.5",
+    "content": "The revised v.3.5 System Reference Document, released in 2003 under the Open Game License: the rules for characters, classes, races, skills, feats, equipment, combat, adventuring, magic, spells, magic",
+    "anchor": "system-reference-document-35"
+  },
+  {
+    "game": "srd-35",
+    "gameTitle": "System Reference Document 3.5",
+    "type": "section",
+    "sectionType": "overview",
+    "section": "System Reference Document 3.5",
+    "heading": "Rules",
+    "content": "Characters - The Basicsrules/the-basics/ - Racesrules/races/ - Classes Irules/classes-i/ - Classes IIrules/classes-ii/ - Skills Irules/skills-i/ - Skills IIrules/skills-ii/ - Featsrules/feats/ - Descr",
+    "anchor": "rules"
+  },
+  {
+    "game": "srd-35",
+    "gameTitle": "System Reference Document 3.5",
+    "type": "section",
+    "sectionType": "general",
+    "section": "System Reference Document 3.5",
+    "heading": "Data",
+    "content": "- spells.json../../games/srd-35/data/spells.json — 605 spells: school, level, components, casting time, range, target, duration, saving throw and spell resistance - feats.json../../games/srd-35/data/f",
+    "anchor": "data"
   },
   {
     "game": "standard-52",

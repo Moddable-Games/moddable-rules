@@ -105,18 +105,18 @@ Forged in the Dark is the name One Seven Design gives to the system reference do
 
 ### Data
 
-- `actions.json` — The twelve actions, each with its attribute, what it does and the SRD's examples
-- `special-abilities.json` — The SRD's sample special abilities for character and crew playbooks
-- `crew-upgrades.json` — General crew upgrades and the crew playbook's sample upgrades
-- `claims.json` — Sample crew claims and prison claims
-- `downtime-activities.json` — The six downtime activities
-- `entanglements.json` — Each entanglement, with the ways to be rid of it
-- `trauma-conditions.json` — The eight trauma conditions
-- `vices.json` — The seven vice types
+- [actions.json](../../games/forged-in-the-dark/data/actions.json) — The twelve actions, each with its attribute, what it does and the SRD's examples
+- [special-abilities.json](../../games/forged-in-the-dark/data/special-abilities.json) — The SRD's sample special abilities for character and crew playbooks
+- [crew-upgrades.json](../../games/forged-in-the-dark/data/crew-upgrades.json) — General crew upgrades and the crew playbook's sample upgrades
+- [claims.json](../../games/forged-in-the-dark/data/claims.json) — Sample crew claims and prison claims
+- [downtime-activities.json](../../games/forged-in-the-dark/data/downtime-activities.json) — The six downtime activities
+- [entanglements.json](../../games/forged-in-the-dark/data/entanglements.json) — Each entanglement, with the ways to be rid of it
+- [trauma-conditions.json](../../games/forged-in-the-dark/data/trauma-conditions.json) — The eight trauma conditions
+- [vices.json](../../games/forged-in-the-dark/data/vices.json) — The seven vice types
 
 ### Oracles
 
-- `roll-results.json` — What each result means for action rolls by position, fortune, engagement, incarceration, crafting, acquire asset, long-term project and reduce heat rolls
-- `entanglements.json` — The three entanglement tables, by heat
+- [roll-results.json](../../games/forged-in-the-dark/oracles/roll-results.json) — What each result means for action rolls by position, fortune, engagement, incarceration, crafting, acquire asset, long-term project and reduce heat rolls
+- [entanglements.json](../../games/forged-in-the-dark/oracles/entanglements.json) — The three entanglement tables, by heat
 
 </div>

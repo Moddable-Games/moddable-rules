@@ -66,8 +66,8 @@ Fate Accelerated Edition (FAE) is the shortest form of Evil Hat's Fate system. C
 
 ### Data
 
-- `approaches.json` — The six approaches, each with its description
-- `ladder.json` — The ladder from Terrible (−2) to Legendary (+8)
-- `example-characters.json` — The four example characters: aspects, approach ratings, stunts, stress and refresh
+- [approaches.json](../../games/fate-accelerated/data/approaches.json) — The six approaches, each with its description
+- [ladder.json](../../games/fate-accelerated/data/ladder.json) — The ladder from Terrible (−2) to Legendary (+8)
+- [example-characters.json](../../games/fate-accelerated/data/example-characters.json) — The four example characters: aspects, approach ratings, stunts, stress and refresh
 
 </div>

@@ -1486,7 +1486,7 @@
     "sectionType": "general",
     "section": "Fate Accelerated",
     "heading": "Data",
-    "content": "- approaches.json — The six approaches, each with its description - ladder.json — The ladder from Terrible −2 to Legendary +8 - example-characters.json — The four example characters: aspects, approach ratings, stunts, stress and refresh",
+    "content": "- approaches.json../../games/fate-accelerated/data/approaches.json — The six approaches, each with its description - ladder.json../../games/fate-accelerated/data/ladder.json — The ladder from Terrible −2 to Legendary +8 - example-characters.json../../games/fate-accelerated/data/example-characters.json — The four example characters: aspects, approach ratings, stunts, stress and refresh",
     "anchor": "data"
   },
   {
@@ -1516,7 +1516,7 @@
     "sectionType": "general",
     "section": "Fate Condensed",
     "heading": "Data",
-    "content": "- skills.json — The 19 skills of the default list, each with its description - ladder.json — The adjective ladder from Horrifying −4 to Legendary +8",
+    "content": "- skills.json../../games/fate-condensed/data/skills.json — The 19 skills of the default list, each with its description - ladder.json../../games/fate-condensed/data/ladder.json — The adjective ladder from Horrifying −4 to Legendary +8",
     "anchor": "data"
   },
   {
@@ -1616,7 +1616,7 @@
     "sectionType": "general",
     "section": "Forged in the Dark",
     "heading": "Data",
-    "content": "- actions.json — The twelve actions, each with its attribute, what it does and the SRD's examples - special-abilities.json — The SRD's sample special abilities for character and crew playbooks - crew-upgrades.json — General crew upgrades and the crew playbook's sample upgrades - claims.json — Sample crew claims and prison claims - downtime-activities.json — The six downtime activities - entanglements.json — Each entanglement, with the ways to be rid of it - trauma-conditions.json — The eight trauma conditions - vices.json — The seven vice types",
+    "content": "- actions.json../../games/forged-in-the-dark/data/actions.json — The twelve actions, each with its attribute, what it does and the SRD's examples - special-abilities.json../../games/forged-in-the-dark/data/special-abilities.json — The SRD's sample special abilities for character and crew playbooks - crew-upgrades.json../../games/forged-in-the-dark/data/crew-upgrades.json — General crew upgrades and the crew playbook's sample upgrades - claims.json../../games/forged-in-the-dark/data/claims.json — Sample crew claims and prison claims - downtime-activities.json../../games/forged-in-the-dark/data/downtime-activities.json — The six downtime activities - entanglements.json../../games/forged-in-the-dark/data/entanglements.json — Each entanglement, with the ways to be rid of it - trauma-conditions.json../../games/forged-in-the-dark/data/trauma-conditions.json — The eight trauma conditions - vices.json../../games/forged-in-the-dark/data/vices.json — The seven vice types",
     "anchor": "data"
   },
   {
@@ -1626,7 +1626,7 @@
     "sectionType": "general",
     "section": "Forged in the Dark",
     "heading": "Oracles",
-    "content": "- roll-results.json — What each result means for action rolls by position, fortune, engagement, incarceration, crafting, acquire asset, long-term project and reduce heat rolls - entanglements.json — The three entanglement tables, by heat",
+    "content": "- roll-results.json../../games/forged-in-the-dark/oracles/roll-results.json — What each result means for action rolls by position, fortune, engagement, incarceration, crafting, acquire asset, long-term project and reduce heat rolls - entanglements.json../../games/forged-in-the-dark/oracles/entanglements.json — The three entanglement tables, by heat",
     "anchor": "oracles"
   },
   {
@@ -3268,6 +3268,36 @@
     "heading": "Attribution",
     "content": "Shogi. Modern rules are those of the Japan Shogi Association www.shogi.or.jp. Historical development and the large historical variants are documented in Murray, A History of Chess 1913, and at chessvariants.com and pychess.org. Public domain.",
     "anchor": "attribution"
+  },
+  {
+    "game": "srd-35",
+    "gameTitle": "System Reference Document 3.5",
+    "type": "section",
+    "sectionType": "general",
+    "section": "System Reference Document 3.5",
+    "heading": "System Reference Document 3.5",
+    "content": "The revised v.3.5 System Reference Document, released in 2003 under the Open Game License: the rules for characters, classes, races, skills, feats, equipment, combat, adventuring, magic, spells, magic items and monsters, with the rules for psionics, epic levels and divine ranks. It is the open rules base that Pathfinder and many other games were built on. Licence: Open Game License 1.0a. Everything on this hub is Open Game Content under the OGL, not the CC BY-SA licence of Moddable.Games' own rules, except the Product Identity the SRD itself declares. The SRD's legal page, its Product Identity declaration and the full licence with its Section 15 notice are on Legal Informationrules/legal-information/. Attribution: System Reference Document Copyright 2000-2003, Wizards of the Coast, Inc.; Authors Jonathan Tweet, Monte Cook, Skip Williams, Rich Baker, Andy Collins, David Noonan, Rich Redman, Bruce R. Cordell, John D. Rateliff, Thomas Reid, James Wyatt, based on original material by E. Gary Gygax and Dave Arneson. Source: the SRD's 86 RTF files, transcribed 2026-12-16. The original download page no longer exists; the files were taken from copies kept in three unrelated public repositories, byte-identical to one another. Headings the files set in capitals read here in title case, and lines the files mark with a typed bullet are lists. Three places where the text names Product Identity are reworded: one creature's environment reads \"A chaotic-aligned plane\" the SRD's own wording elsewhere in place of a named plane, and two references to page numbers in other books are replaced with the name of the rule they point to.",
+    "anchor": "system-reference-document-35"
+  },
+  {
+    "game": "srd-35",
+    "gameTitle": "System Reference Document 3.5",
+    "type": "section",
+    "sectionType": "overview",
+    "section": "System Reference Document 3.5",
+    "heading": "Rules",
+    "content": "Characters - The Basicsrules/the-basics/ - Racesrules/races/ - Classes Irules/classes-i/ - Classes IIrules/classes-ii/ - Skills Irules/skills-i/ - Skills IIrules/skills-ii/ - Featsrules/feats/ - Descriptionrules/description/ - Equipmentrules/equipment/ - Special Materialsrules/special-materials/ - NPC Classesrules/npc-classes/ - Prestige Classesrules/prestige-classes/ Playing the Game - Combat Irules/combat-i/ - Combat IIrules/combat-ii/ - Carrying and Explorationrules/carrying-and-exploration/ - Special Abilities and Conditionsrules/abilities-and-conditions/ - Wilderness and Environmentrules/wilderness-and-environment/ - Trapsrules/traps/ - Planesrules/planes/ - Treasurerules/treasure/ Magic - Magic Overviewrules/magic-overview/ - Spell Lists Irules/spell-list-i/ - Spell Lists IIrules/spell-list-ii/ - Spells A–Brules/spells-a-b/ - Spells Crules/spells-c/ - Spells D–Erules/spells-d-e/ - Spells F–Grules/spells-f-g/ - Spells H–Lrules/spells-h-l/ - Spells M–Orules/spells-m-o/ - Spells P–Rrules/spells-p-r/ - Spells Srules/spells-s/ - Spells T–Zrules/spells-t-z/ Magic Items - Magic Items I: Basics and Creationrules/magic-items-i/ - Magic Items II: Armor and Weaponsrules/magic-items-ii/ - Magic Items III: Potions, Rings and Rodsrules/magic-items-iii/ - Magic Items IV: Scrolls, Staffs and Wandsrules/magic-items-iv/ - Magic Items V: Wondrous Itemsrules/magic-items-v/ - Magic Items VI: Intelligent, Cursed and Artifactsrules/magic-items-vi/ Monsters - Monsters: Introduction and Arules/monsters-intro-a/ - Monsters B–Crules/monsters-b-c/ - Monsters D–Derules/monsters-d-de/ - Monsters Di–Dorules/monsters-di-do/ - Monsters Dr–Dwrules/monsters-dr-dw/ - Monsters E–Frules/monsters-e-f/ - Monsters Grules/monsters-g/ - Monsters H–Irules/monsters-h-i/ - Monsters K–Lrules/monsters-k-l/ - Monsters M–Nrules/monsters-m-n/ - Monsters O–Rrules/monsters-o-r/ - Monsters Srules/monsters-s/ - Monsters T–Zrules/monsters-t-z/ - Animalsrules/monsters-animals/ - Verminrules/monsters-vermin/ - Types, Subtypes and Special Abilitiesrules/types-subtypes-abilities/ - Improving Monstersrules/improving-monsters/ - Monster Featsrules/monster-feats/ - Monsters as Racesrules/monsters-as-races/ Psionics - Psionic Racesrules/psionic-races/ - Psionic Classesrules/psionic-classes/ - Psionic Skillsrules/psionic-skills/ - Psionic Featsrules/psionic-feats/ - Psionic Powers Overviewrules/psionic-powers-overview/ - Psionic Power Listsrules/psionic-power-list/ - Psionic Powers A–Crules/psionic-powers-a-c/ - Psionic Powers D–Frules/psionic-powers-d-f/ - Psionic Powers G–Prules/psionic-powers-g-p/ - Psionic Powers Q–Wrules/psionic-powers-q-w/ - Psionic Itemsrules/psionic-items/ - Psionic Monstersrules/psionic-monsters/ - Psionic Spellsrules/psionic-spells/ Epic - Epic Level Basicsrules/epic-level-basics/ - Epic Classesrules/epic-classes/ - Epic Prestige Classesrules/epic-prestige-classes/ - Epic Skillsrules/epic-skills/ - Epic Featsrules/epic-feats/ - Epic Spellsrules/epic-spells/ - Epic Magic Items Irules/epic-magic-items-i/ - Epic Magic Items IIrules/epic-magic-items-ii/ - Epic Monsters A–Erules/epic-monsters-a-e/ - Epic Monsters G–Wrules/epic-monsters-g-w/ - Epic Obstaclesrules/epic-obstacles/ Divine - Divine Ranks and Powersrules/divine-ranks-and-powers/ - Divine Abilities and Featsrules/divine-abilities-and-feats/ - Divine Domains and Spellsrules/divine-domains-and-spells/ - Divine Minionsrules/divine-minions/ Legal - Legal Informationrules/legal-information/",
+    "anchor": "rules"
+  },
+  {
+    "game": "srd-35",
+    "gameTitle": "System Reference Document 3.5",
+    "type": "section",
+    "sectionType": "general",
+    "section": "System Reference Document 3.5",
+    "heading": "Data",
+    "content": "- spells.json../../games/srd-35/data/spells.json — 605 spells: school, level, components, casting time, range, target, duration, saving throw and spell resistance - feats.json../../games/srd-35/data/feats.json — 387 feats general, item creation, metamagic, psionic, epic, divine and monster: types, prerequisites, benefit, normal and special - monsters.json../../games/srd-35/data/monsters.json — 534 stat blocks, one per column of the source's tables, with every labelled line - psionic-powers.json../../games/srd-35/data/psionic-powers.json — 286 psionic powers: discipline, level, display, manifesting time, range, duration and power points - conditions.json../../games/srd-35/data/conditions.json — The 37 conditions, from ability damaged to unconscious",
+    "anchor": "data"
   },
   {
     "game": "standard-52",

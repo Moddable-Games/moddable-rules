@@ -1,0 +1,120 @@
+{
+  "label": "SRD 3.5",
+  "version": "2",
+  "dataPath": "games/srd-35/data/",
+  "rulesUrl": "srd-35/",
+  "categories": [
+    {
+      "id": "spells",
+      "label": "Spells",
+      "file": "spells.json",
+      "color": "#8e44ad",
+      "dataType": "entity",
+      "arrayKey": "spells",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "school",
+        "level",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "school",
+          "level"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "feats",
+      "label": "Feats",
+      "file": "feats.json",
+      "color": "#2980b9",
+      "dataType": "entity",
+      "arrayKey": "feats",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "benefit",
+        "prerequisites"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "prerequisites"
+        ],
+        "description": "benefit"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "monsters",
+      "label": "Monsters",
+      "file": "monsters.json",
+      "color": "#c0392b",
+      "dataType": "entity",
+      "arrayKey": "monsters",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "type",
+        "environment"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "type",
+          "challenge_rating"
+        ],
+        "description": "special_attacks"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "psionic-powers",
+      "label": "Psionic Powers",
+      "file": "psionic-powers.json",
+      "color": "#16a085",
+      "dataType": "entity",
+      "arrayKey": "powers",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "discipline",
+        "level",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "discipline",
+          "level"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "conditions",
+      "label": "Conditions",
+      "file": "conditions.json",
+      "color": "#7f8c8d",
+      "dataType": "entity",
+      "arrayKey": "conditions",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    }
+  ]
+}

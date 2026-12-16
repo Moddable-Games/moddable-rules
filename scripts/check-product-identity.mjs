@@ -14,6 +14,13 @@
  * Every markdown file under content/ and every JSON file under data/ is scanned
  * for each term as a whole word. Any hit fails the run.
  *
+ * The licence itself must name some of these terms: Section 6 requires the
+ * copyright notice word for word, and a publisher's legal page lists its own
+ * Product Identity. An optional "exempt" block says where:
+ *   "exempt": { "files": ["content/rules/legal-information.md"],
+ *               "lines": ["text of the required notice"] }
+ * A listed file is not scanned; a line containing a listed text is skipped.
+ *
  * Run: node scripts/check-product-identity.mjs
  */
 
@@ -45,17 +52,20 @@ for (const slug of fs.readdirSync(gamesDir)) {
   if (!fs.existsSync(listFile)) continue
   hubsChecked++
 
-  const { terms } = JSON.parse(fs.readFileSync(listFile, 'utf8'))
+  const { terms, exempt = {} } = JSON.parse(fs.readFileSync(listFile, 'utf8'))
+  const exemptFiles = new Set((exempt.files || []).map(file => path.join(gamesDir, slug, file)))
+  const exemptLines = exempt.lines || []
   const pattern = new RegExp(`\\b(${terms.map(escapeRegex).join('|')})\\b`, 'g')
 
   const files = [
     ...filesUnder(path.join(gamesDir, slug, 'content'), '.md'),
     ...filesUnder(path.join(gamesDir, slug, 'data'), '.json'),
-  ]
+  ].filter(file => !exemptFiles.has(file))
 
   for (const file of files) {
     const lines = fs.readFileSync(file, 'utf8').split('\n')
     lines.forEach((line, index) => {
+      if (exemptLines.some(text => line.includes(text))) return
       const hits = [...new Set([...line.matchAll(pattern)].map(match => match[1]))]
       if (hits.length === 0) return
       failures++

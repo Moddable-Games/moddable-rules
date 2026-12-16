@@ -64,7 +64,7 @@ Fate Condensed is Evil Hat's compact edition of the Fate Core System (2020): the
 
 ### Data
 
-- `skills.json` — The 19 skills of the default list, each with its description
-- `ladder.json` — The adjective ladder from Horrifying (−4) to Legendary (+8)
+- [skills.json](../../games/fate-condensed/data/skills.json) — The 19 skills of the default list, each with its description
+- [ladder.json](../../games/fate-condensed/data/ladder.json) — The adjective ladder from Horrifying (−4) to Legendary (+8)
 
 </div>

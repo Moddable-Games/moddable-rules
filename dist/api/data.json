@@ -6003,6 +6003,38 @@
         ]
       }
     },
+    "srd-35": {
+      "title": "System Reference Document 3.5",
+      "type": "rpg",
+      "hub_type": null,
+      "players": "3-7",
+      "status": "live",
+      "mechanics": [
+        "character-building",
+        "dice-rolling",
+        "class-system",
+        "skill-checks",
+        "combat"
+      ],
+      "complexity": "complex",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 0,
+        "topologies": []
+      },
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "content": {
+          "source": "data/",
+          "schema": {
+            "type": "category-list"
+          }
+        }
+      }
+    },
     "standard-52": {
       "title": "Standard 52-Card Deck",
       "type": "component",
@@ -6685,7 +6717,7 @@
     }
   },
   "stats": {
-    "totalFamilies": 49,
+    "totalFamilies": 50,
     "totalVariants": 296,
     "totalPlayable": 282,
     "totalDiagrams": 346,
@@ -6694,7 +6726,7 @@
       "graph": 15,
       "track": 14,
       "tableau": 40,
-      "rpg": 23,
+      "rpg": 24,
       "grid": 236,
       "hexagonal-trisection": 2,
       "pit": 8,
@@ -6705,7 +6737,7 @@
       "hub": 2,
       "classic": 19,
       "component": 6,
-      "rpg": 13,
+      "rpg": 14,
       "platform": 1,
       "mod": 4,
       "game": 1

@@ -2,12 +2,12 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (49 games)",
+      "description": "Game catalogue (50 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (49 families, 296 variants)",
+      "description": "Global enriched data (50 families, 296 variants)",
       "type": "json"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "path": "/api/entities.json",
-      "description": "All RPG entities (10 games)",
+      "description": "All RPG entities (11 games)",
       "type": "json"
     },
     {
@@ -931,6 +931,31 @@
       "type": "directory"
     },
     {
+      "path": "/api/rules/srd-35/data.json",
+      "description": "System Reference Document 3.5 enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/srd-35/data/",
+      "description": "System Reference Document 3.5 data files (5)",
+      "type": "directory"
+    },
+    {
+      "path": "/api/rules/srd-35/meta.json",
+      "description": "System Reference Document 3.5 metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/srd-35/pages/",
+      "description": "System Reference Document 3.5 sub-pages (86)",
+      "type": "directory"
+    },
+    {
+      "path": "/api/rules/srd-35/rulebook.md",
+      "description": "System Reference Document 3.5 hub rulebook",
+      "type": "markdown"
+    },
+    {
       "path": "/api/rules/standard-52/data.json",
       "description": "Standard 52-Card Deck enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1103,28 +1128,28 @@
   ],
   "generated": "2026-12-16",
   "stats": {
-    "totalGames": 49,
+    "totalGames": 50,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 537,
+    "totalPages": 623,
     "totalOracleTables": 693,
-    "totalDataFiles": 78,
+    "totalDataFiles": 83,
     "byType": {
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "rpg": 13,
+      "rpg": 14,
       "component": 6,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 44,
+      "live": 45,
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 12467
+    "totalEntities": 14316
   },
   "deprecations": [
     {

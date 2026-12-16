@@ -1,15 +1,15 @@
 {
   "generated": "2026-12-16",
-  "total": 362,
+  "total": 363,
   "rendered": 346,
-  "missing": 16,
-  "families": 50,
+  "missing": 17,
+  "families": 51,
   "topologies": {
     "hex": 23,
     "graph": 15,
     "track": 14,
     "tableau": 40,
-    "rpg": 23,
+    "rpg": 24,
     "grid": 236,
     "hexagonal-trisection": 2,
     "pit": 8,
@@ -4438,6 +4438,17 @@
       "topology": "rpg",
       "svg": null,
       "rulesUrl": "pathfinder-1e/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
+      "family": "srd-35",
+      "familyTitle": "System Reference Document 3.5",
+      "variant": "reference",
+      "variantTitle": "System Reference Document 3.5",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "srd-35/index.html",
       "status": "generator",
       "reason": "rpg-provider"
     },
