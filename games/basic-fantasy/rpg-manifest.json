@@ -139,5 +139,183 @@
       },
       "linkPath": "field-guide/{page}/#{anchor}"
     }
-  ]
+  ],
+  "chargen": {
+    "title": "Adventurer",
+    "layout": "portrait",
+    "theme": {
+      "accent": "#8b5e3c",
+      "background": "#faf6f0",
+      "borderStyle": "ornate"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "class",
+            "label": "Class",
+            "gen": "classes"
+          },
+          {
+            "id": "race",
+            "label": "Race",
+            "gen": "races"
+          },
+          {
+            "id": "level",
+            "label": "Level",
+            "default": "1",
+            "inputType": "number",
+            "min": 1,
+            "max": 20
+          },
+          {
+            "id": "xp",
+            "label": "Experience Points",
+            "default": "0"
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "layout": "row",
+        "stats": [
+          {
+            "label": "STR",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          },
+          {
+            "label": "INT",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          },
+          {
+            "label": "WIS",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          },
+          {
+            "label": "DEX",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          },
+          {
+            "label": "CON",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          },
+          {
+            "label": "CHA",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Combat",
+        "columns": [
+          "Hit Points",
+          "Current Hit Points",
+          "Armor Class",
+          "Attack Bonus"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Saving Throws",
+        "columns": [
+          "Death Ray or Poison",
+          "Magic Wands",
+          "Paralysis or Petrify",
+          "Dragon Breath",
+          "Spells"
+        ]
+      },
+      {
+        "type": "inventory",
+        "label": "Equipment",
+        "model": "slots",
+        "slots": 10,
+        "columns": [
+          "Item",
+          "Weight"
+        ],
+        "gen": "equipment"
+      },
+      {
+        "type": "list",
+        "label": "Money",
+        "columns": [
+          "pp",
+          "gp",
+          "ep",
+          "sp",
+          "cp"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Spells",
+        "count": 5,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Languages",
+        "count": 2,
+        "style": "lined"
+      },
+      {
+        "type": "notes",
+        "label": "Notes",
+        "lines": 3
+      }
+    ],
+    "tables": {
+      "names": {
+        "source": "../_shared/names.json",
+        "arrayKey": "tables[0].entries",
+        "pickMethod": "random"
+      },
+      "classes": {
+        "inline": [
+          "Cleric",
+          "Fighter",
+          "Magic-User",
+          "Thief"
+        ],
+        "pickMethod": "random"
+      },
+      "races": {
+        "inline": [
+          "Dwarf",
+          "Elf",
+          "Halfling",
+          "Human"
+        ],
+        "pickMethod": "random"
+      },
+      "equipment": {
+        "source": "data/equipment.json",
+        "arrayKey": "equipment",
+        "displayField": "name",
+        "pickMethod": "random"
+      }
+    }
+  }
 }

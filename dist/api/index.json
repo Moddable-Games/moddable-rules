@@ -12,7 +12,7 @@
     },
     {
       "path": "/api/diagrams.json",
-      "description": "Board diagram manifest (346 rendered)",
+      "description": "Board diagram manifest (352 rendered)",
       "type": "json"
     },
     {
@@ -106,7 +106,7 @@
     },
     {
       "path": "/api/rules/basic-fantasy/pages/",
-      "description": "Basic Fantasy Role-Playing Game sub-pages (78)",
+      "description": "Basic Fantasy Role-Playing Game sub-pages (79)",
       "type": "directory",
       "listing": "/api/rules/basic-fantasy/pages/index.json"
     },
@@ -249,7 +249,7 @@
     },
     {
       "path": "/api/rules/d100-fantasy/pages/",
-      "description": "D100 Fantasy System Resource Document sub-pages (70)",
+      "description": "D100 Fantasy System Resource Document sub-pages (71)",
       "type": "directory",
       "listing": "/api/rules/d100-fantasy/pages/index.json"
     },
@@ -461,7 +461,7 @@
     },
     {
       "path": "/api/rules/fate-accelerated/pages/",
-      "description": "Fate Accelerated sub-pages (11)",
+      "description": "Fate Accelerated sub-pages (12)",
       "type": "directory",
       "listing": "/api/rules/fate-accelerated/pages/index.json"
     },
@@ -488,7 +488,7 @@
     },
     {
       "path": "/api/rules/fate-condensed/pages/",
-      "description": "Fate Condensed sub-pages (9)",
+      "description": "Fate Condensed sub-pages (10)",
       "type": "directory",
       "listing": "/api/rules/fate-condensed/pages/index.json"
     },
@@ -568,7 +568,7 @@
     },
     {
       "path": "/api/rules/forged-in-the-dark/pages/",
-      "description": "Forged in the Dark sub-pages (33)",
+      "description": "Forged in the Dark sub-pages (34)",
       "type": "directory",
       "listing": "/api/rules/forged-in-the-dark/pages/index.json"
     },
@@ -1053,7 +1053,7 @@
     },
     {
       "path": "/api/rules/srd-35/pages/",
-      "description": "3.5 System Reference Document sub-pages (86)",
+      "description": "3.5 System Reference Document sub-pages (87)",
       "type": "directory",
       "listing": "/api/rules/srd-35/pages/index.json"
     },
@@ -1245,7 +1245,7 @@
     "totalGames": 52,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 771,
+    "totalPages": 777,
     "totalOracleTables": 693,
     "totalDataFiles": 96,
     "byType": {
@@ -1263,7 +1263,7 @@
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 15709
+    "totalEntities": 15710
   },
   "deprecations": [
     {

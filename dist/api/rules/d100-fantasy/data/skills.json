@@ -24,8 +24,15 @@
       "anchor": "craft-int10"
     },
     {
-      "name": "Culture (Own) /Culture (Other) (INT)",
+      "name": "Culture (Own)",
       "base": "INT+10",
+      "description": "Each Culture skill provides information about the prevailing worldview of that group of people (or creatures), which includes history, politics, weather cycles, geography, superstitions, and popular mythology.",
+      "page": "skill-descriptions",
+      "anchor": "culture-own-int10-culture-other-int"
+    },
+    {
+      "name": "Culture (Other)",
+      "base": "INT",
       "description": "Each Culture skill provides information about the prevailing worldview of that group of people (or creatures), which includes history, politics, weather cycles, geography, superstitions, and popular mythology.",
       "page": "skill-descriptions",
       "anchor": "culture-own-int10-culture-other-int"
@@ -45,8 +52,15 @@
       "anchor": "influence-cha10"
     },
     {
-      "name": "Language (Own) /Language (Other) (INT)",
+      "name": "Language (Own)",
       "base": "INT+50",
+      "description": "The Language skill is several separate skills grouped under a single heading. Language (Gatanese), Language (Dark Lander) and Language (Goblinoid), for example, are all individual skills.",
+      "page": "skill-descriptions",
+      "anchor": "language-own-int50-language-other-int"
+    },
+    {
+      "name": "Language (Other)",
+      "base": "INT",
       "description": "The Language skill is several separate skills grouped under a single heading. Language (Gatanese), Language (Dark Lander) and Language (Goblinoid), for example, are all individual skills.",
       "page": "skill-descriptions",
       "anchor": "language-own-int50-language-other-int"
@@ -73,8 +87,8 @@
       "anchor": "sailing-dexint"
     },
     {
-      "name": "Sorcery Casting (INT)",
-      "base": "",
+      "name": "Sorcery Casting",
+      "base": "INT",
       "description": "This skill covers the successful casting of Sorcery spells which the caster knows, and also the ability to manipulate the effects, range and duration of those spells. This skill also allows the use of magic items with stored spells (commonly called Matrices) and scrolls with Sorcery spells written on them. It can also be used to represent the character’s knowledge of Sorcery and its works. See the Sorcery Chapter for details.",
       "page": "skill-descriptions",
       "anchor": "sorcery-casting-int"

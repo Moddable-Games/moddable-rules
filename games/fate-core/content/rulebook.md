@@ -1,6 +1,6 @@
 ---
 title: "Fate Core"
-version: "0.1.1"
+version: "0.1.2"
 slug: "fate-core"
 players: "3-5"
 duration: "varies"

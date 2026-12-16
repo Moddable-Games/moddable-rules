@@ -27,9 +27,20 @@
   "variants": [],
   "games": [],
   "diagrams": {
-    "total": 1,
-    "rendered": 0,
+    "total": 2,
+    "rendered": 1,
     "entries": [
+      {
+        "family": "basic-fantasy",
+        "familyTitle": "Basic Fantasy Role-Playing Game",
+        "variant": "character-sheet",
+        "variantTitle": "Character Sheet",
+        "topology": "rpg",
+        "svg": "games/basic-fantasy/diagrams/svg/basic-fantasy-character-sheet.svg",
+        "rulesUrl": "basic-fantasy/rules/character-sheet/index.html",
+        "status": "rendered",
+        "reason": "rpg-chargen"
+      },
       {
         "family": "basic-fantasy",
         "familyTitle": "Basic Fantasy Role-Playing Game",
@@ -46,7 +57,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 0,
+    "withDiagram": 1,
     "topologies": []
   }
 }

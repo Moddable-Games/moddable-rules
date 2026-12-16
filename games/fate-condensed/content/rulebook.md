@@ -1,6 +1,6 @@
 ---
 title: "Fate Condensed"
-version: "0.1.1"
+version: "0.1.2"
 slug: "fate-condensed"
 players: "3-5"
 duration: "varies"
@@ -52,6 +52,7 @@ Fate Condensed is Evil Hat's compact edition of the Fate Core System (2020): the
 
 - [Introduction](rules/introduction/) — What you need to play, and changes from Fate Core for veterans
 - [Getting Started](rules/getting-started/) — Defining the setting and creating characters: aspects, the adjective ladder, the skill list, refresh, stunts, stress and consequences
+- [Character Sheet](rules/character-sheet/) — Blank character sheet (printable) with interactive generator
 - [Taking Action, Rolling the Dice](rules/taking-action-rolling-the-dice/) — Difficulty and opposition, invoking aspects and using stunts, the four outcomes and four actions, and everything about aspects
 - [Challenges, Conflicts, and Contests](rules/challenges-conflicts-and-contests/) — Zones, situation aspects and turn order, teamwork, challenges, contests, conflicts, taking harm and recovering
 - [Advancement](rules/advancement/) — Milestones, breakthroughs, sessions and arcs

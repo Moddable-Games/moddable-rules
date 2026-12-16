@@ -8,7 +8,7 @@
   "type": "rpg",
   "status": "live",
   "updated": "2026-12-16",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mechanics": [
     "dice",
     "narrative",
@@ -56,6 +56,11 @@
       "section": "rules",
       "slug": "character-playbook",
       "title": "Character Playbook"
+    },
+    {
+      "section": "rules",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
     },
     {
       "section": "rules",

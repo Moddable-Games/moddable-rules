@@ -207,6 +207,10 @@ def book_pages(book, folder):
     return pages, order
 
 
+# Pages of the hub that no book produces, kept when a book's folder is rewritten
+HAND_WRITTEN = {"character-sheet.md"}
+
+
 def main():
     folder = Path(sys.argv[1])
     sources, all_pages = {"files": {}, "books": {}}, {}
@@ -215,7 +219,8 @@ def main():
         out = HUB / "content" / book["folder"]
         if out.exists():
             for old in out.glob("*.md"):
-                old.unlink()
+                if old.name not in HAND_WRITTEN:
+                    old.unlink()
         out.mkdir(parents=True, exist_ok=True)
         print(f"{book['file']} -> content/{book['folder']}/")
         for slug, doc in pages.items():

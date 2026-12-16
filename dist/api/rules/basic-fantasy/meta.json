@@ -8,7 +8,7 @@
   "type": "rpg",
   "status": "live",
   "updated": "2026-12-16",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "mechanics": [
     "dice",
     "combat",
@@ -202,6 +202,11 @@
       "section": "rules",
       "slug": "character-races",
       "title": "Character Races"
+    },
+    {
+      "section": "rules",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
     },
     {
       "section": "rules",

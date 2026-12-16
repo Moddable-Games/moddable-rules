@@ -116,5 +116,272 @@
       },
       "linkPath": "rules/{page}/#{anchor}"
     }
-  ]
+  ],
+  "chargen": {
+    "title": "Character",
+    "layout": "portrait",
+    "theme": {
+      "accent": "#9b1b30",
+      "background": "#faf6f0",
+      "borderStyle": "ornate"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Character Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "class",
+            "label": "Class"
+          },
+          {
+            "id": "level",
+            "label": "Level",
+            "default": "1",
+            "inputType": "number",
+            "min": 1,
+            "max": 20
+          },
+          {
+            "id": "race",
+            "label": "Race"
+          },
+          {
+            "id": "alignment",
+            "label": "Alignment"
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "layout": "row",
+        "stats": [
+          {
+            "label": "STR",
+            "modifier": true
+          },
+          {
+            "label": "DEX",
+            "modifier": true
+          },
+          {
+            "label": "CON",
+            "modifier": true
+          },
+          {
+            "label": "INT",
+            "modifier": true
+          },
+          {
+            "label": "WIS",
+            "modifier": true
+          },
+          {
+            "label": "CHA",
+            "modifier": true
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Defence",
+        "columns": [
+          "Hit Points",
+          "Armor Class",
+          "Touch",
+          "Flat-Footed"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Saving Throws",
+        "columns": [
+          "Fortitude",
+          "Reflex",
+          "Will",
+          "Initiative"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Attack",
+        "columns": [
+          "Base Attack Bonus",
+          "Grapple",
+          "Speed"
+        ]
+      },
+      {
+        "type": "skills",
+        "label": "Skills",
+        "model": "ranks",
+        "skills": [
+          {
+            "name": "Appraise (Int)"
+          },
+          {
+            "name": "Balance (Dex)"
+          },
+          {
+            "name": "Bluff (Cha)"
+          },
+          {
+            "name": "Climb (Str)"
+          },
+          {
+            "name": "Concentration (Con)"
+          },
+          {
+            "name": "Craft (Int)"
+          },
+          {
+            "name": "Decipher Script (Int)"
+          },
+          {
+            "name": "Diplomacy (Cha)"
+          },
+          {
+            "name": "Disable Device (Int)"
+          },
+          {
+            "name": "Disguise (Cha)"
+          },
+          {
+            "name": "Escape Artist (Dex)"
+          },
+          {
+            "name": "Forgery (Int)"
+          },
+          {
+            "name": "Gather Information (Cha)"
+          },
+          {
+            "name": "Handle Animal (Cha)"
+          },
+          {
+            "name": "Heal (Wis)"
+          },
+          {
+            "name": "Hide (Dex)"
+          },
+          {
+            "name": "Intimidate (Cha)"
+          },
+          {
+            "name": "Jump (Str)"
+          },
+          {
+            "name": "Knowledge (Int)"
+          },
+          {
+            "name": "Listen (Wis)"
+          },
+          {
+            "name": "Move Silently (Dex)"
+          },
+          {
+            "name": "Open Lock (Dex)"
+          },
+          {
+            "name": "Perform (Cha)"
+          },
+          {
+            "name": "Profession (Wis)"
+          },
+          {
+            "name": "Ride (Dex)"
+          },
+          {
+            "name": "Search (Int)"
+          },
+          {
+            "name": "Sense Motive (Wis)"
+          },
+          {
+            "name": "Sleight of Hand (Dex)"
+          },
+          {
+            "name": "Speak Language (None)"
+          },
+          {
+            "name": "Spellcraft (Int)"
+          },
+          {
+            "name": "Spot (Wis)"
+          },
+          {
+            "name": "Survival (Wis)"
+          },
+          {
+            "name": "Swim (Str)"
+          },
+          {
+            "name": "Tumble (Dex)"
+          },
+          {
+            "name": "Use Magic Device (Cha)"
+          },
+          {
+            "name": "Use Rope (Dex)"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Feats",
+        "count": 6,
+        "style": "lined",
+        "gen": "feats"
+      },
+      {
+        "type": "list",
+        "label": "Spells",
+        "count": 6,
+        "style": "lined"
+      },
+      {
+        "type": "inventory",
+        "label": "Equipment",
+        "model": "slots",
+        "slots": 12,
+        "columns": [
+          "Item",
+          "Weight"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Money",
+        "columns": [
+          "pp",
+          "gp",
+          "sp",
+          "cp"
+        ]
+      },
+      {
+        "type": "notes",
+        "label": "Notes",
+        "lines": 4
+      }
+    ],
+    "tables": {
+      "names": {
+        "source": "../_shared/names.json",
+        "arrayKey": "tables[0].entries",
+        "pickMethod": "random"
+      },
+      "feats": {
+        "source": "data/feats.json",
+        "arrayKey": "feats",
+        "displayField": "name",
+        "pickMethod": "random"
+      }
+    }
+  }
 }

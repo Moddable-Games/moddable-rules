@@ -2,7 +2,7 @@
 title: "Basic Fantasy Role-Playing Game"
 short_title: "Basic Fantasy RPG"
 display_title: "Basic Fantasy<br>Role-Playing Game"
-version: "0.2.0"
+version: "0.2.1"
 slug: "basic-fantasy"
 players: "2–8"
 duration: "varies"
@@ -53,6 +53,7 @@ The Basic Fantasy Role-Playing Game is Chris Gonnerman's rules-light game in the
 
 - [Part 1: Introduction](rules/part-1-introduction/) — What is This?, What is a Role-Playing Game?, What Do I Need to Play?, Using the Dice
 - [Part 2: Player Characters](rules/part-2-player-characters/) — How to Create a Player Character, Character Abilities, Hit Points and Hit Dice, Languages
+- [Character Sheet](rules/character-sheet/) — Blank character sheet (printable) with interactive generator
 - [Character Races](rules/character-races/) — Dwarves, Elves, Halflings, Humans, Combination Classes
 - [Character Classes](rules/character-classes/) — Cleric, Fighter, Magic-User, Thief, Thief Abilities
 - [Cost of Weapons and Equipment](rules/cost-of-weapons-and-equipment/) — Money, Equipment, Weapons, Weapon Size, Missile Weapon Ranges, Armor and Shields, Beasts of Burden

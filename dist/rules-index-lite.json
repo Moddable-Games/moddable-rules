@@ -666,7 +666,7 @@
     "sectionType": "general",
     "section": "D100 Fantasy System Resource Document",
     "heading": "Characters",
-    "content": "- Character Generationcharacters/character-generation/ — Character Concept, Characteristics, Attributes, Skills, Magic, Equipment, Finishing Off the Character - Non-Human Adventurers Optionalcharacter",
+    "content": "- Character Generationcharacters/character-generation/ — Character Concept, Characteristics, Attributes, Skills, Magic, Equipment, Finishing Off the Character - Character Sheetcharacters/character-she",
     "anchor": "characters"
   },
   {
@@ -3436,7 +3436,7 @@
     "sectionType": "overview",
     "section": "3.5 System Reference Document",
     "heading": "Rules",
-    "content": "Characters - The Basicsrules/the-basics/ - Racesrules/races/ - Classes Irules/classes-i/ - Classes IIrules/classes-ii/ - Skills Irules/skills-i/ - Skills IIrules/skills-ii/ - Featsrules/feats/ - Descr",
+    "content": "Characters - The Basicsrules/the-basics/ - Character Sheetrules/character-sheet/ - Racesrules/races/ - Classes Irules/classes-i/ - Classes IIrules/classes-ii/ - Skills Irules/skills-i/ - Skills IIrule",
     "anchor": "rules"
   },
   {
@@ -51077,9 +51077,21 @@
     "gameTitle": "D100 Fantasy SRD",
     "type": "entity",
     "section": "Skills",
-    "heading": "Culture (Own) /Culture (Other) (INT)",
+    "heading": "Culture (Own)",
     "content": "Each Culture skill provides information about the prevailing worldview of that group of people (or creatures), which includes history, politics, weather cycles, geography, superstitions, and popular m",
-    "anchor": "culture-own-culture-other-int-",
+    "anchor": "culture-own-",
+    "variantUrl": "d100-fantasy/skills/skill-descriptions/#culture-own-int10-culture-other-int",
+    "dataType": "entity",
+    "category": "skills"
+  },
+  {
+    "game": "d100-fantasy",
+    "gameTitle": "D100 Fantasy SRD",
+    "type": "entity",
+    "section": "Skills",
+    "heading": "Culture (Other)",
+    "content": "Each Culture skill provides information about the prevailing worldview of that group of people (or creatures), which includes history, politics, weather cycles, geography, superstitions, and popular m",
+    "anchor": "culture-other-",
     "variantUrl": "d100-fantasy/skills/skill-descriptions/#culture-own-int10-culture-other-int",
     "dataType": "entity",
     "category": "skills"
@@ -51113,9 +51125,21 @@
     "gameTitle": "D100 Fantasy SRD",
     "type": "entity",
     "section": "Skills",
-    "heading": "Language (Own) /Language (Other) (INT)",
+    "heading": "Language (Own)",
     "content": "The Language skill is several separate skills grouped under a single heading. Language (Gatanese), Language (Dark Lander) and Language (Goblinoid), for example, are all individual skills.",
-    "anchor": "language-own-language-other-int-",
+    "anchor": "language-own-",
+    "variantUrl": "d100-fantasy/skills/skill-descriptions/#language-own-int50-language-other-int",
+    "dataType": "entity",
+    "category": "skills"
+  },
+  {
+    "game": "d100-fantasy",
+    "gameTitle": "D100 Fantasy SRD",
+    "type": "entity",
+    "section": "Skills",
+    "heading": "Language (Other)",
+    "content": "The Language skill is several separate skills grouped under a single heading. Language (Gatanese), Language (Dark Lander) and Language (Goblinoid), for example, are all individual skills.",
+    "anchor": "language-other-",
     "variantUrl": "d100-fantasy/skills/skill-descriptions/#language-own-int50-language-other-int",
     "dataType": "entity",
     "category": "skills"
@@ -51161,9 +51185,9 @@
     "gameTitle": "D100 Fantasy SRD",
     "type": "entity",
     "section": "Skills",
-    "heading": "Sorcery Casting (INT)",
+    "heading": "Sorcery Casting",
     "content": "This skill covers the successful casting of Sorcery spells which the caster knows, and also the ability to manipulate the effects, range and duration of those spells. This skill also allows the use of",
-    "anchor": "sorcery-casting-int-",
+    "anchor": "sorcery-casting",
     "variantUrl": "d100-fantasy/skills/skill-descriptions/#sorcery-casting-int",
     "dataType": "entity",
     "category": "skills"
@@ -246648,18 +246672,6 @@
     "variantUrl": "srd-35/rules/spells-t-z/#zone-of-truth",
     "dataType": "entity",
     "category": "spells"
-  },
-  {
-    "game": "srd-35",
-    "gameTitle": "3.5 SRD",
-    "type": "entity",
-    "section": "Feats",
-    "heading": "Feat Name",
-    "content": "Feat Name What the feat enables the character (“you” in the feat description) to do. If a character has the same feat more than once, its benefits do not stack unless indicated otherwise in the descri",
-    "anchor": "feat-name",
-    "variantUrl": "srd-35/rules/feats/#feat-name-type-of-feat",
-    "dataType": "entity",
-    "category": "feats"
   },
   {
     "game": "srd-35",

@@ -19,6 +19,7 @@ Fate Accelerated Edition (FAE) is the shortest form of Evil Hat's Fate system. C
 - [Get Started!](rules/get-started/) — What you need to play
 - [Telling Stories Together](rules/telling-stories-together/) — What telling stories together means, and how play works
 - [Who Do You Want To Be?](rules/who-do-you-want-to-be/) — Making a character: high concept, trouble and other aspects, approaches, the ladder, stunts and refresh
+- [Character Sheet](rules/character-sheet/) — Blank character sheet (printable) with interactive generator
 - [How To Do Stuff: Outcomes, Actions, and Approaches](rules/how-to-do-stuff-outcomes-actions-and-approaches/) — Dice or cards, the four outcomes and four actions, choosing an approach, rolling and modifying the roll
 - [Challenges, Contests, and Conflicts](rules/challenges-contests-and-conflicts/) — Challenges, contests, and conflicts with zones, turn order and exchanges
 - [Ouch! Damage, Stress, and Consequences](rules/ouch-damage-stress-and-consequences/) — Stress, consequences, being taken out, giving in and recovering

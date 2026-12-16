@@ -4,7 +4,7 @@
     "totalGames": 52,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 771,
+    "totalPages": 777,
     "totalOracleTables": 693,
     "totalDataFiles": 96,
     "byType": {
@@ -34,7 +34,7 @@
       "type": "rpg",
       "status": "live",
       "updated": "2026-12-16",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "mechanics": [
         "character-building",
         "dice-rolling",
@@ -62,6 +62,11 @@
           "section": "rules",
           "slug": "carrying-and-exploration",
           "title": "Carrying and Exploration"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "rules",
@@ -727,7 +732,7 @@
       "type": "rpg",
       "status": "live",
       "updated": "2026-12-16",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "mechanics": [
         "dice",
         "combat",
@@ -921,6 +926,11 @@
           "section": "rules",
           "slug": "character-races",
           "title": "Character Races"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "rules",
@@ -2756,7 +2766,7 @@
       "type": "rpg",
       "status": "live",
       "updated": "2026-12-16",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "combat",
@@ -2783,6 +2793,11 @@
           "section": "characters",
           "slug": "character-growth",
           "title": "Character Growth"
+        },
+        {
+          "section": "characters",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "characters",
@@ -4142,7 +4157,7 @@
       "type": "rpg",
       "status": "live",
       "updated": "2026-12-16",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "mechanics": [
         "dice",
         "narrative",
@@ -4174,6 +4189,11 @@
           "section": "rules",
           "slug": "challenges-contests-and-conflicts",
           "title": "Challenges, Contests, and Conflicts"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "rules",
@@ -4242,7 +4262,7 @@
       "type": "rpg",
       "status": "live",
       "updated": "2026-12-16",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "mechanics": [
         "dice",
         "narrative",
@@ -4275,6 +4295,11 @@
           "section": "rules",
           "slug": "challenges-conflicts-and-contests",
           "title": "Challenges, Conflicts, and Contests"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "rules",
@@ -4332,7 +4357,7 @@
       "type": "rpg",
       "status": "live",
       "updated": "2026-12-16",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "mechanics": [
         "dice",
         "narrative",
@@ -4508,7 +4533,7 @@
       "type": "rpg",
       "status": "live",
       "updated": "2026-12-16",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "narrative",
@@ -4556,6 +4581,11 @@
           "section": "rules",
           "slug": "character-playbook",
           "title": "Character Playbook"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "rules",

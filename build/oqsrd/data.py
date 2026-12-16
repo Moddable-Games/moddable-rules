@@ -63,15 +63,23 @@ def paragraphs(body):
     return [p.strip() for p in body.split("\n\n") if p.strip() and not p.strip().startswith("|")]
 
 
+BASE = r"(?:STR|CON|DEX|SIZ|INT|POW|CHA)(?:[+](?:STR|CON|DEX|SIZ|INT|POW|CHA|\d+))?"
+
+
 def skills():
+    """One record per skill. A heading names its base in brackets, e.g. "Athletics (DEX+STR)",
+    and a few name two skills: "Culture (Own) (INT+10) /Culture (Other) (INT)"."""
     md = page("skills", "skill-descriptions")
     rows = []
     for heading, body, anchor in entries(md):
-        match = re.match(r"^(.*?) \(([^()]*[+][^()]*)\)(.*)$", heading)
-        name, base = (match.group(1) + match.group(3), match.group(2)) if match else (heading, "")
         text = paragraphs(body)
-        rows.append({"name": plain(name).replace("  ", " "), "base": base, "description": plain(text[0]) if text else "",
-                     "page": "skill-descriptions", "anchor": anchor})
+        description = plain(text[0]) if text else ""
+        parts = [part.strip() for part in plain(heading).split("/")]
+        for part in parts:
+            match = re.match(rf"^(.*?) \(({BASE})\)(.*)$", part)
+            name, base = ((match.group(1) + match.group(3)).strip(), match.group(2)) if match else (part, "")
+            rows.append({"name": name, "base": base, "description": description,
+                         "page": "skill-descriptions", "anchor": anchor})
     return rows
 
 

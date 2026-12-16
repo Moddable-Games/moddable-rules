@@ -2,7 +2,7 @@
 title: "D100 Fantasy System Resource Document"
 short_title: "D100 Fantasy SRD"
 display_title: "D100 Fantasy<br>System Resource Document"
-version: "0.1.0"
+version: "0.1.1"
 slug: "d100-fantasy"
 players: "varies"
 duration: "varies"
@@ -51,6 +51,7 @@ A complete fantasy roleplaying ruleset built on percentile skills: roll D100 und
 ### Characters
 
 - [Character Generation](characters/character-generation/) — Character Concept, Characteristics, Attributes, Skills, Magic, Equipment, Finishing Off the Character
+- [Character Sheet](characters/character-sheet/) — Blank character sheet (printable) with interactive generator
 - [Non-Human Adventurers (Optional)](characters/non-human-adventurers/)
 - [Ready-Made Concepts](characters/ready-made-concepts/) — Adventurous and Knowledge-Hungry Scholar
 - [Character Growth](characters/character-growth/) — Awarding Growth for Motives, Quest Achievement Awards, In-Game Rewards for Skill Use, Ad Hoc Awards, Spending Growth Points, Improving Outside of Quests: Practice And Research, Improving in Magical Rank, Unlearning Spells and Changing Magical Path

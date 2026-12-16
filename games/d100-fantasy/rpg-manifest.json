@@ -159,5 +159,243 @@
       },
       "linkPath": "creatures/{page}/#{anchor}"
     }
-  ]
+  ],
+  "chargen": {
+    "title": "Adventurer",
+    "layout": "portrait",
+    "page": "characters/character-sheet",
+    "theme": {
+      "accent": "#1c6a6a",
+      "background": "#f7f8f6",
+      "borderStyle": "clean"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "concept",
+            "label": "Concept",
+            "width": 2
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "layout": "row",
+        "stats": [
+          {
+            "label": "STR",
+            "gen": "3d6"
+          },
+          {
+            "label": "DEX",
+            "gen": "3d6"
+          },
+          {
+            "label": "CON",
+            "gen": "3d6"
+          },
+          {
+            "label": "SIZ",
+            "gen": "2d6+6"
+          },
+          {
+            "label": "INT",
+            "gen": "2d6+6"
+          },
+          {
+            "label": "POW",
+            "gen": "3d6"
+          },
+          {
+            "label": "CHA",
+            "gen": "3d6"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Attributes",
+        "columns": [
+          "Hit Points",
+          "Magic Points",
+          "Damage Modifier",
+          "Movement Rate",
+          "Fortune Points"
+        ]
+      },
+      {
+        "type": "skills",
+        "label": "Skills",
+        "model": "ranks",
+        "skills": [
+          {
+            "name": "Dodge (DEX+10)",
+            "base": "DEX+10"
+          },
+          {
+            "name": "Persistence (POW+10)",
+            "base": "POW+10"
+          },
+          {
+            "name": "Resilience (CON+POW)",
+            "base": "CON+POW"
+          },
+          {
+            "name": "Close Combat (DEX+STR)",
+            "base": "DEX+STR"
+          },
+          {
+            "name": "Ranged Combat (DEX+INT)",
+            "base": "DEX+INT"
+          },
+          {
+            "name": "Unarmed Combat (DEX+STR)",
+            "base": "DEX+STR"
+          },
+          {
+            "name": "Culture (Own) (INT+10)",
+            "base": "INT+10"
+          },
+          {
+            "name": "Language (Own) (INT+50)",
+            "base": "INT+50"
+          },
+          {
+            "name": "Natural Lore (INT+10)",
+            "base": "INT+10"
+          },
+          {
+            "name": "Culture (Other) (INT)",
+            "base": "INT"
+          },
+          {
+            "name": "Language (Other) (INT)",
+            "base": "INT"
+          },
+          {
+            "name": "Lore (Type) (INT)",
+            "base": "INT"
+          },
+          {
+            "name": "Athletics (DEX+STR)",
+            "base": "DEX+STR"
+          },
+          {
+            "name": "Craft (INT+10)",
+            "base": "INT+10"
+          },
+          {
+            "name": "Deception (DEX+INT)",
+            "base": "DEX+INT"
+          },
+          {
+            "name": "Driving (DEX+INT)",
+            "base": "DEX+INT"
+          },
+          {
+            "name": "Engineering (INT+10)",
+            "base": "INT+10"
+          },
+          {
+            "name": "Healing (INT+10)",
+            "base": "INT+10"
+          },
+          {
+            "name": "Influence (CHA+10)",
+            "base": "CHA+10"
+          },
+          {
+            "name": "Mechanisms (DEX+INT)",
+            "base": "DEX+INT"
+          },
+          {
+            "name": "Perception (INT+POW)",
+            "base": "INT+POW"
+          },
+          {
+            "name": "Performance (CHA+10)",
+            "base": "CHA+10"
+          },
+          {
+            "name": "Riding (DEX+POW)",
+            "base": "DEX+POW"
+          },
+          {
+            "name": "Sailing (DEX+INT)",
+            "base": "DEX+INT"
+          },
+          {
+            "name": "Streetwise (CHA+POW)",
+            "base": "CHA+POW"
+          },
+          {
+            "name": "Trade (INT+10)",
+            "base": "INT+10"
+          },
+          {
+            "name": "Wealth (INT+CHA)",
+            "base": "INT+CHA"
+          },
+          {
+            "name": "Personal Magic Casting (POW x 3)",
+            "base": "POW x 3"
+          },
+          {
+            "name": "Sorcery Casting (INT)",
+            "base": "INT"
+          },
+          {
+            "name": "Religion (Own Religion) (INT+10)",
+            "base": "INT+10"
+          },
+          {
+            "name": "Religion (Other Religion) (INT)",
+            "base": "INT"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Spells",
+        "count": 5,
+        "style": "lined",
+        "gen": "spells"
+      },
+      {
+        "type": "inventory",
+        "label": "Equipment",
+        "model": "slots",
+        "slots": 6,
+        "columns": [
+          "Item"
+        ]
+      },
+      {
+        "type": "notes",
+        "label": "Background, Motives and Notes",
+        "lines": 4
+      }
+    ],
+    "tables": {
+      "names": {
+        "source": "../_shared/names.json",
+        "arrayKey": "tables[0].entries",
+        "pickMethod": "random"
+      },
+      "spells": {
+        "source": "data/spells.json",
+        "arrayKey": "spells",
+        "displayField": "name",
+        "pickMethod": "random"
+      }
+    }
+  }
 }

@@ -8,7 +8,7 @@
   "type": "rpg",
   "status": "live",
   "updated": "2026-12-16",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "mechanics": [
     "dice",
     "narrative",
@@ -41,6 +41,11 @@
       "section": "rules",
       "slug": "challenges-conflicts-and-contests",
       "title": "Challenges, Conflicts, and Contests"
+    },
+    {
+      "section": "rules",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
     },
     {
       "section": "rules",

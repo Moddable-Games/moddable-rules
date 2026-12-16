@@ -1178,6 +1178,8 @@ function buildBoards() {
       if (existsSync(rpgManifestPath)) {
         const rpgManifest = JSON.parse(readFileSync(rpgManifestPath, 'utf8'));
         if (rpgManifest.chargen) {
+          // The sheet's page: rules/character-sheet unless the hub keeps character pages elsewhere
+          const chargenPage = rpgManifest.chargen.page || 'rules/character-sheet';
           const chargenSvg = `games/${family}/diagrams/svg/${family}-character-sheet.svg`;
           const chargenSvgPage1 = `games/${family}/diagrams/svg/${family}-character-sheet-page-1.svg`;
           const hasChargenSvg = existsSync(resolve(GAMES_DIR, '..', chargenSvg)) || existsSync(resolve(GAMES_DIR, '..', chargenSvgPage1));
@@ -1190,14 +1192,14 @@ function buildBoards() {
               variantTitle: 'Character Sheet',
               topology: 'rpg',
               svg: hasChargenSvg ? (existsSync(resolve(GAMES_DIR, '..', chargenSvg)) ? chargenSvg : chargenSvgPage1) : null,
-              rulesUrl: `${family}/rules/character-sheet/index.html`,
+              rulesUrl: `${family}/${chargenPage}/index.html`,
               status: hasChargenSvg ? 'rendered' : 'generator',
               reason: 'rpg-chargen',
             });
           } else if (hasChargenSvg && chargenExisting.status === 'generator') {
             chargenExisting.svg = existsSync(resolve(GAMES_DIR, '..', chargenSvg)) ? chargenSvg : chargenSvgPage1;
             chargenExisting.status = 'rendered';
-            chargenExisting.rulesUrl = `${family}/rules/character-sheet/index.html`;
+            chargenExisting.rulesUrl = `${family}/${chargenPage}/index.html`;
           }
         }
       }

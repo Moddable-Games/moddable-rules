@@ -8,7 +8,7 @@
   "type": "rpg",
   "status": "live",
   "updated": "2026-12-16",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mechanics": [
     "dice",
     "combat",
@@ -35,6 +35,11 @@
       "section": "characters",
       "slug": "character-growth",
       "title": "Character Growth"
+    },
+    {
+      "section": "characters",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
     },
     {
       "section": "characters",

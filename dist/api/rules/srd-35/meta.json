@@ -8,7 +8,7 @@
   "type": "rpg",
   "status": "live",
   "updated": "2026-12-16",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "mechanics": [
     "character-building",
     "dice-rolling",
@@ -36,6 +36,11 @@
       "section": "rules",
       "slug": "carrying-and-exploration",
       "title": "Carrying and Exploration"
+    },
+    {
+      "section": "rules",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
     },
     {
       "section": "rules",

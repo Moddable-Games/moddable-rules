@@ -109,6 +109,7 @@
       },
       {
         "type": "stress",
+        "boxValues": "escalating",
         "label": "Stress",
         "tracks": [
           {
@@ -116,14 +117,16 @@
             "label": "Physical",
             "boxes": 2,
             "bonusSkill": "Physique",
-            "bonusRules": "+1 box at Fair (+2), +2 boxes at Good (+3)"
+            "bonusBoxes": 2,
+            "bonusRules": "box 3 at Physique Average or Fair (+1, +2); boxes 3 and 4 at Good or Great (+3, +4)"
           },
           {
             "id": "mental",
             "label": "Mental",
             "boxes": 2,
             "bonusSkill": "Will",
-            "bonusRules": "+1 box at Fair (+2), +2 boxes at Good (+3)"
+            "bonusBoxes": 2,
+            "bonusRules": "box 3 at Will Average or Fair (+1, +2); boxes 3 and 4 at Good or Great (+3, +4)"
           }
         ]
       },
@@ -136,8 +139,8 @@
           { "severity": "Severe", "shift": 6 }
         ],
         "bonusSlots": [
-          { "severity": "Mild (Physical)", "shift": 2, "requireSkill": "Physique", "requireRating": 5 },
-          { "severity": "Mild (Mental)", "shift": 2, "requireSkill": "Will", "requireRating": 5 }
+          { "severity": "Mild (Physical)", "shift": 2, "requireSkill": "Physique", "requireRating": 5, "note": "needs Physique Superb (+5) or higher" },
+          { "severity": "Mild (Mental)", "shift": 2, "requireSkill": "Will", "requireRating": 5, "note": "needs Will Superb (+5) or higher" }
         ]
       },
       {

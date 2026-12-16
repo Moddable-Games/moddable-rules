@@ -61,5 +61,135 @@
       },
       "linkPath": null
     }
-  ]
+  ],
+  "chargen": {
+    "title": "Fate Accelerated Character",
+    "layout": "portrait",
+    "theme": {
+      "accent": "#9a7420",
+      "background": "#faf8f4",
+      "borderStyle": "clean"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "refresh",
+            "label": "Refresh",
+            "default": "3",
+            "inputType": "number",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "id": "fate-points",
+            "label": "Current Fate Points",
+            "default": "3",
+            "inputType": "number",
+            "min": 0,
+            "max": 20
+          }
+        ]
+      },
+      {
+        "type": "aspects",
+        "label": "Aspects",
+        "fields": [
+          {
+            "id": "high-concept",
+            "label": "High Concept"
+          },
+          {
+            "id": "trouble",
+            "label": "Trouble"
+          },
+          {
+            "id": "aspect-3",
+            "label": "Another Aspect"
+          },
+          {
+            "id": "aspect-4",
+            "label": "Additional Aspect (optional)"
+          },
+          {
+            "id": "aspect-5",
+            "label": "Additional Aspect (optional)"
+          }
+        ]
+      },
+      {
+        "type": "ratings",
+        "label": "Approaches",
+        "style": "box",
+        "groups": [
+          {
+            "label": "One Good (+3), two Fair (+2), two Average (+1), one Mediocre (+0)",
+            "items": [
+              "Careful",
+              "Clever",
+              "Flashy",
+              "Forceful",
+              "Quick",
+              "Sneaky"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Stunts",
+        "count": 3,
+        "style": "lined"
+      },
+      {
+        "type": "stress",
+        "label": "Stress",
+        "boxValues": "escalating",
+        "tracks": [
+          {
+            "id": "stress",
+            "label": "Stress",
+            "boxes": 3
+          }
+        ]
+      },
+      {
+        "type": "consequences",
+        "label": "Consequences",
+        "slots": [
+          {
+            "severity": "Mild",
+            "shift": 2
+          },
+          {
+            "severity": "Moderate",
+            "shift": 4
+          },
+          {
+            "severity": "Severe",
+            "shift": 6
+          }
+        ]
+      },
+      {
+        "type": "notes",
+        "label": "Notes",
+        "lines": 5
+      }
+    ],
+    "tables": {
+      "names": {
+        "source": "../_shared/names.json",
+        "arrayKey": "tables[0].entries",
+        "pickMethod": "random"
+      }
+    }
+  }
 }

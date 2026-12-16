@@ -120,6 +120,8 @@ def feats(pages):
             if "benefit" not in fields:
                 continue
             types = re.findall(r"\[([^\]]+)\]", match.group(2))
+            if match.group(1) == "Feat Name":
+                continue  # the Feats chapter's key to reading an entry, not a feat
             rows.append({"name": match.group(1), "types": types, "summary": summary, **fields,
                          "page": slug, "anchor": anchor})
     return rows

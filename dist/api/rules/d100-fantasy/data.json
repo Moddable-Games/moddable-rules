@@ -26,9 +26,20 @@
   "variants": [],
   "games": [],
   "diagrams": {
-    "total": 1,
-    "rendered": 0,
+    "total": 2,
+    "rendered": 1,
     "entries": [
+      {
+        "family": "d100-fantasy",
+        "familyTitle": "D100 Fantasy System Resource Document",
+        "variant": "character-sheet",
+        "variantTitle": "Character Sheet",
+        "topology": "rpg",
+        "svg": "games/d100-fantasy/diagrams/svg/d100-fantasy-character-sheet.svg",
+        "rulesUrl": "d100-fantasy/characters/character-sheet/index.html",
+        "status": "rendered",
+        "reason": "rpg-chargen"
+      },
       {
         "family": "d100-fantasy",
         "familyTitle": "D100 Fantasy System Resource Document",
@@ -45,7 +56,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 0,
+    "withDiagram": 1,
     "topologies": []
   }
 }

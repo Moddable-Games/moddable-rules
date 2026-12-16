@@ -26,9 +26,20 @@
   "variants": [],
   "games": [],
   "diagrams": {
-    "total": 1,
-    "rendered": 0,
+    "total": 2,
+    "rendered": 1,
     "entries": [
+      {
+        "family": "fate-accelerated",
+        "familyTitle": "Fate Accelerated",
+        "variant": "character-sheet",
+        "variantTitle": "Character Sheet",
+        "topology": "rpg",
+        "svg": "games/fate-accelerated/diagrams/svg/fate-accelerated-character-sheet.svg",
+        "rulesUrl": "fate-accelerated/rules/character-sheet/index.html",
+        "status": "rendered",
+        "reason": "rpg-chargen"
+      },
       {
         "family": "fate-accelerated",
         "familyTitle": "Fate Accelerated",
@@ -45,7 +56,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 0,
+    "withDiagram": 1,
     "topologies": []
   }
 }
