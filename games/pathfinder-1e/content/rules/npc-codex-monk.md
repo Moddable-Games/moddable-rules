@@ -378,18 +378,6 @@ LN Medium humanoid (dwarf)
 
 Steadfast defenders often serve as guards in monasteries and as bodyguards for important dignitaries.
 
-###### Branock Ulgrehn
-
-Branock's friends and surviving enemies call him "The Immovable." Mixing dwarven stubbornness with his monk's training, Branock excels when he is guarding a single chokepoint. He was born the son of a minor dwarven thane, but chose to betray his family in exchange for the hand of the daughter of his father's rival. His betrayal was for naught, however, as he was double-crossed by his family's enemies and cast out from his childhood home. Now he hires himself out to this group or that, always searching for a way to erase his shame and win his way back into the warm embrace of his homeland, though he knows that this feat will prove to be nearly impossible—for dwarves do not easily forgive treachery.
-
-###### Combat Encounters
-
-Branock is typically employed to limit the escape routes on a battlefield. Other times he is hired on as a bodyguard or a bouncer, and could even be found guarding the vault in a bank or royal treasury.
-
-###### Roleplaying Suggestions
-
-While Branock often seems talkative and friendly, he rarely speaks of his shameful past to strangers. When he does, he tends to gloss over the details of his treachery and subsequent exile.
-
 ##### Cautious Hunter
 
 **Cautious Hunter** **CR 9**  
@@ -433,18 +421,6 @@ LE Medium humanoid (human, orc)
 
 These monks often serve as enforcers and bounty hunters for monastic orders or lawful lords, tracking down those in need of punishment.
 
-###### Tiaret the Huntress
-
-Tiaret hunts violent criminals. She was once an initiate among a peaceful order of monks, but then her monastery was destroyed by brigands. Tiaret was the only survivor, and her firststint as a bounty hunter involved hunting down each of the attackers and bringing them to justice. Since then, Tiaret has continued to use her talents to capture lawbreakers. Though she prefers jobs where the bounty is wanted dead or alive, if she thinks an opponent might have value, she attacks with nonlethal force and renders the foe unconscious.
-
-###### Combat Encounters
-
-Tiaretprefers to work alone, as tracking an enemy requires a level of stealth and precision sellswords and spellcasters often lack. When forced to seek allies against a particularly powerful foe, she prefers the company of rogues and rangers.
-
-###### Roleplaying Suggestions
-
-Often sullen and stern, Tiaret is ever observant, always searching for those wanted by the law and trying to overhear conversations of people she believes are plotting to break the law. She has no tolerance for those who harass monks, cleric, inquisitors, or oracles. She believes in following the letter of the law, and cares little about the spirit.
-
 ##### Poisonous Performer
 
 **Poisonous Performer** **CR 10**  
@@ -481,18 +457,6 @@ LE Medium humanoid (human)
 **During Combat** If the monk finds herself outnumbered, she uses flurry of blows with her poisoned shuriken. She shifts and feints through a melee. If her feint is successful, she trips that foe. Once the foe is on the ground, she slams down with a Stunning Fist. A poisonous performer does not hesitate to abandon combat if outmatched or seriously injured, drinking her potion of invisibility and fleeing the field to a place where she can drink a potion of disguise self, blend in, and disappear.
 
 The poisonous performer is a member of a monastery that seeks enlightenment in the perfection of murder and assassination. Such monks are poison users and masters of disguise, and often greatly feared in the lands around their monasteries. They are sometimes hunted by monks from other monasteries who believe their grim rites are a perversion of proper monastic practices.
-
-###### Natessa the Angel of Death
-
-Natessa came to the monastery on the far island when she was a young woman. She told the monks she had accidently killed a man with her horse, and wondered why it made her feel complete, at one with all being. The monks ushered her in, and though she was older than the other pupils, they trained her in the discipline of holy killing. Since that day, she has risen in the ranks, and is now one the monastery's prized slayers. Few expect the pretty but forgettable girl with the youthful gait to be a seasoned and a brutal killer.
-
-###### Combat Encounters
-
-Most people don't know they are in combat with Natessa until they have poisoned shuriken sticking out of them. Natessa usually works alone, but has been known to bring support for a particularly well-guarded target. She has also been associated with a small number of adventuring parties, but typically under a false identity.
-
-###### Roleplaying Suggestions
-
-While she's hunting a mark, Natessa takes on the persona of a traveling tambourine player or a prostitute.
 
 ##### Swift Brawler
 
@@ -531,20 +495,6 @@ LN Medium humanoid (human)
 
 Swift brawlers serve as the vanguard of many monasteries' forces. They use speed and agility to track down and neutralize enemy leaders and spellcasters.
 
-###### Ryoto
-
-Once Ryoto was a gambler, a killer, and a thief. And then one day he walked away from that life—a depraved and wine-hazed existence of vice and violence. He sat down before the gates of a monastery high up in the hills, and did not move for over a week, meditating without food or water. When he finally spoke, he looked up at the monks of the order and merely said, "I am now you." The monks, sensing the fundamental truth in this cryptic statement, silently opened their doors and accepted him as one of their own.
-
-When he came to the monastery, Ryoto was powerful and crafty, but undisciplined. The monks saw his potential, however, and did their best to break him down and remake him into a perfect warrior. After years of routine and training, he is now one of the greatest fighters in the school, and is revered and thought of as a great teacher, despite—or perhaps because of—the fact that he has not said a single word since entering the monastery.
-
-###### Combat Encounters
-
-Ryoto is the first one to come to the defense of his order, or to right some wrong he sees.
-
-###### Roleplaying Suggestions
-
-As someone who refuses to speak, or sometimes even to acknowledge the existence of others, Ryoto is difficult for others to communicate with. His companions often don't know his intent until he acts.
-
 ##### Monastic Sniper
 
 **Monastic Sniper** **CR 12**  
@@ -581,18 +531,6 @@ LN Medium humanoid (elf)
 **During Combat** If the monk must enter melee, he uses Stunning Fist against flat-footed or disadvantaged opponents. If successful, he then uses his rapier in conjunction with Power Attack and Vital Strike. If he's outnumbered, the monk uses Spring Attack and Vital Strike to whittle down his foes.
 
 Both archers and diplomats, monastic snipers consider a well-placed warning shot the ideal method to open the channels of diplomacy from a position of power.
-
-###### Tourindall Andarael
-
-Many elves defend their enclaves with both well-placed arrows and honeyed words. Tourindall uses those same tactics to defend his fellow monks and their home. When strangers enter his order's lands, Tourindall is sent to spy on them and possibly warn them away.
-
-###### Combat Encounters
-
-Tourindall negotiates his way out of a fight if he can. If battle breaks out but negotiation still seems feasible, he disarms a single foe then offers to parley, or gets away to drink his potion of glibnessbefore returning to talk.
-
-###### Roleplaying Suggestions
-
-Tourindall is proud of his knowledge of both history and religion, and comes off as overly academic. He often weaves into his negotiations proverbs and myths from a variety of religions.
 
 ##### Little Fist
 
@@ -643,18 +581,6 @@ LN Small humanoid (halfling)
 **Skills** Climb +10, Swim +5.
 
 These monks are small, but powerful and well trained. Those who underestimate one of these halflings do so at their own peril.
-
-###### Laoshi
-
-Laoshi listens to the wind, and always does its bidding. Sometimes it tells him to help those in need. Other times it tells him to play his flute while a city burns. It's also led him on a number of adventures.
-
-###### Combat Encounters
-
-Though lawful, Laoshi is a servant of the wind. This can sometimes lead him to seemingly random acts, including outbursts of violence. In the end, however, it usually works out for the common good.
-
-###### Roleplaying Suggestions
-
-Laoshi makes his way through the land, playing his flute for the occasional coin. He hears much and often passes on that information to those the wind suggests.
 
 ##### Improvised Hurler
 
@@ -708,18 +634,6 @@ LN Medium humanoid (dwarf)
 
 Typically found among tavern brawlers, an improvised hurler turns ordinary objects into devastating weapons.
 
-###### Creighton Flintfinger
-
-As a child, Creighton hurled his cup at an older boy and knocked him out cold. From that point on, the world was his weapon. Each foe the dwarf faces is a puzzle—how can he win using only what is provided by nature and luck? He has been on this path for 20 years now, and is considered by many to be a living saint.
-
-###### Combat Encounters
-
-Creighton is friendly with many adventuring parties and city governments. He often travels as a group member, friend of a dignitary, or emissary, and comes to the aid of those who seem worthy.
-
-###### Roleplaying Suggestions
-
-Creighton is not like other dwarves. Tranquil in conversation, he is a riot of emotion in battle, as he tries to fuse with the world's primal nature.
-
 ##### Horse Monk
 
 **Horse Monk** **CR 15**  
@@ -756,18 +670,6 @@ LN Medium humanoid (human)
 **During Combat** The monk prefers to fight from horseback, and uses Ride-By Attack and Lunge to hit foes so he faces little risk of retaliation. He often uses Stunning Fist on the first pass, and if successful follows with a Spirited Charge. Against other mounted foes, he uses Improved Trip to unhorse his opponents if possible.
 
 These warriors are dangerous on or off their mounts.
-
-###### Asim the Crimson Bandit
-
-Asim's family had a long tradition of robbing travelers, but he was determined to end that life, seeking out a monastery to remake himself. His riches went to the temple to fund good works, and he gave his expensive clothes to the poor. Yet when territorial changes found the monastery's lands full of invaders, he found himself leading the resistance. Often this war requires robbing the supply trains of his enemies, and what Asim steals he splits between the poor and the war effort.
-
-###### Combat Encounters
-
-Asim is rarely without several fellow monks. He is always wary, and would rather question an incapacitated foe than fall for an enemy's trap.
-
-###### Roleplaying Suggestions
-
-More than anything, Asim wants to return to the peaceful life of an ascetic.
 
 ##### Warren Chief
 
@@ -867,10 +769,6 @@ LN Medium humanoid (elf, human)
 
 Devoted to the protection of druidic groves or other sacred places of power, grove guardians do anything necessary to protect what they guard.
 
-###### Xexilia Aishinkai
-
-Xexilia Aishinkai, the 834th of that name, guards one of the world trees. Like those who came before her, she left behind her old life when she was called to the tree.
-
 ##### Sword Savant
 
 **Sword Savant** **CR 18**  
@@ -907,18 +805,6 @@ LN Medium humanoid (elf)
 **During Combat** The monk uses Great Cleave and Lunge in tandem, normally spending a point from his ki pool to offset the Armor Class penalty of these two feats. The monk makes unarmed strikes, attempting to stun or stagger with Stunning Fist and then use Improved Bull Rush to push the enemy away. If overwhelmed, the monk drinks a potion of mirror image to confuse attackers, uses Spring Attack or Great Cleave to attack multiple opponents as a standard action, then moves away quickly. The monk always leaves 2 points in his ki pool so he can use abundant step if he's severely threatened.
 
 Some elven monks master the art of carnage with one chosen weapon. Sword savants are particularly adept at keeping their foes at a distance until it's time to land the killing blow.
-
-###### Ehtyar Nasta
-
-No one wields a sword the way that Ehtyar Nasta does. His movements are like the wind, his thrusts like fire, and his parries like stone. One of the rare weapon masters of the age, Ehtyar uses his art to protect the world from the horrors that live beyond reality. He is especially wary of the machinations of the creatures of the Shadow Plane, and travels that plane pursuing one conspiracy or another. When not on a mission, he does fighting form demonstrations for the enlightenment and entertainment of the young.
-
-###### Combat Encounters
-
-Ehtyar is at his most tense when chasing creatures of the Shadow Plane. He's often paranoid of strangers, who he believes his enemies use to get close to him.
-
-###### Roleplaying Suggestions
-
-Ifhe's in a place of safety, this elf is calm, helpful, and very generous with his time. When stressed, he is unyielding, overly cautious, and curt.
 
 ##### Ageless Master
 
@@ -966,7 +852,3 @@ LN Medium outsider (human)
 **Con** 10.
 
 Ageless masters prefer to spread wisdom, but once roused they are dangerous opponents.
-
-###### Oyonchol
-
-Master Oyonchol spends most of his time on a high pillar on the side of a trade route in the middle of a desolate steppe. Pilgrims leave offerings at its base, and sometimes young monks camp under the pillar, hoping to gain wisdom. Most are disappointed, and at least one has died of exposure while Master Oyonchol sat silently pondering the changing seasons.

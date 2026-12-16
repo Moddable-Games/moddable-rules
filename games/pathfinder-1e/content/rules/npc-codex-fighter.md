@@ -45,12 +45,6 @@ N Medium humanoid (human)
 
 Some mercenaries believe their survival has less to do with skill and more to do with their ability to gain the gods' favor.
 
-###### Corwyn Klas
-
-When between jobs, Corwyn faithfully maintains his clothes, armor, and weapons, but once hired, he stops keeping up his appearance and grows more disheveled as the days pass.
-
-Corwyn fears the supernatural, and keeps a holy symbol with him at all times. He blows his wages on worthless talismans sold with promises to work against fiends and spirits.
-
 ##### Daring Bravo
 
 **Daring Bravo** **CR 1**  
@@ -86,10 +80,6 @@ dagger +5 (1d3+1/18–20)
 
 These small, quick warriors are also clever and brave. They know when to strike fast and hard—and when to run.
 
-###### Tala Hankelthorn
-
-Tala considers her size more an asset than a liability. She knows most enemies underestimate her skills, and takes full advantage.
-
 ##### Traitorous Brigand
 
 **Traitorous Brigand** **CR 2**  
@@ -124,10 +114,6 @@ NE Medium humanoid (human, orc)
 
 Brigands are hard as nails and always look out for themselves first.
 
-###### Rorn the Black
-
-Rorn has made a good living as a bandit, but the same can't be said for his allies. Sometimes he runs out on them when their luck turns bad, sometimes he's the only survivor, and sometimes he cuts down his own allies to claim all the loot.
-
 ##### Murderous Halfling
 
 **Murderous Halfling** **CR 3**  
@@ -161,10 +147,6 @@ CE Small humanoid (halfling)
 **During Combat** The fighter hurls daggers until her foes close with her. In melee, she fights defensively (and gains a +3 dodge bonus from her ranks in Acrobatics). She keeps her feather token in reserve for dangerous spellcasters or when battle turns against her.
 
 Small, sly, and seemingly innocuous, evil halflings make perfect murderers.
-
-###### Lisanne Jelansil
-
-At first, Lisanne saved her murderous attentions for those who slighted her in some small fashion. Now, she revels in death for death's sake rather than for vengeance only. Her reputation has grown with her crimes, and she increasingly plies her skills for pay as well as pleasure.
 
 ##### Cautious Archer
 
@@ -211,10 +193,6 @@ CN Medium humanoid (elf)
 
 Cautious archers are adept at hit-and-run tactics and ambushes.
 
-###### Danathel Yessillion
-
-Danathel prefers to fight from afar. He counts on brutes to hold the line while he picks and chooses targets from a safe perch up in a tree.
-
 ##### Adventuring Blacksmith
 
 **Adventuring Blacksmith** **CR 5**  
@@ -249,10 +227,6 @@ LN Medium humanoid (elf, human)
 **During Combat** The fighter stands and deals mighty blows until her foes drop or she dies on her feet.
 
 Smiths who craft weapons may also be skilled in their use.
-
-###### Vika Beliskar
-
-Apprenticed to a blacksmith in her youth, Vika quit the trade to take up a new life as an adventurer. After a cache of tomes taught her how to mix magic with the forging of steel, she found herself drawn back to her old calling.
 
 ##### Spell Hunter
 
@@ -408,20 +382,6 @@ N Small humanoid (halfling)
 
 Halfling slingers often patrol the areas surrounding halfling settlements. Sometimes they hire themselves out as scouts and skirmishers.
 
-###### Tomin Blanderbass
-
-The wanderer's life suits Tomin just fine. He roams from town to town looking for mercenary work, and is more than happy to take gold from anyone who offers. Tomin doesn't really care about right or wrong, just about getting paid. He's as likely to guard a caravan as to rob one. He draws the line at hurting those who won't fight back, believing that's what separates him from a petty thug.
-
-When he first started adventuring, Tomin and his companions ran afoul of a band of elves on the hunt for bandits. The elves ran down and slew Tomin's companions one by one, then left him tied up and dangling from a tree as a warning for others. That humiliation still burns in Tomin's belly, and he fears and detests elves to this day.
-
-###### Combat Encounters
-
-Tomin targets enemy elves first, and often refuses to treat with allies who have elves within their midst.
-
-###### Roleplaying Suggestions
-
-Tomin is not shy when looking for work—or when he wants to pick a fight with an elf.
-
 ##### Griffon Rider
 
 **Griffon Rider** **CR 9**  
@@ -477,20 +437,6 @@ LN Medium humanoid (elf)
 **Skills** Handle Animal +8, Perception +13, Ride +17.
 
 Griffon riders patrol the skies around remote elven enclaves. Rare individuals serve powerful spellcasters or serve as mercenary shock troops.
-
-###### Jalynel Masathal
-
-Always something of an outcast among other elves, Jalynel felt closer to her loyal griffon mount than to any of her fellow elven knights. When her mount perished in battle against a flock of perytons, Jalynel was devastated. Once she recovered from her own wounds, she deserted her unit and indentured herself to a powerful wizard. In exchange, he crafted for her a bronze figurine in the very image of her beloved griffon. Twice per week, she can place it on the ground and bring it life. Jalynel believes her companion's soul dwells within the figurine's cold bronze. She rests easy knowing a lethal wound now only turns her mount back to bronze, to be brought to life again another day.
-
-Jalynel spends most of her time following orders from her wizard master. During her rare breaks from his service, she hires out as a scout and aerial cavalry. On occasion, she throws in with adventuring bands in hopes of finding good treasure that will appeal to her wizard master and allow her to pay off her debt quickly.
-
-###### Combat Encounters
-
-Jalynel is usually found protecting the domain of her wizard master, or amid an group of adventurers seeking magical treasure. She avoids traveling into dungeons or caverns if possible, preferring to be in open spaces where she can activate her figurine of wondrous power and fight from the air.
-
-###### Roleplaying Suggestions
-
-Jalynel approaches adventurers to form a group to go after valuable treasures, particularly those with magical substances or items she can return to her master.
 
 ##### Scheming Fencer
 
@@ -550,10 +496,6 @@ CE Medium humanoid (human)
 **Skills** Acrobatics +15, Climb +13.
 
 Cosmopolitan patrons hire scheming fencers as either bodyguards or enforcers. Groups of these warriors can also serve as soldiers, guards, and protectors.
-
-###### Eralin Lisinar
-
-Sadistic and manipulative, Eralin prefers a long, drawn out battle over a clean and efficient kill. She deals death in nicks and cuts and twists of her blades. Never one for a fair fight, she deliberately seeks out opponents who can't match her skill.
 
 ##### ShieldBreaker
 
@@ -617,18 +559,6 @@ LN Medium humanoid (dwarf)
 
 These warriors serve as shock troops, wading through enemy forces and sundering their weapons and armor.
 
-###### Rogar Talgast
-
-At a young age, Rogar left his clan to seek his fortune in the world. Quite tall for a dwarf, he found that in the wider world he missed the respect other dwarves gave him for his size. He befriended an alchemist who supplies him with enlarge person potions, and adapted his fighting style to match. Rogar prefers military duty when he can find it, especially if he can be in a small, elite squad. He's not picky about causes, but prefers to be well-supported by spellcasters. He offers quarter to defeated foes, insisting there's no shame in being beaten by a dwarf.
-
-###### Combat Encounters
-
-Rogar leads a group of warriors and spellcasters, attacking the enemies of his employer.
-
-###### Roleplaying Suggestions
-
-When low on potions of enlarge person, Rogar seeks out spellcasters willing to brew such potions in great number for a reduced price.
-
 ##### Brutal Warlord
 
 **Brutal Warlord** **CR 12**  
@@ -687,12 +617,6 @@ LE Medium humanoid (human, orc)
 **Skills** Intimidate +19, Sense Motive +12.
 
 Serving as a leader to orcs, half-orcs, or other barbaric forces, the brutal warlord uses her martial control to shape the battlefield.
-
-###### Livia Coldheart
-
-Livia was born and raised in human society. Mocked and tormented for her bestial appearance, she grew to resent her human blood and the intolerant society it represented. As an adult, she met her first orcs only to find they too saw her as sullied by her half-breed heritage. But there was a difference: When she kicked in humans' teeth, they called her a monster. When she bashed in orcs' skulls, the rest cheered her on.
-
-Livia roams the outskirts of orc lands, melding small tribes into her larger band through raw force and primal magnetism. She handpicks her lieutenants from the most disciplined orcs, and has slowly transformed her horde from a disorganized rabble into a semblance of an disciplined army. She dreams that, in time, she will rule an empire of orcs and half-orcs.
 
 ##### Arcane Pretender
 
@@ -756,18 +680,6 @@ CN Small humanoid (halfling)
 
 Mixing martial prowess with magic support, arcane pretenders typically serve as guards for powerful casters. Other arcane pretenders become adventurers, sellswords, or explorers.
 
-###### Flenta Casalina
-
-Flenta always wanted to be a wizard. She studied, memorized, and practiced, but still can't cast spells. She has, however, discovered a knack for manipulating magic items. Flenta passes herself off as a fighter with sorcerous skills, pretending to be casting spells rather than activating magic items (a ruse that rarely fools those with knowledge of spellcasting). If confronted, she insists that she gets the job done regardless of her methods. Deep down, Flenta still hopes to someday unlock the magical potential she's sure she possesses, whatever it takes.
-
-###### Combat Encounters
-
-Flenta often attacks groups with arcane spellcasters just to see what magic they have.
-
-###### Roleplaying Suggestions
-
-Always searching for new magic secrets she can understand (or fake), Flenta strikes up conversations about magic, magic items, and their use with anyone who seems likely to know about such things.
-
 ##### Pirate King
 
 **Pirate King** **CR 14**  
@@ -814,10 +726,6 @@ CE Medium humanoid (elf, human)
 **Con** 12.
 
 Serving as the captains of pirate ships or the commandants of pirate fleets, pirate kings command those pressed into their service with ruthless efficiency.
-
-###### Dalithan of the Black Hand
-
-No dashing swashbuckler, Dalithan might best be described as a dastard in search of a crime. He leads his fleet on pirate raids by land and sea; hires his ships out for mercenary contracts; and dabbles in assassination, extortion, ransom, and smuggling as well. The warrants that authorities and victims try to put out for his death go unsigned thanks to a few well-placed bribes. Though he's widely regarded as a cold-hearted villain, his crewmates know the captain has a peculiar fondness for seals, often ordering meat—such as prisoners—chopped up and thrown overboard for them.
 
 ##### Dwarven Arbalester
 
@@ -876,10 +784,6 @@ NE Medium humanoid (dwarf)
 
 Dwarven arbalesters are usually employed by slavers and warlords to either incapacitate or kill at a distance.
 
-###### Stigr Harrowstare
-
-Exiled from the stronghold of his ancestors for slave trafficking with duergar, Stigr took his slaving to human lands instead. He fancies himself the deadliest shot with a crossbow ever born, and considers a battle decided by melee a personal failure. Stigr keeps losing horses in battle, and plans to trade sacrificial victims to an evil church in exchange for a Nessian warhound.
-
 ##### Elven Recluse
 
 **Elven Recluse** **CR 16**  
@@ -933,10 +837,6 @@ N Medium humanoid (elf)
 **CMB** +20.
 
 These elves shun civilization and protect ancient groves.
-
-###### Selindril Longstrider
-
-A century ago, Selindril abandoned civilization. Years in the wilderness made her distant, ill-mannered, and confrontational. She keeps a regular journal devoted half to her travels and half to rambling screeds on her personal philosophy of extreme isolationism.
 
 ##### Failed Disciple
 
@@ -994,12 +894,6 @@ CE Medium humanoid (human, orc)
 **Skills** Acrobatics +21 (+30 when jumping), Intimidate +22.
 
 Many failed disciples wander the land purely to prove their martial prowess. Others latch on to evil cults, dealing death for a dark god.
-
-###### Urguk the Chosen
-
-As a child, a cult of apocalyptic monks kidnapped Urguk to raise him as a champion of their order. Their teachings of violence and scorn for life took hold, but their attempts to install obedience and inner discipline did not. Urguk mastered many of their techniques, but never in a fashion that pleased them. Frustrated by his failures and unwilling to let Urguk leave with intimate knowledge of their order, the monks decided to terminate their experiment.
-
-Urguk had learned their lessons better than he knew. He killed the monks sent to murder him and fled into the night.
 
 ##### Crime Lord
 
@@ -1063,10 +957,6 @@ N Small humanoid (gnome)
 **CMD** 38.
 
 Though most criminal masterminds work behind the scenes, crime lords don't mind getting their hands dirty.
-
-###### Tontelizi Legbreaker
-
-When Tontelizi first took to a life of crime, he was relegated to leg-breaking as a joke on his slight stature—and collections doubled. Soon, the crime family found that Tontelizi excelled at any task involving extortion, intimidation, or violence. When the patriarch's health failed—assisted by Tontelizi's poison—the gnome eliminated two likely successors and cowed the rest with threats and blackmail. He was chosen to take over the family with nearly unanimous support.
 
 ##### Infernal Champion
 

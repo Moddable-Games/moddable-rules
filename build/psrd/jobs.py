@@ -593,6 +593,9 @@ NPC_PAGES = [
 ]
 
 JOBS["npc-codex"] = {
+    # Each stat block's sample character (name, backstory, combat and roleplaying
+    # notes) is left out: personal names are Product Identity.
+    "drop_named_characters": True,
     "substitute": {
         "as a contact in Cayden Cailean's church": "as a contact in his church",
         "to the church of Asmodeus": "to an evil church",
@@ -968,7 +971,8 @@ UE_PAGES = [
 UE_LINKS = [p["slug"] for p in UE_PAGES]
 
 JOBS["ultimate-equipment"] = {
-    "substitute": {"Darklands Goggles": "Deepdark Goggles", "Darklands goggles": "Deepdark goggles"},
+    "substitute": {"Darklands Goggles": "Deepdark Goggles", "Darklands goggles": "Deepdark goggles",
+                   "Horns of Naraga": "Horns of the Undead Tyrant"},
     "pages": UE_PAGES,
     "data": [
         {"file": "traps.json", "record_type": "trap",

@@ -133,18 +133,6 @@ N Medium humanoid (elf, human)
 
 These half-elves travel from fair to fair, entertaining crowds with archery prowess, arcane flourishes, and epic ballads.
 
-###### Clairian Arrowsong
-
-The daughter of a pair of academics, Clairian Arrowsong was never interested in the studious pursuits her parents encouraged. From an early age, Clairian showed promise as both an excellent archer and bard, despite her parents' misgivings about both "hobbies." In the hours she was supposed to be studying in solitude, she escaped to hear the orators and bards who congregated outside of the city's university. But not until she saw her first archery tournament did she find her real passion. None but her parents were surprised when, as a young woman, she ran away with a sorcerer who served as a soothsayer on the tournament circuit.
-
-###### Combat Encounters
-
-For extra coin and adventure, Clairian hires herself out as an archer to local princelings, bandit lords, and thieves' guilds. Though she serves with skill, she would rather surrender than die for another's cause.
-
-###### Roleplaying Suggestions
-
-Quick with song and laughter, Clairian doesn't take the plights of others too seriously. She would rather live the good life and have fun than be tied down to lords or obligations.
-
 ##### Undead Bane
 
 **Undead Bane** **CR 16**  
@@ -196,10 +184,6 @@ N Medium humanoid (human)
 **AC** 24, touch 17, flat-footed 19
 
 Though these archers primarily hunt undead, they are dangerous foes for any creatures.
-
-###### Sorina Kalthorin
-
-Sorina believes undeath is a scourge and corruption that must be purged. As long as the undead spread their filth, all other moral questions are moot. She sees it as her sacred duty to destroy all undead she comes across. To this end, she is constantly in search of crypts and ruins that hide her hated foes.
 
 ##### Chaos Arrow
 
@@ -253,18 +237,6 @@ CE Small humanoid (gnome)
 **Senses** low-light vision; Perception +26.
 
 Often whimsical in their destruction, chaos arrows roam the world playing the cruelest pranks for their own twisted amusement.
-
-###### Tris Darkjester
-
-It's said that even a few demons that have crossed Tris's path found her a little too malicious for their taste. The gnome's odd looks hide the heart of a capricious and sadistic killer. She enjoys watching other creatures die, burning in arcane fire or crackling and freezing from the energy of her dangerous bow.
-
-###### Combat Encounters
-
-Tris often strikes without any clear reason or purpose. She does it just to feed her morbid sense of fun, or to see if she can find a new way to murder.
-
-###### Roleplaying Suggestions
-
-Though she doesn't like to be, Tris can be patient. She sometimes joins a group of adventurers on some quest or another just to see how she can subtly bring about the demise of a few members before they find her out and she can slay them with impunity.
 
 ### Arcane Trickster
 
@@ -380,18 +352,6 @@ N Small humanoid (halfling)
 
 Masters at breaking into wizard towers and sorcerer societies, arcanothieves steal magic items, supplying local fences or selling directly to visiting adventurers.
 
-###### Jilis Quickfingers
-
-A strange little thief, Jilis cares little for the money or magic she steals. Instead, she enjoys the pure challenge of larceny. She started with simple scores, but her love of thieving quickly turned into an addiction. Like most addicts, she needed more potent fixes over time. It didn't take her long to discover that wizards, sorcerers, and other arcane spellcasters are extremely crafty when safeguarding their treasures. They present unique challenges that, when overcome, provide the rush she craves.
-
-###### Combat Encounters
-
-Jilis is not alone in her love for challenging theft. She often recruits like-minded rogues, sellswords, and even other spellcasters to aid her with particularly difficult capers.
-
-###### Roleplaying Suggestions
-
-Jolly and personable, Jilis is a fixture in many taverns favored by arcane spellcasters. She sidles up to patrons, plies them with drinks, and worms her way into their confidence to learn about how to trick magical wards and locals who might make good marks.
-
 ##### Vaultbreaker
 
 **Vaultbreaker** **CR 16**  
@@ -437,10 +397,6 @@ NE Medium humanoid (human)
 **During Combat** The arcane trickster uses teleport, greater invisibility, blink, and fly to keep out of melee. If forced into melee, she uses Spring Attack and Vital Strike to make quick, devastating attacks before leaping away.
 
 Masters at breaking into treasure vaults, many arcane tricksters are more interested in the challenge of such break-ins than the riches they gain from them.
-
-###### Delant the Bold
-
-A true professional, Delant is meticulous and organized, and hates it when her compatriots improvise or otherwise fail to follow her carefully laid plans.
 
 ##### God Stealer
 
@@ -497,10 +453,6 @@ NE Medium humanoid (elf)
 
 Often serving the priesthood of vile cults, these tricksters steal from powerful good temples.
 
-###### Bellinos
-
-While Bellinos works with evil cults, in truth he hates all religions. He sees gods as powerful liars who treat mortals as pawns in their sick games.
-
 ### Assassin
 
 #### Assassins
@@ -548,18 +500,6 @@ NE Medium humanoid (human, orc)
 
 Most evil temples and cults use sacred killers to enforce their twisted will or to eliminate annoying enemies.
 
-###### Dulg Goldeneyes
-
-When living on the streets as a young orphan, Dulg was abducted by a cult of the god of murder, who originally planned on using him as a test subject for new poisons they were creating. Intrigued by the young half-orc's spirit, resilience, and intelligence, however, the cult decided to cultivate him instead. They groomed him as an unholy assassin, and the half-orc has been an unquestioning killer for the cult ever since. Truly enjoying his murderous trade, Dulg leaves a grim calling card with each kill. Once his victim is dead, Dulg gouges out the eyes and leaves two polished golden coins in the sockets.
-
-###### Combat Encounters
-
-If Dulg comes calling, it typically means his marks have somehow crossed his cult, but this is not always the case. Sometimes he murders just to hone his craft and increase his grim renown.
-
-###### Roleplaying Suggestions
-
-Often silent and sullen, Dulg tends to see people only as potential targets of his foul art. He takes few freelance assignments, doing so only if he believes it can enhance his already fearsome reputation.
-
 ##### Death Initiate
 
 **Death Initiate** **CR 12**  
@@ -600,18 +540,6 @@ LE Medium humanoid (human)
 **AC** 23, touch 21, flat-footed 17.
 
 These monks deal swift and dispassionate death to those who threaten or cross their monastery.
-
-###### Kel Sal Koth
-
-Little is know about Kel Sal Koth's background or origins, even to her. Her first memories involve the monastery's early lessons about the deadly discipline she was chosen to follow. Kel's philosophy is simple, but her commitment to it is deep. She believes that only in suppressing emotion can one find true harmony with the universe—and the true test of such suppression is dispassionately taking other intelligent creatures' lives.
-
-###### Combat Encounters
-
-Kel prefers to work alone, but if a target is too strong, she handpicks other members of her monastery to cause diversions or run interference.
-
-###### Roleplaying Suggestions
-
-To call Kel unfeeling is an understatement. She only apes emotion as a ploy to get closer to her prey.
 
 ##### Murderous Scythe
 
@@ -662,18 +590,6 @@ NE Medium humanoid (elf, human)
 
 Many of these murderers serve as assassins for dark druid circles or dominate savage humanoid tribes.
 
-###### Zelath the Reaper
-
-Knowing that death is just part of the cycle of life, Zelath truly believes his murderous ways enforces the will of nature. Like a deadly gardener, he prunes those who dare thwart death's call or despoil nature.
-
-###### Combat Encounters
-
-Zelath aids other druids in the protection of their homes, bringing his unorthodox talents for mutual defense and strategic offense.
-
-###### Roleplaying Suggestions
-
-Zelath often offers his expert knowledge of poisons to friends of the natural order.
-
 ##### Fatal Axe
 
 **Fatal Axe** **CR 19**  
@@ -710,18 +626,6 @@ NE Medium humanoid (dwarf)
 **During Combat** Using her fast stealth and boots of speed to rush into the fray, the assassin attacks the most threatening target using bleeding strike. Next, she moves out of melee to soften foes with throwing axe attacks before reentering melee.
 
 Surprisingly quick and nimble for dwarves, fatal axes mix melee prowess with devastating throwing axe strikes to bring down their foes.
-
-###### Thelan Stonebiter
-
-In Thelan's mind, the task she performs serves the greater good of her clan and her fortress home. The dwarven people have many foes, from savage giants to sociopathic goblins to those capricious and deceptive elves. Her work, though unconventional, deceptive, and contrary to most dwarves' sense of honor and fair play, is essential in evening the odds. Not entirely without honor, she refuses to use her murderous art against fellow dwarves.
-
-###### Combat Encounters
-
-Though Thelan sometimes takes freelance assignments against non-dwarven targets, her true passion is protecting her people.
-
-###### Roleplaying Suggestions
-
-When not on a mission, Thelan acts like a normal dwarf. She is loyal to friends, her clan, and the thanes of her fortress. Few who know her suspect her of dark deeds.
 
 ### Dragon Disciple
 
@@ -786,10 +690,6 @@ CE Medium humanoid (dwarf)
 
 Storm prophets are as terrible as thunderheads and as capricious as tornados.
 
-###### Gwellat Hammermind
-
-The bastard son of a dwarven noble house, Gwellat never fit in among his people, instead craving the open skies. Denied this dream for most of his young life, he grew resentful. His bitterness turned into anger that struck as fast as lightning, and the magical powers he manifested were just as unpredictable and destructive. Upon reaching adulthood, he learned the secret of his true heritage. Angry that the secret was kept from him for so long, he unleashed his most destructive spells on his clan, killing many of them. He fled his home to chase the storms he always longed to be a part of.
-
 ##### Acid Terror
 
 **Acid Terror** **CR 12**  
@@ -838,18 +738,6 @@ LE Medium humanoid (human)
 **AC** 20, touch 15, flat-footed 17.
 
 Cunning and manipulative, these dragon disciples trap their foes with schemes and spells before showering them with deadly acid.
-
-###### Remel Levath
-
-Remel Levath has always craved control. She's certain that if people just did what she wanted them to, there would be peace and order—for her, at least. When the petty motivations and stupid behaviors of the "rabble" get in the way, she has no choice but to magically manipulate them into doing the "right" thing. If they still don't, she unleashes her righteous fury in a spray of purifying acid.
-
-###### Combat Encounters
-
-Remel sees all altercations as the fault of the other parties, and tends to shout her disappointment throughout the battle, encouraging them to lay down their arms—though not all who surrender receive mercy.
-
-###### Roleplaying Suggestions
-
-Always arrogant and often argumentative, Remel employs enchantment spells even in casual conversation. Despite her prejudices, she knows that she needs like-minded individuals to aid in enforcing her will. She can be surprisingly flattering and friendly toward those with the good sense to follow her directions in all things.
 
 ##### Dragon Chieftain
 
@@ -949,18 +837,6 @@ NE Medium humanoid (elf)
 
 With the patience of elves and the majesty of dragons, ice maidens are masters of subtle machinations—and of the battlefield.
 
-###### Koriel Dragonchild
-
-The descendant of a white dragon and an elf, Koriel was driven to prove herself by killing a draconic relation and eating his heart, claiming his territory and hoard.
-
-###### Combat Encounters
-
-Koriel maintains a vast expanse of mountains as her domain, and those who enter it must pay tribute or surrender their lives.
-
-###### Roleplaying Suggestions
-
-Koriel sees herself as more dragon than elf, and lives as if she were a full-blooded dragon, killing those who say otherwise.
-
 ### Duelist
 
 #### Duelists
@@ -999,20 +875,6 @@ CN Medium humanoid (elf, human)
 
 These brave warriors gain prestige within their tribes and clans by challenging and defeating enemy spellcasters.
 
-###### Yallathoon
-
-The daughter of a warrior who was branded as a coward and a traitor by his tribe, Yallathoon had to work hard to prove her worth to her people. The shame of her father's misdeeds spurred her on, and she quickly moved up the ranks of the warrior caste. But it wasn't until she defeated a powerful wizard who tried to subjugate her tribe that Yallathoon's calling manifested. Branded with the title "Mageslayer," Yallathoon is hailed as the savior of her tribe, and the sins of her father have been long forgotten.
-
-Though she despises arcane spellcasters and is leery of any divine casters who aren't obviously servants of her tribe's favored deities, Yallathoon isn't blinded by her role or her pride. If offered the chance to ally with a caster against a greater foe, she takes it—though nominally only to show up the caster with her martial prowess.
-
-###### Combat Encounters
-
-Yallathoon typically runs into the fray with other members of her tribe, but quickly breaks off from the pack to confront enemy spellcasters—in single combat, if at all possible.
-
-###### Roleplaying Suggestions
-
-Yallathoon is focused and proud, and is used to being treated with respect. She quickly dismisses those who do not treat her thus, but happily shares stories of her exploits with those who do. Warriors who disdain obvious magic items earn her approval, while anyone who notes the magic on her spear receives a flinty glare.
-
 ##### Feisty Hotspur
 
 **Feisty Hotspur** **CR 12**  
@@ -1046,18 +908,6 @@ NE Small humanoid (halfling)
 **During Combat** The duelist drinks her potion of haste. She attempts to disarm opponents, then makes sneak attacks even if she must feint to do so.
 
 Anyone who questions the martial prowess of halflings should keep quiet around feisty hotspurs, as these diminutive bravos excel at poking holes in large people who underestimate them.
-
-###### Lylin Dalthainol
-
-Growing up in a rough neighborhood, Lylin had to learn at a young age to fight fast and dirty. Her grace and feisty nature caught the attention of a traveling swordmaster and assassin, who took in the halfling as a student and raised her as a daughter. He cultivated her kill-or-be-killed nature, and trained her to be fearless and utterly ruthless in both battle and life. Her former master is long dead, but she has taken his lessons to heart, becoming a bold and competent killer. These days she's something of a loner, but still keeps an eye out for promising young halflings similar to herself as a child, so that she might pass on her advice and training. Though much of her knowledge is loudly proclaimed to be a "trade secret," she has often been known to boast of its central maxim: "Hit first, hit hard, and don't stop till you're painted red."
-
-###### Combat Encounters
-
-Lylin is proud, but also a selfish and opportunistic combatant who is quick to turn on allies when her own life is on the line. Though an assassin and mercenary by trade—one who might easily be hired by any villain and sent against the PCs—Lylin disdains anonymity, and would prefer to finish her kills in public (though she isn't averse to starting with a sneak attack from the shadows).
-
-###### Roleplaying Suggestions
-
-Lylin's master taught her social graces, but even when diplomatic and pleasant, she is always sizing up potential opponents, and feels no qualms about taking life at the slightest provocation. She is far more likely to ally with a party that contains other halflings, though those who rely too much on racial camaraderie may be surprised by how quickly her backslapping friendship disappears if they dare question her methods.
 
 ##### Iron Duelist
 
@@ -1094,18 +944,6 @@ N Medium humanoid (dwarf)
 
 Nimble for a dwarf, an iron duelist excels at hit-and-run tactics.
 
-###### Unthal Rumblegut
-
-Born into a family of miners, Unthal learned at an early age that when wielded properly, the pick could become an effective weapon. When his clan's mines dug too deep into the lands deep underground, he was forced to defend his family mines against duergar and drow incursions, working with shielded defenders to lunge out from protective shield walls, using his mobility to take down dangerous foes before moving back behind the moveable walls of iron and dwarven muscle. His unorthodox tactics were mocked at first, with some seeing him as cowardly for not standing and fighting with feet planted like a normal dwarven warrior, but as the corpses of the clan's enemies mounted into piles, then great mounds, the whispers and jokes died. Now he enjoys high status within his clan, and teaches his ways to a new generation of dwarves, occasionally making pilgrimages out onto the surface to take his tactics to other holds.
-
-###### Combat Encounters
-
-Unthal's tactics work best when used in conjunction with more traditional dwarven defense strategies, and he often works in concert with other dwarven warriors. PCs intruding on dwarven territory—whether intentionally or not—may find themselves facing his pick.
-
-###### Roleplaying Suggestions
-
-Family and clan mean everything to Unthal. He is friendly to those who respect that, and hostile to those who do not.
-
 ##### Master Duelist
 
 **Master Duelist** **CR 19**  
@@ -1139,22 +977,6 @@ N Medium humanoid (human)
 **During Combat** Constantly moving in order to take advantage of his Wind Stance, the duelist strikes other sword wielders first, attempting to suss out who among them is the most talented and then focusing his attentions on that one.
 
 Paragons of swordplay, these master duelists constantly search for foes to defeat in order to enhance their already formidable reputations.
-
-###### Dancer
-
-No one knows Dancer's real name, and he has no intention of giving it. Some surmise from his foppish manners and arrogant attitude that he is the scion of some far-flung regent, but that guess is far from the mark.
-
-Born in the slums, Dancer conned his way into aristocratic circles and learned swordplay from true masters of the art. He became a favored proxy for aristocrats not wanting to risk their lives when challenged to a duel, and killed innumerable nobles and their champions before growing full of himself and challenging one of the highest-ranking nobles personally. Rather than face him in the dueling circle, the noble sent a full legion of soldiers to kill the upstart, and Dancer barely escaped with his life.
-
-Now, having discarded his given name, Dancer actively seeks out warriors with reputations for deft swordplay and finagles his way into challenging them. His sole purpose is to push himself to greater heights of prestige and skill.
-
-###### Combat Encounters
-
-Dancer always fights alone, trying to best powerful foes and groups to increase his reputation.
-
-###### Roleplaying Suggestions
-
-In social situations, Dancer plays the part of the flippant dandy, luring opponents into a false sense of security.
 
 ### Eldritch Knight
 
@@ -1198,18 +1020,6 @@ N Medium humanoid (elf)
 **During Combat** The eldritch knight casts shield and displacement on herself, then casts lightning bolt and magic missile before casting mirror image and entering melee.
 
 A lone, lightly armored traveler carrying a walking staff, a queen of staves mixes spell power with whirling quarterstaff attacks.
-
-###### Esmerelda Darkshadow
-
-Those who think all elves are creatures of light and joy have not met Esmerelda. Dressing in dark colors with a temperament to match, Esmerelda believes she is doomed to a life of pain and gloom. Only when her enemies lie broken at her feet does she crack the slightest hint of a smile. Yet this dour disposition is not simply part of her nature—as a young woman, Esmerelda was told by an oracle that she would bring ruin and destruction to everything she ever loved. Two days later, her wife-to-be was slain by orcs. Resolved to never love again, she paints herself gray with ash to symbolize the death she carries.
-
-###### Combat Encounters
-
-Esmerelda travels the world alone, attacking those who trigger her mercurial temper (such as by not keeping their distance). Any sort of romantic proposition or prophecy magic sends her into a rage.
-
-###### Roleplaying Suggestions
-
-All Esmerelda can talk about is the ultimate futility of life and the inevitability of death and decay.
 
 ##### Champion of Magic
 
@@ -1264,18 +1074,6 @@ At will-*detect evil*
 **DR** none.
 
 These eldritch knights seek out evil spellcasters and dispense justice for their misdeeds.
-
-###### Melkallan Truespell
-
-Believing magic to be a gift from the gods, Melkallan hates to see it misused by the wicked and the power-hungry. He uses his magic to protect the innocent, and to stop evil spellcasters who would enslave and terrorize.
-
-###### Combat Encounters
-
-Preferring the company of paladins and the agents of good deities, Melkallan joins any crusade that promises to bring evil spellcasters to justice. While his heart is pure and his zealous fervor is admirable, the gnome unfortunately adheres to rather stringent beliefs regarding the acceptable use of magic, and may command those he deems "unworthy" to cease casting immediately or face the consequences. Parties using magic for anything less than a crusade on behalf of a righteous lord or the common people—perhaps using it for mundane adventuring, looting, mercenary work, and so on—all risk running afoul of his long-winded judgments (and long-handled warhammer).
-
-###### Roleplaying Suggestions
-
-Melkallan is friendly and helpful to all, especially common people, but becomes unyielding and focused when he encounters any form of injustice.
 
 ##### Spirit Avenger
 

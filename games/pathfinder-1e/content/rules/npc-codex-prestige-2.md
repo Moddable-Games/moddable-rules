@@ -62,18 +62,6 @@ LN Small humanoid (halfling)
 
 Divine loremasters support allies with divinations and healing rather than slinging combat spells or taking up arms in melee.
 
-###### Onora Goldenfields
-
-Onora never wanted to be an adventurer. Loving knowledge for its own sake, she joined the clergy of the god of wealth so she'd have good connections and resources to help her collect rare books and increase the stores of knowledge she's already begun to accumulate. But as her studies progressed, she became weary of the inaccuracies and blatant lies she found in secondary sources, and decided she needed to seek out knowledge in a more direct way. Now she travels with any adventuring group that will journey to a place where she can gain knowledge of the world or history firsthand. She swears that her own historical and philosophical treatises and volumes will be far more accurate than the ones written by her predecessors.
-
-###### Combat Encounters
-
-Nearly always supporting a group of adventurers, Onora cares more about accumulating knowledge than the goals of the group she's joined. Though she usually provides support via spells, she's been known to slip away and pilfer books from an enemy spellcaster's library while her allies fight the menace.
-
-###### Roleplaying Suggestions
-
-Honest to a fault, Onora is never stingy with her knowledge. She believes everyone should have access to the truth—and that truth should be unvarnished and free of all the inaccuracies, alterations made by political powers, and rampant hyperbole that plague so many publications claiming to be factual.
-
 ##### Nature Scholar
 
 **Nature Scholar** **CR 12**  
@@ -175,10 +163,6 @@ N Medium humanoid (dwarf)
 **Senses** darkvision 60 ft.
 
 These academics search for historical clues and relics.
-
-###### Rindol Runehand
-
-Orphaned in a giant attack, Rindol dedicated his life to learning about giantkind so he can aid the dwarven people in destroying them. He specializes in magic that can confound giants' unsophisticated minds, and has memorized grand tales and songs of dwarven glory.
 
 ##### Demonologist
 
@@ -296,18 +280,6 @@ NG Medium humanoid (human)
 
 These theurges support righteous causes, especially ones that involve destroying undead.
 
-###### Traica Kaladon
-
-The survivor of a zombie plague that ravaged her small town, Traica now quests to destroy any undead threat.
-
-###### Combat Encounters
-
-Allying with paladins, inquisitors, and clerics, Traica works to make the world safe for good people everywhere.
-
-###### Roleplaying Suggestions
-
-Gracious and kind, Traica is always willing to help the downtrodden.
-
 ##### Sound Warrior
 
 **Sound Warrior** **CR 12**  
@@ -361,18 +333,6 @@ N Small humanoid (halfling)
 **AC** 21, touch 17, flat-footed 17.
 
 Using a mix of rousing oratory, song, and thunderous spells, a sound warrior is often heard before she's seen.
-
-###### Rindra Thunderpath
-
-Rindra always loved loud noises and the jolt of surprise they caused to those around her. She sought out ways to make more and bigger noises, and eventually turned to magic so she could call down cacophonous thunder anytime she wanted to. She prefers the sounds of storms and beasts over those of the cities, so she lives out in the wild.
-
-###### Combat Encounters
-
-Rindra protects many canyons and mountain passes, and loves how the noises from her thunderous spells bounce off the stone walls.
-
-###### Roleplaying Suggestions
-
-Rindra speaks loudly and forcefully, often stomping her feet for emphasis or letting out a surprisingly powerful belly laugh.
 
 ##### Death Master
 
@@ -552,18 +512,6 @@ N Medium humanoid (human)
 
 Often lost in their own thoughts, sometimes these scholars forget others are around them. They're usually solitary, but have to go out exploring in search of information—or pay adventurers to retell their stories.
 
-###### Denarath Lithernorn
-
-Given a choice, Denarath would rather avoid people and be left alone with the company of books. They give their opinions and observations directly and without deceit or the vagaries of tone, and never talk back when she disagrees with their opinions. Unfortunately for Denarath, chronicles are by definition the stories of other people and their deeds, so she needs to deal with other people for her work. She puts up with them with a quiet and detached reserve, waiting for them to perform deeds worthy of being immortalized in her prose. She takes an equal interest in all types of martial and magical prowess, and encourages allies to invite new, different members into their group.
-
-###### Combat Encounters
-
-During battle, Denarath sheepishly hovers behind the other combatants and gives her support with stoic detachment. After a battle, she searches the bodies for any maps, scrolls, or books that might be good sources of information. After that, she immediately pulls out a book and quill to write down an account of the high points of the battle.
-
-###### Roleplaying Suggestions
-
-Denarath is extremely quiet and withdrawn. Her face betrays little emotion, and she speaks only in brief, concise sentences. Tending to take things too literally, she often scoffs at common figures of speech. She can be a hassle to travel with, since she packs a giant trunk of books for even the shortest journey. She reads late into the night, and refuses to leave until she's had time to pick up the tomes she's left scattered around.
-
 ##### Mad Prophet
 
 **Mad Prophet** **CR 12**  
@@ -610,10 +558,6 @@ At will-lore keeper, remote viewing (9 rounds/day)
 **During Combat** The Pathfinder chronicler drinks his potion of fly. While flying above his enemies, he activates his aura of madness, casts chaos hammer, and swoops down to cast slay living on spellcasters.
 
 These Pathfinders know some paths are twisted and mad.
-
-###### Talminus the Esoteric
-
-Talminus believes the religions and cults of the past favored modes of thought that offer more truths about the nature of the universe than the uninspired religions popular today. Obsessed with discovering and understanding these cults' ancient beliefs, he desires to disseminate their teachings and herald a return to their profound truths.
 
 ##### Master Storycrafter
 
@@ -676,18 +620,6 @@ N Medium humanoid (elf, human)
 
 These chroniclers travel with intrepid adventurers to record tales of their exploits.
 
-###### Yenelis Halfelven
-
-Story is everything to Yenelis Halfelven. She yearns to craft the most amazing story of her generation, but such a story cannot be a mere fiction—it must be based in fact. She travels with promising adventurers, hoping their deeds will spark her perfect story, but so far has always been disappointed.
-
-###### Combat Encounters
-
-At first, Yenelis only observed the adventurers she traveled with, but now she aids them, hoping her abilities can push them in the right direction.
-
-###### Roleplaying Suggestions
-
-Yenelis scours taverns and pubs, looking for the group that will finally give her the perfect story.
-
 ##### Battle Skald
 
 **Battle Skald** **CR 19**  
@@ -747,18 +679,6 @@ N Medium humanoid (human)
 
 Singing odes of battle and bravery, these chroniclers make sure the living never forget those traditions, and even try to encourage the living to surpass the great deeds of the heroes of past ages. They believe battle is the truest test of a person's mettle.
 
-###### Ygulda Goldenbrow
-
-At a young age, Ygulda fell in love with ancient ballads and odes, and now she considers herself a living valkyrie. She aids any warriors she believes carry the true spark of heroism, hoping they will serve as muses for future songs in which she can immortalize their great deeds.
-
-###### Combat Encounters
-
-Ygulda travels with a cadre of heroic warriors, mostly barbarians. She tells them that it's better to die a glorious death in battle than to survive through cowardice.
-
-###### Roleplaying Suggestions
-
-A hard fighter and a hard drinker, Ygulda believes that victory should be met with celebration. She scorns anyone she considers a coward.
-
 ### Shadowdancer
 
 #### Shadowdancers
@@ -809,20 +729,6 @@ CN Medium humanoid (human)
 
 Like gnawing nightmares dwelling in shadow, blackstrikes stalk just out of sight, yet still close enough to strike.
 
-###### Kresis Helgold
-
-Nothing more than a murderer for hire, Kresis will take nearly any job if the money is right. Possessing no loyalty to any one group, she rarely accepts jobs from the same people twice, and has been known to carry out assassinations for both sides of a single conflict. Sometimes, this means an aggravated employer sends assassins after Kresis herself. In these situations, she retreats rather than staying to fight—unless she knows one of her would-be killers has a high price on his head that she could claim.
-
-Though she almost always takes jobs she's offered, Kresis draws the line at murdering children and people she considers innocents. In times of doubt, she leaves the fate of her prey to a simple coin toss. If the result favors the victim, she doesn't accept the money she was promised for the job, and leaves it at that. If her employer hires another assassin, it's no longer her problem.
-
-###### Combat Encounters
-
-Kresis does not kill for fun; she kills for pay. It's not her job to collect information, to help out other mercenaries, or to deliver messages—just to kill her target and get paid. She takes as few personal risks as possible, and makes sure she's prepared before a battle so she can fight on her own terms. Once a mercenary, she turned to assassination in order to have more control over her actions and lower her own risk of death, and she's not about to stick her neck out now. She almost never fights in the middle of the day, preferring to attack at night or near dusk or dawn when the shadows are long.
-
-###### Roleplaying Suggestions
-
-Sullen and withdrawn, Kresis says little about herself, and seems distracted by her own thoughts. She is actually an attentive listener, though, and rarely forgets what she hears. She eavesdrops on tavern conversations to get information about her targets before the kill. She couldn't care less about the fallout after the hit—as long as she gets the money she was promised, she considers the venture a success.
-
 ##### Midnight Dancer
 
 **Midnight Dancer** **CR 12**  
@@ -871,10 +777,6 @@ NE Medium humanoid (human, orc)
 **Senses** darkvision 90 ft.
 
 These bards grant support though a subtle dance of shadows.
-
-###### Mellak the Raven
-
-Mellak sees life as a dance and death as its finale. A performer at heart, he makes each death he deals an act in his play of mortality, often using a dancing flourish to make it as artistic as possible. He expounds upon his philosophy of a beautiful death to his victims, explaining that they are lucky to receive an elegant death rather than the ugly end of sickness and infirmity.
 
 ##### Black Ice
 
@@ -934,10 +836,6 @@ At will-invisibility field (10 rounds/day)
 
 These evasive spellcasters make frustrating enemies.
 
-###### Scal Wistalvak
-
-Gnomes love pranks and practical jokes, but few are as dark, devious, and deadly as those of Scal Wistalvak. The entire time he uses illusions and ice magic to bring about psychological torture and chilling death, he stays out of sight, laughing maniacally.
-
 ##### Darkstar
 
 **Darkstar** **CR 19**  
@@ -976,15 +874,3 @@ N Small humanoid (halfling)
 **During Combat** The shadowdancer drinks his potion of invisibility, summons a shadow to flank with him, and focuses on dropping foes one at a time.
 
 Short but deadly, a darkstar skirts the shadows with his shadow companion.
-
-###### Filagan Umbraflame
-
-A thief and a liar, Filagan is more interested in filling his coin purse and enjoying the good life than he is in carnage or murder. Though deadly in combat, he avoids it whenever possible. He employs dirty tricks when cornered, knowing his small size is a disadvantage in a straight physical fight. Once he gets the best of his opponent, he escapes to a nearby tavern or gambling hall to lose himself in the crowd and relax.
-
-###### Combat Encounters
-
-A daring thief, Filagan knows adventurers are typically lucrative marks. This often causes him to take too big of risks and get himself into trouble stealing from them. Filagan rarely travels with allies, but might jump into a larger battle if doing so means there's less risk to him personally.
-
-###### Roleplaying Suggestions
-
-Jovial and fun-loving, Filagan is the life of the party, buying drinks and telling good-natured and self-deprecating jokes. He doesn't let on that he's an experienced killer—at least not until someone threatens one of his drinking buddies.

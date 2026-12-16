@@ -50,10 +50,6 @@ LN Medium humanoid (human)
 
 The mercenary magician serves whoever can pay her, but is not particularly loyal to her employers.
 
-###### Maron Blackthorne
-
-Though she's fond of gambling, Maron doesn't always have the best luck. When the odds turn against her, she leaves town in a hurry to avoid paying her debts, and picks jobs that get her quickly out of range of collectors, even if those jobs are dangerous.
-
 ##### Gem Sorcerer
 
 **Gem Sorcerer** **CR 1**  
@@ -232,18 +228,6 @@ LE Medium humanoid (elf, human)
 
 The bramble sorcerer serves the interests of green dragons, walking where his masters cannot and speaking on their behalf to other forest dwellers.
 
-###### Amriel Thask
-
-Amriel is a hollow shell of a man. He was raised to believe dragons are the true masters of the world, and his will is so broken that he cannot believe otherwise. When in the presence of a dragon, he hangs on the creature's every word, and is greatly tempted to grovel like a slave. When away from dragons, he is arrogant and condescending, knowing that the dragons have chosen him to interact with lesser races so they do not have to. His greatest hope is to become a dragon disciple so that he can become closer in flesh and spirit to his masters.
-
-###### Combat Encounters
-
-Amriel could be the guardian of or advisor to a young dragon, an agent of a more mature dragon, or the leader of a kobold tribe.
-
-###### Roleplaying Encounters
-
-Amriel might be a liaison between the PCs and a nearby dragon, an agent of a secretive group of druids, or the last survivor of a dragon cult that was wiped out by a hostile force.
-
 ##### Storm Sorcerer
 
 **Storm Sorcerer** **CR 5**  
@@ -291,18 +275,6 @@ NE Medium humanoid (elf)
 **AC** 14, touch 14, flat-footed 11.
 
 The storm sorcerer battles his enemies with wind and lightning, reveling in nature's destructive power.
-
-###### Valendron Oparal
-
-Valendron hails from an elven village in the high mountains. When he was an infant, he and his mother were caught outside in a storm and struck by a bolt of lightning. Though his mother died, he survived, and as a youth he began to develop arcane powers. He believes that storms and natural disasters eliminate the weak, allowing the strong to survive. He struck out on his own to find others like himself.
-
-###### Combat Encounters
-
-Valendron might join with air mephits, air elementals, or jann trying to open a portal to or increase the influence of the Plane of Air. He may share a lair with electricity-using creatures such as behirs, shocker lizards, or blue dragons.
-
-###### Roleplaying Encounters
-
-Valendron may be looking for survivors in a village or town wrecked by a powerful storm, or could instead be searching for magic items relating to air, weather, and electricity.
 
 ##### Bloodfire Sorcerer
 
@@ -354,18 +326,6 @@ NE Medium humanoid (human, orc)
 
 The bloodfire sorcerer withers her enemies with flame and quickens her allies with hot-blooded ferocity.
 
-###### Sindriza
-
-Sindriza was born to a shaman in an efreet-worshiping orc tribe. Her magic manifested early, burning anyone who tried to harm her and keeping her warm when the chief tried to abandon her to die in the cold. She embraced her tribe's love of violence and fire, and loves to use her powers to maim, torture, and kill. She believes she is blessed by the fire gods and meant to use her magic to conquer and destroy. She is a pyromaniac, and has difficulty resisting her urge to ignite flammable objects, creatures, and buildings.
-
-###### Combat Encounters
-
-Sindriza readily allies with bandits, raiders, or mercenaries, especially if they are prone to needless violence and arson. She may lead a fire cult, or serve an efreet or a gang of fire giants.
-
-###### Roleplaying Encounters
-
-Sindriza can be a valuable ally if she's allowed to satiate her destructive urges. She grows restless if kept on a short leash, even by a strong master, and is prone to verbally lash out at dwarves and elves if she can't physically attack them.
-
 ##### Trickster Mage
 
 **Trickster Mage** **CR 7**  
@@ -411,18 +371,6 @@ CE Small humanoid (gnome)
 **During Combat** The sorcerer casts mirror image, then attempts to control or humiliate opponents with charm person, hideous laughter, suggestion, or his wand of grease.
 
 The trickster mage thinks everyone deserves to be the butt of his jokes, even if they don't want to be.
-
-###### Qualzar Jallarimple
-
-Qualzar's heritage includes mischievous fey who tie shoelaces, curdle milk, and generally make nuisances of themselves. He claims to not understand why other creatures find his humor malicious, but in truth he doesn't care. He's willing to hurt others for the sake of a pun or punch line, and has a book of plucked fairy wings to prove it.
-
-###### Combat Encounters
-
-Qualzar may try to annoy the PCs in a city or woodland, either for spite or as part of some elaborate, cruel joke. If one of his victims is injured in a funny way, he laughs even harder. His actions could be incidental to another encounter—he might appear just long enough to make trouble during a fight, then leave and not be seen again for weeks.
-
-###### Roleplaying Encounters
-
-Qualzar could lead a troupe of gnomes or be a recent outcast from a famous circle of allies. He might make catcalls at PCs to undermine their diplomatic efforts, or arrange to humiliate them at a time when they can't retaliate.
 
 ##### Sacred Sorcerer
 
@@ -475,10 +423,6 @@ N Medium humanoid (human)
 
 The sacred sorcerer is an agent of the gods, less constrained than a priest and armed with magic rarely used by other servants of the divine.
 
-###### Evangeline de Jille
-
-Evangeline is blessed by divine magic, but not quite willing to devote herself to the causes of good and order. Instead, she uses her powers to protect herself, travel, and learn more about the world. Though she seeks balance in her life, the innate goodness within her finds overt evil and cruelty to be repugnant, and she distances herself from such people and things that exhibit them.
-
 ##### Blackscale Sorcerer
 
 **Blackscale Sorcerer** **CR 9**  
@@ -530,18 +474,6 @@ CE Medium humanoid (human, orc)
 **DR** —.
 
 The blackscale sorcerer channels the powers of corruption and sloth.
-
-###### Brax Swampblack
-
-Brax was born in an inbred human village tainted by swamp magic and a forgotten legacy of despicable acts. He is primarily driven by hunger and the urge to corrupt others, though his sloth often gets the better of him. He is equally comfortable sleeping in a bed, in a sewer, or on a pile of corpses. When his laziness overcomes his violent tendencies, he is talkative but dull, concerned more with his inflated ego than anything of consequence.
-
-###### Combat Encounters
-
-Brax is usually a loner, but he may browbeat simple creatures, such as boggards, orcs, or trolls, into serving him.
-
-###### Roleplaying Encounters
-
-When Brax is feeling particularly sated, flattery could convince him to work with the PCs, especially if their goal is removing threats to his territory.
 
 ##### Lucky Mage
 
@@ -596,18 +528,6 @@ N Small humanoid (halfling)
 
 The lucky mage uses her magic, innate talents and good fortune to survive incredible odds with barely a scratch. Rather than depend on this strange fortune, however, the lucky mage constantly strives to understand and harness her unique abilities.
 
-###### Amaryllis Hollendock
-
-Amaryllis, a relaxed and personable halfling, tries not to upset the apple cart too much, mainly because she doesn't like seeing other people get hurt. She trusts her powers to get her through danger alive, but carries a burden of guilt over friends she wasn't able to save. She hides this underneath a veneer of constant cheerfulness and good humor, and is fond of using her magic to delight others and make friends—though anyone who underestimates her because of her love of clowning and children may find themselves in desperate straits should they rile her anger.
-
-###### Combat Encounters
-
-Amaryllis might fight the PCs if she believes they are responsible for harming her friends or threatening a person or place she cares about. She has a strong sense of fairness, and may attack the PCs to right an affront against someone else. She is quick to jump to conclusions, but also quick to talk if the PCs try to explain themselves.
-
-###### Roleplaying Encounters
-
-Amaryllis can be recruited as an ally easily, especially if the PCs look like they can take care of themselves. The PCs may meet her in the midst of a deadly situation—an opportune meeting she sees as her luck delivering the right people at the right time.
-
 ##### Fey Enchantress
 
 **Fey Enchantress** **CR 11**  
@@ -661,10 +581,6 @@ CN Medium humanoid (elf)
 **hp** 44.
 
 The fey enchantress uses her powers to manipulate others, acquire power, and gain wealth.
-
-###### Elindria
-
-Elindria believes she is the descendant of an exiled faerie queen. She plans to gather sycophants under her banner, claim a stretch of primordial forest, and rule over a court where her minions flatter her and dance for her pleasure.
 
 ##### Azure Bolt Sorcerer
 
@@ -722,18 +638,6 @@ LE Medium humanoid (human)
 
 An azure bolt sorcererbelieves she is smarter than she actually is, and spins wild schemes to make herself feel important.
 
-###### Sesserand
-
-Sesserand has always been a small person, a lackey to others, only coming into her own when her magic awakened. Now she makes up for years of insults by preparing and memorizing cutting remarks for every possible slight, not realizing her power and inner strength are more than enough to garner respect despite her shortcomings.
-
-###### Combat Encounters
-
-Sesserand prefers to have lackeys engage enemies so she can freely choose targets to destroy. She might serve as a lieutenant to a wittier person who can make her feel important.
-
-###### Roleplaying Encounters
-
-Sesserand might work for a charismatic person who values her abilities, or might tell herself that she's the "power behind the throne" in an unequal partnership.
-
 ##### Ice Mage
 
 **Ice Mage** **CR 13**  
@@ -788,10 +692,6 @@ NE Medium humanoid (elf, human)
 **Immune** sleep.
 
 The ice mage bends liquid and solid water to her will, killing with the efficiency of a sudden frost.
-
-###### Matherie Tourane
-
-As a child, Matherie was buried alive by an avalanche for 3 days. After she dug herself free, she found the ordeal had given her power over ice and snow. She abandoned her old life and embraced the coldness and cruelty in her heart.
 
 ##### Diabolical Charmer
 
@@ -904,10 +804,6 @@ NE Small humanoid (halfling)
 
 The natural arcanist is a conduit for magical power, always on the brink of releasing too much energy.
 
-###### Nar Losafel
-
-Nar is a troubled halfling whose innate magic has always caused inadvertent destruction in his home. He was born in a quiet halfling district of a human city, but his friends and family chased him out in his teen years, fearing for their safety. Forced to live like a hermit, Nar grew bitter and angry. His odd speech patterns and personality make him difficult to read.
-
 ##### Fiery Dragonkin
 
 **Fiery Dragonkin** **CR 16**  
@@ -1013,10 +909,6 @@ CE Medium humanoid (human, orc)
 **DR** none.
 
 The demon-blooded sorcerer is a powerful mortal servant of the Abyss.
-
-###### Ogrik the Demon
-
-Ogrik remembers little about his origins other than darkness and hunger. He loves using his magic to destroy others, and considers himself a true demon. He has been known to eat his enemies, as well as underlings who displease him.
 
 ##### Fate-Bound Mage
 

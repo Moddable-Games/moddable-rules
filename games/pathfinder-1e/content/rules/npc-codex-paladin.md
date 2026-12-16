@@ -49,10 +49,6 @@ At will-*detect evil*
 
 The callous rake is a young paladin exhibiting unpaladinlike behavior. If unchecked, these habits become the first step toward disgrace.
 
-###### Tristram Reis
-
-Tall, lean, and exceedingly handsome, Tristram Reis is the vision of a true and noble paladin—until he opens his mouth. The son of a lesser noble, he has faith in the goddess of valor, but is a bit arrogant and enamored with his own status as a holy warrior.
-
 ##### Honorable Outcast
 
 **Honorable Outcast** **CR 1**  
@@ -127,18 +123,6 @@ At will-*detect evil*
 **During Combat** The paladin uses her quick speed and athletic skill to outmaneuver opponents, wearing them down with smite evil.
 
 Haughty avengers often serve as diplomats and bodyguards.
-
-###### Nyalil Stormstrike
-
-Nyalil sees herself as a full elf, not a half-breed. She so thoroughly rejects her human side that she treats humans as lesser creatures—but can be so charming that humans often love her anyway.
-
-###### Combat Encounters
-
-Nyalil is often in the company of elven knights, wizards, and priests, who only halfway accept her.
-
-###### Roleplaying Suggestions
-
-Nyalil is both charming and arrogant, and her words are often a stream of veiled insultsand clever quips, especially when she's dealing with humans.
 
 ##### Skirmishing Crusader
 
@@ -357,10 +341,6 @@ At will-*detect evil*
 
 A desert protector watches over the bodies and souls of a nomadic desert community.
 
-###### Oriana Sallic
-
-Oriana is one of the most effective god-speakers in her tribe, leading her people on a constant crusade against horrible desert monsters and cruel raiders.
-
 ##### Saintly Knight
 
 **Saintly Knight** **CR 8**  
@@ -408,18 +388,6 @@ At will-*detect evil*
 **Resist** none.
 
 A saintly knight accomplishes great acts with his indomitable spirit and martial prowess.
-
-###### Tregor the Just
-
-Tregor believes himself to be a good soul trapped in a body of filth. The half-orc hates his orc heritage, and though he does not know the circumstances of his birth—he was left on the doorstep of a temple—he doubts it was honorable. Raised by the temple priests, Tregor is the shining example of the paladin ideal, as perfect in discipline and purity as he is ugly in appearance. He constantly seeks to better himself and the world by performing heroic deeds, but though he is stalwart and true, his worldview can be aggravatingly black and white .
-
-###### Combat Encounters
-
-Tregor is usually encountered riding his horse, seeking those who need a champion. He questions everyone he meets on the road, and assures them that they have nothing to fear from him—so long as their spirits are pure.
-
-###### Roleplaying Suggestions
-
-Tregor tries to be honest, just, and hospitable, but has no tolerance for evil or cruelty, nor much of a sense of humor.
 
 ##### Pious Guard
 
@@ -476,18 +444,6 @@ At will-*detect evil*
 
 These paladins often serve as guards, or administer justice for judges and merchants who perform good works for the god of cities. Often, entire units of these paladins are formed to protect holy places in large cities.
 
-###### Delphos Hesara
-
-Delphos comes from a long line of paladins in service to his home city. Despite his low tolerance for the city's corruption, Delphos would rather frighten, disarm, or subdue foes than kill them. He knows one dead body can create a war between powerful or desperate families, and peace is better served by the judicious use of force. The soldiers under his command either love him or hate him. Delphos tries to be harsh but fair, and believes that strict discipline and an organized system of punishments create better guardians. Such punishments take the form of extra duties or unpleasant posts. All punishments for his guards remain within his order—public shaming leads to disrespect and undermines their authority.
-
-###### Combat Encounters
-
-While on duty, Delphos typically commands a contingent of his soldiers, but he can sometimes be found alone on the streets of his city. He roams the neighborhoods around the temple of his god, seeking to keep the areas around the holy place safe.
-
-###### Roleplaying Suggestions
-
-When Delphos encounters strangers, he treats them with care, but also curiosity. He goes out of his way to avoid confrontation, but when that is not possible, he rarely backs down. He might deputize adventurers for special tasks that soldiers can't do in the open, such as tracking down corrupt merchants dealing in contraband.
-
 ##### Elven Honorblade
 
 **Elven Honorblade** **CR 10**  
@@ -538,18 +494,6 @@ At will-*detect evil*
 
 An elven honorblade guards pristine forests and hunts evil beasts that would despoil nature.
 
-###### Jatha Ventoth
-
-Jatha champions the benign nature spirits. He spends his time patrolling his beloved forests, chasing unicorns, and conversing with treants. When danger threatens his home, he has the charisma necessary to unite the creatures of the woods into an army of focused chaos.
-
-###### Combat Encounters
-
-Jatha might attack the PCs if he believes they or foes that pursue them are a threat to his home or the creatures within it. He attempts to use detect evil before attacking.
-
-###### Roleplaying Suggestions
-
-Jatha engages in mock battles with mischievous sprites, possibly leading the PCs to think he is under attack.
-
 ##### Forge Rider
 
 **Forge Rider** **CR 11**  
@@ -591,18 +535,6 @@ At will-*detect evil*
 **Resist** none.
 
 The forge rider defends dwarven communities and meets foes head on.
-
-###### Kelgul Klagan
-
-Those who think that a dwarf cannot become an exquisite equestrian should not speak that opinion within earshot of Kelgul Klagan. He is called "the Klager" by his companions and subordinates, a mix of his family name and the sound of his mount's clattering hooves. He commands his soldiers from horseback, and those who know of him joke that he leaves his horse only to drink, sleep, and relieve himself—and maybe not always then. When they talk about his combat prowess, or when the dwarf himself is near, the joking ends, for he is a juggernaut of metal and divine fury, stern-faced and unforgiving in the face of evil and injustice. Kelgul uses few words, even for a dwarf. When in combat, though, he barks orders and expects them to be followed, even by those not under his direct command.
-
-###### Combat Encounters
-
-Kelgul is typically encountered with a group of his soldiers. If he has reason to believe the PCs are up to no good, he orders his troops to attack and take the PCs prisoner. If his soldiers are outmatched, he charges forward to rally them and to smite the most powerful enemy.
-
-###### Roleplaying Suggestions
-
-Kelgul is quiet, and content to stay out of diplomatic endeavors. When he is inclined to speak, he is surprisingly soft-spoken and courteous, though it is hard to tell whether his politeness is sincere or merely what he considers formally appropriate. Those who mistake this for weakness, however, soon learn the folly of their assumptions.
 
 ##### Dragon Smiter
 
@@ -648,18 +580,6 @@ At will-*detect evil*
 
 A dragon smiter is sworn to slay dragons.
 
-###### Telthor Grimblade
-
-When she was only 8 years old, Telthor's entire village was consumed by dragon fire, but she was found unharmed in the rubble by priests of the goddess of valor. Seeing her survival as a miracle, the priests adopted her. For years, she suffered from terrible nightmares of fire and leathery wings. Since killing her first dragon, however, she has not had a single nightmare.
-
-###### Combat Encounters
-
-Telthor prefers to hunt alone, and might attempt to drive off anyone she thinks is unworthy of battling dragons with her. She refuses to let anyone turn her aside when she has a dragon in her path, though she is honorable and grants quarter if asked.
-
-###### Roleplaying Suggestions
-
-Telthor is quiet and suspicious, believing there are spies everywhere working for the dragons. She is currently seeking to acquire a flying magic item (a carpet of flying in particular) and is willing to team up with PCs who can direct her to where one can be found.
-
 ##### Rider of the Steppe
 
 **Rider of the Steppe** **CR 13**  
@@ -701,18 +621,6 @@ At will-*detect evil*
 **During Combat** The paladin tries to remain out of melee range and attack enemies with her bow.
 
 A rider of the steppe works individually or in a group to bring safety and law to the wild and arid flatlands, often protecting caravans and traveling dignitaries.
-
-###### Leisair Truemark
-
-Leisair traveled to the steppes in search of peace and tranquility. Instead, she found a place where raiders hunted caravans with impunity, and she decided that this place needed her far more than her homeland. She travels the wastes, often latching on to caravans as a scout.
-
-###### Combat Encounters
-
-An encounter with Leisair typically begins with warning shots. She is not opposed to opening a dialogue with a group, but even then she shouts from far away rather than risk approaching strangers.
-
-###### Roleplaying Suggestions
-
-To her friends and the people she protects, Leisair is both friendly and kind, but if she has any reason to suspect the intentions of unknown folks, she can be cold and haughty.
 
 ##### Giant Hunter
 
@@ -758,18 +666,6 @@ At will-*detect evil*
 **During Combat** The paladin uses divine bond to give her weapon a mix of the defending, flaming, and holy special abilities.
 
 This paladin's lifelong mission is to eradicate evil giants.
-
-###### Neln Belgurorn
-
-All gnomes have obsessions, but few are as grim as Neln's obsession to see the world rid of evil giants. Her interest in this goal is neither cheerful nor curious; she has simply seen far too many villages destroyed and lives ruined by giant attacks. She sees it as her sworn duty to hunt and kill these evil beings so they cannot murder or enslave anyone else. So single-minded is her quest against giants that other gnomes have joked she must have dwarven blood in her ancestry. Since she respects dwarven tenacity and toughness, she takes this as a compliment.
-
-###### Combat Encounters
-
-Neln is commonly in the company of dwarves who share her desire to see the destruction of giant strongholds, and neither she nor her allies let anyone stand in their way. She sees those who protect giants as being as culpable as giants themselves—perhaps even worse, as they should know better.
-
-###### Roleplaying Suggestions
-
-Often frowning and stoic, Neln is not like other gnomes. Her lust for life and its experiences is dampened by her bloody quest.
 
 ##### Mounted Paragon
 
@@ -823,18 +719,6 @@ At will-*detect evil*
 
 This holy warrior is a skilled rider who dispenses harsh justice at the point of a lance.
 
-###### Velj Thundari
-
-Velj Thundari feels at home only when riding a horse, and always seeks to improve his horsemanship. He spends so much time training with his steed that he often has a hard time interacting with people. Unlike his mount, people don't automatically react to his commands (especially since many of these are nonverbal cues),and he often sees their confusion as opposition. Commoners easily frustrate him, which makes him react with sarcasm. He values those people who see his wisdom, however, and is willing to make the ultimate sacrifice to keep them safe.
-
-###### Combat Encounters
-
-Velj is comfortable fighting alone, leading a charge of mounted knights, or breaking through a wall of enemy defenders to reach their leader. If he grows frustrated with a PC, he might challenge that character to face him a nonlethal duel.
-
-###### Roleplaying Suggestions
-
-Velj is proud of his accomplishments and his paladin code. He becomes angry if he or his life's path is insulted.
-
 ##### Axe Lord
 
 **Axe Lord** **CR 16**  
@@ -886,10 +770,6 @@ At will-*detect evil*
 
 Axe lords guard dwarven citadels, hunting foul monsters from the deeps and threats from outside.
 
-###### Edager Graybeard
-
-A grim and proud dwarven warrior, Edager has a hard time trusting people not of his race, but saves his true enmity for goblins, giants, orcs, and the foul creatures of the lands deep underground.
-
 ##### Furious Crusader
 
 **Furious Crusader** **CR 17**  
@@ -939,18 +819,6 @@ At will-*detect evil*
 **Melee** +1 flaming longspear +25/+20/+15/+10 (1d6+7/×3 plus 1d6 fire).
 
 The furious crusader is a compact bundle of holy power with a chip on his shoulder.
-
-###### Hellin Tallhallow
-
-Short, stout for a halfling, and powerful, Hellin sees himself as the quintessential paladin—and does not suffer fools who doubt his prowess or speak condescendingly about his size. Most of the time he is a cheerful defender of everything lawful and good, but he is quick to anger if small folk or innocents are threatened, abused, or mocked.
-
-###### Combat Encounters
-
-Hellin picks fights with slavers or slave owners, even in lands where slavery is legal or ignored. In his mind, those who turn a blind eye are just as guilty as those who forge the chains.
-
-###### Roleplaying Suggestions
-
-Hellin may need assistance with freeing or protecting a particularly large band of slaves.
 
 ##### Mithral Master
 
@@ -1004,10 +872,6 @@ At will-*detect evil*
 **Melee** +1 axiomatic longsword +26/+21/+16/+11 (1d8+6/17-20).
 
 The mithral master is a gleaming symbol of honor.
-
-###### Kallisi Kul
-
-Kallisi Kul is a symbol of justice and an object for adoration in a city ruled by a corrupt oligarchy.
 
 ##### Demon Hunter
 

@@ -61,6 +61,22 @@ FIELD_ORDER = {
 EXCLUDED = set()
 
 
+# Set per job: leave out the named sample characters a stat block can carry
+# (a name, a backstory, combat and roleplaying notes). Personal names are
+# Product Identity in Paizo's declaration ("proper names (characters...)").
+DROP_NAMED_CHARACTERS = False
+CHARACTER_NOTES = {"Combat Encounters", "Roleplaying Suggestions", "Roleplaying Encounters"}
+
+
+def named_character(section):
+    """A titled section with no text of its own, holding only prose and character notes."""
+    name = (section.get("name") or "").strip()
+    children = section.get("sections") or []
+    if not name or name in CHARACTER_NOTES or (section.get("body") or "").strip() or not children:
+        return False
+    return all(not (c.get("name") or "").strip() or c["name"].strip() in CHARACTER_NOTES for c in children)
+
+
 def excluded(parent_name, child_name):
     """Excluded by name, or by "Parent > Child" where a name alone is ambiguous."""
     return child_name in EXCLUDED or f"{parent_name} > {child_name}" in EXCLUDED
@@ -326,6 +342,8 @@ def creature_sections(creature, level):
                 out += entries
         elif not child.get("name"):
             out.append(html_to_md(child.get("body") or ""))
+        elif DROP_NAMED_CHARACTERS and named_character(child):
+            continue
         else:
             out.append(render(child, level + 1))
     return out

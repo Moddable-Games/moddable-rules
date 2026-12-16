@@ -68,10 +68,6 @@ CN Medium humanoid (human)
 
 This cold, merciless barbarian fights for gold and glory.
 
-###### Arjana
-
-This mercenary once roamed the wilderness, but now fights to pay for the comforts of civilization.
-
 ##### Dwarven Rager
 
 **Dwarven Rager** **CR 1**  
@@ -519,18 +515,6 @@ N Medium humanoid (elf, human)
 
 Adept at combat on land or in the water, the raging swimmer attacks foes when they are most vulnerable.
 
-###### Dorremera Salin
-
-Dorremera is a child of the waves, sired by an aquatic elf who abandoned her human mother. Raised along the sea, Dorremera took to the water as if born to it, and considers the beasts of the sea and shore her kin. She has little patience for the niceties of society—whether human or elven—and lashes out at almost everyone who crosses her path.
-
-###### Combat Encounters
-
-Dorremera has no compunctions about stealing from landlubbers, or killing those who chase or surprise her.
-
-###### Roleplaying Suggestions
-
-Though it is hard to get through to her, Dorremera sometimes parleys with adventuring groups that treat her respectfully, show great battle prowess, or are particularly kind to sea creatures.
-
 ##### Cannibalistic Hunter
 
 **Cannibalistic Hunter** **CR 9**  
@@ -589,18 +573,6 @@ NE Small humanoid (halfling)
 **Skills** Climb +18, Swim +5.
 
 Rare tribes of halfling cannibals stalk deep jungles in search of sentient prey.
-
-###### Lanani Shabu
-
-When newcomers objecting to his matriarchal tribe's cannibalistic ways wiped out his kin, Lanani had no choice but to ritualistically take on new leadership—and a new gender. Now "Mother Lanani" hunts the jungle, punishing humans and recruiting halflings to her new tribe.
-
-###### Combat Encounters
-
-Lanani can stalk quarry for days, slowly weakening those she is not able to knock out with her poison. Other times, she heads a hunting band.
-
-###### Roleplaying Suggestions
-
-Lanani rarely interacts with the outside world, but in desperate times she ventures into civilization to lure prey closer to her tribe.
 
 ##### Double Axe Fury
 
@@ -662,18 +634,6 @@ CE Medium humanoid (human, orc)
 
 This half-orc barbarian savagely rips though weaker opponents with unquenchable bloodlust.
 
-###### Graun Quor
-
-Graun the pit fighter was raised in lawless borderlands where control changed hands frequently and unpredictably. The one constant was the thirst for blood sports, and any youth with a hard edge and more greed and ambition than fear could make a name and a fortune so long as he survived. Graun mastered many weapons throughout his career, but loves best the orc double axe he took as a prize in an early championship bout. Having long since bought his freedom, Graun wanders the borderlands selling his skills to the highest bidder. A few orc tribes have offered Graun leadership roles, but he has little patience for such things and cares nothing for the welfare of his allies.
-
-###### Combat Encounters
-
-Graun can be found at the head of an orc band on rare occasions, either a tribe he has adopted for a short time or who serve as fodder for his hunts. Other times he stalks the wild lands looking for opponents worthy of his fighting skills.
-
-###### Roleplaying Suggestions
-
-Graun sometimes ventures into civilized lands to spend his coin and search for blood sports, hoping for a chance to kill in front of a crowd.
-
 ##### Giant Slayer
 
 **Giant Slayer** **CR 11**  
@@ -732,18 +692,6 @@ N Medium humanoid (dwarf)
 **Skills** Climb +7, Swim +7.
 
 Giant slayers seek out giants and cut them down. Raging with enmity for their prey, they allow no other creatures to get between them and their hated foes.
-
-###### Jemar Crowell
-
-Jemar Crowell is a champion of his people, a savage emissary of vengeance in the never-ending wars between the dwarfholds and giant-kin of all kinds. Often clad head to toe in stout dwarven steel armor, Jemar sometimes doffs his helmet to better taunt enemies as he brings them low. He keeps his scalp shaved save for two narrow crests of hair. His cape is woven from shaggy skeins of loosely-spun giant hair clipped from his vanquished foes, and when the weather is cold he wears scarves and mittens knit from the same material.
-
-###### Combat Encounters
-
-Jemar is a focused combatant, going after his prey and protecting his people's interests to the exclusion of all other concerns. He has no qualms about stealing kills and looting bodies.
-
-###### Roleplaying Suggestions
-
-When not slaying giants, Jemar plans raids on giant strongholds, and considers those who trade with giants as bad as giants themselves. Though he primarily works for dwarven interests, he often hires sellswords and adventurers to aid him on particularly dangerous hunts.
 
 ##### Savage Rider
 
@@ -806,18 +754,6 @@ CN Medium humanoid (human)
 **Skills** Climb +7, Swim +7.
 
 Savage riders use a mix of magical and mundane mounts to make lightning-fast raids against their enemies.
-
-###### Finnogh Llew
-
-Having mastered horses while still a child, Finnogh seeks out the wildest and most untameable beasts the world has to offer. Though he's keenly interested in learning which savage beasts can best be tamed, he cares less about mastery than the thrill of the ride. Eventually he turns loose even those animals he has broken to the bit, though more from boredom than altruism.
-
-###### Combat Encounters
-
-Always on the search for exotic beasts to serve as mounts, Finnogh often resides in or near the lairs of strange creatures.
-
-###### Roleplaying Suggestions
-
-Finnogh is quick to query adventurers about any strange creatures they might have encountered, and may join them on a hunt for such beasts.
 
 ##### Arcane Experimenter
 
@@ -884,18 +820,6 @@ CE Small humanoid (gnome)
 
 An oddity among their kind, arcane experimenters use knowledge of magic to sow confusion on the battlefield.
 
-###### Krida Grichenwald
-
-Krida studies the link between emotional states and magic. Though she's so far been unable to focus her rage into magic, she believes it is only a matter of time. When friends and family tried to dissuade her, Krida quite literally sacrificed them, murdering some swiftly in paranoid vengeance but gruesomely torturing others in her search for non-existent magical secrets.
-
-###### Combat Encounters
-
-Krida's obsession drives her to attack those who obviously possess magic items.
-
-###### Roleplaying Suggestions
-
-Krida may search out spellcasters in order to pick their brains about rage magic, but she soon becomes frustrated and hostile to them.
-
 ##### Life Stealer
 
 **Life Stealer** **CR 14**  
@@ -957,18 +881,6 @@ NE Medium humanoid (human)
 
 Careful and cunning, life stealers often serve as assassins.
 
-###### Xavier Durant
-
-Xavier fancies himself a master of infiltration, and takes special delight in eliminating rival assassins.
-
-###### Combat Encounters
-
-Xavier often hires goons to weaken his prey before moving in for the kill.
-
-###### Roleplaying Suggestions
-
-Xavier disguises himself so he can interact with marks in person and learn about them.
-
 ##### Undead Hunter
 
 **Undead Hunter** **CR 15**  
@@ -1028,18 +940,6 @@ N Medium humanoid (human, orc)
 
 Whether encountered alone or in a group of like-minded individuals, undead hunters let no one stand in the way of their grim work.
 
-###### Torain Mirno
-
-The last survivor of a half-orc tribe exterminated by a necromancer, Torain has devoted his life to cleansing the world of the taint of the unliving. His studious nature is a rarity among half-orcs, particularly in light of the savagery he unleashes upon the deathless hordes. While some hail him as a hero, his endless war has all but extinguished his sense of compassion and mercy.
-
-###### Combat Encounters
-
-Torain strikes hard and fast against those he believes serve undead or necromantic masters, often killing them before asking questions.
-
-###### Roleplaying Suggestions
-
-Between undead hunts, Torain holds silent vigils in a cemeteries and mausoleums, acting as a fierce and watchful warden against the rising dead.
-
 ##### Graceful Slayer
 
 **Graceful Slayer** **CR 16**  
@@ -1098,18 +998,6 @@ N Medium humanoid (elf)
 **Skills** Acrobatics +24 (+28 when jumping), Climb +7, Swim +7.
 
 Graceful slayers stalk the wilderness and the far reaches of the world, protecting the denizens and environs from those who would seek to slay and destroy.
-
-###### Sibusiswe Njai
-
-Sibusiswe is a fierce and feral elf with the grace of a panther, and claims that she communes with animistic spirits of the forest and savannah. A loner, she prowls the wildlands, appearing and disappearing like a flash of lightning.
-
-###### Combat Encounters
-
-Sibusiswe follows the dictates of the animalistic spirits that she believes guide her. Because of this, her attacks can be unprovoked—as much as a surprise to her as to her victims.
-
-###### Roleplaying Suggestions
-
-Sibusiswe's spirits are capricious, but also inquisitive. An encounter with the elf is just as likely to end in a parley as it is to end in combat.
 
 ##### Refined Reaver
 
@@ -1291,15 +1179,3 @@ CN Medium humanoid (dwarf)
 **Skills** Climb +16.
 
 These barbarians are always scarred in some way, and wander the land in order to accomplish great deeds.
-
-###### Gorgu Stonesplitter
-
-Once an ordinary dwarven warrior, Gorgu Stonesplitter was captured and enslaved by fire giants who shaved his beard, and burned and scarred his face. After years of toil in their mines, he gained his freedom when the giants' king was overthrown by a group of adventurers. Gorgu threw his lot in with them in the hope of taking his revenge on the giants' masters. While he learned much, killing could not restore his pride or his faith in his people, nor slake the rage in his heart. Since taking his leave from his companions, he has roamed the world in search of purpose. He fights now for the fun of it, and his temper has gradually cooled to dark embers. Still, he might join any nearby fray on any side. Should anyone land a blow he notices, he might begin to fight in earnest.
-
-###### Combat Encounters
-
-A glutton for battle, Gorgu fights for anyone or any cause that might offer a challenge.
-
-###### Roleplaying Suggestions
-
-Every so often, Gorgu seeks out powerful adventurers to lead him to an impossible foe—which he secretly plans to take down single-handedly.

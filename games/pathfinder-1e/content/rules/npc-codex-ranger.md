@@ -48,18 +48,6 @@ LN Medium humanoid (elf, human)
 
 The novice scout is alert and eager to prove her worth.
 
-###### Atanya
-
-Atanya is gruff but shrewd, more concerned about doing a good job than getting along with anyone. Secretly she hopes she has what it takes to be a hero and leader.
-
-###### Combat Encounters
-
-Atanya fires an arrow to wound a tough-looking PC, then demands surrender.
-
-###### Roleplaying Suggestions
-
-Atanya calls out a warning that the PCs are surrounded, hoping to bluff her way out of a lethal conflict.
-
 ##### Town Watcher
 
 **Town Watcher** **CR 1**  
@@ -93,18 +81,6 @@ LN Small humanoid (halfling)
 **During Combat** The ranger shoots at opponents who attempt to harm innocents or his allies. If trying to capture someone alive, he uses a tanglefoot bag. If trying to disperse a hostile crowd, he throws a thunderstone.
 
 The town watcher protects a settlement from hostile creatures.
-
-###### Colin Fletcher
-
-Colin vigilantly guards his town, and is quick to respond if any visitors start fights or cause trouble with locals.
-
-###### Combat Encounters
-
-Colin fires a warning shot from a rooftop to distract unruly adventurers in town, or uses a tanglefoot bag on a PC who's obviously drunk, raging, or out of control.
-
-###### Roleplaying Suggestions
-
-Colin is the eyes and ears for his town, and is a source of valuable information about the comings and goings of strangers.
 
 ##### Poacher
 
@@ -141,10 +117,6 @@ CE Medium humanoid (human)
 **During Combat** The ranger sneaks close, then charges into melee. If his target is more powerful than expected, he retreats and drinks his potion of bull's strength.
 
 Poachers hunt animals for meat or trophies in areas where hunting is forbidden.
-
-###### Brayvek the Butcher
-
-Brayvek is a sadist who enjoys cutting up animals; selling the meat, horns, and tusks is merely a side benefit.
 
 ##### Border Guard
 
@@ -188,10 +160,6 @@ NE Medium humanoid (human, orc)
 **Resist** none.
 
 A border guard protects the lands of her tribe.
-
-###### Vardeeka
-
-Vardeeka considers it an insult to her ancestors if an intruder gets past her.
 
 ##### Mounted Archer
 
@@ -237,10 +205,6 @@ lance +7 (1d8+2/×3)
 **Resist** none.
 
 The mounted archer fires deadly arrows from horseback.
-
-###### Zarishen
-
-This bandit leader spares merchants and porters if they surrender so they may return again later with more cargo.
 
 ##### Tunnel Rat
 
@@ -442,18 +406,6 @@ CE Medium humanoid (elf, human)
 
 The swampwalker is a savage predator of the stinking marsh. He is familiar with its threats and uses them as tools to defeat his opponents.
 
-###### Cullen Theoren
-
-Cullen is a savage survivor in an environment that constantly threatens death from exposure, disease or predators. He hunts any creature that intrudes on his territory, and has little tolerance for weakness or mercy.
-
-###### Combat Encounters
-
-Cullen strikes at the PCs from the water or from an elevated branch, slipping away before they can approach before returning to harass them again and again. He may also try to lure the PCs into environmental threats such as deep water or quicksand to make them easier prey.
-
-###### Roleplaying Suggestions
-
-If Cullen observes the PCs navigating his swamp with ease or defeating a dangerous monster, he may offer his services as a guide, or trade information with them.
-
 ##### Pirate Queen
 
 **Pirate Queen** **CR 9**  
@@ -501,18 +453,6 @@ NE Small humanoid (halfling)
 **Speed** 20 ft.
 
 The pirate queen is a deadly foe, whether she's encountered in a scummy port town or out on the high seas, flying the black flag. She keeps a full crew of unruly, vicious buccaneers in line, and rewards them with the treasure and carnage they crave.
-
-###### Pialoosa
-
-Cocky and self-assured from years of experience on the water, Pialoosa expects nothing but the best from her crew, and rewards them generously when they show great bravery or skill. She is especially greedy—even for a pirate—and pursues any rumors, maps, or historical fables that might lead to treasure hoards hidden by long-dead pirates.
-
-###### Combat Encounters
-
-Pialoosa pursues a ship the PCs are on, demanding they surrender their treasure or be tossed in the briny deep. If encountered on land, she might start a massive brawl in a tavern, possibly after playing a game of cards and losing a good share of the booty she acquired most recently.
-
-###### Roleplaying Suggestions
-
-Pialoosa could be hired as a trustworthy (if black-hearted) ship captain to guide the PCs through dangerous waters. She relies on her reputation to keep other pirates away, and flies a special red flag with a black image of a foot on it to indicate she's aboard a ship. Anyone who attacks her ship risks death beneath her blade, even if it's an old friend.
 
 ##### Giant-Killer
 
@@ -569,18 +509,6 @@ mwk longspear +15/+10/+5 (1d6+3/×3)
 **Con** 14.
 
 The giant-killer is trained to kill monsters many times her size, using speed, specialized weapons, and time honored techniques to bring down even the most daunting foes.
-
-###### Mirshi Knee-Splitter
-
-Feisty and fearless, Mirshi is good at slaying giants—and she makes sure that everyone else knows it. If a town is menaced by her favored prey, she swaggers in and demands an outrageous price for her services. Once the townsfolk agree, she murders the giants, claims her wages, and leaves the town impoverished. She's been fighting giants since she came of age, and she wants to collect at least one head from each type of giant to display in her trophy room.
-
-###### Combat Encounters
-
-Mirshi might attack the PCs to prevent them from stealing her glory or depriving her of a bounty from a nearby village. If giants are involved in a fight, she fights them no matter how much she might despise the other combatants involved. When she misses in combat against a Medium or Small creature, she claims it's because she's so used to fighting much larger opponents (mostly just to protect her pride).
-
-###### Roleplaying Suggestions
-
-Mirshi loves it when others laud her achievements. She quickly becomes friendly toward a bard PC if she thinks the bard might write ballads, songs, epic poems, or plays about her giant-slaying adventures. The tales Mirshiri tells about herself are highly exaggerated, but she never lies when counting up the number of giants that she's killed.
 
 ##### Bounty Hunter
 
@@ -646,18 +574,6 @@ LN Medium humanoid (human)
 
 A bounty hunter brings back his targets dead or alive.
 
-###### Alec Renatus
-
-Alec hunts people to bring them to justice, not because he enjoys killing. He uses deadly force only if he must to protect himself or others. He tries to learn as much as possible about his target before starting his pursuit, and selects potions and other items based on the best tactics for capturing that person.
-
-###### Combat Encounters
-
-Alec generally does work only for legitimate and lawful governments, but might attempt to capture a PC if he was deceived into believing that PC has broken the law.
-
-###### Roleplaying Suggestions
-
-Alec could approach the PCs to gain their help in capturing a particularly difficult target.
-
 ##### Fiendslayer
 
 **Fiendslayer** **CR 12**  
@@ -717,18 +633,6 @@ N Medium humanoid (elf, human)
 
 The fiendslayer's ultimate goal is to rid the mortal world of evil outsiders.
 
-###### Elizaveta Oriones
-
-Trained by a church, Elizaveta sees killing demons and devils as a sacred duty. In villages plagued by fiends, she questions locals to determine what kind of threat she faces. If foolish dabblers called the fiends, she turns them in. If the summoning was deliberate, she kills those who were responsible.
-
-###### Combat Encounters
-
-Eliza might confront the PCs if she hears rumors that one is a conjurer or summoner.
-
-###### Roleplaying Suggestions
-
-Eliza volunteers her help only if PCs are hunting demons, devils, or fiendish cults.
-
 ##### Desert Stalker
 
 **Desert Stalker** **CR 13**  
@@ -782,18 +686,6 @@ LE Medium humanoid (human, orc)
 **Skills** Acrobatics +11.
 
 The desert stalker snares his prey and bleeds it dry.
-
-###### Arkesh
-
-Arkesh loves the desert, its people, and their traditions, and hates those who would change or exploit any of these. He might let a water caravan run by foreigners pass, but would kill a similar group bringing exotic goods to tempt desert people into strange new ways.
-
-###### Combat Encounters
-
-Arkesh attacks the PCs for a perceived affront to his territory or traditions.
-
-###### Roleplaying Suggestions
-
-If PCs respect the desert, Arkesh might rescue them during a sandstorm, guide them past a dangerous monster, or explain in detail the hazards of the wilds.
 
 ##### Angel Slayer
 
@@ -859,10 +751,6 @@ CE Medium humanoid (human, orc)
 
 An angel slayer decries false gods and their messengers.
 
-###### Wrathack
-
-Wrathack doesn't tolerate preaching about goodness or the benign nature of the gods. She decorates her clothing with bloody feathers from angel wings as a warning to any who dare speak lies about hope, kindness, and salvation.
-
 ##### Undead Slayer
 
 **Undead Slayer** **CR 15**  
@@ -916,10 +804,6 @@ LG Medium humanoid (human)
 **Skills** Acrobatics +17.
 
 An undead slayer's sole purpose is to destroy undead.
-
-###### Seijal Nightbane
-
-With a combination of relentless determination and cold efficiency, Seijal seeks out places where undead are known to lurk, attracts their attention, then destroys any that crawl forth.
 
 ##### Daredevil Hunter
 
@@ -980,10 +864,6 @@ CN Medium humanoid (elf)
 
 The daredevil hunter seeks the largest and most dangerouscreatures for trophy kills.
 
-###### Thalion Skytale
-
-Thalion thinks of himself as the world's greatest big game hunter. He spends days—even weeks—tracking creatures he intends to slay, and sometimes hires his services to areas plagued by marauding giants or dragons. If he mistakenly attacks an animal companion or eidolon, he apologizes and asks to duel the creature to test his skills.
-
 ##### Golem-Breaker
 
 **Golem-Breaker** **CR 17**  
@@ -1041,18 +921,6 @@ LN Medium humanoid (dwarf)
 **Con** 16.
 
 A golem-breaker makes a ruin of constructs, clockworks, and complex devices.
-
-###### Esheyna
-
-Esheyna has always had a knack for spotting the weak points in structures, a talent she has long put to use to sabotage enemy siege engines. Now a legendary mercenary, she enjoys bashing apart teams of iron golems just to see how they're supposed to fit together.
-
-###### Combat Encounters
-
-Esheyna might battle the PCs for control of an ancient juggernaut just so she has bragging rights about destroying it.
-
-###### Roleplaying Suggestions
-
-Esheyna offers advice and assistance to the PCs about ancient war machines or clockwork invaders from another plane.
 
 ##### Mage Hunter
 

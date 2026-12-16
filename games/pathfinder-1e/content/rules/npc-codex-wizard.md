@@ -55,10 +55,6 @@ N Medium humanoid (human)
 
 These mages are new adventurers looking for protectors.
 
-###### Holdreda Danton
-
-Holdreda loves magic, but not risking her life. After low-paying jobs for the captain of the guard, she decided to go adventuring, but wants a strong group to keep her safe.
-
 ##### Street Magician
 
 **Street Magician** **CR 1**  
@@ -241,18 +237,6 @@ NE Medium humanoid (elf)
 
 Jungle wizards live in harmony with nature. They're frequently mistaken for druids, and often use such misunderstandings to their advantage. Many jungle wizards use natural materials for their magical gear, such as large leaves or hides for spellbooks and scrolls, unworked tree branches for wands, or grasses that can be knotted into the shapes of rings.
 
-###### Mandar Tamarice
-
-Mandar is a hermit living in the jungle, content to go for weeks without speaking to anyone. When dealing with strangers, she deliberately acts savage and bestial so they underestimate her power and knowledge. She sometimes obtains valuable spell components or minor magic items by treating them like trinkets, thereby keeping anyone from realizing how valuable they actually are. Some assume that since Mandar lives in the wild she has a grudge against civilization, like many druids do. This isn't the case; she simply prefers solitude. In fact, she loves some creature comforts, and might trade spellcasting services or information to nearby villages in exchange for food, clothing, or sweets for both herself and her familiar, Eink. This monkey follows her everywhere, and usually shows better street smarts than his master.
-
-###### Combat Encounters
-
-Mandar attacks the PCs—or leads villagers to attack them—in order to protect her territory or a magical site. She has allies among both arcane scholars and the druids, and could appear alongside adventurers of either type (though both sides find her a little strange).
-
-###### Roleplaying Suggestions
-
-Mandar might spy on the PCs using beast shape or her monkey familiar before crossing their path to question them. If they notice her savagery is an act, she drops the pretense right away and shows the true depth of her knowledge.
-
 ##### Tribal Seer
 
 **Tribal Seer** **CR 5**  
@@ -300,18 +284,6 @@ N Medium humanoid (human, orc)
 **AC** 12, touch 12, flat-footed 11.
 
 The tribal seer speaks to hostile spirits and interprets omens that affect her tribe.
-
-###### Greshek the Sighted
-
-Greshek was trained by her father, the tribe's previous seer, and inherited his role when he died in a battle with an angry ghost. She tries to avoid violence and conflict, and would rather pacify an enemy to learn what it knows than kill it outright.
-
-###### Combat Encounters
-
-Greshek counsels her tribe to capture the PCs because of information she learned from an omen or by spying on them.
-
-###### Roleplaying Suggestions
-
-Greshek might have seen an omen or heard from a spirit that foretold that the PCs are vital to her or her tribe's survival.
 
 ##### Thunder Wizard
 
@@ -363,18 +335,6 @@ LN Small humanoid (halfling)
 
 The thunder wizard manipulates sound and electricity to destroy her enemies.
 
-###### Zuket Amaral
-
-Zuket is an unexceptional adventuring wizard with a loud, outgoing personality. She loves visiting new places and exploring, and isn't embarrassed to stare open-mouthed at wondrous cities or landmarks. She likes things that are big and loud, from thunderstorms to parades to monsters.
-
-###### Combat Encounters
-
-Zuket attacks the PCs to drive them away from a halfling village or a cache of noisy magic items she wants.
-
-###### Roleplaying Suggestions
-
-Zuket doesn't like bullies, and she might intervene on behalf of a PC, even without being asked, if she sees that the PC is in trouble and thinks he needs help.
-
 ##### Seductive Enchanter
 
 **Seductive Enchanter** **CR 7**  
@@ -424,18 +384,6 @@ NE Medium humanoid (elf)
 **AC** 15, touch 14, flat-footed 12.
 
 Seductive enchanters use magic so they can enjoy mortal pleasures. This usually means influencing people to give them things. These wizards can be found anywhere they can get the finer things in life. Many of them become connoisseurs of one particular pleasure, going from place to place and scamming people into giving them the rarest gems or pieces from master artists, or coercing kisses from the most attractive nobles.
-
-###### Vaeleus the Charmer
-
-Vaeleus has a reputation for getting what she wants—fine food, quality wine, even sex. What she can't manage to get with ordinary looks, words, and caresses, she gets by using magic. Many people in whatever town she resides in might consider themselves her greatest lover, best friend, or trusted confidant. Vaeleus has gotten used to her lies and tricks eventually falling apart; she often has to leave town in a hurry when lovers or merchants realize they've been compelled against their will. For Vaeleus, it's a simple enough matter to just find a new town with new targets and new pleasures to experience. She doesn't waste time worrying about the bridges she's burned—after all, those people aren't worth anything to her now.
-
-###### Combat Encounters
-
-The PCs might fight Vaeleus because she took advantage of one of their friends or allies. If she has really sunken her claws in, though, that friend might take her side and fight against the PCs.
-
-###### Roleplaying Suggestions
-
-In certain circles, Vaeleus is well respected, and can do no wrong. People might recommend the PCs talk to her for information or contacts. She seems to know everyone, and can pull all sorts of strings for the right fee. Of course, she'd rather just take the fee and not do any work, using enchantments to skip the hard part.
 
 ##### Cave Wizard
 
@@ -496,10 +444,6 @@ At will-elemental wall (9 rounds/day)
 
 The cave wizard manipulates the energy of deep rock.
 
-###### Caracheck the Caustic
-
-Caracheck has always felt an affinity for earth, stone, gems, and digging. Uninterested in serving an earth deity or the druidic power of elemental earth, he wanted to bend living rock to his will and chose an arcane path. Now he uses his magic to locate the earth's treasures and scour away the worthless rock around them. If he can't easily reach a prized vein of ore or gems, he collapses the area around it, preventing others from reaching it and giving him time to improve his extraction skills.
-
 ##### Prankster Illusionist
 
 **Prankster Illusionist** **CR 9**  
@@ -553,18 +497,6 @@ At will-invisibility field (10 rounds/day)
 **AC** 16, touch 15, flat-footed 13.
 
 These irreverent illusionists are the bane of humorless adventurers. Their tricks are sometimes mistaken for enemy attacks, and even in dangerous situations, their own amusement comes first.
-
-###### Miet Silvervein
-
-Miet is an artist who sculpts clay, light, and sound. She is fascinated with the play of light and shadow on physical things, and intensely studies people and objects in order to memorize and understand their shapes and surfaces. She claims that she can create a flawless illusion of anyone she has ever met and anything she has ever touched, and has used her talents for illusion to befuddle, entertain, and confound people for years. She doesn't let herself take anything seriously, even the destruction of her creations—she is comfortable with the ephemeral and impermanent visualizations of her mind's eye, and knows she can always recreate something that was lost.
-
-###### Combat Encounters
-
-Miet enjoys pranks and often doesn't know when she's pushed things too far. What is innocent play in her mind might be interpreted by the PCs as an attack from a hostile, unseen force.
-
-###### Roleplaying Suggestions
-
-Miet might volunteer to travel with the PCs (especially if they are famous) so she can study what they look like or examine strange new monsters.
 
 ##### Undead Creator
 
@@ -623,18 +555,6 @@ LN Medium humanoid (human)
 
 The undead creator dispassionately crafts unlife out of dead flesh and bone.
 
-###### Tyrek Glodfer
-
-Tyrek's love of necromancy is not due to evil motives or megalomaniacal goals, but rather stems from his clinical view of other creatures as mere objects to be manipulated in either life or death. He is as likely to purchase an unusual corpse from a poor family as he is to raid a graveyard for the parts he needs. Though working with negative energy will eventually corrupt him and turn him fully evil, for now he is an amoral scholar of the thin line between life, death, and undeath.
-
-###### Combat Encounters
-
-Tyrek is usually found with undead minions he created, allied undead creatures, or death cultists paying him for his services. He rarely believes the stakes of a battle are high enough to get involved, unless he's attacked or his enemies threaten to stop him from continuing his work.
-
-###### Roleplaying Suggestions
-
-Tyrek is willing to join adventurers if their travels involve strange or new kinds of undead for him to examine or capture for further study. If any of his allies die, he's more likely to examine the corpse, raise it from the dead, or use it for parts than to mourn.
-
 ##### Toothy Transmuter
 
 **Toothy Transmuter** **CR 11**  
@@ -691,10 +611,6 @@ At will-change shape (*beast shape III/elemental body II*, 12 rounds/day)
 **Immune** none.
 
 A toothy transmuter leads savages to victory in battle.
-
-###### Garashing Tusk-Taker
-
-Garashing believes that every enemy slain by someone he makes bigger or stronger is a testament to his skill as a mage. His allies clear out the chaff, allowing him to directly attack enemy leaders.
 
 ##### Pyromaniac Mage
 
@@ -813,18 +729,6 @@ At will-elemental wall (14 rounds/day)
 
 The mage sniper kills with spells at extreme range.
 
-###### Hiroki Darshan
-
-Hiroki is a lethal sniper. He hunts only lawbreakers and rabble-rousers, and is insulted when called an assassin. His magic allows him to kill or capture dangerous people who evade or overcome common soldiers, but he considers preparation his greatest weapon.
-
-###### Combat Encounters
-
-Hiroki might target a PC who has broken a law or reneged on an oath. He usually sets an ambush, possibly aided by other mercenaries, in an area he has studied carefully.
-
-###### Roleplaying Suggestions
-
-Hiroki sells his services as long-range spellcasting support, though he must be convinced the purpose is legal and serves the cause of justice.
-
 ##### Cruel Conjurer
 
 **Cruel Conjurer** **CR 14**  
@@ -885,10 +789,6 @@ At will-dimensional steps (450 feet/day)
 **Resist** none.
 
 A cruel conjurer directs his minions as if they were pawns in a game.
-
-###### Alexi the Stern
-
-Alexi prefers to work alone or in a position of command. He considers few beings to be his equals, perhaps because of the lifetime he's spent compelling obedience or summoning monstrous slaves to do his bidding. He prefers to be blunt and direct, and knows how to ask favors in a way that leaves no question that the request is actually an order.
 
 ##### Deep Marshal
 
@@ -1138,10 +1038,6 @@ CE Medium humanoid (elf, human)
 **Resist** none.
 
 The puppet master treats living minds like a child's toys.
-
-###### Radillo
-
-Radillo has always been able to manipulate people with sweet words and subtle promises. Having learned to enforce this with magic, she plays with thoughts for pleasure or power, and has contacts in many cities whose minds belong fully to her.
 
 ##### Master Universalist
 

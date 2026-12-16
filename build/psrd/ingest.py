@@ -532,6 +532,7 @@ def main():
                 db_export.export(os.path.join(source_root, db_file), os.path.join(source_root, book))
                 print(f"  exported {db_file} to {book}/")
         render_module.EXCLUDED = set(job.get("exclude", []))
+        render_module.DROP_NAMED_CHARACTERS = job.get("drop_named_characters", False)
         # A job's own replacements first (they may contain a common phrase).
         html_to_md_module.SUBSTITUTIONS = {**job.get("substitute", {}), **jobs.COMMON_SUBSTITUTIONS}
         for page in job.get("pages", []):
