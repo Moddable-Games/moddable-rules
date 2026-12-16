@@ -4,6 +4,8 @@
 
 Fate Core is a generic, narrative-first tabletop RPG by Evil Hat Productions, built around aspects (phrases describing what's true and important about a character, place, or situation), fate points, and four core actions: overcome, create an advantage, attack, and defend. Rolls use four Fate dice (each showing +, -, or blank) added to a skill rating and read against the ladder. Characters are defined less by numbers and more by the story-relevant statements attached to them, which can be invoked for a bonus or compelled by the GM to complicate the story in exchange for a fate point.
 
+**Other Fate editions:** [Fate Condensed](../fate-condensed/), the same system in a compact book, with a few rules revised; [Fate Accelerated](../fate-accelerated/), the shortest form, with six approaches in place of skills.
+
 **License:** Creative Commons Attribution 3.0 Unported (CC BY 3.0).
 **Attribution:** Fate Core System © 2013 by Evil Hat Productions, LLC. Developed, authored, and edited by Leonard Balsera, Brian Engard, Jeremy Keller, Ryan Macklin, Mike Olson, Clark Valentine, Amanda Valentine, Fred Hicks, and Rob Donoghue. Content sourced from the official Fate Core SRD HTML, as mirrored in the `fate-srd/fate-srd-content` GitHub repository.
 

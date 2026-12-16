@@ -223,6 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
+- The three Fate hubs point to one another as editions of the same system; the SRD hub is titled 3.5 System Reference Document
 - Pathfinder 1e no longer names D&D: its Open Game Content comes from the 3.5 SRD, whose licence bars naming Wizards of the Coast's marks; it links the SRD 3.5 hub instead, and the Product Identity check now covers those marks there
 - Social previews fixed for every sub-page: rules pages and component games named a /variants/ URL and an image that did not exist; they now give their own URL and fall back to the hub's image. Hub titles no longer carry a literal <br> in their meta tags
 - New RPG hub: System Reference Document 3.5 (OGL 1.0a), all 86 files of the 2003 SRD as 86 pages: core rules, spells, magic items, monsters, psionics, epic and divine rules. Data for tools: 605 spells, 387 feats, 534 monster stat blocks, 286 psionic powers and 37 conditions

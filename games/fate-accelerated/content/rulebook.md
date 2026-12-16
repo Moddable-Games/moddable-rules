@@ -1,6 +1,6 @@
 ---
 title: "Fate Accelerated"
-version: "0.1.0"
+version: "0.1.1"
 slug: "fate-accelerated"
 players: "3-5"
 duration: "varies"
@@ -37,6 +37,8 @@ engine:
 ## Fate Accelerated
 
 Fate Accelerated Edition (FAE) is the shortest form of Evil Hat's Fate system. Characters are described by aspects and by how they act rather than what they know: six approaches (Careful, Clever, Flashy, Forceful, Quick and Sneaky) replace Fate Core's skill list. The rest of the game, from the four actions and fate points to stress, consequences and milestones, follows Fate Core in a lighter form.
+
+**Other Fate editions:** [Fate Core](../fate-core/), the full system, with the most advice and options; [Fate Condensed](../fate-condensed/), the same system in a compact book, with a few rules revised.
 
 **Licence:** Creative Commons Attribution 3.0 Unported (CC BY 3.0).
 **Attribution:** This work is based on Fate Core System and Fate Accelerated Edition (found at http://www.faterpg.com/), products of Evil Hat Productions, LLC, developed, authored, and edited by Leonard Balsera, Brian Engard, Jeremy Keller, Ryan Macklin, Mike Olson, Clark Valentine, Amanda Valentine, Fred Hicks, and Rob Donoghue, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/).

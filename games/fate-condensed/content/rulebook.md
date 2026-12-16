@@ -1,6 +1,6 @@
 ---
 title: "Fate Condensed"
-version: "0.1.0"
+version: "0.1.1"
 slug: "fate-condensed"
 players: "3-5"
 duration: "varies"
@@ -37,6 +37,8 @@ engine:
 ## Fate Condensed
 
 Fate Condensed is Evil Hat's compact edition of the Fate Core System (2020): the complete rules for play in a short book, with character creation, the four actions, aspects and fate points, challenges, contests and conflicts, advancement, advice for the GM and a chapter of optional rules. It changes a few things from Fate Core, which its introduction lists for veterans: one-point stress boxes, elective turn order and reworked advancement among them.
+
+**Other Fate editions:** [Fate Core](../fate-core/), the full system, with the most advice and options; [Fate Accelerated](../fate-accelerated/), the shortest form, with six approaches in place of skills.
 
 **Licence:** Creative Commons Attribution 3.0 Unported (CC BY 3.0).
 **Attribution:** This work is based on Fate Condensed (found at http://www.faterpg.com/), a product of Evil Hat Productions, LLC, developed, authored, and edited by PK Sullivan, Lara Turner, Leonard Balsera, Fred Hicks, Richard Bellingham, Robert Hanz, Ryan Macklin, and Sophie Lagacé, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/).

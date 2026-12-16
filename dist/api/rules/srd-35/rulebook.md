@@ -1,6 +1,6 @@
 <div class="section">
 
-## System Reference Document 3.5
+## 3.5 System Reference Document
 
 The revised (v.3.5) System Reference Document, released in 2003 under the Open Game License: the rules for characters, classes, races, skills, feats, equipment, combat, adventuring, magic, spells, magic items and monsters, with the rules for psionics, epic levels and divine ranks. It is the open rules base that Pathfinder and many other games were built on.
 
