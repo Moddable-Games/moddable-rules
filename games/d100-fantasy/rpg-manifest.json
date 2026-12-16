@@ -1,0 +1,163 @@
+{
+  "label": "D100 Fantasy SRD",
+  "version": "2",
+  "dataPath": "games/d100-fantasy/data/",
+  "rulesUrl": "d100-fantasy/",
+  "categories": [
+    {
+      "id": "skills",
+      "label": "Skills",
+      "file": "skills.json",
+      "color": "#00897b",
+      "dataType": "entity",
+      "arrayKey": "skills",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "base"
+        ],
+        "description": "description"
+      },
+      "linkPath": "skills/{page}/#{anchor}"
+    },
+    {
+      "id": "spells",
+      "label": "Spells",
+      "file": "spells.json",
+      "color": "#00695c",
+      "dataType": "entity",
+      "arrayKey": "spells",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "description",
+        "kind"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "kind",
+          "traits"
+        ],
+        "description": "description"
+      },
+      "linkPath": "magic/{page}/#{anchor}"
+    },
+    {
+      "id": "close-combat-weapons",
+      "label": "Close Combat Weapons",
+      "file": "close-combat-weapons.json",
+      "color": "#26a69a",
+      "dataType": "entity",
+      "arrayKey": "weapons",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "category",
+          "damage",
+          "cost"
+        ],
+        "description": "category"
+      },
+      "linkPath": "equipment/{page}/"
+    },
+    {
+      "id": "ranged-weapons",
+      "label": "Ranged Weapons",
+      "file": "ranged-weapons.json",
+      "color": "#4db6ac",
+      "dataType": "entity",
+      "arrayKey": "weapons",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "category",
+          "damage",
+          "range"
+        ],
+        "description": "category"
+      },
+      "linkPath": "equipment/{page}/"
+    },
+    {
+      "id": "armour",
+      "label": "Armour",
+      "file": "armour.json",
+      "color": "#80cbc4",
+      "dataType": "entity",
+      "arrayKey": "armour",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "ap",
+          "cost"
+        ],
+        "description": "description"
+      },
+      "linkPath": "equipment/{page}/"
+    },
+    {
+      "id": "creatures",
+      "label": "Creatures",
+      "file": "creatures.json",
+      "color": "#004d40",
+      "dataType": "entity",
+      "arrayKey": "creatures",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "special_rules"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "hit_points",
+          "armour"
+        ],
+        "description": "combat"
+      },
+      "linkPath": "creatures/{page}/#{anchor}"
+    },
+    {
+      "id": "animals",
+      "label": "Animals",
+      "file": "animals.json",
+      "color": "#2e7d6b",
+      "dataType": "entity",
+      "arrayKey": "animals",
+      "displayField": "name",
+      "searchFields": [
+        "name"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "hit_points",
+          "move"
+        ],
+        "description": "combat"
+      },
+      "linkPath": "creatures/{page}/#{anchor}"
+    }
+  ]
+}

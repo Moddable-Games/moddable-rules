@@ -1,15 +1,15 @@
 {
   "generated": "2026-12-16",
-  "total": 364,
+  "total": 365,
   "rendered": 346,
-  "missing": 18,
-  "families": 52,
+  "missing": 19,
+  "families": 53,
   "topologies": {
     "hex": 23,
     "graph": 15,
     "track": 14,
     "tableau": 40,
-    "rpg": 25,
+    "rpg": 26,
     "grid": 236,
     "hexagonal-trisection": 2,
     "pit": 8,
@@ -4300,6 +4300,17 @@
       "topology": "rpg",
       "svg": null,
       "rulesUrl": "cairn/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
+      "family": "d100-fantasy",
+      "familyTitle": "D100 Fantasy System Resource Document",
+      "variant": "reference",
+      "variantTitle": "D100 Fantasy System Resource Document",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "d100-fantasy/index.html",
       "status": "generator",
       "reason": "rpg-provider"
     },

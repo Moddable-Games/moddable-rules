@@ -1,0 +1,1246 @@
+{
+  "licence": "CC BY 4.0",
+  "attribution": "This work is based on the OpenQuest System Resource Document (found at https://openquestrpg.com/srd), a D101 Games product developed, authored by Newt Newport with Paul Mitchener. OpenQuest System Resource Document © 2021 by Newt Newport with Paul Mitchener is licensed under Attribution 4.0 International. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/",
+  "spells": [
+    {
+      "name": "Animal Whisperer",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Non-Variable, Touch",
+      "description": "The caster whispers into the ear of a distressed animal, calming it. If the distressed animal is under the influence of a spell such as Fear (see Divine Magic) or Scare, then it gets another Persistence test to shake off the effect of the spell.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "animal-whisperer"
+    },
+    {
+      "name": "Babel",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Non-Variable, Resist (Persistence)",
+      "description": "If the target fails their Persistence roll, this spell garbles the language of the affected creature. The target can still think and, for the most part, act normally, but anything it says comes out as gibberish. Thus, a commanding officer would be unable to give orders to their men, and a spell caster would be unable to cast spells.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "babel"
+    },
+    {
+      "name": "Back Eyes",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Non-Variable",
+      "description": "This spell grants the recipient awareness as if they had physically got eyes in the back of their head for the duration of the spell, which allows them to make Perception rolls and be aware of others behind them.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "back-eyes"
+    },
+    {
+      "name": "Beast Call",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Non-Variable, Instant, Resist (Resilience)",
+      "description": "The Beast Call serves to attract an animal within range. When the spell is cast, it affects a targeted creature with a fixed INT of 7 or less. If it fails to resist, the creature will go to the place where the caster stands, and the spell effect terminates. Any barrier, immediate threat, or counter control, also end the effects of the spell, leaving the creature to react naturally.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "beast-call"
+    },
+    {
+      "name": "Befuddle",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Non-Variable, Resist (Persistence)",
+      "description": "This spell confuses and clouds the mind of its target if they fail a Persistence roll. The affected target may not cast spells and may only take non-offensive actions. The target may run if it so chooses and may dodge and normally parry in combat. Any skills that have INT as a base are at -20% when tested while the target is under the effects of this spell.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "befuddle"
+    },
+    {
+      "name": "Block Sense (Sense)",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 3, Non-Variable, Resist (Persistence)",
+      "description": "Depending on the version of this spell it will Blind/Deafen/Desensitise taste or smell/Numb touch on a failed resistance roll for the duration of the spell.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "block-sense-sense"
+    },
+    {
+      "name": "Call Spirit (Type)",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 3, Non-Variable, Resist (Persistence)",
+      "description": "This spell summons a single spirit of a given type from the Spirit World to do the bidding of the caster. The spirit resists the call by using its Persistence. If it succeeds, it can return to the Spirit World. Unless combined with a Binding attempt (see below), the spirit that fails a Persistence roll must perform one action, within its power, for the caster, after which it returns to the Spirit World.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "call-spirit-type"
+    },
+    {
+      "name": "Care",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Non-Variable, Touch",
+      "description": "This spell places the recipient under the care of the caster. If the caster has any active Protection or Countermagic spells, the character under the effects of the Care spell also benefits from the effects of these spells.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "care"
+    },
+    {
+      "name": "Clear Path",
+      "kind": "Personal Magic",
+      "traits": "Touch",
+      "description": "This spell allows the caster to move through even the most tangled, thorny brush as if they were on an open road. For each additional point of magnitude, an additional person can accompany them.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "clear-path"
+    },
+    {
+      "name": "Coordination",
+      "kind": "Personal Magic",
+      "traits": "Touch",
+      "description": "For every point of magnitude.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "coordination"
+    },
+    {
+      "name": "Countermagic",
+      "kind": "Personal Magic",
+      "traits": "Instant",
+      "description": "This spell is cast in advance and sits dormant until a hostile spell attacks the recipient. At this point, the Countermagic spell fires off. As long as Countermagic’s magnitude equals or exceeds the target spell’s magnitude, the target spell does not take effect. After the Countermagic tries to block a spell, successfully or not, it ends.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "countermagic"
+    },
+    {
+      "name": "Cover Blind Side",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 1, Non-Variable",
+      "description": "For the duration of the spell, the target can react to attacks from behind or flank attacks as if they were a normal attack from the front. It does not confer any additional reactions.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "cover-blind-side"
+    },
+    {
+      "name": "Create Charms",
+      "kind": "Personal Magic",
+      "traits": "Permanent",
+      "description": "A charm is a physical item that stores one or more Personal Magic spells. A charm could be a necklace that holds a Befuddle 4 spell; a sword etched with runes that holds a Weapon Enhance 2 spell; or even a sheet of paper with a poem written on it that, when held against the skin, provides a Protection 1 spell.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "create-charms"
+    },
+    {
+      "name": "Create Potion",
+      "kind": "Personal Magic",
+      "traits": "Permanent",
+      "description": "Potions are liquids that store one or more Personal Magic spells. The magnitude of the Create Potion spell needs to equal or exceed the total of the magnitude of the spells placed into the potion.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "create-potion"
+    },
+    {
+      "name": "Create Scroll",
+      "kind": "Personal Magic",
+      "traits": "Permanent",
+      "description": "This spell allows the caster to create a written version of the spell for use later. Either to impart knowledge of the spell to a trainee or as a reference when casting the spell in the field.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "create-scroll"
+    },
+    {
+      "name": "Cushion Fall",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Non-Variable",
+      "description": "The successful casting of this spell eliminates all falling damage for the recipient for the duration of the spell.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "cushion-fall"
+    },
+    {
+      "name": "Darkwall",
+      "kind": "Personal Magic",
+      "traits": "Area 5m, Magnitude 2, Non-Variable",
+      "description": "Light sources within a Darkwall area shed no light, and normal sight ceases to function. Other senses such as a bat’s sonar and night vision (see chapter 11 Creatures) function normally.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "darkwall"
+    },
+    {
+      "name": "Demoralise",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Resist (Persistence), Non-Variable",
+      "description": "This spell creates doubt and uncertainty into the very heart and soul of the target. The target of this spell has all combat skills halved and may not cast offensive spells. If this spell takes effect before combat begins, the target will try to avoid fighting and will either run or surrender. The Fanaticism spell automatically cancels the effects of this spell, and vice versa.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "demoralise"
+    },
+    {
+      "name": "Detect (Type)",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 1, Concentration, Non-Variable",
+      "description": "This description covers a family of spells that all operate similarly, allowing the caster to locate the closest target of the spell within its range. Any Detect spell is stopped by a thick substance, such as metal, earth or stone, at least one metre thick. It is also blocked by Countermagic, though the caster will know the target is somewhere within range (though not its precise location) and that Countermagic is protecting it. The separate Detect spells are listed below, and each must be learned separately.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "detect-type"
+    },
+    {
+      "name": "Dispel Magic",
+      "kind": "Personal Magic",
+      "traits": "Instant",
+      "description": "This spell will attack and eliminate other spells. Dispel Magic will eliminate a combined magnitude of spells equal to its magnitude, starting with the most powerful affecting the target. If it fails to eliminate any spell (because the spell’s magnitude is too high), then its effects immediately end. Dispel Magic cannot partially dispel spells, so a target under the effects of a spell whose magnitude is higher than that of Dispel Magic will not have any spells currently affecting it eliminated.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "dispel-magic"
+    },
+    {
+      "name": "Disruption",
+      "kind": "Personal Magic",
+      "traits": "Instant, Resist (Resilience)",
+      "description": "Disruption pulls a target’s body apart. On a failed Resilience skill test, the target will suffer 1D4 points of damage per point of magnitude, ignoring any armour points.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "disruption"
+    },
+    {
+      "name": "Drive Out Spirit",
+      "kind": "Personal Magic",
+      "traits": "Instant, Resist (Persistence), Variable",
+      "description": "This spell excommunicates a spirit that is either covertly or dominantly possessing a character or physical location. The spirit resists eviction from its host using its Persistence, with a penalty of -10% for every magnitude point of the spell. If the spirit fails the test, it goes back to the Spirit World.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "drive-out-spirit"
+    },
+    {
+      "name": "Dull Weapon",
+      "kind": "Personal Magic",
+      "traits": "",
+      "description": "This spell works on any weapon. For every point of magnitude, it reduces the damage dealt by the target weapon by two points. This spell does not affect the damage inflicted by the damage bonus of the user.",
+      "page": "personal-magic-spells-a-to-d",
+      "anchor": "dull-weapon"
+    },
+    {
+      "name": "Enhance (Skill)",
+      "kind": "Personal Magic",
+      "traits": "",
+      "description": "Like Detect (Type), this includes several different spells, each of which affects a different non-combat skill. For each point of magnitude, the recipient gains +10% to any skill test using the Enhanced skill. Alternatively, for each additional point of magnitude of the spell, the caster can affect one more target. How the caster allocates this magnitude between bonuses and targets is up to the caster, providing each bonus are in multiples of 10%, and the total of bonuses equals the spells magnitude x 10%.",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "enhance-skill"
+    },
+    {
+      "name": "Extinguish",
+      "kind": "Personal Magic",
+      "traits": "Instant",
+      "description": "This spell instantly puts out fires. At magnitude 1 it can extinguish a flame, magnitude 2 a small fire, magnitude 3 a large fire and magnitude 4 will put out an inferno.",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "extinguish"
+    },
+    {
+      "name": "Farsight",
+      "kind": "Personal Magic",
+      "traits": "Concentration",
+      "description": "Each point of this spell extends the caster’s field of vision by twenty metres as long as they maintain their concentration. Although they can see small details at a distance, this spell does not let the caster see through walls or other obstructions.",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "farsight"
+    },
+    {
+      "name": "Firearrow",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Touch, Non-Variable",
+      "description": "Casting this spell on a missile weapon will allow it to fire magical missiles of flame. When one of these missiles hits a target, it deals 1D10 points of magical fire damage. Since the Firearrow does magical damage, it affects creatures that are immune to normal damage. A target remains on fire once hit, taking 1D10 damage per round in subsequent rounds, until they spend a combat action putting out the flames or someone successfully casts Extinguish on them. A missile weapon under the effects of Firearrow cannot benefit from Multimissile or Speedart",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "firearrow"
+    },
+    {
+      "name": "Fireblade",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 4, Touch, Non-Variable",
+      "description": "For the duration of the spell, the target weapon deals an additional 1D10 magical fire damage as well as its normal damage. One struck by the weapon remains on fire, taking 1D10 damage per round in subsequent rounds, until they spend a combat action putting out the flames or someone successfully casts Extinguish on them. A weapon under the effects of Fireblade cannot benefit from Weapon Enhance. Since Fireblade does magical damage, it damages creatures immune to normal damage.”",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "fireblade"
+    },
+    {
+      "name": "Fist of Gold",
+      "kind": "Personal Magic",
+      "traits": "",
+      "description": "This spell creates a minor illusion of 1D10 Gold Ducats per level of magnitude that persists for the duration of the spell.",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "fist-of-gold"
+    },
+    {
+      "name": "Fist of the Wind",
+      "kind": "Personal Magic",
+      "traits": "Instant",
+      "description": "Each point of magnitude allows the caster to make one extra unarmed attack. These attacks happen in a blur of motion as soon as the spell fires (i.e. when the spell takes effect), instead of the normal combat order that the character’s attacks happen on. An attack roll is made separately for each attack.",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "fist-of-the-wind"
+    },
+    {
+      "name": "Frostbite",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Non-Variable, Instant, Resist (Resilience)",
+      "description": "This attack spell allows the caster to freeze their opponent, dealing 1D8 points of damage, ignoring any armour points. Magical protection that protects against cold damage can block this effect, but mundane items (such as severe weather gear) are ineffective.",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "frostbite"
+    },
+    {
+      "name": "Glue",
+      "kind": "Personal Magic",
+      "traits": "Touch, Area",
+      "description": "This spell covers an area of one centimetre square for each magnitude with extremely sticky glue. If a creature steps on the glue, it must make an Athletics roll vs. the magnitude x 10% to avoid being stuck for one round. On subsequent rounds, it must make the same roll to break free. This spell can also make conventional repairs, for example repairing a broken sword, with magnitude x 10% being the chance that the item won’t break again if used in circumstances that would cause it to.",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "glue"
+    },
+    {
+      "name": "Harden",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 1, Non-Variable, Touch",
+      "description": "This spell makes a target item unbreakable for the duration of the spell. Therefore, weapons with this spell cast on them will not break when a fumble occurs in combat, and it allows items that are normally too brittle to be wielded in combat to be used as improvised weapons.",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "harden"
+    },
+    {
+      "name": "Heal",
+      "kind": "Personal Magic",
+      "traits": "Instant, Touch",
+      "description": "For every point of the magnitude of this spell, the caster can repair one hit point to damage to either themselves or another target.",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "heal"
+    },
+    {
+      "name": "Hinder (Skill)",
+      "kind": "Personal Magic",
+      "traits": "Ranged, Resist (Persistence)",
+      "description": "Like Enhance (Skill), this is several different spells, each of which affects a different skill. For each point of the magnitude of the spell, the target gains a -10% penalty to the next skill test using the affected skill.",
+      "page": "personal-magic-spells-e-to-h",
+      "anchor": "hinder-skill"
+    },
+    {
+      "name": "Ignite",
+      "kind": "Personal Magic",
+      "traits": "Instant, Magnitude 1, Non-Variable",
+      "description": "Ignite will set fire to anything flammable within range, creating a flame. If the target is attached to a living being (such as hair, fur or clothes), then the spell gains the Resist (Resilience) trait.",
+      "page": "personal-magic-spells-i-to-l",
+      "anchor": "ignite"
+    },
+    {
+      "name": "Ironmind",
+      "kind": "Personal Magic",
+      "traits": "",
+      "description": "Magnitude 3, Non-variable.",
+      "page": "personal-magic-spells-i-to-l",
+      "anchor": "ironmind"
+    },
+    {
+      "name": "Leap",
+      "kind": "Personal Magic",
+      "traits": "Touch, Resist (Dodge)",
+      "description": "This spell causes the target to leap 2m up in the air for each point of magnitude. If cast upon an unwilling target, make a resistance roll and roll for falling damage on failure.",
+      "page": "personal-magic-spells-i-to-l",
+      "anchor": "leap"
+    },
+    {
+      "name": "Levitating Disc",
+      "kind": "Personal Magic",
+      "traits": "Concentration, Area 1 per Magnitude",
+      "description": "This spell creates an invisible disc, 1m in diameter for each point of magnitude. It can carry weight equivalent to one person and their belongings per point of magnitude and moves at twice the magnitude in metres per combat round.",
+      "page": "personal-magic-spells-i-to-l",
+      "anchor": "levitating-disc"
+    },
+    {
+      "name": "Light",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 1, Non-Variable, Area 10",
+      "description": "When cast on a physical object (including living material), this spell causes the object to shed light across the area of effect. The spell illuminates only the specified area – everything outside the area of effect is not lit. This spell creates raw light, not a flame.",
+      "page": "personal-magic-spells-i-to-l",
+      "anchor": "light"
+    },
+    {
+      "name": "Lock",
+      "kind": "Personal Magic",
+      "traits": "Touch, Permanent",
+      "description": "This spell gives an item a resistance to being opened equal to the spell’s magnitude x 10%. The item must have a lock, such as might be found on a door or a chest, as a focus for the spell. Once the lock has been forced/picked, the spell ends.",
+      "page": "personal-magic-spells-i-to-l",
+      "anchor": "lock"
+    },
+    {
+      "name": "Mindspeech",
+      "kind": "Personal Magic",
+      "traits": "",
+      "description": "This spell can affect one target for every point of magnitude. It allows telepathy between the caster and any target, though targets will not have telepathy with one another. The words transmitted by telepathy must be whispered and will be heard directly in the head of the recipient, in the same language in which the caster spoke it.",
+      "page": "personal-magic-spells-m-to-p",
+      "anchor": "mindspeech"
+    },
+    {
+      "name": "Mobility",
+      "kind": "Personal Magic",
+      "traits": "",
+      "description": "For every point of the magnitude of this spell, the target’s movement rate increases by an additional two meters.",
+      "page": "personal-magic-spells-m-to-p",
+      "anchor": "mobility"
+    },
+    {
+      "name": "Multimissile",
+      "kind": "Personal Magic",
+      "traits": "Touch",
+      "description": "If the caster succeeds in casting the spell, a missile weapon holds the spell for ten minutes. A missile under the effects of Multimissile cannot benefit from Firearrow or Speedart.",
+      "page": "personal-magic-spells-m-to-p",
+      "anchor": "multimissile"
+    },
+    {
+      "name": "Personal Insight",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2 Non-Variable",
+      "description": "This spell gives the caster or recipient a straightforward insight into a small question directly relevant to them, in the form of an internal intuition.",
+      "page": "personal-magic-spells-m-to-p",
+      "anchor": "personal-insight"
+    },
+    {
+      "name": "Pierce",
+      "kind": "Personal Magic",
+      "traits": "Touch",
+      "description": "This spell affects any weapon with a blade or point. For every point of magnitude, it ignores one armour point when it strikes armour. Pierce can bypass magical armour as easily as normal armour.",
+      "page": "personal-magic-spells-m-to-p",
+      "anchor": "pierce"
+    },
+    {
+      "name": "Protection",
+      "kind": "Personal Magic",
+      "traits": "",
+      "description": "For every point of the magnitude of this spell, the armour of the target gains one additional armour point.",
+      "page": "personal-magic-spells-m-to-p",
+      "anchor": "protection"
+    },
+    {
+      "name": "Push/Pull",
+      "kind": "Personal Magic",
+      "traits": "Instant, Resist (Resilience)",
+      "description": "This spell allows the caster to move an item of up to 3 SIZ or ENC per point of magnitude either towards or away from them in a straight line as if pushed suddenly from one direction or the other. The item does not move with significant enough force to inflict damage unless it is naturally damaging (a bottle of acid, for instance). The caster has no control over the distance pushed or pulled, as this depends on the location of the item and/or the surface on which it rests. Living creatures targeted by this spell are allowed a Resilience roll to resist.",
+      "page": "personal-magic-spells-m-to-p",
+      "anchor": "pushpull"
+    },
+    {
+      "name": "Resist (Element)",
+      "kind": "Personal Magic",
+      "traits": "",
+      "description": "This spell increases resistance against hostile effects, magic or otherwise, from a given element (Air/Darkness/Earth/Fire/Water) by 10% per point of magnitude and subtracts 2 points of damage from that element per point of magnitude.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "resist-element"
+    },
+    {
+      "name": "Restore Energy",
+      "kind": "Personal Magic",
+      "traits": "Instant, Touch",
+      "description": "Each point of this spell’s magnitude instantly removes one fatigue level from the recipient.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "restore-energy"
+    },
+    {
+      "name": "Sap Energy",
+      "kind": "Personal Magic",
+      "traits": "Instant, Touch, Resist (Resilience)",
+      "description": "Each point of this spell’s magnitude adds one fatigue level from the target upon a failed Resilience roll.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "sap-energy"
+    },
+    {
+      "name": "Scare",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Non-Variable, Resist (Persistence)",
+      "description": "On a failed resistance roll, the target is scared for 1D6 rounds. Scared targets must withdraw from combat with the caster for the duration of the spell, and move as quickly as they are able, directly away from the caster.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "scare"
+    },
+    {
+      "name": "Second Sight",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 3, Non-Variable",
+      "description": "Second Sight allows the caster to gauge the POW of every creature and magic item within the range. Anything that prevents normal vision stops the spell. The caster will know if each aura created by the illuminated POW is less than their POW, within three points of their POW, or greater than their POW.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "second-sight"
+    },
+    {
+      "name": "Slip",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 1, Non-Variable, Resist (Dodge)",
+      "description": "The caster makes the ground under the target’s feet as slippery as black sheet ice. The target must make a Dodge roll or fall over prone.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "slip"
+    },
+    {
+      "name": "Speedart",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2, Non-Variable, Touch",
+      "description": "This spell is cast on a missile weapon and triggers when fired. It gives a +20% to Ranged Combat and +3 damage while using the weapon. A missile weapon under the effects of Speedart cannot benefit from Firearrow or Multimissile.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "speedart"
+    },
+    {
+      "name": "Spirit Shield",
+      "kind": "Personal Magic",
+      "traits": "",
+      "description": "This spell forms a magical barrier that protects the caster from magic point loss as the result of a successful attack during spirit combat (see “Spirit Combat” ). Each point of magnitude reduces the damage done by an attacking spirit by one point.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "spirit-shield"
+    },
+    {
+      "name": "Strength",
+      "kind": "Personal Magic",
+      "traits": "Touch",
+      "description": "For every point of the magnitude of this spell, the target’s damage increases by +1 and strength-based athletics tests are +10% per magnitude. Note, the increased damage is not magical damage.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "strength"
+    },
+    {
+      "name": "Talk to Animal",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 3 Non-Variable",
+      "description": "With this spell, the recipient can talk to any beast within ten metres of them. This communication is verbal; therefore, the recipient must be able to speak and be heard by the target animal.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "talk-to-animal"
+    },
+    {
+      "name": "Tongues",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 2 Non-Variable",
+      "description": "This spell allows the recipient to speak another language perfectly for its duration.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "tongues"
+    },
+    {
+      "name": "Truth Seeker",
+      "kind": "Personal Magic",
+      "traits": "Instant",
+      "description": "This spell grants the caster a +10% bonus per point of magnitude to their next skill test they make to discover lies, secrets or hidden objects. It does not stack with any other spell-effect bonuses.",
+      "page": "personal-magic-spells-q-to-t",
+      "anchor": "truth-seeker"
+    },
+    {
+      "name": "Unlock",
+      "kind": "Personal Magic",
+      "traits": "Touch, Instant",
+      "description": "This spell has a chance of opening a lock equal to the spell’s magnitude x 20%, minus any modifiers due to the intricacy of the lock. If cast on a lock that has had a Lock spell cast on it, the test is an opposed test vs. the magnitude x 20% of the Lock spell.",
+      "page": "personal-magic-spells-u-to-z",
+      "anchor": "unlock"
+    },
+    {
+      "name": "Vigour",
+      "kind": "Personal Magic",
+      "traits": "Touch",
+      "description": "For every point of the magnitude of this spell, the target’s hit points increase by +2. A target cannot have its hit points increased in this way to more than twice its original score. Damage is taken from the ‘magical’ hit points first, so when the spell dissipates the inflicted damage taken on the magical hit points disappears too",
+      "page": "personal-magic-spells-u-to-z",
+      "anchor": "vigour"
+    },
+    {
+      "name": "Vomit",
+      "kind": "Personal Magic",
+      "traits": "Ranged, Resist (Resilience)",
+      "description": "This spell disables its victim for 1 round per point of magnitude, due to uncontrollable vomiting. On a fumbled Resilience roll, the victim also takes 1D6 hit points damage.",
+      "page": "personal-magic-spells-u-to-z",
+      "anchor": "vomit"
+    },
+    {
+      "name": "Walk on (Element)",
+      "kind": "Personal Magic",
+      "traits": "Magnitude 3",
+      "description": "This spell allows the recipient to walk on the specified element (Air/Darkness/Earth/Fire/Water) without sinking or taking any harm for the spell’s duration. With this spell for the appropriate element, the caster can walk across lava, quicksand, water, or even through the air. Each additional point of magnitude increases the duration of the spell by 1 minute.",
+      "page": "personal-magic-spells-u-to-z",
+      "anchor": "walk-on-element"
+    },
+    {
+      "name": "Water Breath",
+      "kind": "Personal Magic",
+      "traits": "Touch",
+      "description": "This spell allows the target to breathe water for the duration of the spell. For every point of magnitude, one additional person can breathe water, or the duration is increased by one minute. Water Breath does not affect the target’s ability to breathe air.",
+      "page": "personal-magic-spells-u-to-z",
+      "anchor": "water-breath"
+    },
+    {
+      "name": "Weapon Enhance",
+      "kind": "Personal Magic",
+      "traits": "Touch",
+      "description": "Cast this spell on any close combat weapon or any unarmed attack. For every point of magnitude, it increases the chance to hit with the weapon by +10% and deals one point of extra damage. This extra damage is magical and will affect creatures that can only be hurt by magic. The weapon’s base damage remains non-magical. A weapon under the effects of this spell cannot benefit from Fireblade.",
+      "page": "personal-magic-spells-u-to-z",
+      "anchor": "weapon-enhance"
+    },
+    {
+      "name": "Absorption",
+      "kind": "Divine Magic",
+      "traits": "Duration 15, Magnitude 1, Progressive, Touch",
+      "description": "This spell absorbs incoming spells aimed at the target or their equipment, converting their magical energy into magic points which are then available to the target. Once cast on a subject, Absorption will attempt to absorb the effects of any spells cast at the target. It will not have any effect on spells that are already affecting a character. The effects of Absorption depend on the relative magnitude of both itself and the incoming spell – see the Absorption Results table for more details. Any spell absorbed by this spell is cancelled and does not affect the target.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "absorption"
+    },
+    {
+      "name": "Berserk",
+      "kind": "Divine Magic",
+      "traits": "Duration 15, Magnitude 2, Non-variable, Touch",
+      "description": "The recipient of this spell is overcome with blood-lust, causing them to disregard their safety and loyalties but imbuing them with tremendous stamina and combat ability.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "berserk"
+    },
+    {
+      "name": "Block Fertility",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 3, Non-variable, Permanent",
+      "description": "While this spell is in place, the recipient is unable to conceive. Depending on the view of the recipient, this is a blessing or a curse. The spell can be dispelled by the caster whenever they want. Otherwise, the effects of the spell are permanent.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "block-fertility"
+    },
+    {
+      "name": "Breathe Water",
+      "kind": "Divine Magic",
+      "traits": "Duration 15, Magnitude 2, Non-variable, Touch",
+      "description": "This spell allows an air-breathing creature to breathe water for the spell’s duration (the subject will still be able to breathe air as well). It may also be used upon a water-breathing creature to allow it to breathe air.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "breathe-water"
+    },
+    {
+      "name": "Call (Elemental)",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 1, Permanent, Progressive",
+      "description": "This spell summons and binds to the service of the caster an elemental from another plane of existence, of size dependent on the magnitude of the spell.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "call-elemental"
+    },
+    {
+      "name": "Call (Undead)",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 1, Permanent, Progressive",
+      "description": "This spell reanimates a dead human corpse and turns it into an undead creature, of a type determined by the magnitude of the spell.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "call-undead"
+    },
+    {
+      "name": "Consecrate",
+      "kind": "Divine Magic",
+      "traits": "Area Special, Common, Magnitude 1, Permanent, Progressive",
+      "description": "This spell is as much a part of a temple’s foundation as is its cornerstone. It creates a sphere with a radius of ten metres per point of magnitude. The consecrated sphere is sacred to the caster’s god. Consecrate by itself does nothing to keep outsiders at bay, but the caster of the spell will know if a spell, spirit or someone who is not a lay member of his religion, crosses the boundaries of the Consecrate spell.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "consecrate"
+    },
+    {
+      "name": "Create Blessed Items",
+      "kind": "Divine Magic",
+      "traits": "Area Special, Common, Magnitude 1, Permanent, Progressive",
+      "description": "This spell allows the caster to create items which store Divine Magic spell(s) that are blessed by a Priest with power from the religion’s deity.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "create-blessed-items"
+    },
+    {
+      "name": "Create Idol",
+      "kind": "Divine Magic",
+      "traits": "Common, Magnitude 4, Permanent",
+      "description": "This spell requires an image of the caster’s god worth 100 GD, specially consecrated by a Priest reading from the sacred texts of the deity telling the tales and myths. The idol stores the god’s spells and can be used by Priest and Initiates to regain spells. It can be used by Lay Members to receive ‘lessons’, via visions, upon touching the idol. Such visions will increase the Religion skill of a Lay Member by 1D10% when exposed to them.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "create-idol"
+    },
+    {
+      "name": "Create the Crystal Ship",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 4, duration the length of the voyage",
+      "description": "From out of the air coalesces the Crystal Ship, a magical vessel that sails through the air to a single destination preordained by the caster. The caster need never have been there, but the caster’s deity must know of it. The ship is about the size of a merchant cog and fitted with no weapons. Although the ship heads steadily towards the destination, at a rate of 100 km a day, the fine manoeuvring of the ship is managed by the thoughts of the caster.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "create-the-crystal-ship"
+    },
+    {
+      "name": "Dismiss Magic",
+      "kind": "Divine Magic",
+      "traits": "Common, Instant, Magnitude 1, Progressive, Ranged",
+      "description": "Dismiss Magic is used either against a general target or a specific spell and as a reaction when attacked with magic.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "dismiss-magic"
+    },
+    {
+      "name": "Divination",
+      "kind": "Divine Magic",
+      "traits": "Common, Instant, Magnitude 1, Progressive",
+      "description": "For each point of the magnitude of this spell, the caster can ask one question of their deity, which they must answer to the best of their ability. A deity can only answer questions it knows about, and that falls within its sphere of power. For example, a Mountain God will know exactly what is going on its slopes at any given time but will be completely ignorant about the ocean.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "divination"
+    },
+    {
+      "name": "Divine Heal",
+      "kind": "Divine Magic",
+      "traits": "Instant, Magnitude 2, Non-variable, Touch",
+      "description": "This powerful spell instantly heals any lost hit points, even if the character is mortally wounded, back to their full total. It also cures any natural disease, i.e. one not caused by a spirit; and any deadly poison is purged instantly from the character. Any damage or effects caused by it are removed.",
+      "page": "divine-magic-spells-a-to-d",
+      "anchor": "divine-heal"
+    },
+    {
+      "name": "Enhance Fertility",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 3, Non-variable, Permanent",
+      "description": "This spell makes any one creature more fertile than normal. If it is an animal that has multiple offspring, then it doubles the number. For creatures who usually have singular births, it guarantees the conception and birth of the offspring.",
+      "page": "divine-magic-spells-e-to-h",
+      "anchor": "enhance-fertility"
+    },
+    {
+      "name": "Enhance Unit",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 3, Non-variable, Duration 6 hours",
+      "description": "For the duration of this spell, a troop of up to thirty soldiers gain +1D6 damage. Also, they cannot be routed or affected by any mind control magic (such as Befuddle).",
+      "page": "divine-magic-spells-e-to-h",
+      "anchor": "enhance-unit"
+    },
+    {
+      "name": "Excommunicate",
+      "kind": "Divine Magic",
+      "traits": "Common, Magnitude 5, Non-variable, Permanent, Resist (Persistence)",
+      "description": "This spell severs the mystical link an Initiate enjoys with their god, causing the target of the spell to immediately and permanently lose all Divine Magic from the caster’s religion. The target will never again be able to learn or use Divine Magic spells from the religion. However, they will still be able to use their Religion skill for purely academic purposes.",
+      "page": "divine-magic-spells-e-to-h",
+      "anchor": "excommunicate"
+    },
+    {
+      "name": "Exorcism",
+      "kind": "Divine Magic",
+      "traits": "Common, Concentration, Magnitude 3, Non-variable",
+      "description": "A Divine Magic caster can draw out a spirit currently possessing a mortal being by using this spell. Whether the possession is dominant or covert is immaterial.",
+      "page": "divine-magic-spells-e-to-h",
+      "anchor": "exorcism"
+    },
+    {
+      "name": "Extension",
+      "kind": "Divine Magic",
+      "traits": "Common, Duration Special, Magnitude 1, Progressive",
+      "description": "This spell lengthens the duration of any Divine Magic spell with the Duration trait. Extension, and the spell it is extending, are cast simultaneously by the caster – this is an exception to the normal rule that only one Divine Magic spell is cast during a combat round.",
+      "page": "divine-magic-spells-e-to-h",
+      "anchor": "extension"
+    },
+    {
+      "name": "Fear",
+      "kind": "Divine Magic",
+      "traits": "Instant, Magnitude 1, Ranged, Resist (Persistence), Non-variable",
+      "description": "This spell causes the target to become overwhelmed with fear. Fear does not affect unconscious targets, those without an INT characteristic or those that are currently under the influence of a Fear spell.",
+      "page": "divine-magic-spells-e-to-h",
+      "anchor": "fear"
+    },
+    {
+      "name": "Find (Type)",
+      "kind": "Divine Magic",
+      "traits": "Duration 15, Magnitude 1, Non-variable, Ranged",
+      "description": "This spell is several spells, though they all operate in a similar fashion, which allows the caster to locate the closest target of the spell within its range. This effect is stopped by a thick substance such as metal, earth or stone, if it is at least one metre thick. It is also blocked by Absorption, though the caster will know the target is somewhere within range (though not its precise location). The separate Find spells are listed below.",
+      "page": "divine-magic-spells-e-to-h",
+      "anchor": "find-type"
+    },
+    {
+      "name": "Illusion",
+      "kind": "Divine Magic",
+      "traits": "Duration 15, Magnitude 1, Progressive, Ranged",
+      "description": "This spell creates an illusion based on all five senses. The illusion will seem real and solid unless the person looking at it succeeds in a Perception test, which is subject to a modifier based on the magnitude of the spell. If the viewer succeeds in a Perception test, and the illusion could usually cause damage if believed in, it can no longer cause damage to that character. As soon as a viewer disbelieves the illusion, it becomes insubstantial and ghost-like to them.",
+      "page": "divine-magic-spells-i-to-l",
+      "anchor": "illusion"
+    },
+    {
+      "name": "Invisibility",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 4, Non-Variable, Concentration, Touch, Personal",
+      "description": "For the duration of the spell, the recipient is entirely invisible to sight. They can still be heard, felt or smelled, with a -20% to Perception tests. Also, if the caster loses concentration, or the recipient casts a spell or makes an attack, the spell ends. The recipient also becomes visible immediately after the spell ends, so even if the caster immediately casts another Invisibility spell, there will be a delay between castings where the recipient is visible.",
+      "page": "divine-magic-spells-i-to-l",
+      "anchor": "invisibility"
+    },
+    {
+      "name": "Jigsaw",
+      "kind": "Divine Magic",
+      "traits": "Duration 6 Hours, Magnitude 4, Non-variable",
+      "description": "This spell causes the target to fall to pieces upon a failed Persistence roll. The victim will still be alive but will not require food or water during the time the spell is in operation. When the spell ends, due to being dispelled or running out of duration, the victim will die unless painstakingly put back together beforehand.",
+      "page": "divine-magic-spells-i-to-l",
+      "anchor": "jigsaw"
+    },
+    {
+      "name": "Lightning Strike",
+      "kind": "Divine Magic",
+      "traits": "Instant, Magnitude 1, Progressive, Ranged, Resist (Dodge)",
+      "description": "This spell causes a sizzling bolt of lightning to streak from the hand of the caster toward the target. If the bolt hits, each point of magnitude of the spell will cause 1D6 damage. Armour Points are not effective against this damage, and it counts as both magical and electrical damage.",
+      "page": "divine-magic-spells-i-to-l",
+      "anchor": "lightning-strike"
+    },
+    {
+      "name": "Madness",
+      "kind": "Divine Magic",
+      "traits": "Instant, Magnitude 1, Non-variable, Ranged, Resist (Persistence, see below)",
+      "description": "This spell causes the target to lose contact with reality and become a gibbering loon. Madness does not affect unconscious targets, those without an INT Characteristic or those that are already under the effect of a Madness spell.",
+      "page": "divine-magic-spells-m-to-q",
+      "anchor": "madness"
+    },
+    {
+      "name": "Mindblast",
+      "kind": "Divine Magic",
+      "traits": "Instant, Magnitude 1, Progressive, Ranged, Resist (Persistence)",
+      "description": "This spell applies a penalty to the victim’s INT equal to the magnitude of the spell. The effect lasts days equal to the Caster’s current CHA.",
+      "page": "divine-magic-spells-m-to-q",
+      "anchor": "mindblast"
+    },
+    {
+      "name": "Mindlink",
+      "kind": "Divine Magic",
+      "traits": "Duration 15, Magnitude 1, Progressive, Ranged",
+      "description": "This spell allows the transmission of conscious thoughts, spell knowledge, runes and magic points between participants.",
+      "page": "divine-magic-spells-m-to-q",
+      "anchor": "mindlink"
+    },
+    {
+      "name": "Miraculous Item",
+      "kind": "Divine Magic",
+      "traits": "Duration 1 hour, Magnitude 1, Progressive",
+      "description": "This spell allows the Caster to create items literally from nowhere. The size of the item depends upon the magnitude of the spell.",
+      "page": "divine-magic-spells-m-to-q",
+      "anchor": "miraculous-item"
+    },
+    {
+      "name": "Mythic Journey",
+      "kind": "Divine Magic",
+      "traits": "Common, Duration 1 Day, Magnitude 4, Non-variable",
+      "description": "This spell opens a gate to a place in the Houses of the Holy associated most closely with the worshipper’s deity or pantheon. The worshipper may take any number of companions with them but must be aware that if they are not acceptable to the residents of the place they are going to, they may be attacked or expelled. Also, the companions must have some strong spiritual connection with the caster, such as being members of the same religion or good friends.",
+      "page": "divine-magic-spells-m-to-q",
+      "anchor": "mythic-journey"
+    },
+    {
+      "name": "Mischief",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 2, Non-Variable, Touch, Resist (Persistence)",
+      "description": "Mischief is a minor trickster’s spell which afflicts its target with a small irritating curse.",
+      "page": "divine-magic-spells-m-to-q",
+      "anchor": "mischief"
+    },
+    {
+      "name": "Puppet",
+      "kind": "Divine Magic",
+      "traits": "Concentration, Duration 6 hours, Magnitude 3, Resist (Persistence)",
+      "description": "The caster uses this spell to enchant a puppet, which is the focus of the spell and the stand-in for the victim. The victim can use Persistence to resist the spell, and if they fail, their actions are controlled via the puppet by the caster, for the duration of the spell. The victim is aware of not being in control of their body but is powerless to stop it. The exception to this rule is when the victim’s life or that of a friend is in danger because of the Puppeteer’s commands. Then the victim is allowed another Persistence roll, and, if successful, break free of the spell’s control.",
+      "page": "divine-magic-spells-m-to-q",
+      "anchor": "puppet"
+    },
+    {
+      "name": "Purity (Religion/Creed)",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 2, Touch",
+      "description": "This spell removes a perceived sin according to a particular religion. If the caster is out of favour because of said sin, all is forgotten and forgiven.",
+      "page": "divine-magic-spells-m-to-q",
+      "anchor": "purity-religioncreed"
+    },
+    {
+      "name": "Quicksand",
+      "kind": "Divine Magic",
+      "traits": "Area, Magnitude 2, Non-Variable",
+      "description": "This spell creates a patch of quicksand 10m square. The earth in the area becomes boggy and saturated with water. On a failed Persistence roll, any character standing on the patch will sink into the earth, at a rate of 1 metre a combat round, The quicksand holds the victim firmly and only by dispelling the magic can they be rescued.",
+      "page": "divine-magic-spells-m-to-q",
+      "anchor": "quicksand"
+    },
+    {
+      "name": "Radiant Appearance",
+      "kind": "Divine Magic",
+      "traits": "Duration 1 Day, Magnitude 2, Non-Variable",
+      "description": "The recipient of this spell glows with light and power. They gain +50% to any Influence rolls for the duration of the spell. Also, any light-hating creatures suffer -20% when attacking the recipient.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "radiant-appearance"
+    },
+    {
+      "name": "Repair and Replace",
+      "kind": "Divine Magic",
+      "traits": "Instant, Magnitude 1, Progressive",
+      "description": "This spell repairs broken crafted items. It also replaces missing parts of an item.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "repair-and-replace"
+    },
+    {
+      "name": "Reflection",
+      "kind": "Divine Magic",
+      "traits": "Duration 15, Magnitude 1, Progressive, Ranged",
+      "description": "This spell reflects incoming spells aimed at the target or his equipment, redirecting the spell back at the original caster. Once cast on a subject, Reflection will attempt to reflect any spells cast at the target. It will not have any effect on spells that are already affecting a character. The effects of Reflection depend on the relative magnitude of both itself and the incoming spell – see the Reflection Results table for more details.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "reflection"
+    },
+    {
+      "name": "Resurrect",
+      "kind": "Divine Magic",
+      "traits": "Concentration Special, Instant, Magnitude 5, Non-variable, Touch",
+      "description": "The body of the deceased must be present and must be whole. If the target died due to disease or poison, the recipient returns to life cured.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "resurrect"
+    },
+    {
+      "name": "Rout",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 3, Non-variable",
+      "description": "When aimed at a body of warriors, of no more than one hundred persons, they must make a Persistence roll or immediately lose all cohesion as a unit and rout. Routing units move at double movement, away from the caster, to ideally a place of safety. They will not defend themselves but will attack any enemy units that get in their way, to get through them to their place of safety.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "rout"
+    },
+    {
+      "name": "See Past",
+      "kind": "Divine Magic",
+      "traits": "Area, Concentration, Magnitude 2, Non-variable",
+      "description": "When cast on a 10m area, the caster, as long as they concentrate, can see the area as it was in any past point of time they wish. They still need to make successful Perception rolls to notice details, such as important clues, and they cannot interact with the scene they see in any way, shape or form.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "see-past"
+    },
+    {
+      "name": "Shield",
+      "kind": "Divine Magic",
+      "traits": "Duration 15, Magnitude 1, Progressive",
+      "description": "This spell protects the caster from physical and magical attacks. Each point of magnitude gives the caster one Armour Point and provides a +10% bonus to any tests the caster may make to resist malign magical effects. A magnitude 4 Shield spell provides the caster with +4 AP and a +40% bonus against malign spells, for instance. These effects are cumulative with other spells, as well as any physical armour the caster is wearing. Shield is incompatible with Absorption, Reflection and Spirit Block.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "shield"
+    },
+    {
+      "name": "Soul Sight",
+      "kind": "Divine Magic",
+      "traits": "Common, Duration 15, Magnitude 1, Non-variable, Touch",
+      "description": "This spell allows the recipient to see the POW aura of anyone they looks at, enabling them to discern that creature’s current magic points, as well as the nature of any active spells or enchanted items the creature is carrying. It also allows the recipient to see into the Spirit World.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "soul-sight"
+    },
+    {
+      "name": "Stink Bomb",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 1, Resist (Resilience)",
+      "description": "Upon being targeted by this spell, the victim becomes covered in a tightly fitting cloak of noxious smelling gas for 1D6 rounds. Each round the victim must make a Resilience test or take 1D4 damage. If the resistance test result is fumbled, the character is unconscious for the remaining duration of the spell from being knocked out by the smell. All Influence tests and other social interactions are at -20% for the duration of the spell.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "stink-bomb"
+    },
+    {
+      "name": "Spirit Block",
+      "kind": "Divine Magic",
+      "traits": "Common, Duration 15, Magnitude 1, Progressive, Touch",
+      "description": "Spirits may only touch the recipient of Spirit Block with a POW high enough to break through the spell’s magnitude (see table).",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "spirit-block"
+    },
+    {
+      "name": "Sun Disc",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 1, Non-variable, Ranged, Resist (Dodge)",
+      "description": "Upon casting this spell, the Caster projects a disc of blinding light from their hand. Targets in the path of the disc are blinded for 1D4 hours, unless they pass their Dodge skill test. Its warming effect melts ice upon contact, even magical ice, if under three magnitude in power, and gives anyone it touches +50% resistance versus cold.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "sun-disc"
+    },
+    {
+      "name": "Sunspear",
+      "kind": "Divine Magic",
+      "traits": "Instant, Magnitude 4, Non-variable, Ranged, Resist (Dodge)",
+      "description": "This spell will only function in direct sunlight. When cast, a shaft of light two metres wide streaks from the sky to blast a single target, who must be visible to the caster. If the target does not dive out of the way, the blazing light will burn it for 4D6 damage. Armour points are not effective against this damage, and it counts as both magical and fire damage.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "sunspear"
+    },
+    {
+      "name": "Sureshot",
+      "kind": "Divine Magic",
+      "traits": "Duration 15, Magnitude 1, Non-Variable, Ranged",
+      "description": "When cast on a missile weapon (such as a knife, arrow, javelin or rock), firing it triggers the spell. Unless the wielder of the weapon rolls an automatic failure or a fumble, the missile hits successfully (though it may be dodged or parried). So long as the target is within the maximum range of the weapon, the missile will strike home, regardless of concealment or any other factors. Attempts to parry or dodge the missile suffer a –20% penalty.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "sureshot"
+    },
+    {
+      "name": "Thunder’s Voice",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 2, Non-variable",
+      "description": "This spell grants the caster a loud voice of command which gives the caster +20% added to their Influence skill, heard at up to 200 metres.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "thunders-voice"
+    },
+    {
+      "name": "Touch of Death",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 4, Non-variable, Touch, Instant, Resist (Persistence)",
+      "description": "The caster must touch their victim, and on a failed Persistence test, the victim falls dead. This incredibly powerful spell is available to only members of religions whose deity wields the power of death itself. Usually, to redress the balance, where a person who by all rights should be dead is still alive.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "touch-of-death"
+    },
+    {
+      "name": "Treasury",
+      "kind": "Divine Magic",
+      "traits": "Duration 1-day Magnitude 4",
+      "description": "This spell creates a secure room, for one day, to store valuables. All the entrances are locked and only the caster can come in and out without setting off a magical alarm that they can hear, no matter how far away from the room they are.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "treasury"
+    },
+    {
+      "name": "True (Weapon)",
+      "kind": "Divine Magic",
+      "traits": "Duration 15 minutes, Magnitude 3 Non-variable, Ranged",
+      "description": "When cast on the specified type of weapon, this spell doubles that weapon’s normal damage dice. Other modifiers, such as Damage Modifier, are not affected. The wielder of the weapon should roll the weapon’s damage twice and total the result.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "true-weapon"
+    },
+    {
+      "name": "Ward Camp",
+      "kind": "Divine Magic",
+      "traits": "Area, Duration eight hours, Magnitude 2, Non-variable",
+      "description": "This spell protects a camp with an area of 50 meters squared. Anyone crossing the invisible boundary of the spell takes 1D10 damage and sets off a magical alarm that immediately awakens everyone within the camp. The Ward stays in place, even after it has been crossed, for the full duration of the spell.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "ward-camp"
+    },
+    {
+      "name": "Wax Effigy",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 4, Non-variable, Resist (Persistence)",
+      "description": "This spell enchants a small wax representation of the intended victim. Spells can be cast at the effigy and affect the victim, despite the distance between the effigy and the victim. The caster need not have seen/met the victim, since it is the power of their god that is providing the link. Once a day, the victim can be caused physical harm by driving pins into the effigy, at 1D4 damage per pin. The caster can attempt to kill the victim outright by breaking off the head of the effigy. In this case, the victim gets a Persistence roll to avoid death. On a failed Persistence test, the victim dies. On a successful Persistence roll, the effigy no longer has any power over the victim.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "wax-effigy"
+    },
+    {
+      "name": "Whirlwind",
+      "kind": "Divine Magic",
+      "traits": "Magnitude 1, Duration 15 minutes, Progressive",
+      "description": "Each point of magnitude of this spell whips up a whirlwind capable of carrying 20 SIZ in its whirling vortex. Each round the whirlwind moves ten metres per point, in a random direction (use a D8 to determine the direction, with 1 being North and 5 being South, progressing clockwise around the directions). For each point of magnitude the whirlwind is 10 metres tall.",
+      "page": "divine-magic-spells-r-to-z",
+      "anchor": "whirlwind"
+    },
+    {
+      "name": "Animate (Substance)",
+      "kind": "Sorcery",
+      "traits": "Concentration",
+      "description": "This spell allows the sorcerer to animate the substance indicated, up to one SIZ for every point of magnitude. The sorcerer can cause it to move about and interact, albeit relatively clumsily (Movement of 1m per three points of magnitude).",
+      "page": "sorcery-spells-a-to-d",
+      "anchor": "animate-substance"
+    },
+    {
+      "name": "Cast Back",
+      "kind": "Sorcery",
+      "traits": "",
+      "description": "This protective spell shields the caster from hostile magic and has a chance of sending it back to the attacking spell caster.",
+      "page": "sorcery-spells-a-to-d",
+      "anchor": "cast-back"
+    },
+    {
+      "name": "Create Godform (Deity)",
+      "kind": "Sorcery",
+      "traits": "Touch",
+      "description": "This spell can be cast on a recipient other than the caster. It allows the recipient to assume the magical form of the deity for the duration of the spell. While not quite the same as becoming the god itself, it allows the recipient to assume some of the powers of the deity.",
+      "page": "sorcery-spells-a-to-d",
+      "anchor": "create-godform-deity"
+    },
+    {
+      "name": "Damage Boosting",
+      "kind": "Sorcery",
+      "traits": "Touch",
+      "description": "This spell can be cast upon any weapon up to 5 ENC. Each point of magnitude adds one point to the weapon’s damage (e.g. the basic spell will increase a hatchet from 1D6 damage to 1D6+1 damage).",
+      "page": "sorcery-spells-a-to-d",
+      "anchor": "damage-boosting"
+    },
+    {
+      "name": "Damage Resistance",
+      "kind": "Sorcery",
+      "traits": "Touch",
+      "description": "This spell protects the body of the recipient. Any incoming attack dealing damage equal to or less than the magnitude of the spell is ignored. Any incoming attack dealing more damage than the magnitude of Damage Resistance is unaffected and will deal its full damage as normal. Note, the protected character may still suffer from Knockback if applicable.",
+      "page": "sorcery-spells-a-to-d",
+      "anchor": "damage-resistance"
+    },
+    {
+      "name": "Diminish (characteristic)",
+      "kind": "Sorcery",
+      "traits": "Resist (Persistence/Resilience), Touch",
+      "description": "There are seven Diminish spells, one for each characteristic. The spell will temporarily apply a penalty to the specified characteristic equal to the magnitude of the spell. The penalty applied by this spell may not reduce a characteristic below one, and a creature must have the characteristic in question to be affected by this spell.",
+      "page": "sorcery-spells-a-to-d",
+      "anchor": "diminish-characteristic"
+    },
+    {
+      "name": "Energy Projection (Type)",
+      "kind": "Sorcery",
+      "traits": "Ranged, Instant, Resist (Dodge)",
+      "description": "Energy is either projected as a beam or a ball towards the target, who can avoid the attack by Dodging.",
+      "page": "sorcery-spells-e-to-l",
+      "anchor": "energy-projection-type"
+    },
+    {
+      "name": "Enhance (characteristic)",
+      "kind": "Sorcery",
+      "traits": "Touch",
+      "description": "There are seven Enhance spells, one for each characteristic. Essentially the reverse of the Diminish spell, Enhance allows the Sorcerer to temporarily apply a bonus to the specified characteristic equal to the magnitude of the spell. A creature must have the characteristic in question to be affected by this spell.",
+      "page": "sorcery-spells-e-to-l",
+      "anchor": "enhance-characteristic"
+    },
+    {
+      "name": "Fly",
+      "kind": "Sorcery",
+      "traits": "Concentration, Resist (Persistence)",
+      "description": "Using this spell allows the caster (or whomever or whatever they target with the spell) to fly. The caster may levitate objects or characters (the caster counting as one of these characters if they so wish).",
+      "page": "sorcery-spells-e-to-l",
+      "anchor": "fly"
+    },
+    {
+      "name": "Form/Set (Substance)",
+      "kind": "Sorcery",
+      "traits": "Instant",
+      "description": "There is an unlimited number of Form/Set spells in existence, one for every substance imaginable, from steel to smoke to water.",
+      "page": "sorcery-spells-e-to-l",
+      "anchor": "formset-substance"
+    },
+    {
+      "name": "Glow",
+      "kind": "Sorcery",
+      "traits": "",
+      "description": "This spell causes a glowing point of light to appear on a solid substance. At its base, the spell creates an area of light one metre in radius, giving off the same illumination as a candle. Each additional point of magnitude increases the radius of effect by one metre. At magnitude 3, the brightness of the spell increases to that of a flaming brand at its centre. At magnitude 5, it increases to that of a camp-fire and at magnitude 10 to that of a bonfire.",
+      "page": "sorcery-spells-e-to-l",
+      "anchor": "glow"
+    },
+    {
+      "name": "Hamper",
+      "kind": "Sorcery",
+      "traits": "Resist (Resilience)",
+      "description": "Each point of magnitude of Hamper subtracts 1m from the Movement rate of the target. Every two points of magnitude also subtract -10% from a recipient’s skills for the purposes of determining the order in combat.",
+      "page": "sorcery-spells-e-to-l",
+      "anchor": "hamper"
+    },
+    {
+      "name": "Haste",
+      "kind": "Sorcery",
+      "traits": "",
+      "description": "Each point of magnitude of Haste adds 1m to the Movement rate of the recipient. Every two points of magnitude also add +10% to the recipient’s skills for the purposes of determining the order in combat.",
+      "page": "sorcery-spells-e-to-l",
+      "anchor": "haste"
+    },
+    {
+      "name": "Holdfast",
+      "kind": "Sorcery",
+      "traits": "Touch",
+      "description": "This spell causes two adjacent ten centimetres by ten centimetre surfaces (roughly the size of a person’s palm) to commingle into one. The basic bond has a STR of 1. Each additional point of magnitude will either increase the STR of the bond by +1 or double the area affected.",
+      "page": "sorcery-spells-e-to-l",
+      "anchor": "holdfast"
+    },
+    {
+      "name": "Make Potion",
+      "kind": "Sorcery",
+      "traits": "Permanent",
+      "description": "Using the arts of alchemy, Sorcerers can store Sorcery spells in a liquid known as a Potion.",
+      "page": "sorcery-spells-m-to-q",
+      "anchor": "make-potion"
+    },
+    {
+      "name": "Make Scroll",
+      "kind": "Sorcery",
+      "traits": "Permanent",
+      "description": "Magical scrolls are written items that store Sorcery spells. All scrolls have an attached cost of 1 Gold Ducat per magnitude of spell in ingredients (for special inks/parchments, etc.).",
+      "page": "sorcery-spells-m-to-q",
+      "anchor": "make-scroll"
+    },
+    {
+      "name": "Make Spell Matrix",
+      "kind": "Sorcery",
+      "traits": "Permanent",
+      "description": "This spell creates items that store Sorcery spells.",
+      "page": "sorcery-spells-m-to-q",
+      "anchor": "make-spell-matrix"
+    },
+    {
+      "name": "Mirage",
+      "kind": "Sorcery",
+      "traits": "",
+      "description": "This is the Sorcerers’ version of Illusion.",
+      "page": "sorcery-spells-m-to-q",
+      "anchor": "mirage"
+    },
+    {
+      "name": "Mystic Vision",
+      "kind": "Sorcery",
+      "traits": "Concentration",
+      "description": "This spell allows the recipient to literally see magic. By augmenting the recipient’s natural vision, the spell allows them to see a creature’s magic points, as well as enchanted items with their own magic points or spells. The recipient must be able to see the creature or object for this spell to work. Mystic Vision also allows a recipient to see into the Spirit World.",
+      "page": "sorcery-spells-m-to-q",
+      "anchor": "mystic-vision"
+    },
+    {
+      "name": "Neutralise Magic",
+      "kind": "Sorcery",
+      "traits": "Instant",
+      "description": "This spell allows a caster to neutralise other spells. Neutralise Magic will eliminate a combined magnitude of spells equal to its own magnitude, starting with the most powerful affecting the target. If it fails to eliminate the most powerful spell, then it will instead target the second-most powerful spell. As soon as Neutralise Magic can no longer dismiss a target’s spells, because all the remaining spell’s magnitudes are too high, its effects immediately end.",
+      "page": "sorcery-spells-m-to-q",
+      "anchor": "neutralise-magic"
+    },
+    {
+      "name": "Other World Portal (Other World)",
+      "kind": "Sorcery",
+      "traits": "",
+      "description": "This spell creates a portal to a named Other World. The magnitude of the spell is the number of creatures (of SIZ range 12-18) who can use the portal simultaneously. The portal exists as long as the spell is in effect. When the spell’s duration is reached, the portal closes instantly.",
+      "page": "sorcery-spells-m-to-q",
+      "anchor": "other-world-portal-other-world"
+    },
+    {
+      "name": "Palsy",
+      "kind": "Sorcery",
+      "traits": "Resist (Resilience)",
+      "description": "If the caster is able to overcome their Target with this spell, they can turn the victim’s own nervous system against them. The spell will paralyse the target, provided the spell’s magnitude is greater than quarter of the target’s current hit points.",
+      "page": "sorcery-spells-m-to-q",
+      "anchor": "palsy"
+    },
+    {
+      "name": "Poison Antidote",
+      "kind": "Sorcery",
+      "traits": "",
+      "description": "This spell counteracts an antidote to any poison. For the duration of the spell, it reduces any poison’s potency by its magnitude X 5. This is for the chance to resist the poison initially. If that resistance test is failed, it still reduces the poison’s effective potency by its magnitude X 5. If cast on a person who is already affected by a poison, they get another chance to resist the poison.",
+      "page": "sorcery-spells-m-to-q",
+      "anchor": "poison-antidote"
+    },
+    {
+      "name": "Protective Sphere",
+      "kind": "Sorcery",
+      "traits": "",
+      "description": "When completed, the Protective Sphere will create a sphere-shaped area of protection with a radius in metres equal to the spell’s magnitude. If this spell is cast on the ground (or another immovable place), it cannot be moved. If cast on a vehicle (such as the bed of a wagon) or a person, it will move with the target. After the sphere has been completed any one or all of the following spells can be added to provide the defensive capacities of the Sphere during the duration of the Sphere. The Sphere on its own provides no protection, that is down to the Resistance spells.",
+      "page": "sorcery-spells-m-to-q",
+      "anchor": "protective-sphere"
+    },
+    {
+      "name": "Remove Disease",
+      "kind": "Sorcery",
+      "traits": "",
+      "description": "This spell purges the recipient of any disease that is currently afflicting them. Make an opposed roll of the spell’s magnitude vs. the disease’s potency. If successful the character is restored to full health, any penalties to characteristics are removed and any hit points lost to the effects of the disease are regained.",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "remove-disease"
+    },
+    {
+      "name": "(Sense) Projection",
+      "kind": "Sorcery",
+      "traits": "Concentration",
+      "description": "Each (Sense) Projection spell is a separate spell. These spells encompass the five base senses, but there are also variants for any unusual sensory mechanisms appropriate to the game world (such as sonar).",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "sense-projection"
+    },
+    {
+      "name": "Sense (Substance)",
+      "kind": "Sorcery",
+      "traits": "Concentration",
+      "description": "Eminently useful for finding valuables from afar, this spell has a variation for every substance imaginable. Sense (Substance) will cause all sources of the substance within range of the spell to glow an appropriate colour, visible only to the caster – diamonds will gleam like ice, amber will shine like a camp-fire and so on. Each point of this spell’s magnitude allows it to penetrate one metre of rock, wood or dirt. If the source is concealed behind such a material, the surface nearest the caster will glow for a moment. The spell cannot penetrate refined metal, though it can penetrate ore.",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "sense-substance"
+    },
+    {
+      "name": "Shapechange (Species) to (Species)",
+      "kind": "Sorcery",
+      "traits": "Resist (Resilience), Touch",
+      "description": "Each Shapechange spell is a separate spell. Of all the spells with multiple variations, the Shapechange spell has the most, comprising a new spell for almost every combination of creatures imaginable. The spell only works on living things – the dead or inanimate cannot be shape changed.",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "shapechange-species-to-species"
+    },
+    {
+      "name": "Skin of Life",
+      "kind": "Sorcery",
+      "traits": "Touch",
+      "description": "This spell protects the recipient from suffocation by air deprivation, due to such factors as drowning or the Smother spell. Each point of magnitude will cover three points of SIZ – thus a magnitude 4 Skin of Life spell would sustain a SIZ 12 creature.",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "skin-of-life"
+    },
+    {
+      "name": "Smother",
+      "kind": "Sorcery",
+      "traits": "Concentration, Resist (Resilience Special)",
+      "description": "If successful, this spell neutralises the air surrounding the target, making each breath stale and worthless, depriving it of oxygen. The caster must concentrate each round, in order to keep the spell operating. For the duration of the spell, the target will be unable to breathe, essentially drowning on dry land.",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "smother"
+    },
+    {
+      "name": "Spell Resistance",
+      "kind": "Sorcery",
+      "traits": "",
+      "description": "This spell matches its magnitude against the magnitude of any incoming spell. If Spell Resistance’s magnitude is greater than the incoming spell’s, then the incoming spell has no effect. If the incoming spell’s magnitude is equal to or greater than the magnitude of Spell Resistance, then the spell affects the target normally.",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "spell-resistance"
+    },
+    {
+      "name": "Spirit Resistance",
+      "kind": "Sorcery",
+      "traits": "",
+      "description": "This spell matches its magnitude against the POW of any spirit that comes into contact with the recipient. If the recipient of the caster’s POW the Spirit Resistance’s magnitude is greater than the spirit’s POW, the spirit cannot touch the recipient.",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "spirit-resistance"
+    },
+    {
+      "name": "Summon (Other World creature)",
+      "kind": "Sorcery",
+      "traits": "Resist (Persistence)",
+      "description": "This spell allows the sorcerer to summon one Other World creature, per casting, to the mundane world. The creature is not automatically under the sorcerer’s control. If the summoned creature succeeds its Persistence test, it is free of the sorcerer’s command and, if so inclined, may be hostile to the sorcerer. Otherwise, it acts as if under the influence of a Dominate spell, for the duration of the spell. The duration of the summon spell also determines how long the creature is trapped in the Mundane World.",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "summon-other-world-creature"
+    },
+    {
+      "name": "Teleport",
+      "kind": "Sorcery",
+      "traits": "Instant, Resist (Dodge)",
+      "description": "Teleport allows a sorcerer to move their self or a target, instantaneously, to anywhere within the range of the spell, as long as the destination can be directly observed (Sense Projection spells allow the Caster to ‘see’ locations beyond the physical line of sight), there is solid footing, and no objects bar their arrival. If these conditions are not met, the spell automatically fails. The caster is able to teleport objects up to 3 points of SIZ per point of magnitude.",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "teleport"
+    },
+    {
+      "name": "Time Travel (Time Period)",
+      "kind": "Sorcery",
+      "traits": "Instant",
+      "description": "This spell transports the caster and creatures (of SIZ 12-18) equal to the magnitude of the spell to a named time era via a time tunnel that opens up and instantly sucks them through to their destination. The duration of the spell is the time that the caster and group jump forward or backwards through time.",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "time-travel-time-period"
+    },
+    {
+      "name": "Treat Wounds",
+      "kind": "Sorcery",
+      "traits": "Instant, Touch",
+      "description": "This spell must be cast upon a wounded character. It dramatically accelerates the natural healing rate of the target. For every point of magnitude of this spell the caster can repair one hit point per combat round, for the duration of the spell.",
+      "page": "sorcery-spells-r-to-z",
+      "anchor": "treat-wounds"
+    }
+  ]
+}

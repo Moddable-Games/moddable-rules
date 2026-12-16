@@ -376,7 +376,13 @@ def generate_all():
         title = raw_title.split('—')[0].strip() if '—' in raw_title else raw_title
         tagline = fm.get('tagline', '')
         base_game = fm.get('base_game', '')
-        eyebrow = f'{content_type} · {fm.get("players", "")} players · {fm.get("duration", "")}'
+        # A source that gives no player count or length says "varies"; the eyebrow then leaves that part out
+        parts = [content_type]
+        if fm.get("players", "varies") != "varies":
+            parts.append(f'{fm.get("players")} players')
+        if fm.get("duration", "varies") != "varies":
+            parts.append(fm.get("duration"))
+        eyebrow = ' · '.join(parts)
         if base_game:
             eyebrow = f'Mod of {base_game} · {fm.get("players", "")} players'
         seed = hash(slug) % 10000

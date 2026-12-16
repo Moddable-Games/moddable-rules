@@ -223,6 +223,8 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
+- D100 Fantasy System Resource Document hub: a CC BY 4.0 percentile SRD in full (characters, skills, equipment, three magic systems, combat, spot rules, loot, creatures) with skills, spells, weapons, armour, creatures and animals as data; its game's trademark appears only in the required attribution, enforced by the Product Identity check
+- OG images leave out a player count or length the source does not give, instead of printing "varies"
 - Basic Fantasy hub adds the Field Guide Omnibus (monsters, with their stat blocks as data) and the Equipment Emporium; the converter drops reviewers' comments and reads tracked edits as accepted
 - Basic Fantasy Role-Playing Game hub: the 4th Edition core rulebook (Release 142, CC BY-SA 4.0) transcribed from the official ODT with no artwork, print page references linked, and spells, monsters, weapons, armor and equipment as data
 - The three Fate hubs point to one another as editions of the same system; the SRD hub is titled 3.5 System Reference Document

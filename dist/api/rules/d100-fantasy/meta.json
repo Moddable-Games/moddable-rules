@@ -1,0 +1,399 @@
+{
+  "slug": "d100-fantasy",
+  "title": "D100 Fantasy System Resource Document",
+  "players": "varies",
+  "duration": "varies",
+  "age": "varies",
+  "tagline": "A complete percentile fantasy ruleset: roll under your skill on a D100, with three magic systems, social and physical combat, and a bestiary",
+  "type": "rpg",
+  "status": "live",
+  "updated": "2026-12-16",
+  "version": "0.1.0",
+  "mechanics": [
+    "dice",
+    "combat",
+    "magic",
+    "exploration"
+  ],
+  "complexity": "medium",
+  "how_to_play": "Make a skill test by rolling D100: equal to or under the skill's score succeeds. Characters have seven characteristics (STR, CON, DEX, SIZ, INT, POW, CHA), from which attributes and skill bases follow. Magic comes in three systems: Personal Magic, Divine Magic and Sorcery. Combat covers social, physical and magical conflict.",
+  "related": [
+    "brp",
+    "basic-fantasy",
+    "srd-35"
+  ],
+  "hub_type": null,
+  "variants": [],
+  "games": [],
+  "pages": [
+    {
+      "section": "characters",
+      "slug": "character-generation",
+      "title": "Character Generation"
+    },
+    {
+      "section": "characters",
+      "slug": "character-growth",
+      "title": "Character Growth"
+    },
+    {
+      "section": "characters",
+      "slug": "non-human-adventurers",
+      "title": "Non-Human Adventurers (Optional)"
+    },
+    {
+      "section": "characters",
+      "slug": "ready-made-concepts",
+      "title": "Ready-Made Concepts"
+    },
+    {
+      "section": "combat",
+      "slug": "close-combat-actions",
+      "title": "Close Combat Actions"
+    },
+    {
+      "section": "combat",
+      "slug": "combat-actions-summary",
+      "title": "Combat Actions (Summary)"
+    },
+    {
+      "section": "combat",
+      "slug": "combat-rules",
+      "title": "Combat Rules"
+    },
+    {
+      "section": "combat",
+      "slug": "defensive-reactions",
+      "title": "Defensive Reactions"
+    },
+    {
+      "section": "combat",
+      "slug": "ending-the-combat",
+      "title": "Ending the Combat"
+    },
+    {
+      "section": "combat",
+      "slug": "magical-combat",
+      "title": "Magical Combat"
+    },
+    {
+      "section": "combat",
+      "slug": "movement-combat-actions",
+      "title": "Movement Combat Actions"
+    },
+    {
+      "section": "combat",
+      "slug": "other-actions",
+      "title": "Other Actions"
+    },
+    {
+      "section": "combat",
+      "slug": "physical-combat",
+      "title": "Physical Combat"
+    },
+    {
+      "section": "combat",
+      "slug": "ranged-combat-actions",
+      "title": "Ranged Combat Actions"
+    },
+    {
+      "section": "combat",
+      "slug": "social-combat",
+      "title": "Social Combat"
+    },
+    {
+      "section": "combat",
+      "slug": "special-combat-results",
+      "title": "Special Combat Results"
+    },
+    {
+      "section": "combat",
+      "slug": "special-combat-rules",
+      "title": "Special Combat Rules"
+    },
+    {
+      "section": "combat",
+      "slug": "unarmed-combat-actions",
+      "title": "Unarmed Combat Actions"
+    },
+    {
+      "section": "creatures",
+      "slug": "animal-list",
+      "title": "Animal List"
+    },
+    {
+      "section": "creatures",
+      "slug": "creature-format",
+      "title": "Creature Format"
+    },
+    {
+      "section": "creatures",
+      "slug": "creatures-a-to-c",
+      "title": "Creatures A to C"
+    },
+    {
+      "section": "creatures",
+      "slug": "creatures-d-to-f",
+      "title": "Creatures D to F"
+    },
+    {
+      "section": "creatures",
+      "slug": "creatures-g",
+      "title": "Creatures G"
+    },
+    {
+      "section": "creatures",
+      "slug": "creatures-h-to-m",
+      "title": "Creatures H to M"
+    },
+    {
+      "section": "creatures",
+      "slug": "creatures-n-to-t",
+      "title": "Creatures N to T"
+    },
+    {
+      "section": "creatures",
+      "slug": "creatures-s",
+      "title": "Creatures S"
+    },
+    {
+      "section": "creatures",
+      "slug": "creatures-u-to-x",
+      "title": "Creatures U to X"
+    },
+    {
+      "section": "equipment",
+      "slug": "armour",
+      "title": "Armour"
+    },
+    {
+      "section": "equipment",
+      "slug": "close-combat-weapons",
+      "title": "Close Combat Weapons"
+    },
+    {
+      "section": "equipment",
+      "slug": "equipment-lists",
+      "title": "Equipment Lists and Currency"
+    },
+    {
+      "section": "equipment",
+      "slug": "other-equipment",
+      "title": "Other Equipment"
+    },
+    {
+      "section": "equipment",
+      "slug": "ranged-weapons",
+      "title": "Ranged Weapons"
+    },
+    {
+      "section": "loot",
+      "slug": "loot",
+      "title": "Loot"
+    },
+    {
+      "section": "magic",
+      "slug": "divine-magic-rules",
+      "title": "Divine Magic Rules"
+    },
+    {
+      "section": "magic",
+      "slug": "divine-magic-spells-a-to-d",
+      "title": "Divine Magic Spells A to D"
+    },
+    {
+      "section": "magic",
+      "slug": "divine-magic-spells-e-to-h",
+      "title": "Divine Magic Spells E to H"
+    },
+    {
+      "section": "magic",
+      "slug": "divine-magic-spells-i-to-l",
+      "title": "Divine Magic Spells I to L"
+    },
+    {
+      "section": "magic",
+      "slug": "divine-magic-spells-m-to-q",
+      "title": "Divine Magic Spells M to Q"
+    },
+    {
+      "section": "magic",
+      "slug": "divine-magic-spells-r-to-z",
+      "title": "Divine Magic Spells R to Z"
+    },
+    {
+      "section": "magic",
+      "slug": "personal-magic-rules",
+      "title": "Personal Magic Rules"
+    },
+    {
+      "section": "magic",
+      "slug": "personal-magic-spells-a-to-d",
+      "title": "Personal Magic Spells A to D"
+    },
+    {
+      "section": "magic",
+      "slug": "personal-magic-spells-e-to-h",
+      "title": "Personal Magic Spells E to H"
+    },
+    {
+      "section": "magic",
+      "slug": "personal-magic-spells-i-to-l",
+      "title": "Personal Magic Spells I to L"
+    },
+    {
+      "section": "magic",
+      "slug": "personal-magic-spells-m-to-p",
+      "title": "Personal Magic Spells M to P"
+    },
+    {
+      "section": "magic",
+      "slug": "personal-magic-spells-q-to-t",
+      "title": "Personal Magic Spells Q to T"
+    },
+    {
+      "section": "magic",
+      "slug": "personal-magic-spells-u-to-z",
+      "title": "Personal Magic Spells U to Z"
+    },
+    {
+      "section": "magic",
+      "slug": "religions",
+      "title": "Religions"
+    },
+    {
+      "section": "magic",
+      "slug": "shamanism",
+      "title": "Shamanism"
+    },
+    {
+      "section": "magic",
+      "slug": "sorcery-rules",
+      "title": "Sorcery Rules"
+    },
+    {
+      "section": "magic",
+      "slug": "sorcery-spells-a-to-d",
+      "title": "Sorcery Spells A to D"
+    },
+    {
+      "section": "magic",
+      "slug": "sorcery-spells-e-to-l",
+      "title": "Sorcery Spells E to L"
+    },
+    {
+      "section": "magic",
+      "slug": "sorcery-spells-m-to-q",
+      "title": "Sorcery Spells M to Q"
+    },
+    {
+      "section": "magic",
+      "slug": "sorcery-spells-r-to-z",
+      "title": "Sorcery Spells R to Z"
+    },
+    {
+      "section": "magic",
+      "slug": "the-wise",
+      "title": "The Wise"
+    },
+    {
+      "section": "magic",
+      "slug": "types-of-sorcerer",
+      "title": "Types of Sorcerer"
+    },
+    {
+      "section": "skills",
+      "slug": "difficulty",
+      "title": "Difficulty"
+    },
+    {
+      "section": "skills",
+      "slug": "skill-descriptions",
+      "title": "Skill Descriptions"
+    },
+    {
+      "section": "skills",
+      "slug": "skill-rules",
+      "title": "Skill Rules"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "breaking-inanimate-objects",
+      "title": "Breaking Inanimate Objects"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "burning",
+      "title": "Burning"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "disease",
+      "title": "Disease"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "encumbrance",
+      "title": "Encumbrance"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "falling",
+      "title": "Falling"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "fatigue",
+      "title": "Fatigue"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "healing",
+      "title": "Healing"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "illumination-and-darkness",
+      "title": "Illumination and Darkness"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "poison",
+      "title": "Poison"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "ships-and-sailing",
+      "title": "Ships and Sailing"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "suffocation",
+      "title": "Suffocation"
+    },
+    {
+      "section": "spot-rules",
+      "slug": "travel",
+      "title": "Travel"
+    }
+  ],
+  "data": [
+    "animals",
+    "armour",
+    "close-combat-weapons",
+    "creatures",
+    "ranged-weapons",
+    "skills",
+    "spells"
+  ],
+  "oracleCount": 0,
+  "sections": [
+    "D100 Fantasy System Resource Document"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/d100-fantasy/rulebook.md",
+    "meta": "/api/rules/d100-fantasy/meta.json",
+    "pages": "/api/rules/d100-fantasy/pages/",
+    "data": "/api/rules/d100-fantasy/data/"
+  }
+}

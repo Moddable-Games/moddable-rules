@@ -1,0 +1,168 @@
+{
+  "licence": "CC BY 4.0",
+  "attribution": "This work is based on the OpenQuest System Resource Document (found at https://openquestrpg.com/srd), a D101 Games product developed, authored by Newt Newport with Paul Mitchener. OpenQuest System Resource Document © 2021 by Newt Newport with Paul Mitchener is licensed under Attribution 4.0 International. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/",
+  "weapons": [
+    {
+      "name": "Cosh",
+      "damage": "1D4",
+      "hands": "One",
+      "enc": "1",
+      "cost": "5 SP",
+      "category": "Melee weapons",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Club, Hatchet",
+      "damage": "1D6",
+      "hands": "One",
+      "enc": "1",
+      "cost": "20 SP",
+      "category": "Melee weapons",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Quarterstaff",
+      "damage": "1D8",
+      "hands": "Two",
+      "enc": "2",
+      "cost": "20 SP",
+      "category": "Melee weapons",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Battleaxe, Warhammer, War pick, Ball & Chain, Mace",
+      "damage": "1D8",
+      "hands": "One",
+      "enc": "2",
+      "cost": "120 SP",
+      "category": "Melee weapons",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Greathammer, Great Axe, Military Flail, War Maul",
+      "damage": "2D8",
+      "hands": "Two",
+      "enc": "4",
+      "cost": "200 SP",
+      "category": "Melee weapons",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Halberd,Polearm, Glaive",
+      "damage": "1D8",
+      "hands": "Two",
+      "enc": "3",
+      "cost": "200SP",
+      "category": "Melee weapons",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Small (eg. Buckler or Psilos)",
+      "damage": "1D4",
+      "hands": "One",
+      "enc": "1",
+      "cost": "50 SP",
+      "category": "Shields",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Medium (eg. Target Shield)",
+      "damage": "1D6",
+      "hands": "One",
+      "enc": "2",
+      "cost": "150 SP",
+      "category": "Shields",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Large (Hoplon, Kite, Viking Round)",
+      "damage": "1D8",
+      "hands": "One",
+      "enc": "3",
+      "cost": "300 SP",
+      "category": "Shields",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Lance",
+      "damage": "1D10",
+      "hands": "Two",
+      "enc": "3",
+      "cost": "150 SP",
+      "category": "Spears",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Longspear",
+      "damage": "1D8",
+      "hands": "Two",
+      "enc": "2",
+      "cost": "30 SP",
+      "category": "Spears",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Shortspear",
+      "damage": "1D6",
+      "hands": "One",
+      "enc": "2",
+      "cost": "20 SP",
+      "category": "Spears",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Bastard Sword",
+      "damage": "1D10",
+      "hands": "One or Two",
+      "enc": "3 or 2",
+      "cost": "250 SP",
+      "category": "Swords and Knives",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Dagger , Knife",
+      "damage": "1D4+1",
+      "hands": "One",
+      "enc": "—",
+      "cost": "20 SP",
+      "category": "Swords and Knives",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Greatsword",
+      "damage": "2D8",
+      "hands": "2",
+      "enc": "4",
+      "cost": "300 SP",
+      "category": "Swords and Knives",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Longsword, Scimitar",
+      "damage": "1D8",
+      "hands": "One",
+      "enc": "2",
+      "cost": "150 SP",
+      "category": "Swords and Knives",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Rapier",
+      "damage": "1D6",
+      "hands": "One",
+      "enc": "1",
+      "cost": "150 SP",
+      "category": "Swords and Knives",
+      "page": "close-combat-weapons"
+    },
+    {
+      "name": "Shortsword, Gladius",
+      "damage": "1D6",
+      "hands": "One",
+      "enc": "1",
+      "cost": "100 SP",
+      "category": "Swords and Knives",
+      "page": "close-combat-weapons"
+    }
+  ]
+}
