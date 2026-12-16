@@ -30,7 +30,7 @@ def drop_images(fragment):
 
 def tidy_markdown(md):
     """Invisible characters (and the export's object-replacement marks) out, headings un-escaped and un-emphasised, blank runs collapsed."""
-    md = md.replace("\u200c", "").replace("\u00ad", "").replace("\ufffc", "").replace("\u00a0", " ")
+    md = md.replace("\u200c", "").replace("\u200d", "").replace("\u00ad", "").replace("\ufffc", "").replace("\u00a0", " ")
     md = re.sub(r"(?m)^\\(#{3,6} )", r"\1", md)
     md = re.sub(r"(?m)^(#{3,6}) \*\*(.*?)\*\*\s*$", r"\1 \2", md)
     md = re.sub(r"(?m)^(#{3,6}) \*(.*?)\*\s*$", r"\1 \2", md)
@@ -55,3 +55,8 @@ def drop_typed_list_numbers(fragment):
             return ol.group(0)
         return re.sub(r"(<li[^>]*>(?:\s*<[^/][^>]*>)*\s*)\d+\.\s", r"\1", ol.group(0))
     return re.sub(r"<ol[^>]*>.*?</ol>", fix, fragment, flags=re.S)
+
+
+def unbold_table_headers(md):
+    """A table's header row is bold already; bold typed inside its cells would only darken it."""
+    return re.sub(r"(?m)^(\|.*\|)\n(?=\|[-| ]+\|$)", lambda m: m.group(1).replace("**", "") + "\n", md)

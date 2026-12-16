@@ -31,6 +31,8 @@ cp auth.md _site/ 2>/dev/null || true
 cp diagrams-manifest.json _site/ 2>/dev/null || true
 cp -r diagrams _site/
 cp -r dist/* _site/
+# The API Explorer page sits beside the generated endpoints; dist/api/ has only the JSON
+cp api/index.html _site/api/index.html
 cp -r shared _site/ 2>/dev/null || true
 rsync -a --exclude='pdf/' games/ _site/games/
 cp -r js _site/

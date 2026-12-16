@@ -2,12 +2,12 @@
 title: "Pathfinder 1st Edition (PFSRD)"
 short_title: "Pathfinder 1e"
 display_title: "Pathfinder<br>1st Edition"
-version: "0.2.2"
+version: "0.2.3"
 slug: "pathfinder-1e"
 players: "2–7"
 duration: "varies"
 age: "13+"
-tagline: "Paizo's fork of D&D 3.5, the most complete open ruleset in existence"
+tagline: "Paizo's evolution of the 3.5 System Reference Document, the most complete open ruleset in existence"
 type: "rpg"
 status: "live"
 updated: "2026-12-16"
@@ -21,7 +21,7 @@ theme:
   typography: modern
   accent: gold
   section-divider: "⚜"
-how_to_play: "Create characters from the eleven core classes and seven core races, or from the new classes, archetypes and races of the Advanced Player's Guide and Advanced Race Guide. Roll d20 + modifiers for skill checks, attacks, and saves. Build characters through feats, spells, and equipment. The most complete open ruleset in existence, evolved from D&D 3.5."
+how_to_play: "Create characters from the eleven core classes and seven core races, or from the new classes, archetypes and races of the Advanced Player's Guide and Advanced Race Guide. Roll d20 + modifiers for skill checks, attacks, and saves. Build characters through feats, spells, and equipment. The most complete open ruleset in existence, evolved from the 3.5 System Reference Document."
 mechanics:
   - character-building
   - dice-rolling
@@ -30,6 +30,7 @@ mechanics:
   - combat
 complexity: complex
 related:
+  - srd-35
   - dnd-5e
   - dungeon-world
   - cairn
@@ -46,7 +47,7 @@ engine:
 
 ## Pathfinder 1st Edition
 
-Pathfinder is Paizo Publishing's evolution of the D&D 3.5 ruleset, first released in 2009. This hub covers the Pathfinder Roleplaying Game Reference Document: the open-licensed rules for character creation, classes, races, feats, spells, equipment, combat and monsters, from the Core Rulebook and the books listed in the scope note.
+Pathfinder is Paizo Publishing's evolution of the [3.5 System Reference Document](../srd-35/) ruleset, first released in 2009. This hub covers the Pathfinder Roleplaying Game Reference Document: the open-licensed rules for character creation, classes, races, feats, spells, equipment, combat and monsters, from the Core Rulebook and the books listed in the scope note.
 
 **Licence:** Open Game License 1.0a. The rules text and data on this hub are Open Game Content and stay under the OGL, not the CC BY-SA licence of Moddable.Games' own rules. The full licence and every Section 15 copyright notice are in the [Open Game License appendix](rules/appendix-ogl/).
 **Attribution:** Pathfinder Roleplaying Game Core Rulebook, copyright 2009, Paizo Publishing, LLC. Content sourced via the PSRD-Data project (`devonjones/PSRD-Data`), a structured extraction of the official Pathfinder SRD website.

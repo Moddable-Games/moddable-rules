@@ -2,22 +2,22 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (50 games)",
+      "description": "Game catalogue (52 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (50 families, 296 variants)",
+      "description": "Global enriched data (52 families, 296 variants)",
       "type": "json"
     },
     {
       "path": "/api/diagrams.json",
-      "description": "Board diagram manifest (346 rendered)",
+      "description": "Board diagram manifest (352 rendered)",
       "type": "json"
     },
     {
       "path": "/api/entities.json",
-      "description": "All RPG entities (11 games)",
+      "description": "All RPG entities (14 games)",
       "type": "json"
     },
     {
@@ -43,7 +43,8 @@
     {
       "path": "/api/rules/agon/variants/",
       "description": "Agon variant files (1 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/agon/variants/index.json"
     },
     {
       "path": "/api/rules/asalto/data.json",
@@ -63,7 +64,8 @@
     {
       "path": "/api/rules/asalto/variants/",
       "description": "Asalto variant files (2 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/asalto/variants/index.json"
     },
     {
       "path": "/api/rules/backgammon/data.json",
@@ -83,7 +85,40 @@
     {
       "path": "/api/rules/backgammon/variants/",
       "description": "Backgammon variant files (8 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/backgammon/variants/index.json"
+    },
+    {
+      "path": "/api/rules/basic-fantasy/data.json",
+      "description": "Basic Fantasy Role-Playing Game enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/basic-fantasy/data/",
+      "description": "Basic Fantasy Role-Playing Game data files (6)",
+      "type": "directory",
+      "listing": "/api/rules/basic-fantasy/data/index.json"
+    },
+    {
+      "path": "/api/rules/basic-fantasy/meta.json",
+      "description": "Basic Fantasy Role-Playing Game metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/basic-fantasy/pages/",
+      "description": "Basic Fantasy Role-Playing Game sub-pages (79)",
+      "type": "directory",
+      "listing": "/api/rules/basic-fantasy/pages/index.json"
+    },
+    {
+      "path": "/api/rules/basic-fantasy/rulebook.md",
+      "description": "Basic Fantasy Role-Playing Game hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/basic-fantasy/search.json",
+      "description": "Basic Fantasy Role-Playing Game sub-page search (1311 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/bavarian-32/data.json",
@@ -93,7 +128,8 @@
     {
       "path": "/api/rules/bavarian-32/games/",
       "description": "Bavarian 32-Card Games component games (2)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/bavarian-32/games/index.json"
     },
     {
       "path": "/api/rules/bavarian-32/meta.json",
@@ -113,7 +149,8 @@
     {
       "path": "/api/rules/brp/data/",
       "description": "Basic Roleplaying data files (5)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/brp/data/index.json"
     },
     {
       "path": "/api/rules/brp/meta.json",
@@ -123,12 +160,18 @@
     {
       "path": "/api/rules/brp/pages/",
       "description": "Basic Roleplaying sub-pages (8)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/brp/pages/index.json"
     },
     {
       "path": "/api/rules/brp/rulebook.md",
       "description": "Basic Roleplaying hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/brp/search.json",
+      "description": "Basic Roleplaying sub-page search (56 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/cairn/data.json",
@@ -148,12 +191,18 @@
     {
       "path": "/api/rules/cairn/pages/",
       "description": "Cairn sub-pages (16)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/cairn/pages/index.json"
     },
     {
       "path": "/api/rules/cairn/rulebook.md",
       "description": "Cairn hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/cairn/search.json",
+      "description": "Cairn sub-page search (332 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/chaupar/data.json",
@@ -173,7 +222,8 @@
     {
       "path": "/api/rules/chaupar/variants/",
       "description": "Chaupar variant files (1 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/chaupar/variants/index.json"
     },
     {
       "path": "/api/rules/chess/data.json",
@@ -193,7 +243,40 @@
     {
       "path": "/api/rules/chess/variants/",
       "description": "Chess variant files (153 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/chess/variants/index.json"
+    },
+    {
+      "path": "/api/rules/d100-fantasy/data.json",
+      "description": "D100 Fantasy System Resource Document enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/d100-fantasy/data/",
+      "description": "D100 Fantasy System Resource Document data files (7)",
+      "type": "directory",
+      "listing": "/api/rules/d100-fantasy/data/index.json"
+    },
+    {
+      "path": "/api/rules/d100-fantasy/meta.json",
+      "description": "D100 Fantasy System Resource Document metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/d100-fantasy/pages/",
+      "description": "D100 Fantasy System Resource Document sub-pages (71)",
+      "type": "directory",
+      "listing": "/api/rules/d100-fantasy/pages/index.json"
+    },
+    {
+      "path": "/api/rules/d100-fantasy/rulebook.md",
+      "description": "D100 Fantasy System Resource Document hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/d100-fantasy/search.json",
+      "description": "D100 Fantasy System Resource Document sub-page search (551 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/dnd-5e/data.json",
@@ -203,7 +286,8 @@
     {
       "path": "/api/rules/dnd-5e/data/",
       "description": "Dungeons & Dragons 5th Edition SRD data files (9)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/dnd-5e/data/index.json"
     },
     {
       "path": "/api/rules/dnd-5e/meta.json",
@@ -213,12 +297,18 @@
     {
       "path": "/api/rules/dnd-5e/pages/",
       "description": "Dungeons & Dragons 5th Edition SRD sub-pages (50)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/dnd-5e/pages/index.json"
     },
     {
       "path": "/api/rules/dnd-5e/rulebook.md",
       "description": "Dungeons & Dragons 5th Edition SRD hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/dnd-5e/search.json",
+      "description": "Dungeons & Dragons 5th Edition SRD sub-page search (1988 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/dou-shou-qi/data.json",
@@ -238,7 +328,8 @@
     {
       "path": "/api/rules/dou-shou-qi/variants/",
       "description": "Dou Shou Qi (斗兽棋 / Jungle) variant files (1 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/dou-shou-qi/variants/index.json"
     },
     {
       "path": "/api/rules/double-six-dominoes/data.json",
@@ -248,7 +339,8 @@
     {
       "path": "/api/rules/double-six-dominoes/games/",
       "description": "Double-Six Dominoes component games (4)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/double-six-dominoes/games/index.json"
     },
     {
       "path": "/api/rules/double-six-dominoes/meta.json",
@@ -278,7 +370,8 @@
     {
       "path": "/api/rules/draughts/variants/",
       "description": "Draughts variant files (20 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/draughts/variants/index.json"
     },
     {
       "path": "/api/rules/dungeon-chess/data.json",
@@ -298,7 +391,8 @@
     {
       "path": "/api/rules/dungeon-chess/variants/",
       "description": "Dungeon Chess variant files (3 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/dungeon-chess/variants/index.json"
     },
     {
       "path": "/api/rules/dungeon-world/data.json",
@@ -308,7 +402,8 @@
     {
       "path": "/api/rules/dungeon-world/data/",
       "description": "Dungeon World data files (14)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/dungeon-world/data/index.json"
     },
     {
       "path": "/api/rules/dungeon-world/meta.json",
@@ -323,12 +418,18 @@
     {
       "path": "/api/rules/dungeon-world/pages/",
       "description": "Dungeon World sub-pages (25)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/dungeon-world/pages/index.json"
     },
     {
       "path": "/api/rules/dungeon-world/rulebook.md",
       "description": "Dungeon World hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/dungeon-world/search.json",
+      "description": "Dungeon World sub-page search (238 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/econopoly/data.json",
@@ -348,7 +449,8 @@
     {
       "path": "/api/rules/econopoly/variants/",
       "description": "Econopoly variant files (1 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/econopoly/variants/index.json"
     },
     {
       "path": "/api/rules/fanorona/data.json",
@@ -368,7 +470,8 @@
     {
       "path": "/api/rules/fanorona/variants/",
       "description": "Fanorona variant files (1 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/fanorona/variants/index.json"
     },
     {
       "path": "/api/rules/fate-accelerated/data.json",
@@ -378,7 +481,8 @@
     {
       "path": "/api/rules/fate-accelerated/data/",
       "description": "Fate Accelerated data files (3)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/fate-accelerated/data/index.json"
     },
     {
       "path": "/api/rules/fate-accelerated/meta.json",
@@ -387,13 +491,19 @@
     },
     {
       "path": "/api/rules/fate-accelerated/pages/",
-      "description": "Fate Accelerated sub-pages (11)",
-      "type": "directory"
+      "description": "Fate Accelerated sub-pages (12)",
+      "type": "directory",
+      "listing": "/api/rules/fate-accelerated/pages/index.json"
     },
     {
       "path": "/api/rules/fate-accelerated/rulebook.md",
       "description": "Fate Accelerated hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/fate-accelerated/search.json",
+      "description": "Fate Accelerated sub-page search (68 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/fate-condensed/data.json",
@@ -403,7 +513,8 @@
     {
       "path": "/api/rules/fate-condensed/data/",
       "description": "Fate Condensed data files (2)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/fate-condensed/data/index.json"
     },
     {
       "path": "/api/rules/fate-condensed/meta.json",
@@ -412,13 +523,19 @@
     },
     {
       "path": "/api/rules/fate-condensed/pages/",
-      "description": "Fate Condensed sub-pages (9)",
-      "type": "directory"
+      "description": "Fate Condensed sub-pages (10)",
+      "type": "directory",
+      "listing": "/api/rules/fate-condensed/pages/index.json"
     },
     {
       "path": "/api/rules/fate-condensed/rulebook.md",
       "description": "Fate Condensed hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/fate-condensed/search.json",
+      "description": "Fate Condensed sub-page search (126 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/fate-core/data.json",
@@ -428,7 +545,8 @@
     {
       "path": "/api/rules/fate-core/data/",
       "description": "Fate Core data files (2)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/fate-core/data/index.json"
     },
     {
       "path": "/api/rules/fate-core/meta.json",
@@ -438,12 +556,18 @@
     {
       "path": "/api/rules/fate-core/pages/",
       "description": "Fate Core sub-pages (13)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/fate-core/pages/index.json"
     },
     {
       "path": "/api/rules/fate-core/rulebook.md",
       "description": "Fate Core hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/fate-core/search.json",
+      "description": "Fate Core sub-page search (244 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/flower-48/data.json",
@@ -453,7 +577,8 @@
     {
       "path": "/api/rules/flower-48/games/",
       "description": "Flower 48 component games (4)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/flower-48/games/index.json"
     },
     {
       "path": "/api/rules/flower-48/meta.json",
@@ -473,7 +598,8 @@
     {
       "path": "/api/rules/forged-in-the-dark/data/",
       "description": "Forged in the Dark data files (8)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/forged-in-the-dark/data/index.json"
     },
     {
       "path": "/api/rules/forged-in-the-dark/meta.json",
@@ -487,13 +613,19 @@
     },
     {
       "path": "/api/rules/forged-in-the-dark/pages/",
-      "description": "Forged in the Dark sub-pages (33)",
-      "type": "directory"
+      "description": "Forged in the Dark sub-pages (34)",
+      "type": "directory",
+      "listing": "/api/rules/forged-in-the-dark/pages/index.json"
     },
     {
       "path": "/api/rules/forged-in-the-dark/rulebook.md",
       "description": "Forged in the Dark hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/forged-in-the-dark/search.json",
+      "description": "Forged in the Dark sub-page search (277 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/go/data.json",
@@ -513,7 +645,8 @@
     {
       "path": "/api/rules/go/variants/",
       "description": "Go variant files (14 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/go/variants/index.json"
     },
     {
       "path": "/api/rules/halma/data.json",
@@ -533,7 +666,8 @@
     {
       "path": "/api/rules/halma/variants/",
       "description": "Halma variant files (2 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/halma/variants/index.json"
     },
     {
       "path": "/api/rules/hex/data.json",
@@ -553,7 +687,8 @@
     {
       "path": "/api/rules/hex/variants/",
       "description": "Hex variant files (8 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/hex/variants/index.json"
     },
     {
       "path": "/api/rules/hyper-imperium/data.json",
@@ -588,12 +723,18 @@
     {
       "path": "/api/rules/ironsworn/pages/",
       "description": "Ironsworn sub-pages (6)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/ironsworn/pages/index.json"
     },
     {
       "path": "/api/rules/ironsworn/rulebook.md",
       "description": "Ironsworn hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/ironsworn/search.json",
+      "description": "Ironsworn sub-page search (212 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/knave/data.json",
@@ -603,7 +744,8 @@
     {
       "path": "/api/rules/knave/data/",
       "description": "Knave data files (3)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/knave/data/index.json"
     },
     {
       "path": "/api/rules/knave/meta.json",
@@ -618,12 +760,18 @@
     {
       "path": "/api/rules/knave/pages/",
       "description": "Knave sub-pages (5)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/knave/pages/index.json"
     },
     {
       "path": "/api/rules/knave/rulebook.md",
       "description": "Knave hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/knave/search.json",
+      "description": "Knave sub-page search (34 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/landlords-game/data.json",
@@ -633,7 +781,8 @@
     {
       "path": "/api/rules/landlords-game/data/",
       "description": "The Landlord's Game data files (1)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/landlords-game/data/index.json"
     },
     {
       "path": "/api/rules/landlords-game/meta.json",
@@ -648,7 +797,8 @@
     {
       "path": "/api/rules/landlords-game/variants/",
       "description": "The Landlord's Game variant files (5 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/landlords-game/variants/index.json"
     },
     {
       "path": "/api/rules/lattaque/data.json",
@@ -668,7 +818,8 @@
     {
       "path": "/api/rules/lattaque/variants/",
       "description": "L'Attaque variant files (4 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/lattaque/variants/index.json"
     },
     {
       "path": "/api/rules/mahjong/data.json",
@@ -678,7 +829,8 @@
     {
       "path": "/api/rules/mahjong/games/",
       "description": "Mahjong component games (5)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/mahjong/games/index.json"
     },
     {
       "path": "/api/rules/mahjong/meta.json",
@@ -708,7 +860,8 @@
     {
       "path": "/api/rules/mancala/variants/",
       "description": "Mancala variant files (8 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/mancala/variants/index.json"
     },
     {
       "path": "/api/rules/maze-rats/data.json",
@@ -718,7 +871,8 @@
     {
       "path": "/api/rules/maze-rats/data/",
       "description": "Maze Rats data files (7)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/maze-rats/data/index.json"
     },
     {
       "path": "/api/rules/maze-rats/meta.json",
@@ -733,12 +887,18 @@
     {
       "path": "/api/rules/maze-rats/pages/",
       "description": "Maze Rats sub-pages (3)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/maze-rats/pages/index.json"
     },
     {
       "path": "/api/rules/maze-rats/rulebook.md",
       "description": "Maze Rats hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/maze-rats/search.json",
+      "description": "Maze Rats sub-page search (30 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/morris/data.json",
@@ -758,7 +918,8 @@
     {
       "path": "/api/rules/morris/variants/",
       "description": "Nine Men's Morris variant files (7 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/morris/variants/index.json"
     },
     {
       "path": "/api/rules/nukes/data.json",
@@ -778,7 +939,8 @@
     {
       "path": "/api/rules/nukes/variants/",
       "description": "Nukes: Official Rulebook variant files (4 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/nukes/variants/index.json"
     },
     {
       "path": "/api/rules/nyout/data.json",
@@ -798,7 +960,8 @@
     {
       "path": "/api/rules/nyout/variants/",
       "description": "Nyout (유놓이 / Yut Nori) variant files (1 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/nyout/variants/index.json"
     },
     {
       "path": "/api/rules/pachisi/data.json",
@@ -818,7 +981,8 @@
     {
       "path": "/api/rules/pachisi/variants/",
       "description": "Pachisi variant files (3 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/pachisi/variants/index.json"
     },
     {
       "path": "/api/rules/pathfinder-1e/data.json",
@@ -828,7 +992,8 @@
     {
       "path": "/api/rules/pathfinder-1e/data/",
       "description": "Pathfinder 1st Edition (PFSRD) data files (24)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/pathfinder-1e/data/index.json"
     },
     {
       "path": "/api/rules/pathfinder-1e/meta.json",
@@ -843,12 +1008,18 @@
     {
       "path": "/api/rules/pathfinder-1e/pages/",
       "description": "Pathfinder 1st Edition (PFSRD) sub-pages (346)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/pathfinder-1e/pages/index.json"
     },
     {
       "path": "/api/rules/pathfinder-1e/rulebook.md",
       "description": "Pathfinder 1st Edition (PFSRD) hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/pathfinder-1e/search.json",
+      "description": "Pathfinder 1st Edition (PFSRD) sub-page search (29556 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/reversi/data.json",
@@ -868,7 +1039,8 @@
     {
       "path": "/api/rules/reversi/variants/",
       "description": "Reversi variant files (3 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/reversi/variants/index.json"
     },
     {
       "path": "/api/rules/royal-ur/data.json",
@@ -888,7 +1060,8 @@
     {
       "path": "/api/rules/royal-ur/variants/",
       "description": "Royal Game of Ur variant files (1 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/royal-ur/variants/index.json"
     },
     {
       "path": "/api/rules/senet/data.json",
@@ -908,7 +1081,8 @@
     {
       "path": "/api/rules/senet/variants/",
       "description": "Senet variant files (1 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/senet/variants/index.json"
     },
     {
       "path": "/api/rules/shogi/data.json",
@@ -928,32 +1102,40 @@
     {
       "path": "/api/rules/shogi/variants/",
       "description": "Shogi variant files (24 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/shogi/variants/index.json"
     },
     {
       "path": "/api/rules/srd-35/data.json",
-      "description": "System Reference Document 3.5 enriched data (variants + diagrams + engine)",
+      "description": "3.5 System Reference Document enriched data (variants + diagrams + engine)",
       "type": "json"
     },
     {
       "path": "/api/rules/srd-35/data/",
-      "description": "System Reference Document 3.5 data files (5)",
-      "type": "directory"
+      "description": "3.5 System Reference Document data files (5)",
+      "type": "directory",
+      "listing": "/api/rules/srd-35/data/index.json"
     },
     {
       "path": "/api/rules/srd-35/meta.json",
-      "description": "System Reference Document 3.5 metadata",
+      "description": "3.5 System Reference Document metadata",
       "type": "json"
     },
     {
       "path": "/api/rules/srd-35/pages/",
-      "description": "System Reference Document 3.5 sub-pages (86)",
-      "type": "directory"
+      "description": "3.5 System Reference Document sub-pages (87)",
+      "type": "directory",
+      "listing": "/api/rules/srd-35/pages/index.json"
     },
     {
       "path": "/api/rules/srd-35/rulebook.md",
-      "description": "System Reference Document 3.5 hub rulebook",
+      "description": "3.5 System Reference Document hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/srd-35/search.json",
+      "description": "3.5 System Reference Document sub-page search (3487 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/standard-52/data.json",
@@ -963,7 +1145,8 @@
     {
       "path": "/api/rules/standard-52/games/",
       "description": "Standard 52-Card Deck component games (20)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/standard-52/games/index.json"
     },
     {
       "path": "/api/rules/standard-52/meta.json",
@@ -983,7 +1166,8 @@
     {
       "path": "/api/rules/standard-dice/games/",
       "description": "Standard Dice component games (5)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/standard-dice/games/index.json"
     },
     {
       "path": "/api/rules/standard-dice/meta.json",
@@ -1013,12 +1197,18 @@
     {
       "path": "/api/rules/starforged/pages/",
       "description": "Starforged sub-pages (12)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/starforged/pages/index.json"
     },
     {
       "path": "/api/rules/starforged/rulebook.md",
       "description": "Starforged hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/starforged/search.json",
+      "description": "Starforged sub-page search (282 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/stern-halma/data.json",
@@ -1038,7 +1228,8 @@
     {
       "path": "/api/rules/stern-halma/variants/",
       "description": "Stern-Halma variant files (5 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/stern-halma/variants/index.json"
     },
     {
       "path": "/api/rules/surakarta/data.json",
@@ -1058,7 +1249,8 @@
     {
       "path": "/api/rules/surakarta/variants/",
       "description": "Surakarta variant files (1 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/surakarta/variants/index.json"
     },
     {
       "path": "/api/rules/tafl/data.json",
@@ -1078,7 +1270,8 @@
     {
       "path": "/api/rules/tafl/variants/",
       "description": "Tafl variant files (4 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/tafl/variants/index.json"
     },
     {
       "path": "/api/rules/talisman-worlds/data.json",
@@ -1113,7 +1306,8 @@
     {
       "path": "/api/rules/xiangqi/variants/",
       "description": "Xiangqi variant files (10 md + json)",
-      "type": "directory"
+      "type": "directory",
+      "listing": "/api/rules/xiangqi/variants/index.json"
     },
     {
       "path": "/api/search-index-lite.json",
@@ -1128,28 +1322,28 @@
   ],
   "generated": "2026-12-16",
   "stats": {
-    "totalGames": 50,
+    "totalGames": 52,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 623,
+    "totalPages": 777,
     "totalOracleTables": 693,
-    "totalDataFiles": 83,
+    "totalDataFiles": 96,
     "byType": {
+      "rpg": 16,
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "rpg": 14,
       "component": 6,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 45,
+      "live": 47,
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 14316
+    "totalEntities": 15823
   },
   "deprecations": [
     {

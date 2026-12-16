@@ -1,0 +1,138 @@
+{
+  "licence": "CC BY 4.0",
+  "attribution": "This work is based on the OpenQuest System Resource Document (found at https://openquestrpg.com/srd), a D101 Games product developed, authored by Newt Newport with Paul Mitchener. OpenQuest System Resource Document © 2021 by Newt Newport with Paul Mitchener is licensed under Attribution 4.0 International. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/",
+  "weapons": [
+    {
+      "name": "Blowgun",
+      "damage": "1D2",
+      "hands": "Two",
+      "range": "15m",
+      "rate": "1 CR",
+      "enc": "—",
+      "cost": "30 SP",
+      "category": "Missile Weapon",
+      "page": "ranged-weapons"
+    },
+    {
+      "name": "Heavy Crossbow",
+      "damage": "2D6",
+      "hands": "Two",
+      "range": "150m",
+      "rate": "1/3 CR",
+      "enc": "2",
+      "cost": "350 SP",
+      "category": "Missile Weapon",
+      "page": "ranged-weapons"
+    },
+    {
+      "name": "Light Crossbow",
+      "damage": "1D8",
+      "hands": "One",
+      "range": "125m",
+      "rate": "1/2 CR",
+      "enc": "1",
+      "cost": "150 SP",
+      "category": "Missile Weapon",
+      "page": "ranged-weapons"
+    },
+    {
+      "name": "Long Bow",
+      "damage": "1D10",
+      "hands": "Two",
+      "range": "150m",
+      "rate": "1 CR",
+      "enc": "1",
+      "cost": "150 SP",
+      "category": "Missile Weapon",
+      "page": "ranged-weapons"
+    },
+    {
+      "name": "Nomad Bow",
+      "damage": "1D8",
+      "hands": "Two",
+      "range": "125m",
+      "rate": "1 CR",
+      "enc": "1",
+      "cost": "150 SP",
+      "category": "Missile Weapon",
+      "page": "ranged-weapons"
+    },
+    {
+      "name": "Short bow, Staff Sling",
+      "damage": "1D8",
+      "hands": "Two",
+      "range": "75m",
+      "rate": "1 CR",
+      "enc": "1",
+      "cost": "75 SP",
+      "category": "Missile Weapon",
+      "page": "ranged-weapons"
+    },
+    {
+      "name": "Sling",
+      "damage": "1D6",
+      "hands": "One",
+      "range": "50m",
+      "rate": "1 CR",
+      "enc": "—",
+      "cost": "5 SP",
+      "category": "Missile Weapon",
+      "page": "ranged-weapons"
+    },
+    {
+      "name": "Dagger, Knife",
+      "damage": "1D6",
+      "hands": "One",
+      "range": "STRm",
+      "rate": "1 CR",
+      "enc": "–",
+      "cost": "30 SP",
+      "category": "Thrown Weapons",
+      "page": "ranged-weapons"
+    },
+    {
+      "name": "Dart, Throwing Star",
+      "damage": "1D4",
+      "hands": "One",
+      "range": "STRm",
+      "rate": "1 CR",
+      "enc": "—",
+      "cost": "15 SP",
+      "category": "Thrown Weapons",
+      "page": "ranged-weapons"
+    },
+    {
+      "name": "Hatchet",
+      "damage": "1D8",
+      "hands": "One",
+      "range": "STRm",
+      "rate": "1 CR",
+      "enc": "1",
+      "cost": "25 SP",
+      "category": "Thrown Weapons",
+      "page": "ranged-weapons"
+    },
+    {
+      "name": "Javelin/Shortspear",
+      "damage": "1D6",
+      "hands": "One",
+      "range": "STR2m",
+      "rate": "1 CR",
+      "enc": "1",
+      "cost": "20 SP",
+      "category": "Thrown Weapons",
+      "page": "ranged-weapons"
+    },
+    {
+      "name": "Rock/ improvised",
+      "damage": "1D4",
+      "hands": "One",
+      "range": "STRm",
+      "rate": "1 CR",
+      "enc": "1",
+      "cost": "—",
+      "category": "Thrown Weapons",
+      "page": "ranged-weapons"
+    }
+  ]
+}

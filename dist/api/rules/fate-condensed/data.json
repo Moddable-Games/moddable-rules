@@ -27,9 +27,20 @@
   "variants": [],
   "games": [],
   "diagrams": {
-    "total": 1,
-    "rendered": 0,
+    "total": 2,
+    "rendered": 1,
     "entries": [
+      {
+        "family": "fate-condensed",
+        "familyTitle": "Fate Condensed",
+        "variant": "character-sheet",
+        "variantTitle": "Character Sheet",
+        "topology": "rpg",
+        "svg": "games/fate-condensed/diagrams/svg/fate-condensed-character-sheet.svg",
+        "rulesUrl": "fate-condensed/rules/character-sheet/index.html",
+        "status": "rendered",
+        "reason": "rpg-chargen"
+      },
       {
         "family": "fate-condensed",
         "familyTitle": "Fate Condensed",
@@ -46,7 +57,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 0,
+    "withDiagram": 1,
     "topologies": []
   }
 }

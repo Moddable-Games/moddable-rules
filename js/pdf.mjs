@@ -1,10 +1,11 @@
-import { readFileSync, mkdirSync, existsSync, readdirSync, copyFileSync } from 'fs';
+import { readFileSync, mkdirSync, existsSync, readdirSync, copyFileSync, rmSync } from 'fs';
 import { resolve } from 'path';
 import { execSync } from 'child_process';
 import puppeteer from 'puppeteer';
 import matter from 'gray-matter';
 import { buildPaginateScript } from './pdf-paginate.mjs';
 import { listComponentGames } from './component-games.mjs';
+import { rpgDataPages } from './rpg-data-pages.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const GAMES_DIR = resolve(ROOT, 'games');
@@ -530,6 +531,28 @@ for (const slug of slugs) {
     }
   }
 
+  // Generated data pages (js/rpg-data-pages.mjs): records kept only as JSON,
+  // printed so a hub's complete PDF carries its spells, bestiary and tables
+  const dataPages = rpgDataPages(ROOT, slug);
+  const dataPdfDir = resolve(gameDir, 'pdf', 'data');
+  // Cleared first: a category that no longer gets a page must not leave a PDF to upload
+  rmSync(dataPdfDir, { recursive: true, force: true });
+  if (dataPages.length > 0) {
+    mkdirSync(dataPdfDir, { recursive: true });
+    for (const page of dataPages) {
+      const htmlPath = resolve(DIST_DIR, slug, 'data', page.slug, 'index.html');
+      if (!existsSync(htmlPath)) continue;
+      const pdfPath = resolve(dataPdfDir, `${page.slug}.pdf`);
+      const opts = { bg: '#f8f4ef', css: '', outPath: pdfPath, version: meta.version || '0.0.0', slug, firstPublished: '', stripSelectors: [] };
+      try {
+        await generateMultiPage(browser, htmlPath, '.content', opts);
+        totalGenerated++;
+      } catch (e) {
+        console.warn(`    Failed: data/${page.slug}: ${e.message}`);
+      }
+    }
+  }
+
   if (totalGenerated > 0) {
     console.log(`  Generated ${totalGenerated} sub-page PDFs for ${slug}`);
 
@@ -552,6 +575,11 @@ for (const slug of slugs) {
         .filter(Boolean);
       const remaining = available.filter(f => !ordered.includes(f)).sort();
       for (const p of [...ordered, ...remaining]) allSubPdfs.push(resolve(sectionPdfDir, p));
+    }
+    // Data pages last, in manifest order: they are the reference behind the rules
+    for (const page of dataPages) {
+      const p = resolve(gameDir, 'pdf', 'data', `${page.slug}.pdf`);
+      if (existsSync(p)) allSubPdfs.push(p);
     }
     if (allSubPdfs.length > 1) {
       const version = meta.version || '0.0.0';

@@ -2,6 +2,8 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, copyFi
 import { resolve } from 'path';
 import matter from 'gray-matter';
 import { listComponentGames } from './component-games.mjs';
+import { resolveArrayKey } from './rpg-data.mjs';
+import { rpgSections } from './rpg-sections.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const GAMES_DIR = resolve(ROOT, 'games');
@@ -170,6 +172,29 @@ for (const slug of allSlugs) {
     }
   }
 
+  // --- Sub-page search: every heading of the hub's pages with the text under it ---
+  // Kept per hub rather than in the site-wide search index, which every client
+  // downloads whole: the RPG pages' text would more than double it. A client
+  // loads a hub's file only when that hub is searched.
+  let searchCount = 0;
+  if (pages.length > 0) {
+    const entries = rpgSections(GAMES_DIR, DIST_DIR, slug).map(s => ({
+      page: s.page,
+      title: s.title,
+      heading: s.heading,
+      anchor: s.anchor,
+      level: s.level,
+      url: `${slug}/${s.page}/#${s.anchor}`,
+      content: s.content,
+    }));
+    if (entries.length > 0) {
+      // Compact: Pathfinder's text alone is several megabytes
+      writeFileSync(resolve(gameApiDir, 'search.json'), JSON.stringify({ game: slug, entries }));
+      trackEndpoint(`/api/rules/${slug}/search.json`, `${gameTitle} sub-page search (${entries.length} sections)`, 'json');
+      searchCount = entries.length;
+    }
+  }
+
   // --- Data files (passthrough) ---
   const dataDir = resolve(GAMES_DIR, slug, 'data');
   const dataFiles = [];
@@ -264,6 +289,7 @@ for (const slug of allSlugs) {
       ...(variants.length > 0 ? { variants: `/api/rules/${slug}/variants/` } : {}),
       ...(games.length > 0 ? { games: `/api/rules/${slug}/games/` } : {}),
       ...(pages.length > 0 ? { pages: `/api/rules/${slug}/pages/` } : {}),
+      ...(searchCount > 0 ? { search: `/api/rules/${slug}/search.json` } : {}),
       ...(dataFiles.length > 0 ? { data: `/api/rules/${slug}/data/` } : {}),
       ...(oracleCount > 0 ? { oracles: `/api/rules/${slug}/oracles.json` } : {}),
     },
@@ -384,23 +410,6 @@ writeJson(resolve(API_DIR, 'oracles.json'), allOracles);
 trackEndpoint('/api/oracles.json', `All oracle tables (${Object.keys(allOracles).length} games)`, 'json');
 
 // --- Aggregate: entities.json ---
-// Resolves arrayKey paths like "tables[0].entries", "monsters", or falls back to top-level array
-function resolveArrayKey(data, arrayKey) {
-  if (!arrayKey) return Array.isArray(data) ? data : [];
-  let result = data;
-  const parts = arrayKey.match(/[^.\[\]]+|\[\d+\]/g) || [];
-  for (const part of parts) {
-    if (result == null) return [];
-    const indexMatch = part.match(/^\[(\d+)\]$/);
-    if (indexMatch) {
-      result = result[parseInt(indexMatch[1])];
-    } else {
-      result = result[part];
-    }
-  }
-  return Array.isArray(result) ? result : [];
-}
-
 const allEntities = {};
 for (const slug of allSlugs) {
   const manifestPath = resolve(GAMES_DIR, slug, 'rpg-manifest.json');
@@ -515,6 +524,23 @@ for (const game of Object.values(allEntities)) {
   }
 }
 catalogueStats.totalEntities = totalEntities;
+
+// --- Directory listings ---
+// A static host serves no listing for a folder, so every directory endpoint gets
+// an index.json naming the files under it (paths relative to the folder).
+function filesBelow(dir, prefix = '') {
+  return readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+    if (entry.name === 'index.json' && !prefix) return [];
+    const rel = prefix + entry.name;
+    return entry.isDirectory() ? filesBelow(resolve(dir, entry.name), rel + '/') : [rel];
+  }).sort();
+}
+for (const ep of index.endpoints) {
+  if (ep.type !== 'directory') continue;
+  const dir = resolve(DIST_DIR, ep.path.replace(/^\//, ''));
+  writeJson(resolve(dir, 'index.json'), { path: ep.path, files: filesBelow(dir) });
+  ep.listing = `${ep.path}index.json`;
+}
 
 // --- Discovery: index.json ---
 index.endpoints.sort((a, b) => a.path.localeCompare(b.path));

@@ -1,6 +1,8 @@
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync } from 'fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync, rmSync } from 'fs';
 import { resolve, basename } from 'path';
 import matter from 'gray-matter';
+import { pdfUrl } from '../scripts/lib/pdf-release.mjs';
+import { rpgDataPages } from './rpg-data-pages.mjs';
 import markdownIt from 'markdown-it';
 import { listComponentGames } from './component-games.mjs';
 
@@ -10,7 +12,7 @@ const SHARED_DIR = resolve(ROOT, 'shared');
 const DIST_DIR = resolve(ROOT, 'dist');
 const THEMES_DIR = resolve(SHARED_DIR, 'themes');
 const ENGINE_BASE = 'https://engine.moddable.games/play/';
-const PDF_BASE = 'https://github.com/Moddable-Games/moddable-rules/releases/download/pdfs';
+// Each game's PDFs sit in the release scripts/lib/pdf-release.mjs names (one per RPG hub, `pdfs` for the rest)
 
 /**
  * Canonical URL and social image for a page built from variant-shell.html.
@@ -385,7 +387,7 @@ function buildGame(slug) {
   const pdfName = isVariantHub ? `${slug}-variant-library.pdf`
     : isComponentHub ? `${slug}-complete.pdf`
     : `${slug}-rulebook.pdf`;
-  const pdfLink = `<a href="${PDF_BASE}/${slug}--${pdfName}" class="hdr-link" target="_blank" rel="noopener">PDF</a>`;
+  const pdfLink = `<a href="${pdfUrl(slug, `${slug}--${pdfName}`)}" class="hdr-link" target="_blank" rel="noopener">PDF</a>`;
 
   // Cover stats: variant hubs show Variants/Players/Age, rulebooks show Players/Duration/Age
   const coverStats = isVariantHub
@@ -624,7 +626,7 @@ function buildVariants(slug) {
     output = output.replace(/\{\{slug\}\}/g, slug);
     output = output.replace(/\{\{hub_label\}\}/g, 'All Variants');
     output = output.replace(/\{\{markdown_path\}\}/g, `games/${slug}/content/variants/${variantSlug}.md`);
-    output = output.replace(/\{\{pdf_path\}\}/g, `${PDF_BASE}/${slug}--variants--${variantSlug}.pdf`);
+    output = output.replace(/\{\{pdf_path\}\}/g, pdfUrl(slug, `${slug}--variants--${variantSlug}.pdf`));
     output = output.replace('{{PREV_LINK}}', prevLink);
     output = output.replace('{{NEXT_LINK}}', nextLink);
 
@@ -904,7 +906,7 @@ function buildComponentGames(slug) {
     output = output.replace(/\{\{slug\}\}/g, slug);
     output = output.replace(/\{\{hub_label\}\}/g, 'All Games');
     output = output.replace(/\{\{markdown_path\}\}/g, `games/${slug}/content/games/${gameDirName}/${gameFile}`);
-    output = output.replace(/\{\{pdf_path\}\}/g, `${PDF_BASE}/${slug}--games--${gameSlug}.pdf`);
+    output = output.replace(/\{\{pdf_path\}\}/g, pdfUrl(slug, `${slug}--games--${gameSlug}.pdf`));
     output = output.replace('{{PREV_LINK}}', prevLink);
     output = output.replace('{{NEXT_LINK}}', nextLink);
 
@@ -948,6 +950,69 @@ function buildPages(slug) {
   const md = createMarkdownRenderer();
   let totalPages = 0;
 
+  // One page: `markdownPath` is the source the header's Markdown link opens
+  // (a data page's JSON file, labelled as such); with no `pdfPath` the PDF link
+  // is left out.
+  function renderPage(section, pageSlug, meta, content, markdownPath, pdfPath) {
+    const withSvgs = content.replace(
+      /\{\{svg:([^\s"]+)\s*"([^"]*)"\}\}/g,
+      (_, svgFile, caption) => {
+        const svgPath = resolve(gameDir, 'diagrams/svg', svgFile);
+        if (!existsSync(svgPath)) return `<!-- missing: ${svgFile} -->`;
+        const svg = readFileSync(svgPath, 'utf8').replace(/\n\s*\n/g, '\n');
+        const engineUrl = `https://engine.moddable.games/play/?game=${slug}&variant=character-sheet`;
+        return `<div class="diagram-wrap">${svg}\n<p class="diagram-caption">${caption}</p>\n<p class="diagram-engine-url"><a href="${engineUrl}" class="diagram-engine-link" target="_blank" rel="noopener">${engineUrl}</a></p></div>`;
+      }
+    );
+
+    md.resetAnchors();
+    let rendered = md.render(withSvgs);
+    rendered = rendered.replace(/<ul>\n/g, '<ul class="rules">\n');
+    rendered = rendered.replace(/<table>/g, '<div class="table-wrap"><table class="t">')
+                       .replace(/<\/table>/g, '</table></div>');
+
+    const gameTitle = parentMeta.title?.replace(/ — Official Rulebook$/, '') || slug;
+    const coverLabel = gameTitle;
+
+    let output = template.replace('{{CONTENT}}', rendered);
+    output = output.replace(/\{\{variant_title\}\}/g, meta.title || pageSlug);
+    output = fillSubPageMeta(output, subPageMeta(slug, `${section}/${pageSlug}`, pageSlug, parentMeta.version || '',
+      readFileSync(resolve(ROOT, 'version.txt'), 'utf8').trim()));
+    output = output.replace(/\{\{variant_slug\}\}/g, pageSlug);
+    output = output.replace(/\{\{cover_label\}\}/g, coverLabel);
+    output = output.replace('{{cover_stats}}', '');
+    const projVer = readFileSync(resolve(ROOT, 'version.txt'), 'utf8').trim();
+    output = output.replace(/\{\{version\}\}/g, parentMeta.version || '');
+    output = output.replace(/\{\{project_version\}\}/g, projVer);
+    output = output.replace(/\{\{game_title\}\}/g, gameTitle);
+    output = output.replace(/\{\{game_nav_title\}\}/g, parentMeta.short_title || gameTitle);
+    output = output.replace(/\{\{slug\}\}/g, slug);
+    output = output.replace(/\{\{hub_label\}\}/g, 'Contents');
+    output = output.replace(/\{\{markdown_path\}\}/g, markdownPath);
+    if (pdfPath) {
+      output = output.replace(/\{\{pdf_path\}\}/g, pdfPath);
+    } else {
+      output = output.replace(/<a href="\{\{pdf_path\}\}"[^>]*>PDF<\/a>/g, '');
+    }
+    if (markdownPath.endsWith('.json')) output = output.replace(/(class="hdr-link">)Markdown(<\/a>)/, '$1JSON$2');
+    output = output.replace('{{PREV_LINK}}', '<span class="variant-pager-spacer"></span>');
+    output = output.replace('{{NEXT_LINK}}', '<span class="variant-pager-spacer"></span>');
+
+    if (parentMeta.theme) {
+      const surface = parentMeta.theme.surface || THEME_DEFAULTS.surface;
+      output = output.replace('<html lang="en">', `<html lang="en" data-surface="${surface}">`);
+      output = output.replace(
+        /href="[^"]*theme\.css([^"]*)"/g,
+        `href="../../theme.css$1"`
+      );
+    }
+
+    const outDir = resolve(DIST_DIR, slug, section, pageSlug);
+    mkdirSync(outDir, { recursive: true });
+    writeFileSync(resolve(outDir, 'index.html'), output);
+    totalPages++;
+  }
+
   for (const subdir of subdirs) {
     const dirPath = resolve(contentDir, subdir.name);
     const files = readdirSync(dirPath).filter(f => f.endsWith('.md'));
@@ -956,60 +1021,19 @@ function buildPages(slug) {
       const src = readFileSync(resolve(dirPath, file), 'utf8');
       const { data: meta, content } = matter(src);
       const pageSlug = meta.slug || file.replace('.md', '');
-
-      const withSvgs = content.replace(
-        /\{\{svg:([^\s"]+)\s*"([^"]*)"\}\}/g,
-        (_, svgFile, caption) => {
-          const svgPath = resolve(gameDir, 'diagrams/svg', svgFile);
-          if (!existsSync(svgPath)) return `<!-- missing: ${svgFile} -->`;
-          const svg = readFileSync(svgPath, 'utf8').replace(/\n\s*\n/g, '\n');
-          const engineUrl = `https://engine.moddable.games/play/?game=${slug}&variant=character-sheet`;
-          return `<div class="diagram-wrap">${svg}\n<p class="diagram-caption">${caption}</p>\n<p class="diagram-engine-url"><a href="${engineUrl}" class="diagram-engine-link" target="_blank" rel="noopener">${engineUrl}</a></p></div>`;
-        }
-      );
-
-      md.resetAnchors();
-      let rendered = md.render(withSvgs);
-      rendered = rendered.replace(/<ul>\n/g, '<ul class="rules">\n');
-      rendered = rendered.replace(/<table>/g, '<div class="table-wrap"><table class="t">')
-                         .replace(/<\/table>/g, '</table></div>');
-
-      const gameTitle = parentMeta.title?.replace(/ — Official Rulebook$/, '') || slug;
-      const coverLabel = gameTitle;
-
-      let output = template.replace('{{CONTENT}}', rendered);
-      output = output.replace(/\{\{variant_title\}\}/g, meta.title || pageSlug);
-      output = fillSubPageMeta(output, subPageMeta(slug, `${subdir.name}/${pageSlug}`, pageSlug, parentMeta.version || '',
-        readFileSync(resolve(ROOT, 'version.txt'), 'utf8').trim()));
-      output = output.replace(/\{\{variant_slug\}\}/g, pageSlug);
-      output = output.replace(/\{\{cover_label\}\}/g, coverLabel);
-      output = output.replace('{{cover_stats}}', '');
-      const projVer = readFileSync(resolve(ROOT, 'version.txt'), 'utf8').trim();
-      output = output.replace(/\{\{version\}\}/g, parentMeta.version || '');
-      output = output.replace(/\{\{project_version\}\}/g, projVer);
-      output = output.replace(/\{\{game_title\}\}/g, gameTitle);
-      output = output.replace(/\{\{game_nav_title\}\}/g, parentMeta.short_title || gameTitle);
-      output = output.replace(/\{\{slug\}\}/g, slug);
-      output = output.replace(/\{\{hub_label\}\}/g, 'Contents');
-      output = output.replace(/\{\{markdown_path\}\}/g, `games/${slug}/content/${subdir.name}/${file}`);
-      output = output.replace(/\{\{pdf_path\}\}/g, `${PDF_BASE}/${slug}--${subdir.name}--${pageSlug}.pdf`);
-      output = output.replace('{{PREV_LINK}}', '<span class="variant-pager-spacer"></span>');
-      output = output.replace('{{NEXT_LINK}}', '<span class="variant-pager-spacer"></span>');
-
-      if (parentMeta.theme) {
-        const surface = parentMeta.theme.surface || THEME_DEFAULTS.surface;
-        output = output.replace('<html lang="en">', `<html lang="en" data-surface="${surface}">`);
-        output = output.replace(
-          /href="[^"]*theme\.css([^"]*)"/g,
-          `href="../../theme.css$1"`
-        );
-      }
-
-      const outDir = resolve(DIST_DIR, slug, subdir.name, pageSlug);
-      mkdirSync(outDir, { recursive: true });
-      writeFileSync(resolve(outDir, 'index.html'), output);
-      totalPages++;
+      renderPage(subdir.name, pageSlug, meta, content,
+        `games/${slug}/content/${subdir.name}/${file}`,
+        pdfUrl(slug, `${slug}--${subdir.name}--${pageSlug}.pdf`));
     }
+  }
+
+  // Data records with no rules page of their own (js/rpg-data-pages.mjs).
+  // The build owns {slug}/data/: cleared first, so a category that no longer
+  // gets a page leaves none behind
+  rmSync(resolve(DIST_DIR, slug, 'data'), { recursive: true, force: true });
+  for (const page of rpgDataPages(ROOT, slug)) {
+    renderPage('data', page.slug, { title: page.title }, page.markdown, page.sourcePath,
+      pdfUrl(slug, `${slug}--data--${page.slug}.pdf`));
   }
 
   if (totalPages > 0) {
@@ -1178,6 +1202,8 @@ function buildBoards() {
       if (existsSync(rpgManifestPath)) {
         const rpgManifest = JSON.parse(readFileSync(rpgManifestPath, 'utf8'));
         if (rpgManifest.chargen) {
+          // The sheet's page: rules/character-sheet unless the hub keeps character pages elsewhere
+          const chargenPage = rpgManifest.chargen.page || 'rules/character-sheet';
           const chargenSvg = `games/${family}/diagrams/svg/${family}-character-sheet.svg`;
           const chargenSvgPage1 = `games/${family}/diagrams/svg/${family}-character-sheet-page-1.svg`;
           const hasChargenSvg = existsSync(resolve(GAMES_DIR, '..', chargenSvg)) || existsSync(resolve(GAMES_DIR, '..', chargenSvgPage1));
@@ -1190,14 +1216,14 @@ function buildBoards() {
               variantTitle: 'Character Sheet',
               topology: 'rpg',
               svg: hasChargenSvg ? (existsSync(resolve(GAMES_DIR, '..', chargenSvg)) ? chargenSvg : chargenSvgPage1) : null,
-              rulesUrl: `${family}/rules/character-sheet/index.html`,
+              rulesUrl: `${family}/${chargenPage}/index.html`,
               status: hasChargenSvg ? 'rendered' : 'generator',
               reason: 'rpg-chargen',
             });
           } else if (hasChargenSvg && chargenExisting.status === 'generator') {
             chargenExisting.svg = existsSync(resolve(GAMES_DIR, '..', chargenSvg)) ? chargenSvg : chargenSvgPage1;
             chargenExisting.status = 'rendered';
-            chargenExisting.rulesUrl = `${family}/rules/character-sheet/index.html`;
+            chargenExisting.rulesUrl = `${family}/${chargenPage}/index.html`;
           }
         }
       }

@@ -7,8 +7,8 @@
   "tagline": "A flexible, narrative-first tabletop RPG built on aspects, fate points, and the four actions",
   "type": "rpg",
   "status": "live",
-  "updated": "2026-07-22",
-  "version": "0.1.0",
+  "updated": "2026-12-16",
+  "version": "0.1.2",
   "mechanics": [
     "dice",
     "narrative",
@@ -108,6 +108,7 @@
     "rulebook": "/api/rules/fate-core/rulebook.md",
     "meta": "/api/rules/fate-core/meta.json",
     "pages": "/api/rules/fate-core/pages/",
+    "search": "/api/rules/fate-core/search.json",
     "data": "/api/rules/fate-core/data/"
   }
 }

@@ -1,14 +1,14 @@
 {
   "slug": "srd-35",
-  "title": "System Reference Document 3.5",
+  "title": "3.5 System Reference Document",
   "players": "3-7",
   "duration": "varies",
   "age": "13+",
-  "tagline": "The 2003 revised System Reference Document: the open d20 fantasy rules in full, with psionics, epic and divine rules",
+  "tagline": "The 2003 revised System Reference Document: the open fantasy roleplaying rules in full, with psionics, epic and divine rules",
   "type": "rpg",
   "status": "live",
   "updated": "2026-12-16",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "mechanics": [
     "character-building",
     "dice-rolling",
@@ -36,6 +36,11 @@
       "section": "rules",
       "slug": "carrying-and-exploration",
       "title": "Carrying and Exploration"
+    },
+    {
+      "section": "rules",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
     },
     {
       "section": "rules",
@@ -467,12 +472,13 @@
   ],
   "oracleCount": 0,
   "sections": [
-    "System Reference Document 3.5"
+    "3.5 System Reference Document"
   ],
   "urls": {
     "rulebook": "/api/rules/srd-35/rulebook.md",
     "meta": "/api/rules/srd-35/meta.json",
     "pages": "/api/rules/srd-35/pages/",
+    "search": "/api/rules/srd-35/search.json",
     "data": "/api/rules/srd-35/data/"
   }
 }

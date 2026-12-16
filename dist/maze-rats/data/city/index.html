@@ -1,0 +1,2425 @@
+<!DOCTYPE html>
+<html lang="en" data-surface="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>City — Maze Rats</title>
+<meta name="description" content="Complete rules for City.">
+<meta property="og:title" content="City — Maze Rats">
+<meta property="og:description" content="Complete rules for City.">
+<meta property="og:image" content="https://rules.moddable.games/games/maze-rats/og-image.png?v=1.4.27">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://rules.moddable.games/maze-rats/data/city/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moddable Rules">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="City — Maze Rats">
+<meta name="twitter:description" content="Complete rules for City.">
+<meta name="twitter:image" content="https://rules.moddable.games/games/maze-rats/og-image.png?v=1.4.27">
+<link rel="icon" type="image/svg+xml" href="../../../../shared/logos/favicon.svg">
+<link rel="api-catalog" href="/.well-known/api-catalog">
+<link rel="mcp-server" href="/.well-known/mcp.json">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM context">
+<link rel="stylesheet" href="../../../../shared/css/fonts.css?v=0.1.1">
+<link rel="stylesheet" href="../../../../shared/css/tokens.css?v=0.1.1">
+<link rel="stylesheet" href="../../../../shared/css/base.css?v=0.1.1">
+<link rel="stylesheet" href="../../../../shared/css/components.css?v=0.1.1">
+<link rel="stylesheet" href="../../theme.css?v=0.1.1">
+<link rel="stylesheet" href="../../../../shared/css/variant-page.css?v=0.1.1">
+<script defer src="../../../../shared/js/analytics.js"></script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+<div class="page">
+
+<header class="doc-header" role="banner">
+  <div class="hdr-brand"><a href="../../../../index.html"><img src="../../../../shared/logos/moddable-white.png" alt="Moddable Games"></a></div>
+  <div class="hdr-links"><a href="../../index.html" class="hdr-link">Contents</a><a href="../../../../index.html" class="hdr-link">All Rules</a><a href="../../../../games/maze-rats/data/city.json" class="hdr-link">JSON</a><a href="https://github.com/Moddable-Games/moddable-rules/releases/download/pdfs-maze-rats/maze-rats--data--city.pdf" class="hdr-link" target="_blank" rel="noopener">PDF</a></div>
+  <span class="hdr-meta">City · Maze Rats</span>
+</header>
+
+<div class="variant-cover">
+  <div class="variant-cover-inner">
+    <span class="variant-cover-label">Maze Rats</span>
+    <h1 class="variant-cover-title">City</h1>
+    
+  </div>
+</div>
+
+<nav class="toc" id="toc" aria-label="Table of contents"></nav>
+
+<main id="main-content" class="content">
+<div class="section">
+
+<h2 id="city">City</h2>
+<p>Every entry in this hub’s city data, printed from <a href="../../../../games/maze-rats/data/city.json">city.json</a>.</p>
+<p>Maze Rats, copyright Ben Milton (questingblog.com). Licensed under CC BY 4.0.</p>
+<h3 id="city-themes">City Themes</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>{animal}</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Aristocracy</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Art</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Bureaucracy</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Castes</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Catacombs</td>
+</tr>
+<tr>
+<td>7</td>
+<td>{city-activities}</td>
+</tr>
+<tr>
+<td>8</td>
+<td>{city-events}</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Crime families</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Cruelty</td>
+</tr>
+<tr>
+<td>11</td>
+<td>{district-themes}</td>
+</tr>
+<tr>
+<td>12</td>
+<td>{divine-domains}</td>
+</tr>
+<tr>
+<td>13</td>
+<td>{factions}</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Festivals</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Feuds</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Intrigue</td>
+</tr>
+<tr>
+<td>17</td>
+<td>{lower-class-buildings}</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Martial law</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Meritocracy</td>
+</tr>
+<tr>
+<td>20</td>
+<td>{npc-names}</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Opulence</td>
+</tr>
+<tr>
+<td>22</td>
+<td>{physical-elements}</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Pilgrimages</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Piracy</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Plutocracy</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Poverty</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Rituals</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Slavery</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Spices</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Theocracy</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Thievery</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Trade</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Tyranny</td>
+</tr>
+<tr>
+<td>34</td>
+<td>{upper-class-buildings}</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Wizardry</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Xenophobia</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="city-events">City Events</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Assassination</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Carnival</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Conscription</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Coronation</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Coup</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Cult activity</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Curfew</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Discovery</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Earthquake</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Faction war: {factions} vs {factions}</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Fashion trend</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Fire</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Flood</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Heavy fog</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Heavy taxes</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Holy day</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Hysteria</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Inquisition</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Insurrection</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Invasion</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Jailbreak</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Mass eviction</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Mass pardon</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Negotiations</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Plague</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Proclamation</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Prohibition</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Public games</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Refugees</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Rioting</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Roundup</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Scandal</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Serial killer</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Shortage</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Tournament</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Trial</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="district-themes">District Themes</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Catacombs</td>
+</tr>
+<tr>
+<td>2</td>
+<td>{civilized-npcs}</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Construction</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Crafts</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Criminality</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Culture</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Dining</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Education</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Entertainment</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Finance</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Foreigners</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Ghettoes</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Government</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Graveyards</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Green space</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Industrialization</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Judgement</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Livestock</td>
+</tr>
+<tr>
+<td>19</td>
+<td>{lower-class-buildings}</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Marketplace</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Memorials</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Military</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Opulence</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Pollution</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Poverty</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Punishment</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Religion</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Science</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Trade</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Trash</td>
+</tr>
+<tr>
+<td>31</td>
+<td>{underworld-npcs}</td>
+</tr>
+<tr>
+<td>32</td>
+<td>{upper-class-buildings}</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Vices</td>
+</tr>
+<tr>
+<td>34</td>
+<td>{wilderness-npcs}</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Wizardry</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Wonders</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="upper-class-buildings">Upper Class Buildings</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Academy</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Alchemist</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Archive</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Art dealer</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Barber</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Bookbinder</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Bookseller</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Castle</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Clockmaker</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Clothier</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Courthouse</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Furrier</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Gallery</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Garden</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Haberdashery</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Jeweler</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Law office</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Locksmith</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Lounge</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Manor</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Museum</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Observatory</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Opera house</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Park</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Physician</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Printer</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Public baths</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Restaurant</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Salon</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Stables</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Taxidermist</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Temple</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Tobacconist</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Townhouse</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Winery</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Zoo</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="lower-class-buildings">Lower Class Buildings</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Apothecary</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Asylum</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Baker</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Brewery</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Butcher</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Candlemaker</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Catacombs</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Cheesemaker</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Criminal den</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Curiosity shop</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Dock</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Fighting pit</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Forge</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Fortuneteller</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Gambling hall</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Leatherworks</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Marketplace</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Mason</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Mill</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Moneylender</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Orphanage</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Outfitter</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Prison</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Sewers</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Shipyards</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Shrine</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Stockyard</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Stonecarver</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Tattooist</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Tavern</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Theater</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Veterinarian</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Warehouse</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Watchtower</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Weaver</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Workshop</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="city-activities">City Activities</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Abduct</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Beg</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Brawl</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Burgle</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Celebrate</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Chase</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Construct</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Cook</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Dance</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Duel</td>
+</tr>
+<tr>
+<td>11</td>
+<td>{dungeon-activities}</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Execute</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Extinguish</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Extort</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Follow</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Gamble</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Haul</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Interrogate</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Marry</td>
+</tr>
+<tr>
+<td>20</td>
+<td>{missions}</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Mourn</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Party</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Patrol</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Perform</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Play</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Preach</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Process</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Proclaim</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Protest</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Release</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Repair</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Riot</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Rob</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Search</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Sell</td>
+</tr>
+<tr>
+<td>36</td>
+<td>{wilderness-activities}</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="building-rooms">Building Rooms</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Arboretum</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Atrium</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Attic</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Aviary</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Ballroom</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Baths</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Bed chamber</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Cabinet</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Chapel</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Cloakroom</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Dining room</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Dressing room</td>
+</tr>
+<tr>
+<td>13</td>
+<td>{dungeon-rooms}</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Garden</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Garret</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Greenhouse</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Junk room</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Kitchen</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Larder</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Library</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Map room</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Menagerie</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Mews</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Nursery</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Pantry</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Parlor</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Privy</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Root cellar</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Saucery</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Scullery</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Smoking room</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Spicery</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Still room</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Study</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Trophy room</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Wardrobe</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="tactical-street-features">Tactical Street Features</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Arcade</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Awnings</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Balconies</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Barricades</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Bridge</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Canal</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Carriages</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Catwalks</td>
+</tr>
+<tr>
+<td>9</td>
+<td>{city-activities}</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Climbable walls</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Clotheslines</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Crowd</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Dead end</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Dense fog</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Downpour</td>
+</tr>
+<tr>
+<td>16</td>
+<td>{dungeon-activities}</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Flooding</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Food stalls</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Fountain</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Gates</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Ladders</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Livestock</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Muddy</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Overgrown</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Roof access</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Roof gardens</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Sewer access</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Sinkhole</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Slick</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Steep roofs</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Steep streets</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Steps</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Torn up street</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Vermin swarms</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Well</td>
+</tr>
+<tr>
+<td>36</td>
+<td>{wilderness-activities}</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="tactical-building-features">Tactical Building Features</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>{animal} nests</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Balconies</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Basement access</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Brightly lit</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Broken furniture</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Broken glass</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Cabinets</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Carpeted floors</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Chandeliers</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Crawlspaces</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Drain pipes</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Dumbwaiters</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Echoing marble</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Hanging chains</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Huge fireplace</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Narrow ledges</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Open windows</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Ornate weapons</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Overgrown</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Patrols</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Piles of trash</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Pillars</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Rotting ceiling</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Rotting floors</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Rotting walls</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Screens</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Servant passages</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Sewer access</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Shadowy alcoves</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Skylights</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Spyholes</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Staircases</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Tall bookshelves</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Unlit</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Watchdogs</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Window drapes</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="factions">Factions</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Art movement</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Beggar’s guild</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Black market</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Brotherhood</td>
+</tr>
+<tr>
+<td>5</td>
+<td>City guard</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Conspiracy</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Craft guild</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Crime family</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Crime ring</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Dark cult</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Explorer’s club</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Free company</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Gourmand club</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Heist crew</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Heretical sect</td>
+</tr>
+<tr>
+<td>16</td>
+<td>High council</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Hired killers</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Local militia</td>
+</tr>
+<tr>
+<td>19</td>
+<td>National church</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Noble house</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Outlander clan</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Outlaw gang</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Political party</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Religious order</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Religious sect</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Resistance</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Royal army</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Royal house</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Scholar’s circle</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Secret society</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Spy network</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Street artists</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Street gang</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Street musicians</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Theater troupe</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Trade company</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="faction-traits">Faction Traits</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Bankrupt</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Bureaucratic</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Charitable</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Confused</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Connected</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Corrupt</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Decadent</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Decaying</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Delusional</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Divided</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Dwindling</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Efficient</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Esoteric</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Expanding</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Hunted</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Incompetent</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Incorruptible</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Insane</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Insular</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Manipulative</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Martial</td>
+</tr>
+<tr>
+<td>22</td>
+<td>{personalities}</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Pious</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Popular</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Righteous</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Ruthless</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Secret</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Subversive</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Suppressed</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Threatened</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Thriving</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Unpopular</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Up-and-coming</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Wealthy</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Well-prepared</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Xenophobic</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="faction-goals">Faction Goals</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Advise leader</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Avoid detection</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Awaken being</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Collect artifacts</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Construct base</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Control faction: {factions}</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Control politics</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Create artifact</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Create monster: {animal}</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Defeat faction: {factions}</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Defend borders</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Defend leader</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Destroy artifacts</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Destroy being</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Destroy villain</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Enforce law</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Enrich members</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Entertain</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Exchange goods</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Hear rumors</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Indulge tastes</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Infiltrate faction: {factions}</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Map the wild</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Overthrow order</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Preserve lineage</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Preserve lore</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Produce goods</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Promote arts</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Promote craft</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Purge traitors</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Sell services</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Share knowledge</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Spread beliefs</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Summon evil</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Survive</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Transport goods</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="inn-names-combinator">Inn Names (combinator)</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>{inn-adjectives} {inn-nouns}</td>
+</tr>
+<tr>
+<td>2</td>
+<td>{inn-nouns} {inn-adjectives}</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="inn-adjectives">Inn Adjectives</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Bellowing</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Blazing</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Bleak</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Blessed</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Bloody</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Crimson</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Cunning</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Copper</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Dancing</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Dead</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Drunken</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Flying</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Ghastly</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Golden</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Helpful</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Hideous</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Howling</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Hungry</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Moldy</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Muttering</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Nimble</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Oozing</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Petrified</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Prancing</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Romantic</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Salty</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Singing</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Shivering</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Shrieking</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Silver</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Smoking</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Thirsty</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Wicked</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Tipsy</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Whistling</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Wanton</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="inn-nouns">Inn Nouns</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Axe</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Barrel</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Bear</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Bell</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Boot</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Bowl</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Bucket</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Candle</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Cock</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Cow</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Dragon</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Egg</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Elephant</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Flea</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Fork</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Giant</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Griffin</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Hart</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Hog</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Hound</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Lamb</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Lion</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Mackerel</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Maid</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Monk</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Moon</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Pipe</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Prince</td>
+</tr>
+<tr>
+<td>29</td>
+<td>Rat</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Skull</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Spoon</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Star</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Swan</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Sword</td>
+</tr>
+<tr>
+<td>35</td>
+<td>Whale</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Wife</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="inn-quirks">Inn Quirks</h3>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Roll</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>100 years in past</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Always night</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Animal fights</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Bard duels</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Bigger inside</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Black market</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Brand new</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Cannibals</td>
+</tr>
+<tr>
+<td>9</td>
+<td>{city-activities}</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Constant party</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Dancing contest</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Dead drop</td>
+</tr>
+<tr>
+<td>13</td>
+<td>{dungeon-forms}</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Expensive</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Faction hangout: {factions}</td>
+</tr>
+<tr>
+<td>16</td>
+<td>{faction-traits}</td>
+</tr>
+<tr>
+<td>17</td>
+<td>Famous chef</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Fey patrons</td>
+</tr>
+<tr>
+<td>19</td>
+<td>Fight club</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Five floors</td>
+</tr>
+<tr>
+<td>21</td>
+<td>Ghost staff</td>
+</tr>
+<tr>
+<td>22</td>
+<td>Haunted</td>
+</tr>
+<tr>
+<td>23</td>
+<td>Hideout</td>
+</tr>
+<tr>
+<td>24</td>
+<td>Inn / {upper-class-buildings}</td>
+</tr>
+<tr>
+<td>25</td>
+<td>Inn / {lower-class-buildings}</td>
+</tr>
+<tr>
+<td>26</td>
+<td>Magic sword</td>
+</tr>
+<tr>
+<td>27</td>
+<td>Magically moves</td>
+</tr>
+<tr>
+<td>28</td>
+<td>Mercs for hire</td>
+</tr>
+<tr>
+<td>29</td>
+<td>NPC hangout: {npc-names}</td>
+</tr>
+<tr>
+<td>30</td>
+<td>Preaching</td>
+</tr>
+<tr>
+<td>31</td>
+<td>Secure storage</td>
+</tr>
+<tr>
+<td>32</td>
+<td>Staff are kids</td>
+</tr>
+<tr>
+<td>33</td>
+<td>Talking painting</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Underground</td>
+</tr>
+<tr>
+<td>35</td>
+<td>VIP lounge</td>
+</tr>
+<tr>
+<td>36</td>
+<td>Voice in well</td>
+</tr>
+<tr>
+<td>37</td>
+<td>Women only</td>
+</tr>
+</tbody>
+</table></div>
+
+</div>
+</main>
+
+<nav class="variant-pager" aria-label="Variant navigation">
+  <span class="variant-pager-spacer"></span>
+  <a href="../../index.html" class="variant-pager-hub">Contents</a>
+  <span class="variant-pager-spacer"></span>
+</nav>
+
+<footer class="doc-footer" role="contentinfo">
+  <span class="ftr-copy">Maze Rats · Published by Moddable Games · v1.4.27</span>
+</footer>
+
+</div>
+
+<script defer src="../../../../js/toc.js?v=1.4.27"></script>
+<script defer src="../../../../shared/js/surface-toggle.js"></script>
+</body>
+</html>

@@ -29,7 +29,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "build" / "psrd"))
 sys.path.insert(0, str(ROOT / "build" / "srd"))
 from html_to_md import html_to_md  # noqa: E402
-from markup import tidy_markdown  # noqa: E402
+from markup import tidy_markdown, unbold_table_headers  # noqa: E402
 sys.path.insert(0, str(ROOT / "build" / "srd35"))
 from data import write_data  # noqa: E402
 
@@ -231,11 +231,6 @@ def symbol_font_characters(body, file):
     if found:
         print(f"  {file}: {len(found)} Symbol-font characters read as Latin-1")
     return re.sub(r"[\uf000-\uf0ff]", lambda m: chr(ord(m.group(0)) - 0xF000), body)
-
-
-def unbold_table_headers(md):
-    """A table's header row is bold already; bold typed inside its cells would only darken it."""
-    return re.sub(r"(?m)^(\|.*\|)\n(?=\|[-| ]+\|$)", lambda m: m.group(1).replace("**", "") + "\n", md)
 
 
 def drop_empty_inline(fragment):

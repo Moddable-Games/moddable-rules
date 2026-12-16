@@ -42,5 +42,172 @@
       },
       "linkPath": null
     }
-  ]
+  ],
+  "chargen": {
+    "title": "Fate Condensed Character",
+    "layout": "portrait",
+    "theme": {
+      "accent": "#2d3a8c",
+      "background": "#faf8f4",
+      "borderStyle": "clean"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "refresh",
+            "label": "Refresh",
+            "default": "3",
+            "inputType": "number",
+            "min": 1,
+            "max": 10
+          },
+          {
+            "id": "fate-points",
+            "label": "Current Fate Points",
+            "default": "3",
+            "inputType": "number",
+            "min": 0,
+            "max": 20
+          }
+        ]
+      },
+      {
+        "type": "aspects",
+        "label": "Aspects",
+        "fields": [
+          {
+            "id": "high-concept",
+            "label": "High Concept"
+          },
+          {
+            "id": "trouble",
+            "label": "Trouble"
+          },
+          {
+            "id": "relationship",
+            "label": "Relationship"
+          },
+          {
+            "id": "free-1",
+            "label": "Free Aspect"
+          },
+          {
+            "id": "free-2",
+            "label": "Free Aspect"
+          }
+        ]
+      },
+      {
+        "type": "pyramid",
+        "label": "Skills",
+        "ladder": [
+          {
+            "rating": 4,
+            "adjective": "Great",
+            "slots": 1
+          },
+          {
+            "rating": 3,
+            "adjective": "Good",
+            "slots": 2
+          },
+          {
+            "rating": 2,
+            "adjective": "Fair",
+            "slots": 3
+          },
+          {
+            "rating": 1,
+            "adjective": "Average",
+            "slots": 4
+          }
+        ],
+        "gen": "skills"
+      },
+      {
+        "type": "list",
+        "label": "Stunts",
+        "count": 3,
+        "style": "lined"
+      },
+      {
+        "type": "stress",
+        "label": "Stress",
+        "tracks": [
+          {
+            "id": "physical",
+            "label": "Physical",
+            "boxes": 3,
+            "boxValue": 1,
+            "bonusBoxes": 3,
+            "note": "box 4 at Physique Average or Fair (+1, +2); boxes 4 to 6 at Good (+3) or better"
+          },
+          {
+            "id": "mental",
+            "label": "Mental",
+            "boxes": 3,
+            "boxValue": 1,
+            "bonusBoxes": 3,
+            "note": "box 4 at Will Average or Fair (+1, +2); boxes 4 to 6 at Good (+3) or better"
+          }
+        ]
+      },
+      {
+        "type": "consequences",
+        "label": "Consequences",
+        "slots": [
+          {
+            "severity": "Mild",
+            "shift": 2
+          },
+          {
+            "severity": "Moderate",
+            "shift": 4
+          },
+          {
+            "severity": "Severe",
+            "shift": 6
+          }
+        ],
+        "bonusSlots": [
+          {
+            "severity": "Mild (Physical)",
+            "shift": 2,
+            "note": "needs Physique Superb (+5) or higher"
+          },
+          {
+            "severity": "Mild (Mental)",
+            "shift": 2,
+            "note": "needs Will Superb (+5) or higher"
+          }
+        ]
+      },
+      {
+        "type": "notes",
+        "label": "Notes",
+        "lines": 4
+      }
+    ],
+    "tables": {
+      "names": {
+        "source": "../_shared/names.json",
+        "arrayKey": "tables[0].entries",
+        "pickMethod": "random"
+      },
+      "skills": {
+        "source": "data/skills.json",
+        "arrayKey": "skills",
+        "displayField": "name",
+        "pickMethod": "random"
+      }
+    }
+  }
 }

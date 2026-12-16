@@ -4,6 +4,8 @@
 
 Fate Condensed is Evil Hat's compact edition of the Fate Core System (2020): the complete rules for play in a short book, with character creation, the four actions, aspects and fate points, challenges, contests and conflicts, advancement, advice for the GM and a chapter of optional rules. It changes a few things from Fate Core, which its introduction lists for veterans: one-point stress boxes, elective turn order and reworked advancement among them.
 
+**Other Fate editions:** [Fate Core](../fate-core/), the full system, with the most advice and options; [Fate Accelerated](../fate-accelerated/), the shortest form, with six approaches in place of skills.
+
 **Licence:** Creative Commons Attribution 3.0 Unported (CC BY 3.0).
 **Attribution:** This work is based on Fate Condensed (found at http://www.faterpg.com/), a product of Evil Hat Productions, LLC, developed, authored, and edited by PK Sullivan, Lara Turner, Leonard Balsera, Fred Hicks, Richard Bellingham, Robert Hanz, Ryan Macklin, and Sophie Lagacé, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/).
 **Source:** the official CC BY SRD files linked from Evil Hat's licensing page (fate-srd.com), transcribed 2026-12-16. The SRD's stress boxes are printed as **[1]**, the glyph the source uses for one box, and its cross-references read "page XX" as published. Where the file's export dropped the space between two words at a formatting boundary, the space is put back.
@@ -16,6 +18,7 @@ Fate Condensed is Evil Hat's compact edition of the Fate Core System (2020): the
 
 - [Introduction](rules/introduction/) — What you need to play, and changes from Fate Core for veterans
 - [Getting Started](rules/getting-started/) — Defining the setting and creating characters: aspects, the adjective ladder, the skill list, refresh, stunts, stress and consequences
+- [Character Sheet](rules/character-sheet/) — Blank character sheet (printable) with interactive generator
 - [Taking Action, Rolling the Dice](rules/taking-action-rolling-the-dice/) — Difficulty and opposition, invoking aspects and using stunts, the four outcomes and four actions, and everything about aspects
 - [Challenges, Conflicts, and Contests](rules/challenges-conflicts-and-contests/) — Zones, situation aspects and turn order, teamwork, challenges, contests, conflicts, taking harm and recovering
 - [Advancement](rules/advancement/) — Milestones, breakthroughs, sessions and arcs

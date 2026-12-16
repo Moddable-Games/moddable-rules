@@ -123,7 +123,7 @@
       "label": "Moves",
       "file": "../rules/moves.json",
       "color": "#2ecc71",
-      "dataType": "table",
+      "dataType": "entity",
       "arrayKey": "moves",
       "displayField": "name",
       "searchFields": [
@@ -147,7 +147,7 @@
       "label": "Companions",
       "file": "../rules/assets/companion.json",
       "color": "#e67e22",
-      "dataType": "table",
+      "dataType": "entity",
       "arrayKey": "assets",
       "displayField": "name",
       "searchFields": [
@@ -166,7 +166,7 @@
       "label": "Paths",
       "file": "../rules/assets/path.json",
       "color": "#1abc9c",
-      "dataType": "table",
+      "dataType": "entity",
       "arrayKey": "assets",
       "displayField": "name",
       "searchFields": [
@@ -185,7 +185,7 @@
       "label": "Combat Talents",
       "file": "../rules/assets/combat-talent.json",
       "color": "#c0392b",
-      "dataType": "table",
+      "dataType": "entity",
       "arrayKey": "assets",
       "displayField": "name",
       "searchFields": [
@@ -204,7 +204,7 @@
       "label": "Rituals",
       "file": "../rules/assets/ritual.json",
       "color": "#8e44ad",
-      "dataType": "table",
+      "dataType": "entity",
       "arrayKey": "assets",
       "displayField": "name",
       "searchFields": [

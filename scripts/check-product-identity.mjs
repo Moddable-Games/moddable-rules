@@ -8,6 +8,8 @@
  * Identity, so a deity or town named in a source book must not reach our pages
  * or data even though the surrounding rule is Open Game Content.
  *
+ * The same check guards a trademark that a licence keeps out of the text (the
+ * d100-fantasy SRD may name its game only in the attribution notice).
  * A hub opts in with games/{slug}/product-identity.json:
  *   { "declaredBy": "...", "source": "...", "terms": ["Asmodeus", ...] }
  *
@@ -79,4 +81,4 @@ if (failures > 0) {
   console.error(`\n${failures} line(s) use declared Product Identity. Remove the entry, or reword the example without the proper name.`)
   process.exit(1)
 }
-console.log(`No Product Identity found (${hubsChecked} OGL hub(s) checked)`)
+console.log(`No Product Identity or guarded trademark found (${hubsChecked} hub(s) checked)`)

@@ -8,7 +8,7 @@
   "type": "rpg",
   "status": "live",
   "updated": "2026-12-16",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mechanics": [
     "dice",
     "narrative",
@@ -56,6 +56,11 @@
       "section": "rules",
       "slug": "character-playbook",
       "title": "Character Playbook"
+    },
+    {
+      "section": "rules",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
     },
     {
       "section": "rules",
@@ -211,6 +216,7 @@
     "rulebook": "/api/rules/forged-in-the-dark/rulebook.md",
     "meta": "/api/rules/forged-in-the-dark/meta.json",
     "pages": "/api/rules/forged-in-the-dark/pages/",
+    "search": "/api/rules/forged-in-the-dark/search.json",
     "data": "/api/rules/forged-in-the-dark/data/",
     "oracles": "/api/rules/forged-in-the-dark/oracles.json"
   }

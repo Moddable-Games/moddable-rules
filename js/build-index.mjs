@@ -2,6 +2,9 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 
 import { resolve } from 'path';
 import matter from 'gray-matter';
 import { listComponentGames } from './component-games.mjs';
+import { resolveArrayKey } from './rpg-data.mjs';
+import { rpgSections, headingFinder, slugify } from './rpg-sections.mjs';
+import { dataPageSections, tableSourcePage } from './rpg-data-pages.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const GAMES_DIR = resolve(ROOT, 'games');
@@ -174,7 +177,8 @@ for (const slug of allSlugs) {
         content: raw,
         anchor,
         variant: vslug,
-        variantUrl: `${slug}/variants/${vslug}/`
+        // A single-variant game prints its one variant on the hub page; it has no variants/ page
+        variantUrl: existsSync(resolve(DIST_DIR, slug, 'variants', vslug, 'index.html')) ? `${slug}/variants/${vslug}/` : `${slug}/`
       });
     }
 
@@ -289,6 +293,22 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
   const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
   const dataBasePath = resolve(ROOT, manifest.dataPath);
   const gameTitle = manifest.label;
+  // Records whose category has no linkPath link to the heading their name
+  // matches: on a rules page for the category, or on its generated data page
+  const rulesSections = rpgSections(GAMES_DIR, DIST_DIR, slug);
+  const findHeading = headingFinder([...rulesSections, ...dataPageSections(ROOT, slug)]);
+  const headingUrl = (name, category) => {
+    const path = findHeading(name, category);
+    return path ? `${slug}/${path}` : null;
+  };
+  // A table transcribed from a rules page (it names the page) links there,
+  // to its own heading when the page has one
+  const tableUrl = (table, tableName, category) => {
+    const source = tableSourcePage(ROOT, slug, table);
+    if (!source) return headingUrl(tableName, category);
+    const heading = rulesSections.find(s => s.page === source && s.anchor === slugify(tableName));
+    return `${slug}/${source}/${heading ? `#${heading.anchor}` : ''}`;
+  };
 
   for (const cat of manifest.categories) {
     const filePath = resolve(dataBasePath, cat.file);
@@ -297,7 +317,7 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
     const raw = JSON.parse(readFileSync(filePath, 'utf8'));
 
     if (cat.dataType === 'entity') {
-      const items = Array.isArray(raw) ? raw : [];
+      const items = resolveArrayKey(raw, cat.arrayKey);
       for (const item of items) {
         const name = item.name || item.index || '';
         if (!name) continue;
@@ -311,7 +331,7 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
         const anchor = item.index || name.toLowerCase().replace(/[^a-z0-9]+/g, '-');
         const variantUrl = cat.linkPath
           ? `${slug}/${resolveLinkPath(cat.linkPath, item)}`
-          : null;
+          : headingUrl(name, cat.id);
 
         index.push({
           game: slug,
@@ -335,6 +355,7 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
           const result = entry.result || '';
           if (!result) continue;
           const desc = entry.description || '';
+          const variantUrl = tableUrl(table, tableName, cat.id);
           index.push({
             game: slug,
             gameTitle,
@@ -343,6 +364,7 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
             heading: result,
             content: desc || `${tableName} — ${result}`,
             anchor: result.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+            ...(variantUrl ? { variantUrl } : {}),
             dataType: 'oracle',
             category: cat.id,
             tableName,
@@ -354,10 +376,12 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
       for (const table of tables) {
         const tableName = table.name || table.id || '';
         const entries = table.entries || [];
+        const variantUrl = tableUrl(table, tableName, cat.id);
         index.push({
           game: slug,
           gameTitle,
           type: 'table',
+          ...(variantUrl ? { variantUrl } : {}),
           section: cat.label,
           heading: tableName,
           content: entries.join(', '),
@@ -376,7 +400,7 @@ function resolveLinkPath(template, item) {
     const raw = resolveField(item, field);
     const val = raw != null ? String(raw) : '';
     switch (transform) {
-      case 'levelSlug': return `level-${val}`;
+      case 'levelSlug': return val === '0' ? 'cantrips' : `level-${val}`;  // spell level 0 is the Cantrips page
       case 'alphaGroup': {
         const letter = (val[0] || 'a').toLowerCase();
         const groups = ['a-c','d-f','g-i','j-l','m-o','p-r','s-u','v-z'];

@@ -1,0 +1,321 @@
+{
+  "label": "Basic Fantasy RPG",
+  "version": "2",
+  "dataPath": "games/basic-fantasy/data/",
+  "rulesUrl": "basic-fantasy/",
+  "categories": [
+    {
+      "id": "spells",
+      "label": "Spells",
+      "file": "spells.json",
+      "color": "#8d6e63",
+      "dataType": "entity",
+      "arrayKey": "spells",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "range",
+          "duration"
+        ],
+        "description": "description"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "monsters",
+      "label": "Monsters",
+      "file": "monsters.json",
+      "color": "#6d4c41",
+      "dataType": "entity",
+      "arrayKey": "monsters",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "entry"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "entry",
+          "armor_class",
+          "hit_dice",
+          "xp"
+        ],
+        "description": "damage"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "weapons",
+      "label": "Weapons",
+      "file": "weapons.json",
+      "color": "#a1887f",
+      "dataType": "entity",
+      "arrayKey": "weapons",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "category",
+          "price",
+          "dmg"
+        ],
+        "description": "category"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "armor",
+      "label": "Armor",
+      "file": "armor.json",
+      "color": "#795548",
+      "dataType": "entity",
+      "arrayKey": "armor",
+      "displayField": "name",
+      "searchFields": [
+        "name"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "price",
+          "ac"
+        ],
+        "description": "weight"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "equipment",
+      "label": "Equipment",
+      "file": "equipment.json",
+      "color": "#bcaaa4",
+      "dataType": "entity",
+      "arrayKey": "equipment",
+      "displayField": "name",
+      "searchFields": [
+        "name"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "price",
+          "weight"
+        ],
+        "description": "price"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "field-guide-monsters",
+      "label": "Field Guide Monsters",
+      "file": "field-guide-monsters.json",
+      "color": "#4e342e",
+      "dataType": "entity",
+      "arrayKey": "monsters",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "entry"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "entry",
+          "armor_class",
+          "hit_dice",
+          "xp"
+        ],
+        "description": "damage"
+      },
+      "linkPath": "field-guide/{page}/#{anchor}"
+    }
+  ],
+  "chargen": {
+    "title": "Adventurer",
+    "layout": "portrait",
+    "theme": {
+      "accent": "#8b5e3c",
+      "background": "#faf6f0",
+      "borderStyle": "ornate"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "class",
+            "label": "Class",
+            "gen": "classes"
+          },
+          {
+            "id": "race",
+            "label": "Race",
+            "gen": "races"
+          },
+          {
+            "id": "level",
+            "label": "Level",
+            "default": "1",
+            "inputType": "number",
+            "min": 1,
+            "max": 20
+          },
+          {
+            "id": "xp",
+            "label": "Experience Points",
+            "default": "0"
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "layout": "row",
+        "stats": [
+          {
+            "label": "STR",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          },
+          {
+            "label": "INT",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          },
+          {
+            "label": "WIS",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          },
+          {
+            "label": "DEX",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          },
+          {
+            "label": "CON",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          },
+          {
+            "label": "CHA",
+            "gen": "3d6",
+            "range": "3-18",
+            "secondaryLabel": "Bonus"
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Combat",
+        "columns": [
+          "Hit Points",
+          "Current Hit Points",
+          "Armor Class",
+          "Attack Bonus"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Saving Throws",
+        "columns": [
+          "Death Ray or Poison",
+          "Magic Wands",
+          "Paralysis or Petrify",
+          "Dragon Breath",
+          "Spells"
+        ]
+      },
+      {
+        "type": "inventory",
+        "label": "Equipment",
+        "model": "slots",
+        "slots": 10,
+        "columns": [
+          "Item",
+          "Weight"
+        ],
+        "gen": "equipment"
+      },
+      {
+        "type": "list",
+        "label": "Money",
+        "columns": [
+          "pp",
+          "gp",
+          "ep",
+          "sp",
+          "cp"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Spells",
+        "count": 5,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Languages",
+        "count": 2,
+        "style": "lined"
+      },
+      {
+        "type": "notes",
+        "label": "Notes",
+        "lines": 3
+      }
+    ],
+    "tables": {
+      "names": {
+        "source": "../_shared/names.json",
+        "arrayKey": "tables[0].entries",
+        "pickMethod": "random"
+      },
+      "classes": {
+        "inline": [
+          "Cleric",
+          "Fighter",
+          "Magic-User",
+          "Thief"
+        ],
+        "pickMethod": "random"
+      },
+      "races": {
+        "inline": [
+          "Dwarf",
+          "Elf",
+          "Halfling",
+          "Human"
+        ],
+        "pickMethod": "random"
+      },
+      "equipment": {
+        "source": "data/equipment.json",
+        "arrayKey": "equipment",
+        "displayField": "name",
+        "pickMethod": "random"
+      }
+    }
+  }
+}

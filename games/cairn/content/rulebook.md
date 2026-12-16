@@ -1,6 +1,6 @@
 ---
 title: "Cairn"
-version: "0.1.0"
+version: "0.1.1"
 slug: "cairn"
 players: "1–6"
 duration: "60–240 min"
@@ -8,7 +8,7 @@ age: "12+"
 tagline: "A classless OSR adventure game about exploring a dark and mysterious Wood"
 type: "rpg"
 status: "live"
-updated: "2026-07-22"
+updated: "2026-12-16"
 published: true
 variants: false
 how_to_play: "Roll 3d6 for attributes, equip yourself from a random background, then explore a dark Wood filled with monsters and treasure. Fiction-first resolution with saves only for risky moments."

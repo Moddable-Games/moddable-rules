@@ -170,5 +170,227 @@
       },
       "linkPath": "rules/{page}/#{anchor}"
     }
-  ]
+  ],
+  "chargen": {
+    "title": "Scoundrel",
+    "layout": "portrait",
+    "theme": {
+      "accent": "#4a6fa5",
+      "background": "#f6f6f4",
+      "borderStyle": "clean"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "alias",
+            "label": "Alias"
+          },
+          {
+            "id": "playbook",
+            "label": "Playbook"
+          },
+          {
+            "id": "heritage",
+            "label": "Heritage"
+          },
+          {
+            "id": "background",
+            "label": "Background"
+          }
+        ]
+      },
+      {
+        "type": "notes",
+        "label": "Look",
+        "lines": 1
+      },
+      {
+        "type": "ratings",
+        "label": "Actions",
+        "max": 4,
+        "groups": [
+          {
+            "label": "Insight",
+            "items": [
+              "Hunt",
+              "Study",
+              "Survey",
+              "Tinker"
+            ]
+          },
+          {
+            "label": "Prowess",
+            "items": [
+              "Finesse",
+              "Prowl",
+              "Skirmish",
+              "Wreck"
+            ]
+          },
+          {
+            "label": "Resolve",
+            "items": [
+              "Attune",
+              "Command",
+              "Consort",
+              "Sway"
+            ]
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Experience",
+        "columns": [
+          "Playbook xp",
+          "Insight xp",
+          "Prowess xp",
+          "Resolve xp"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Stress",
+        "columns": [
+          "Marked",
+          "Track length"
+        ]
+      },
+      {
+        "type": "track",
+        "label": "Trauma",
+        "max": 4,
+        "style": "boxes"
+      },
+      {
+        "type": "list",
+        "label": "Trauma Conditions",
+        "items": [
+          "Cold",
+          "Haunted",
+          "Obsessed",
+          "Paranoid",
+          "Reckless",
+          "Soft",
+          "Unstable",
+          "Vicious"
+        ]
+      },
+      {
+        "type": "harm",
+        "label": "Harm",
+        "rows": [
+          {
+            "level": 3,
+            "label": "Severe",
+            "penalty": "Need help"
+          },
+          {
+            "level": 2,
+            "label": "Moderate",
+            "penalty": "-1d"
+          },
+          {
+            "level": 1,
+            "label": "Lesser",
+            "penalty": "Less effect"
+          }
+        ]
+      },
+      {
+        "type": "track",
+        "label": "Healing",
+        "max": 4,
+        "style": "boxes"
+      },
+      {
+        "type": "list",
+        "label": "Armor",
+        "items": [
+          "Armor",
+          "Heavy",
+          "Special"
+        ]
+      },
+      {
+        "type": "choices",
+        "label": "Load",
+        "options": [
+          "Light (1-3)",
+          "Normal (4/5)",
+          "Heavy (6)"
+        ]
+      },
+      {
+        "type": "track",
+        "label": "Coin",
+        "max": 4,
+        "style": "boxes"
+      },
+      {
+        "type": "track",
+        "label": "Stash",
+        "max": 40,
+        "perRow": 10,
+        "style": "boxes"
+      },
+      {
+        "type": "list",
+        "label": "Special Abilities",
+        "count": 4,
+        "style": "lined"
+      },
+      {
+        "type": "choices",
+        "label": "Vice",
+        "options": [
+          "Faith",
+          "Gambling",
+          "Luxury",
+          "Obligation",
+          "Pleasure",
+          "Stupor",
+          "Weird"
+        ]
+      },
+      {
+        "type": "notes",
+        "label": "Vice Purveyor",
+        "lines": 1
+      },
+      {
+        "type": "list",
+        "label": "Friend and Rival",
+        "columns": [
+          "Friend",
+          "Rival"
+        ]
+      },
+      {
+        "type": "notes",
+        "label": "Items",
+        "lines": 6
+      },
+      {
+        "type": "notes",
+        "label": "Notes",
+        "lines": 4
+      }
+    ],
+    "tables": {
+      "names": {
+        "source": "../_shared/names.json",
+        "arrayKey": "tables[0].entries",
+        "pickMethod": "random"
+      }
+    }
+  }
 }

@@ -1,0 +1,335 @@
+{
+  "licence": "CC BY-SA 4.0",
+  "attribution": "Basic Fantasy Role-Playing Game, 4th Edition, Release 142. Copyright © 2006-2025 Chris Gonnerman. Text distributed under the Creative Commons Attribution-ShareAlike 4.0 International License.",
+  "equipment": [
+    {
+      "name": "Backpack (Standard or Halfling)",
+      "price": "4 gp",
+      "weight": "*",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Belt Pouch",
+      "price": "1 gp",
+      "weight": "*",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Bit and bridle",
+      "price": "15 sp",
+      "weight": "3",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Candles, 12",
+      "price": "1 gp",
+      "weight": "*",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Chalk, small bag of pieces",
+      "price": "2 gp",
+      "weight": "*",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Cloak",
+      "price": "2 gp",
+      "weight": "1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Clothing, common outfit",
+      "price": "4 gp",
+      "weight": "1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Glass bottle or vial",
+      "price": "1 gp",
+      "weight": "*",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Grappling Hook",
+      "price": "2 gp",
+      "weight": "4",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Holy Symbol",
+      "price": "25 gp",
+      "weight": "*",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Holy Water, per vial",
+      "price": "10 gp",
+      "weight": "*",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Horseshoes & shoeing",
+      "price": "1 gp",
+      "weight": "10",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Ink, per jar",
+      "price": "8 gp",
+      "weight": "½",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Iron Spikes, 12",
+      "price": "1 gp",
+      "weight": "1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Ladder, 10 ft.",
+      "price": "1 gp",
+      "weight": "20",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Lantern",
+      "price": "5 gp",
+      "weight": "2",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Lantern, Bullseye",
+      "price": "14 gp",
+      "weight": "3",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Lantern, Hooded",
+      "price": "8 gp",
+      "weight": "2",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Manacles (without padlock)",
+      "price": "6 gp",
+      "weight": "4",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Map or scroll case",
+      "price": "1 gp",
+      "weight": "½",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Mirror, small metal",
+      "price": "7 gp",
+      "weight": "*",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Oil (per flask)",
+      "price": "1 gp",
+      "weight": "1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Padlock (with 2 keys)",
+      "price": "12 gp",
+      "weight": "1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Item",
+      "price": "Price",
+      "weight": "Weight",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Paper (per sheet)",
+      "price": "1 gp",
+      "weight": "",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Pole, 10' wooden",
+      "price": "1 gp",
+      "weight": "10",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Quill",
+      "price": "1 sp",
+      "weight": "",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Quill Knife",
+      "price": "1 gp",
+      "weight": "*",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Quiver or Bolt case",
+      "price": "1 gp",
+      "weight": "1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Rations, Dry, one week",
+      "price": "10 gp",
+      "weight": "14",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Rope, Hemp (per 50 ft.)",
+      "price": "1 gp",
+      "weight": "5",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Rope, Silk (per 50 ft.)",
+      "price": "10 gp",
+      "weight": "2",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Sack, Large",
+      "price": "1 gp",
+      "weight": "*",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Sack, Small",
+      "price": "5 sp",
+      "weight": "*",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Saddle, Pack",
+      "price": "5 gp",
+      "weight": "15",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Saddle, Riding",
+      "price": "10 gp",
+      "weight": "35",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Saddlebags, pair",
+      "price": "4 gp",
+      "weight": "7",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Spellbook (128 pages)",
+      "price": "25 gp",
+      "weight": "1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Tent, Large (ten men)",
+      "price": "25 gp",
+      "weight": "20",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Tent, Small (one man)",
+      "price": "5 gp",
+      "weight": "10",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Thieves' picks and tools",
+      "price": "25 gp",
+      "weight": "1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Tinderbox, flint and steel",
+      "price": "3 gp",
+      "weight": "1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Torches, 6",
+      "price": "1 gp",
+      "weight": "1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Whetstone",
+      "price": "1 gp",
+      "weight": "1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Whistle",
+      "price": "1 gp",
+      "weight": "",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Wineskin/Waterskin",
+      "price": "1 gp",
+      "weight": "2",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    },
+    {
+      "name": "Winter blanket",
+      "price": "1 gp",
+      "weight": "3",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "equipment"
+    }
+  ]
+}

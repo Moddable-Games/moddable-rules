@@ -8,7 +8,7 @@
   "type": "rpg",
   "status": "live",
   "updated": "2026-12-16",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "mechanics": [
     "dice",
     "narrative",
@@ -41,6 +41,11 @@
       "section": "rules",
       "slug": "challenges-conflicts-and-contests",
       "title": "Challenges, Conflicts, and Contests"
+    },
+    {
+      "section": "rules",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
     },
     {
       "section": "rules",
@@ -85,6 +90,7 @@
     "rulebook": "/api/rules/fate-condensed/rulebook.md",
     "meta": "/api/rules/fate-condensed/meta.json",
     "pages": "/api/rules/fate-condensed/pages/",
+    "search": "/api/rules/fate-condensed/search.json",
     "data": "/api/rules/fate-condensed/data/"
   }
 }

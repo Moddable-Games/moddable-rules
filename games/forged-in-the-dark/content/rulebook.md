@@ -1,6 +1,6 @@
 ---
 title: "Forged in the Dark"
-version: "0.1.0"
+version: "0.1.1"
 slug: "forged-in-the-dark"
 players: "3-6"
 duration: "varies"
@@ -73,6 +73,7 @@ Forged in the Dark is the name One Seven Design gives to the system reference do
 
 - [The Characters](rules/characters/) — What every character can do
 - [Character Creation](rules/character-creation/) — Creating playbooks, heritage, background, action dots, special ability, friend and rival, vice, and the summary
+- [Character Sheet](rules/character-sheet/) — Blank character sheet (printable) with interactive generator
 - [Character Playbook](rules/character-playbook/) — The playbook template, with starting builds, friends and rivals, sample special abilities and character items
 - [The Crew](rules/crew/) — Crew creation, crew upgrades, cohorts and cohort harm
 - [Crew Playbook](rules/crew-playbook/) — The crew playbook template, with starting upgrades, favored operations, contacts, sample upgrades, claims and crew special abilities

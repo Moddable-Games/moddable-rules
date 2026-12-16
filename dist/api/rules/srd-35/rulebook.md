@@ -1,6 +1,6 @@
 <div class="section">
 
-## System Reference Document 3.5
+## 3.5 System Reference Document
 
 The revised (v.3.5) System Reference Document, released in 2003 under the Open Game License: the rules for characters, classes, races, skills, feats, equipment, combat, adventuring, magic, spells, magic items and monsters, with the rules for psionics, epic levels and divine ranks. It is the open rules base that Pathfinder and many other games were built on.
 
@@ -17,6 +17,7 @@ The revised (v.3.5) System Reference Document, released in 2003 under the Open G
 **Characters**
 
 - [The Basics](rules/the-basics/)
+- [Character Sheet](rules/character-sheet/)
 - [Races](rules/races/)
 - [Classes I](rules/classes-i/)
 - [Classes II](rules/classes-ii/)
@@ -134,7 +135,7 @@ The revised (v.3.5) System Reference Document, released in 2003 under the Open G
 ### Data
 
 - [spells.json](../../games/srd-35/data/spells.json) — 605 spells: school, level, components, casting time, range, target, duration, saving throw and spell resistance
-- [feats.json](../../games/srd-35/data/feats.json) — 387 feats (general, item creation, metamagic, psionic, epic, divine and monster): types, prerequisites, benefit, normal and special
+- [feats.json](../../games/srd-35/data/feats.json) — 386 feats (general, item creation, metamagic, psionic, epic, divine and monster): types, prerequisites, benefit, normal and special
 - [monsters.json](../../games/srd-35/data/monsters.json) — 534 stat blocks, one per column of the source's tables, with every labelled line
 - [psionic-powers.json](../../games/srd-35/data/psionic-powers.json) — 286 psionic powers: discipline, level, display, manifesting time, range, duration and power points
 - [conditions.json](../../games/srd-35/data/conditions.json) — The 37 conditions, from ability damaged to unconscious

@@ -27,9 +27,20 @@
   "variants": [],
   "games": [],
   "diagrams": {
-    "total": 1,
-    "rendered": 0,
+    "total": 2,
+    "rendered": 1,
     "entries": [
+      {
+        "family": "forged-in-the-dark",
+        "familyTitle": "Forged in the Dark",
+        "variant": "character-sheet",
+        "variantTitle": "Character Sheet",
+        "topology": "rpg",
+        "svg": "games/forged-in-the-dark/diagrams/svg/forged-in-the-dark-character-sheet-page-1.svg",
+        "rulesUrl": "forged-in-the-dark/rules/character-sheet/index.html",
+        "status": "rendered",
+        "reason": "rpg-chargen"
+      },
       {
         "family": "forged-in-the-dark",
         "familyTitle": "Forged in the Dark",
@@ -46,7 +57,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 0,
+    "withDiagram": 1,
     "topologies": []
   }
 }

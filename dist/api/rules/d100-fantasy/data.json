@@ -1,0 +1,62 @@
+{
+  "slug": "d100-fantasy",
+  "title": "D100 Fantasy System Resource Document",
+  "type": "rpg",
+  "hub_type": null,
+  "players": "varies",
+  "status": "live",
+  "mechanics": [
+    "dice",
+    "combat",
+    "magic",
+    "exploration"
+  ],
+  "complexity": "medium",
+  "engine": {
+    "topology": {
+      "type": "none"
+    },
+    "content": {
+      "source": "data/",
+      "schema": {
+        "type": "category-list"
+      }
+    }
+  },
+  "variants": [],
+  "games": [],
+  "diagrams": {
+    "total": 2,
+    "rendered": 1,
+    "entries": [
+      {
+        "family": "d100-fantasy",
+        "familyTitle": "D100 Fantasy System Resource Document",
+        "variant": "character-sheet",
+        "variantTitle": "Character Sheet",
+        "topology": "rpg",
+        "svg": "games/d100-fantasy/diagrams/svg/d100-fantasy-character-sheet.svg",
+        "rulesUrl": "d100-fantasy/characters/character-sheet/index.html",
+        "status": "rendered",
+        "reason": "rpg-chargen"
+      },
+      {
+        "family": "d100-fantasy",
+        "familyTitle": "D100 Fantasy System Resource Document",
+        "variant": "reference",
+        "variantTitle": "D100 Fantasy System Resource Document",
+        "topology": "rpg",
+        "svg": null,
+        "rulesUrl": "d100-fantasy/index.html",
+        "status": "generator",
+        "reason": "rpg-provider"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 1,
+    "topologies": []
+  }
+}

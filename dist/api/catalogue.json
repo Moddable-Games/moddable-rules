@@ -1,29 +1,513 @@
 {
   "generated": "2026-12-16",
   "stats": {
-    "totalGames": 50,
+    "totalGames": 52,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 623,
+    "totalPages": 777,
     "totalOracleTables": 693,
-    "totalDataFiles": 83,
+    "totalDataFiles": 96,
     "byType": {
+      "rpg": 16,
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "rpg": 14,
       "component": 6,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 45,
+      "live": 47,
       "alpha": 2,
       "playtest": 3
     }
   },
   "games": [
+    {
+      "slug": "srd-35",
+      "title": "3.5 System Reference Document",
+      "players": "3-7",
+      "duration": "varies",
+      "age": "13+",
+      "tagline": "The 2003 revised System Reference Document: the open fantasy roleplaying rules in full, with psionics, epic and divine rules",
+      "type": "rpg",
+      "status": "live",
+      "updated": "2026-12-16",
+      "version": "0.1.2",
+      "mechanics": [
+        "character-building",
+        "dice-rolling",
+        "class-system",
+        "skill-checks",
+        "combat"
+      ],
+      "complexity": "complex",
+      "how_to_play": "Create a character from seven races and eleven classes, with skills, feats, spells and equipment. Roll a d20 and add modifiers for attacks, skill checks and saving throws, against a target number or armor class. Combat runs in rounds on a grid with attacks of opportunity. Characters gain experience, levels and abilities; the rules reach to prestige classes, psionics, epic levels and divine ranks.",
+      "related": [
+        "pathfinder-1e",
+        "dnd-5e",
+        "cairn"
+      ],
+      "hub_type": null,
+      "variants": [],
+      "games": [],
+      "pages": [
+        {
+          "section": "rules",
+          "slug": "abilities-and-conditions",
+          "title": "Special Abilities and Conditions"
+        },
+        {
+          "section": "rules",
+          "slug": "carrying-and-exploration",
+          "title": "Carrying and Exploration"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
+        },
+        {
+          "section": "rules",
+          "slug": "classes-i",
+          "title": "Classes I"
+        },
+        {
+          "section": "rules",
+          "slug": "classes-ii",
+          "title": "Classes II"
+        },
+        {
+          "section": "rules",
+          "slug": "combat-i",
+          "title": "Combat I"
+        },
+        {
+          "section": "rules",
+          "slug": "combat-ii",
+          "title": "Combat II"
+        },
+        {
+          "section": "rules",
+          "slug": "description",
+          "title": "Description"
+        },
+        {
+          "section": "rules",
+          "slug": "divine-abilities-and-feats",
+          "title": "Divine Abilities and Feats"
+        },
+        {
+          "section": "rules",
+          "slug": "divine-domains-and-spells",
+          "title": "Divine Domains and Spells"
+        },
+        {
+          "section": "rules",
+          "slug": "divine-minions",
+          "title": "Divine Minions"
+        },
+        {
+          "section": "rules",
+          "slug": "divine-ranks-and-powers",
+          "title": "Divine Ranks and Powers"
+        },
+        {
+          "section": "rules",
+          "slug": "epic-classes",
+          "title": "Epic Classes"
+        },
+        {
+          "section": "rules",
+          "slug": "epic-feats",
+          "title": "Epic Feats"
+        },
+        {
+          "section": "rules",
+          "slug": "epic-level-basics",
+          "title": "Epic Level Basics"
+        },
+        {
+          "section": "rules",
+          "slug": "epic-magic-items-i",
+          "title": "Epic Magic Items I"
+        },
+        {
+          "section": "rules",
+          "slug": "epic-magic-items-ii",
+          "title": "Epic Magic Items II"
+        },
+        {
+          "section": "rules",
+          "slug": "epic-monsters-a-e",
+          "title": "Epic Monsters A–E"
+        },
+        {
+          "section": "rules",
+          "slug": "epic-monsters-g-w",
+          "title": "Epic Monsters G–W"
+        },
+        {
+          "section": "rules",
+          "slug": "epic-obstacles",
+          "title": "Epic Obstacles"
+        },
+        {
+          "section": "rules",
+          "slug": "epic-prestige-classes",
+          "title": "Epic Prestige Classes"
+        },
+        {
+          "section": "rules",
+          "slug": "epic-skills",
+          "title": "Epic Skills"
+        },
+        {
+          "section": "rules",
+          "slug": "epic-spells",
+          "title": "Epic Spells"
+        },
+        {
+          "section": "rules",
+          "slug": "equipment",
+          "title": "Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "feats",
+          "title": "Feats"
+        },
+        {
+          "section": "rules",
+          "slug": "improving-monsters",
+          "title": "Improving Monsters"
+        },
+        {
+          "section": "rules",
+          "slug": "legal-information",
+          "title": "Legal Information"
+        },
+        {
+          "section": "rules",
+          "slug": "magic-items-i",
+          "title": "Magic Items I: Basics and Creation"
+        },
+        {
+          "section": "rules",
+          "slug": "magic-items-ii",
+          "title": "Magic Items II: Armor and Weapons"
+        },
+        {
+          "section": "rules",
+          "slug": "magic-items-iii",
+          "title": "Magic Items III: Potions, Rings and Rods"
+        },
+        {
+          "section": "rules",
+          "slug": "magic-items-iv",
+          "title": "Magic Items IV: Scrolls, Staffs and Wands"
+        },
+        {
+          "section": "rules",
+          "slug": "magic-items-v",
+          "title": "Magic Items V: Wondrous Items"
+        },
+        {
+          "section": "rules",
+          "slug": "magic-items-vi",
+          "title": "Magic Items VI: Intelligent, Cursed and Artifacts"
+        },
+        {
+          "section": "rules",
+          "slug": "magic-overview",
+          "title": "Magic Overview"
+        },
+        {
+          "section": "rules",
+          "slug": "monster-feats",
+          "title": "Monster Feats"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-animals",
+          "title": "Animals"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-as-races",
+          "title": "Monsters as Races"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-b-c",
+          "title": "Monsters B–C"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-d-de",
+          "title": "Monsters D–De"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-di-do",
+          "title": "Monsters Di–Do"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-dr-dw",
+          "title": "Monsters Dr–Dw"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-e-f",
+          "title": "Monsters E–F"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-g",
+          "title": "Monsters G"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-h-i",
+          "title": "Monsters H–I"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-intro-a",
+          "title": "Monsters: Introduction and A"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-k-l",
+          "title": "Monsters K–L"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-m-n",
+          "title": "Monsters M–N"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-o-r",
+          "title": "Monsters O–R"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-s",
+          "title": "Monsters S"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-t-z",
+          "title": "Monsters T–Z"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-vermin",
+          "title": "Vermin"
+        },
+        {
+          "section": "rules",
+          "slug": "npc-classes",
+          "title": "NPC Classes"
+        },
+        {
+          "section": "rules",
+          "slug": "planes",
+          "title": "Planes"
+        },
+        {
+          "section": "rules",
+          "slug": "prestige-classes",
+          "title": "Prestige Classes"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-classes",
+          "title": "Psionic Classes"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-feats",
+          "title": "Psionic Feats"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-items",
+          "title": "Psionic Items"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-monsters",
+          "title": "Psionic Monsters"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-power-list",
+          "title": "Psionic Power Lists"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-powers-a-c",
+          "title": "Psionic Powers A–C"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-powers-d-f",
+          "title": "Psionic Powers D–F"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-powers-g-p",
+          "title": "Psionic Powers G–P"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-powers-overview",
+          "title": "Psionic Powers Overview"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-powers-q-w",
+          "title": "Psionic Powers Q–W"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-races",
+          "title": "Psionic Races"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-skills",
+          "title": "Psionic Skills"
+        },
+        {
+          "section": "rules",
+          "slug": "psionic-spells",
+          "title": "Psionic Spells"
+        },
+        {
+          "section": "rules",
+          "slug": "races",
+          "title": "Races"
+        },
+        {
+          "section": "rules",
+          "slug": "skills-i",
+          "title": "Skills I"
+        },
+        {
+          "section": "rules",
+          "slug": "skills-ii",
+          "title": "Skills II"
+        },
+        {
+          "section": "rules",
+          "slug": "special-materials",
+          "title": "Special Materials"
+        },
+        {
+          "section": "rules",
+          "slug": "spell-list-i",
+          "title": "Spell Lists I"
+        },
+        {
+          "section": "rules",
+          "slug": "spell-list-ii",
+          "title": "Spell Lists II"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-a-b",
+          "title": "Spells A–B"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-c",
+          "title": "Spells C"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-d-e",
+          "title": "Spells D–E"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-f-g",
+          "title": "Spells F–G"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-h-l",
+          "title": "Spells H–L"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-m-o",
+          "title": "Spells M–O"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-p-r",
+          "title": "Spells P–R"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-s",
+          "title": "Spells S"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-t-z",
+          "title": "Spells T–Z"
+        },
+        {
+          "section": "rules",
+          "slug": "the-basics",
+          "title": "The Basics"
+        },
+        {
+          "section": "rules",
+          "slug": "traps",
+          "title": "Traps"
+        },
+        {
+          "section": "rules",
+          "slug": "treasure",
+          "title": "Treasure"
+        },
+        {
+          "section": "rules",
+          "slug": "types-subtypes-abilities",
+          "title": "Types, Subtypes and Special Abilities"
+        },
+        {
+          "section": "rules",
+          "slug": "wilderness-and-environment",
+          "title": "Wilderness and Environment"
+        }
+      ],
+      "data": [
+        "conditions",
+        "feats",
+        "monsters",
+        "psionic-powers",
+        "spells"
+      ],
+      "oracleCount": 0,
+      "sections": [
+        "3.5 System Reference Document"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/srd-35/rulebook.md",
+        "meta": "/api/rules/srd-35/meta.json",
+        "pages": "/api/rules/srd-35/pages/",
+        "search": "/api/rules/srd-35/search.json",
+        "data": "/api/rules/srd-35/data/"
+      }
+    },
     {
       "slug": "agon",
       "title": "Agon",
@@ -240,6 +724,452 @@
       }
     },
     {
+      "slug": "basic-fantasy",
+      "title": "Basic Fantasy Role-Playing Game",
+      "players": "2–8",
+      "duration": "varies",
+      "age": "7+",
+      "tagline": "Rules-light old-school fantasy roleplaying: four classes, four races, spells, monsters and treasure, complete in one book",
+      "type": "rpg",
+      "status": "live",
+      "updated": "2026-12-16",
+      "version": "0.2.1",
+      "mechanics": [
+        "dice",
+        "combat",
+        "exploration",
+        "magic",
+        "dungeon-crawl"
+      ],
+      "complexity": "light",
+      "how_to_play": "Roll 3d6 for each ability, choose a race and a class (Cleric, Fighter, Magic-User or Thief), then roll hit points and buy equipment. To hit, roll 1d20 plus attack bonus and any ability bonus; a total equal to or greater than the target's Armor Class hits. Saving throws are a d20 roll against a number set by class and level.",
+      "related": [
+        "srd-35",
+        "cairn",
+        "knave",
+        "maze-rats"
+      ],
+      "hub_type": null,
+      "variants": [],
+      "games": [],
+      "pages": [
+        {
+          "section": "equipment-emporium",
+          "slug": "animals",
+          "title": "Animals"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "armor-shields",
+          "title": "Armor & Shields"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "clothing",
+          "title": "Clothing"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "game-masters-information",
+          "title": "Game Master's Information"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "general-equipment",
+          "title": "General Equipment"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "introduction",
+          "title": "Introduction"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "revised-magic-item-tables",
+          "title": "Revised Magic Item Tables"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "services",
+          "title": "Services"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "siege-engines",
+          "title": "Siege Engines"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "stock-and-trade-goods",
+          "title": "Stock and Trade Goods"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "storage-containers",
+          "title": "Storage & Containers"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "vehicles",
+          "title": "Vehicles"
+        },
+        {
+          "section": "equipment-emporium",
+          "slug": "weapons",
+          "title": "Weapons"
+        },
+        {
+          "section": "field-guide",
+          "slug": "introduction",
+          "title": "Introduction"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-a",
+          "title": "Monsters –A"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-b",
+          "title": "Monsters B"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-c",
+          "title": "Monsters C"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-d",
+          "title": "Monsters D"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-e",
+          "title": "Monsters E"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-f",
+          "title": "Monsters F"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-g",
+          "title": "Monsters G"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-h-i",
+          "title": "Monsters H–I"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-j-l",
+          "title": "Monsters J–L"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-m",
+          "title": "Monsters M"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-n",
+          "title": "Monsters N"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-o",
+          "title": "Monsters O"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-p",
+          "title": "Monsters P"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-q-r",
+          "title": "Monsters Q–R"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-s",
+          "title": "Monsters S"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-t",
+          "title": "Monsters T"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-u-w",
+          "title": "Monsters U–W"
+        },
+        {
+          "section": "field-guide",
+          "slug": "monsters-x-z",
+          "title": "Monsters X–Z"
+        },
+        {
+          "section": "rules",
+          "slug": "character-advancement",
+          "title": "Character Advancement"
+        },
+        {
+          "section": "rules",
+          "slug": "character-classes",
+          "title": "Character Classes"
+        },
+        {
+          "section": "rules",
+          "slug": "character-races",
+          "title": "Character Races"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
+        },
+        {
+          "section": "rules",
+          "slug": "cleric-spells",
+          "title": "Cleric Spells"
+        },
+        {
+          "section": "rules",
+          "slug": "cost-of-weapons-and-equipment",
+          "title": "Cost of Weapons and Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "creating-a-dungeon-adventure",
+          "title": "Creating a Dungeon Adventure"
+        },
+        {
+          "section": "rules",
+          "slug": "creating-an-npc-party",
+          "title": "Creating An NPC Party"
+        },
+        {
+          "section": "rules",
+          "slug": "dealing-with-players",
+          "title": "Dealing with Players"
+        },
+        {
+          "section": "rules",
+          "slug": "designing-a-wilderness-adventure",
+          "title": "Designing a Wilderness Adventure"
+        },
+        {
+          "section": "rules",
+          "slug": "dungeon-adventures",
+          "title": "Dungeon Adventures"
+        },
+        {
+          "section": "rules",
+          "slug": "dungeon-encounters",
+          "title": "Dungeon Encounters"
+        },
+        {
+          "section": "rules",
+          "slug": "explanation-of-equipment",
+          "title": "Explanation of Equipment"
+        },
+        {
+          "section": "rules",
+          "slug": "explanation-of-magic-items",
+          "title": "Explanation of Magic Items"
+        },
+        {
+          "section": "rules",
+          "slug": "getting-started-with-basic-fantasy-rpg",
+          "title": "Getting Started with Basic Fantasy RPG"
+        },
+        {
+          "section": "rules",
+          "slug": "magic-item-generation",
+          "title": "Magic Item Generation"
+        },
+        {
+          "section": "rules",
+          "slug": "magic-user-spells",
+          "title": "Magic-User Spells"
+        },
+        {
+          "section": "rules",
+          "slug": "magical-research",
+          "title": "Magical Research"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-a-c",
+          "title": "Monsters A–C"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-d",
+          "title": "Monsters D"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-e-g",
+          "title": "Monsters E–G"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-h-k",
+          "title": "Monsters H–K"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-l-m",
+          "title": "Monsters L–M"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-n-s",
+          "title": "Monsters N–S"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-t-w",
+          "title": "Monsters T–W"
+        },
+        {
+          "section": "rules",
+          "slug": "monsters-y-z",
+          "title": "Monsters Y–Z"
+        },
+        {
+          "section": "rules",
+          "slug": "optional-rules",
+          "title": "Optional Rules"
+        },
+        {
+          "section": "rules",
+          "slug": "part-1-introduction",
+          "title": "Part 1: Introduction"
+        },
+        {
+          "section": "rules",
+          "slug": "part-2-player-characters",
+          "title": "Part 2: Player Characters"
+        },
+        {
+          "section": "rules",
+          "slug": "part-3-spells",
+          "title": "Part 3: Spells"
+        },
+        {
+          "section": "rules",
+          "slug": "part-4-the-adventure",
+          "title": "Part 4: The Adventure"
+        },
+        {
+          "section": "rules",
+          "slug": "part-5-the-encounter",
+          "title": "Part 5: The Encounter"
+        },
+        {
+          "section": "rules",
+          "slug": "part-6-monsters",
+          "title": "Part 6: Monsters"
+        },
+        {
+          "section": "rules",
+          "slug": "part-7-treasure",
+          "title": "Part 7: Treasure"
+        },
+        {
+          "section": "rules",
+          "slug": "retainers-specialists-and-mercenaries",
+          "title": "Retainers, Specialists and Mercenaries"
+        },
+        {
+          "section": "rules",
+          "slug": "saving-throws",
+          "title": "Saving Throws"
+        },
+        {
+          "section": "rules",
+          "slug": "siege-engines",
+          "title": "Siege Engines"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-a-f",
+          "title": "Spells A–F"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-g-m",
+          "title": "Spells G–M"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-n-r",
+          "title": "Spells N–R"
+        },
+        {
+          "section": "rules",
+          "slug": "spells-s-w",
+          "title": "Spells S–W"
+        },
+        {
+          "section": "rules",
+          "slug": "strongholds",
+          "title": "Strongholds"
+        },
+        {
+          "section": "rules",
+          "slug": "treasure-types",
+          "title": "Treasure Types"
+        },
+        {
+          "section": "rules",
+          "slug": "vehicles",
+          "title": "Vehicles"
+        },
+        {
+          "section": "rules",
+          "slug": "wandering-monsters",
+          "title": "Wandering Monsters"
+        },
+        {
+          "section": "rules",
+          "slug": "wilderness-adventures",
+          "title": "Wilderness Adventures"
+        },
+        {
+          "section": "rules",
+          "slug": "wilderness-encounters",
+          "title": "Wilderness Encounters"
+        }
+      ],
+      "data": [
+        "armor",
+        "equipment",
+        "field-guide-monsters",
+        "monsters",
+        "spells",
+        "weapons"
+      ],
+      "oracleCount": 0,
+      "sections": [
+        "Basic Fantasy Role-Playing Game"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/basic-fantasy/rulebook.md",
+        "meta": "/api/rules/basic-fantasy/meta.json",
+        "pages": "/api/rules/basic-fantasy/pages/",
+        "search": "/api/rules/basic-fantasy/search.json",
+        "data": "/api/rules/basic-fantasy/data/"
+      }
+    },
+    {
       "slug": "brp",
       "title": "Basic Roleplaying",
       "players": "2–6",
@@ -325,6 +1255,7 @@
         "rulebook": "/api/rules/brp/rulebook.md",
         "meta": "/api/rules/brp/meta.json",
         "pages": "/api/rules/brp/pages/",
+        "search": "/api/rules/brp/search.json",
         "data": "/api/rules/brp/data/"
       }
     },
@@ -389,8 +1320,8 @@
       "tagline": "A classless OSR adventure game about exploring a dark and mysterious Wood",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-07-22",
-      "version": "0.1.0",
+      "updated": "2026-12-16",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "narrative",
@@ -500,6 +1431,7 @@
         "rulebook": "/api/rules/cairn/rulebook.md",
         "meta": "/api/rules/cairn/meta.json",
         "pages": "/api/rules/cairn/pages/",
+        "search": "/api/rules/cairn/search.json",
         "oracles": "/api/rules/cairn/oracles.json"
       }
     },
@@ -1829,6 +2761,411 @@
       }
     },
     {
+      "slug": "d100-fantasy",
+      "title": "D100 Fantasy System Resource Document",
+      "players": "varies",
+      "duration": "varies",
+      "age": "varies",
+      "tagline": "A complete percentile fantasy ruleset: roll under your skill on a D100, with three magic systems, social and physical combat, and a bestiary",
+      "type": "rpg",
+      "status": "live",
+      "updated": "2026-12-16",
+      "version": "0.1.1",
+      "mechanics": [
+        "dice",
+        "combat",
+        "magic",
+        "exploration"
+      ],
+      "complexity": "medium",
+      "how_to_play": "Make a skill test by rolling D100: equal to or under the skill's score succeeds. Characters have seven characteristics (STR, CON, DEX, SIZ, INT, POW, CHA), from which attributes and skill bases follow. Magic comes in three systems: Personal Magic, Divine Magic and Sorcery. Combat covers social, physical and magical conflict.",
+      "related": [
+        "brp",
+        "basic-fantasy",
+        "srd-35"
+      ],
+      "hub_type": null,
+      "variants": [],
+      "games": [],
+      "pages": [
+        {
+          "section": "characters",
+          "slug": "character-generation",
+          "title": "Character Generation"
+        },
+        {
+          "section": "characters",
+          "slug": "character-growth",
+          "title": "Character Growth"
+        },
+        {
+          "section": "characters",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
+        },
+        {
+          "section": "characters",
+          "slug": "non-human-adventurers",
+          "title": "Non-Human Adventurers (Optional)"
+        },
+        {
+          "section": "characters",
+          "slug": "ready-made-concepts",
+          "title": "Ready-Made Concepts"
+        },
+        {
+          "section": "combat",
+          "slug": "close-combat-actions",
+          "title": "Close Combat Actions"
+        },
+        {
+          "section": "combat",
+          "slug": "combat-actions-summary",
+          "title": "Combat Actions (Summary)"
+        },
+        {
+          "section": "combat",
+          "slug": "combat-rules",
+          "title": "Combat Rules"
+        },
+        {
+          "section": "combat",
+          "slug": "defensive-reactions",
+          "title": "Defensive Reactions"
+        },
+        {
+          "section": "combat",
+          "slug": "ending-the-combat",
+          "title": "Ending the Combat"
+        },
+        {
+          "section": "combat",
+          "slug": "magical-combat",
+          "title": "Magical Combat"
+        },
+        {
+          "section": "combat",
+          "slug": "movement-combat-actions",
+          "title": "Movement Combat Actions"
+        },
+        {
+          "section": "combat",
+          "slug": "other-actions",
+          "title": "Other Actions"
+        },
+        {
+          "section": "combat",
+          "slug": "physical-combat",
+          "title": "Physical Combat"
+        },
+        {
+          "section": "combat",
+          "slug": "ranged-combat-actions",
+          "title": "Ranged Combat Actions"
+        },
+        {
+          "section": "combat",
+          "slug": "social-combat",
+          "title": "Social Combat"
+        },
+        {
+          "section": "combat",
+          "slug": "special-combat-results",
+          "title": "Special Combat Results"
+        },
+        {
+          "section": "combat",
+          "slug": "special-combat-rules",
+          "title": "Special Combat Rules"
+        },
+        {
+          "section": "combat",
+          "slug": "unarmed-combat-actions",
+          "title": "Unarmed Combat Actions"
+        },
+        {
+          "section": "creatures",
+          "slug": "animal-list",
+          "title": "Animal List"
+        },
+        {
+          "section": "creatures",
+          "slug": "creature-format",
+          "title": "Creature Format"
+        },
+        {
+          "section": "creatures",
+          "slug": "creatures-a-to-c",
+          "title": "Creatures A to C"
+        },
+        {
+          "section": "creatures",
+          "slug": "creatures-d-to-f",
+          "title": "Creatures D to F"
+        },
+        {
+          "section": "creatures",
+          "slug": "creatures-g",
+          "title": "Creatures G"
+        },
+        {
+          "section": "creatures",
+          "slug": "creatures-h-to-m",
+          "title": "Creatures H to M"
+        },
+        {
+          "section": "creatures",
+          "slug": "creatures-n-to-t",
+          "title": "Creatures N to T"
+        },
+        {
+          "section": "creatures",
+          "slug": "creatures-s",
+          "title": "Creatures S"
+        },
+        {
+          "section": "creatures",
+          "slug": "creatures-u-to-x",
+          "title": "Creatures U to X"
+        },
+        {
+          "section": "equipment",
+          "slug": "armour",
+          "title": "Armour"
+        },
+        {
+          "section": "equipment",
+          "slug": "close-combat-weapons",
+          "title": "Close Combat Weapons"
+        },
+        {
+          "section": "equipment",
+          "slug": "equipment-lists",
+          "title": "Equipment Lists and Currency"
+        },
+        {
+          "section": "equipment",
+          "slug": "other-equipment",
+          "title": "Other Equipment"
+        },
+        {
+          "section": "equipment",
+          "slug": "ranged-weapons",
+          "title": "Ranged Weapons"
+        },
+        {
+          "section": "loot",
+          "slug": "loot",
+          "title": "Loot"
+        },
+        {
+          "section": "magic",
+          "slug": "divine-magic-rules",
+          "title": "Divine Magic Rules"
+        },
+        {
+          "section": "magic",
+          "slug": "divine-magic-spells-a-to-d",
+          "title": "Divine Magic Spells A to D"
+        },
+        {
+          "section": "magic",
+          "slug": "divine-magic-spells-e-to-h",
+          "title": "Divine Magic Spells E to H"
+        },
+        {
+          "section": "magic",
+          "slug": "divine-magic-spells-i-to-l",
+          "title": "Divine Magic Spells I to L"
+        },
+        {
+          "section": "magic",
+          "slug": "divine-magic-spells-m-to-q",
+          "title": "Divine Magic Spells M to Q"
+        },
+        {
+          "section": "magic",
+          "slug": "divine-magic-spells-r-to-z",
+          "title": "Divine Magic Spells R to Z"
+        },
+        {
+          "section": "magic",
+          "slug": "personal-magic-rules",
+          "title": "Personal Magic Rules"
+        },
+        {
+          "section": "magic",
+          "slug": "personal-magic-spells-a-to-d",
+          "title": "Personal Magic Spells A to D"
+        },
+        {
+          "section": "magic",
+          "slug": "personal-magic-spells-e-to-h",
+          "title": "Personal Magic Spells E to H"
+        },
+        {
+          "section": "magic",
+          "slug": "personal-magic-spells-i-to-l",
+          "title": "Personal Magic Spells I to L"
+        },
+        {
+          "section": "magic",
+          "slug": "personal-magic-spells-m-to-p",
+          "title": "Personal Magic Spells M to P"
+        },
+        {
+          "section": "magic",
+          "slug": "personal-magic-spells-q-to-t",
+          "title": "Personal Magic Spells Q to T"
+        },
+        {
+          "section": "magic",
+          "slug": "personal-magic-spells-u-to-z",
+          "title": "Personal Magic Spells U to Z"
+        },
+        {
+          "section": "magic",
+          "slug": "religions",
+          "title": "Religions"
+        },
+        {
+          "section": "magic",
+          "slug": "shamanism",
+          "title": "Shamanism"
+        },
+        {
+          "section": "magic",
+          "slug": "sorcery-rules",
+          "title": "Sorcery Rules"
+        },
+        {
+          "section": "magic",
+          "slug": "sorcery-spells-a-to-d",
+          "title": "Sorcery Spells A to D"
+        },
+        {
+          "section": "magic",
+          "slug": "sorcery-spells-e-to-l",
+          "title": "Sorcery Spells E to L"
+        },
+        {
+          "section": "magic",
+          "slug": "sorcery-spells-m-to-q",
+          "title": "Sorcery Spells M to Q"
+        },
+        {
+          "section": "magic",
+          "slug": "sorcery-spells-r-to-z",
+          "title": "Sorcery Spells R to Z"
+        },
+        {
+          "section": "magic",
+          "slug": "the-wise",
+          "title": "The Wise"
+        },
+        {
+          "section": "magic",
+          "slug": "types-of-sorcerer",
+          "title": "Types of Sorcerer"
+        },
+        {
+          "section": "skills",
+          "slug": "difficulty",
+          "title": "Difficulty"
+        },
+        {
+          "section": "skills",
+          "slug": "skill-descriptions",
+          "title": "Skill Descriptions"
+        },
+        {
+          "section": "skills",
+          "slug": "skill-rules",
+          "title": "Skill Rules"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "breaking-inanimate-objects",
+          "title": "Breaking Inanimate Objects"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "burning",
+          "title": "Burning"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "disease",
+          "title": "Disease"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "encumbrance",
+          "title": "Encumbrance"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "falling",
+          "title": "Falling"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "fatigue",
+          "title": "Fatigue"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "healing",
+          "title": "Healing"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "illumination-and-darkness",
+          "title": "Illumination and Darkness"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "poison",
+          "title": "Poison"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "ships-and-sailing",
+          "title": "Ships and Sailing"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "suffocation",
+          "title": "Suffocation"
+        },
+        {
+          "section": "spot-rules",
+          "slug": "travel",
+          "title": "Travel"
+        }
+      ],
+      "data": [
+        "animals",
+        "armour",
+        "close-combat-weapons",
+        "creatures",
+        "ranged-weapons",
+        "skills",
+        "spells"
+      ],
+      "oracleCount": 0,
+      "sections": [
+        "D100 Fantasy System Resource Document"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/d100-fantasy/rulebook.md",
+        "meta": "/api/rules/d100-fantasy/meta.json",
+        "pages": "/api/rules/d100-fantasy/pages/",
+        "search": "/api/rules/d100-fantasy/search.json",
+        "data": "/api/rules/d100-fantasy/data/"
+      }
+    },
+    {
       "slug": "dou-shou-qi",
       "title": "Dou Shou Qi (斗兽棋 / Jungle)",
       "players": "2",
@@ -2225,8 +3562,8 @@
       "tagline": "Powered by the Apocalypse fantasy dungeon-crawling, fiction-first play",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-07-22",
-      "version": "0.1.0",
+      "updated": "2026-12-16",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "narrative",
@@ -2396,6 +3733,7 @@
         "rulebook": "/api/rules/dungeon-world/rulebook.md",
         "meta": "/api/rules/dungeon-world/meta.json",
         "pages": "/api/rules/dungeon-world/pages/",
+        "search": "/api/rules/dungeon-world/search.json",
         "data": "/api/rules/dungeon-world/data/",
         "oracles": "/api/rules/dungeon-world/oracles.json"
       }
@@ -2409,8 +3747,8 @@
       "tagline": "The open core rules for the world's most popular roleplaying game",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-07-04",
-      "version": "0.1.0",
+      "updated": "2026-12-16",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "combat",
@@ -2700,6 +4038,7 @@
         "rulebook": "/api/rules/dnd-5e/rulebook.md",
         "meta": "/api/rules/dnd-5e/meta.json",
         "pages": "/api/rules/dnd-5e/pages/",
+        "search": "/api/rules/dnd-5e/search.json",
         "data": "/api/rules/dnd-5e/data/"
       }
     },
@@ -2825,7 +4164,7 @@
       "type": "rpg",
       "status": "live",
       "updated": "2026-12-16",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "mechanics": [
         "dice",
         "narrative",
@@ -2857,6 +4196,11 @@
           "section": "rules",
           "slug": "challenges-contests-and-conflicts",
           "title": "Challenges, Contests, and Conflicts"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "rules",
@@ -2912,6 +4256,7 @@
         "rulebook": "/api/rules/fate-accelerated/rulebook.md",
         "meta": "/api/rules/fate-accelerated/meta.json",
         "pages": "/api/rules/fate-accelerated/pages/",
+        "search": "/api/rules/fate-accelerated/search.json",
         "data": "/api/rules/fate-accelerated/data/"
       }
     },
@@ -2925,7 +4270,7 @@
       "type": "rpg",
       "status": "live",
       "updated": "2026-12-16",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "mechanics": [
         "dice",
         "narrative",
@@ -2958,6 +4303,11 @@
           "section": "rules",
           "slug": "challenges-conflicts-and-contests",
           "title": "Challenges, Conflicts, and Contests"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "rules",
@@ -3002,6 +4352,7 @@
         "rulebook": "/api/rules/fate-condensed/rulebook.md",
         "meta": "/api/rules/fate-condensed/meta.json",
         "pages": "/api/rules/fate-condensed/pages/",
+        "search": "/api/rules/fate-condensed/search.json",
         "data": "/api/rules/fate-condensed/data/"
       }
     },
@@ -3014,8 +4365,8 @@
       "tagline": "A flexible, narrative-first tabletop RPG built on aspects, fate points, and the four actions",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-07-22",
-      "version": "0.1.0",
+      "updated": "2026-12-16",
+      "version": "0.1.2",
       "mechanics": [
         "dice",
         "narrative",
@@ -3115,6 +4466,7 @@
         "rulebook": "/api/rules/fate-core/rulebook.md",
         "meta": "/api/rules/fate-core/meta.json",
         "pages": "/api/rules/fate-core/pages/",
+        "search": "/api/rules/fate-core/search.json",
         "data": "/api/rules/fate-core/data/"
       }
     },
@@ -3191,7 +4543,7 @@
       "type": "rpg",
       "status": "live",
       "updated": "2026-12-16",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "narrative",
@@ -3239,6 +4591,11 @@
           "section": "rules",
           "slug": "character-playbook",
           "title": "Character Playbook"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "rules",
@@ -3394,6 +4751,7 @@
         "rulebook": "/api/rules/forged-in-the-dark/rulebook.md",
         "meta": "/api/rules/forged-in-the-dark/meta.json",
         "pages": "/api/rules/forged-in-the-dark/pages/",
+        "search": "/api/rules/forged-in-the-dark/search.json",
         "data": "/api/rules/forged-in-the-dark/data/",
         "oracles": "/api/rules/forged-in-the-dark/oracles.json"
       }
@@ -3846,6 +5204,7 @@
         "rulebook": "/api/rules/ironsworn/rulebook.md",
         "meta": "/api/rules/ironsworn/meta.json",
         "pages": "/api/rules/ironsworn/pages/",
+        "search": "/api/rules/ironsworn/search.json",
         "oracles": "/api/rules/ironsworn/oracles.json"
       }
     },
@@ -3858,8 +5217,8 @@
       "tagline": "A classless OSR rules toolkit for running old-school fantasy adventures",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-07-22",
-      "version": "0.1.0",
+      "updated": "2026-12-16",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "combat",
@@ -3918,6 +5277,7 @@
         "rulebook": "/api/rules/knave/rulebook.md",
         "meta": "/api/rules/knave/meta.json",
         "pages": "/api/rules/knave/pages/",
+        "search": "/api/rules/knave/search.json",
         "data": "/api/rules/knave/data/",
         "oracles": "/api/rules/knave/oracles.json"
       }
@@ -4179,8 +5539,8 @@
       "tagline": "A minimalist toolkit for old-school-style sandbox adventuring",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-07-21",
-      "version": "0.1.0",
+      "updated": "2026-12-16",
+      "version": "0.1.1",
       "mechanics": [
         "dice-rolling",
         "procedural-generation",
@@ -4232,6 +5592,7 @@
         "rulebook": "/api/rules/maze-rats/rulebook.md",
         "meta": "/api/rules/maze-rats/meta.json",
         "pages": "/api/rules/maze-rats/pages/",
+        "search": "/api/rules/maze-rats/search.json",
         "data": "/api/rules/maze-rats/data/",
         "oracles": "/api/rules/maze-rats/oracles.json"
       }
@@ -4533,11 +5894,11 @@
       "players": "2–7",
       "duration": "varies",
       "age": "13+",
-      "tagline": "Paizo's fork of D&D 3.5, the most complete open ruleset in existence",
+      "tagline": "Paizo's evolution of the 3.5 System Reference Document, the most complete open ruleset in existence",
       "type": "rpg",
       "status": "live",
       "updated": "2026-12-16",
-      "version": "0.2.2",
+      "version": "0.2.3",
       "mechanics": [
         "character-building",
         "dice-rolling",
@@ -4546,8 +5907,9 @@
         "combat"
       ],
       "complexity": "complex",
-      "how_to_play": "Create characters from the eleven core classes and seven core races, or from the new classes, archetypes and races of the Advanced Player's Guide and Advanced Race Guide. Roll d20 + modifiers for skill checks, attacks, and saves. Build characters through feats, spells, and equipment. The most complete open ruleset in existence, evolved from D&D 3.5.",
+      "how_to_play": "Create characters from the eleven core classes and seven core races, or from the new classes, archetypes and races of the Advanced Player's Guide and Advanced Race Guide. Roll d20 + modifiers for skill checks, attacks, and saves. Build characters through feats, spells, and equipment. The most complete open ruleset in existence, evolved from the 3.5 System Reference Document.",
       "related": [
+        "srd-35",
         "dnd-5e",
         "dungeon-world",
         "cairn"
@@ -6321,6 +7683,7 @@
         "rulebook": "/api/rules/pathfinder-1e/rulebook.md",
         "meta": "/api/rules/pathfinder-1e/meta.json",
         "pages": "/api/rules/pathfinder-1e/pages/",
+        "search": "/api/rules/pathfinder-1e/search.json",
         "data": "/api/rules/pathfinder-1e/data/",
         "oracles": "/api/rules/pathfinder-1e/oracles.json"
       }
@@ -7038,6 +8401,7 @@
         "rulebook": "/api/rules/starforged/rulebook.md",
         "meta": "/api/rules/starforged/meta.json",
         "pages": "/api/rules/starforged/pages/",
+        "search": "/api/rules/starforged/search.json",
         "oracles": "/api/rules/starforged/oracles.json"
       }
     },
@@ -7175,484 +8539,6 @@
         "rulebook": "/api/rules/surakarta/rulebook.md",
         "meta": "/api/rules/surakarta/meta.json",
         "variants": "/api/rules/surakarta/variants/"
-      }
-    },
-    {
-      "slug": "srd-35",
-      "title": "System Reference Document 3.5",
-      "players": "3-7",
-      "duration": "varies",
-      "age": "13+",
-      "tagline": "The 2003 revised System Reference Document: the open d20 fantasy rules in full, with psionics, epic and divine rules",
-      "type": "rpg",
-      "status": "live",
-      "updated": "2026-12-16",
-      "version": "0.1.0",
-      "mechanics": [
-        "character-building",
-        "dice-rolling",
-        "class-system",
-        "skill-checks",
-        "combat"
-      ],
-      "complexity": "complex",
-      "how_to_play": "Create a character from seven races and eleven classes, with skills, feats, spells and equipment. Roll a d20 and add modifiers for attacks, skill checks and saving throws, against a target number or armor class. Combat runs in rounds on a grid with attacks of opportunity. Characters gain experience, levels and abilities; the rules reach to prestige classes, psionics, epic levels and divine ranks.",
-      "related": [
-        "pathfinder-1e",
-        "dnd-5e",
-        "cairn"
-      ],
-      "hub_type": null,
-      "variants": [],
-      "games": [],
-      "pages": [
-        {
-          "section": "rules",
-          "slug": "abilities-and-conditions",
-          "title": "Special Abilities and Conditions"
-        },
-        {
-          "section": "rules",
-          "slug": "carrying-and-exploration",
-          "title": "Carrying and Exploration"
-        },
-        {
-          "section": "rules",
-          "slug": "classes-i",
-          "title": "Classes I"
-        },
-        {
-          "section": "rules",
-          "slug": "classes-ii",
-          "title": "Classes II"
-        },
-        {
-          "section": "rules",
-          "slug": "combat-i",
-          "title": "Combat I"
-        },
-        {
-          "section": "rules",
-          "slug": "combat-ii",
-          "title": "Combat II"
-        },
-        {
-          "section": "rules",
-          "slug": "description",
-          "title": "Description"
-        },
-        {
-          "section": "rules",
-          "slug": "divine-abilities-and-feats",
-          "title": "Divine Abilities and Feats"
-        },
-        {
-          "section": "rules",
-          "slug": "divine-domains-and-spells",
-          "title": "Divine Domains and Spells"
-        },
-        {
-          "section": "rules",
-          "slug": "divine-minions",
-          "title": "Divine Minions"
-        },
-        {
-          "section": "rules",
-          "slug": "divine-ranks-and-powers",
-          "title": "Divine Ranks and Powers"
-        },
-        {
-          "section": "rules",
-          "slug": "epic-classes",
-          "title": "Epic Classes"
-        },
-        {
-          "section": "rules",
-          "slug": "epic-feats",
-          "title": "Epic Feats"
-        },
-        {
-          "section": "rules",
-          "slug": "epic-level-basics",
-          "title": "Epic Level Basics"
-        },
-        {
-          "section": "rules",
-          "slug": "epic-magic-items-i",
-          "title": "Epic Magic Items I"
-        },
-        {
-          "section": "rules",
-          "slug": "epic-magic-items-ii",
-          "title": "Epic Magic Items II"
-        },
-        {
-          "section": "rules",
-          "slug": "epic-monsters-a-e",
-          "title": "Epic Monsters A–E"
-        },
-        {
-          "section": "rules",
-          "slug": "epic-monsters-g-w",
-          "title": "Epic Monsters G–W"
-        },
-        {
-          "section": "rules",
-          "slug": "epic-obstacles",
-          "title": "Epic Obstacles"
-        },
-        {
-          "section": "rules",
-          "slug": "epic-prestige-classes",
-          "title": "Epic Prestige Classes"
-        },
-        {
-          "section": "rules",
-          "slug": "epic-skills",
-          "title": "Epic Skills"
-        },
-        {
-          "section": "rules",
-          "slug": "epic-spells",
-          "title": "Epic Spells"
-        },
-        {
-          "section": "rules",
-          "slug": "equipment",
-          "title": "Equipment"
-        },
-        {
-          "section": "rules",
-          "slug": "feats",
-          "title": "Feats"
-        },
-        {
-          "section": "rules",
-          "slug": "improving-monsters",
-          "title": "Improving Monsters"
-        },
-        {
-          "section": "rules",
-          "slug": "legal-information",
-          "title": "Legal Information"
-        },
-        {
-          "section": "rules",
-          "slug": "magic-items-i",
-          "title": "Magic Items I: Basics and Creation"
-        },
-        {
-          "section": "rules",
-          "slug": "magic-items-ii",
-          "title": "Magic Items II: Armor and Weapons"
-        },
-        {
-          "section": "rules",
-          "slug": "magic-items-iii",
-          "title": "Magic Items III: Potions, Rings and Rods"
-        },
-        {
-          "section": "rules",
-          "slug": "magic-items-iv",
-          "title": "Magic Items IV: Scrolls, Staffs and Wands"
-        },
-        {
-          "section": "rules",
-          "slug": "magic-items-v",
-          "title": "Magic Items V: Wondrous Items"
-        },
-        {
-          "section": "rules",
-          "slug": "magic-items-vi",
-          "title": "Magic Items VI: Intelligent, Cursed and Artifacts"
-        },
-        {
-          "section": "rules",
-          "slug": "magic-overview",
-          "title": "Magic Overview"
-        },
-        {
-          "section": "rules",
-          "slug": "monster-feats",
-          "title": "Monster Feats"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-animals",
-          "title": "Animals"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-as-races",
-          "title": "Monsters as Races"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-b-c",
-          "title": "Monsters B–C"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-d-de",
-          "title": "Monsters D–De"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-di-do",
-          "title": "Monsters Di–Do"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-dr-dw",
-          "title": "Monsters Dr–Dw"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-e-f",
-          "title": "Monsters E–F"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-g",
-          "title": "Monsters G"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-h-i",
-          "title": "Monsters H–I"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-intro-a",
-          "title": "Monsters: Introduction and A"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-k-l",
-          "title": "Monsters K–L"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-m-n",
-          "title": "Monsters M–N"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-o-r",
-          "title": "Monsters O–R"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-s",
-          "title": "Monsters S"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-t-z",
-          "title": "Monsters T–Z"
-        },
-        {
-          "section": "rules",
-          "slug": "monsters-vermin",
-          "title": "Vermin"
-        },
-        {
-          "section": "rules",
-          "slug": "npc-classes",
-          "title": "NPC Classes"
-        },
-        {
-          "section": "rules",
-          "slug": "planes",
-          "title": "Planes"
-        },
-        {
-          "section": "rules",
-          "slug": "prestige-classes",
-          "title": "Prestige Classes"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-classes",
-          "title": "Psionic Classes"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-feats",
-          "title": "Psionic Feats"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-items",
-          "title": "Psionic Items"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-monsters",
-          "title": "Psionic Monsters"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-power-list",
-          "title": "Psionic Power Lists"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-powers-a-c",
-          "title": "Psionic Powers A–C"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-powers-d-f",
-          "title": "Psionic Powers D–F"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-powers-g-p",
-          "title": "Psionic Powers G–P"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-powers-overview",
-          "title": "Psionic Powers Overview"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-powers-q-w",
-          "title": "Psionic Powers Q–W"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-races",
-          "title": "Psionic Races"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-skills",
-          "title": "Psionic Skills"
-        },
-        {
-          "section": "rules",
-          "slug": "psionic-spells",
-          "title": "Psionic Spells"
-        },
-        {
-          "section": "rules",
-          "slug": "races",
-          "title": "Races"
-        },
-        {
-          "section": "rules",
-          "slug": "skills-i",
-          "title": "Skills I"
-        },
-        {
-          "section": "rules",
-          "slug": "skills-ii",
-          "title": "Skills II"
-        },
-        {
-          "section": "rules",
-          "slug": "special-materials",
-          "title": "Special Materials"
-        },
-        {
-          "section": "rules",
-          "slug": "spell-list-i",
-          "title": "Spell Lists I"
-        },
-        {
-          "section": "rules",
-          "slug": "spell-list-ii",
-          "title": "Spell Lists II"
-        },
-        {
-          "section": "rules",
-          "slug": "spells-a-b",
-          "title": "Spells A–B"
-        },
-        {
-          "section": "rules",
-          "slug": "spells-c",
-          "title": "Spells C"
-        },
-        {
-          "section": "rules",
-          "slug": "spells-d-e",
-          "title": "Spells D–E"
-        },
-        {
-          "section": "rules",
-          "slug": "spells-f-g",
-          "title": "Spells F–G"
-        },
-        {
-          "section": "rules",
-          "slug": "spells-h-l",
-          "title": "Spells H–L"
-        },
-        {
-          "section": "rules",
-          "slug": "spells-m-o",
-          "title": "Spells M–O"
-        },
-        {
-          "section": "rules",
-          "slug": "spells-p-r",
-          "title": "Spells P–R"
-        },
-        {
-          "section": "rules",
-          "slug": "spells-s",
-          "title": "Spells S"
-        },
-        {
-          "section": "rules",
-          "slug": "spells-t-z",
-          "title": "Spells T–Z"
-        },
-        {
-          "section": "rules",
-          "slug": "the-basics",
-          "title": "The Basics"
-        },
-        {
-          "section": "rules",
-          "slug": "traps",
-          "title": "Traps"
-        },
-        {
-          "section": "rules",
-          "slug": "treasure",
-          "title": "Treasure"
-        },
-        {
-          "section": "rules",
-          "slug": "types-subtypes-abilities",
-          "title": "Types, Subtypes and Special Abilities"
-        },
-        {
-          "section": "rules",
-          "slug": "wilderness-and-environment",
-          "title": "Wilderness and Environment"
-        }
-      ],
-      "data": [
-        "conditions",
-        "feats",
-        "monsters",
-        "psionic-powers",
-        "spells"
-      ],
-      "oracleCount": 0,
-      "sections": [
-        "System Reference Document 3.5"
-      ],
-      "urls": {
-        "rulebook": "/api/rules/srd-35/rulebook.md",
-        "meta": "/api/rules/srd-35/meta.json",
-        "pages": "/api/rules/srd-35/pages/",
-        "data": "/api/rules/srd-35/data/"
       }
     },
     {

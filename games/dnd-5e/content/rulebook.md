@@ -2,7 +2,7 @@
 title: "Dungeons & Dragons 5th Edition SRD"
 short_title: "D&D"
 display_title: "Dungeons & Dragons<br>5th Edition SRD"
-version: "0.1.0"
+version: "0.1.1"
 slug: "dnd-5e"
 players: "2–8"
 duration: "varies"
@@ -10,7 +10,7 @@ age: "13+"
 tagline: "The open core rules for the world's most popular roleplaying game"
 type: "rpg"
 status: "live"
-updated: "2026-07-04"
+updated: "2026-12-16"
 published: true
 variants: false
 how_to_play: "Choose a race and class, roll d20 + modifiers against difficulty targets, and adventure through dungeons and quests. One player is DM, others are player characters with levels 1-20."

@@ -1,0 +1,46 @@
+{
+  "licence": "CC BY-SA 4.0",
+  "attribution": "Basic Fantasy Role-Playing Game, 4th Edition, Release 142. Copyright © 2006-2025 Chris Gonnerman. Text distributed under the Creative Commons Attribution-ShareAlike 4.0 International License.",
+  "armor": [
+    {
+      "name": "No Armor",
+      "price": "0 gp",
+      "weight": "0",
+      "ac": "11",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "armor-and-shields"
+    },
+    {
+      "name": "Leather Armor",
+      "price": "20 gp",
+      "weight": "15",
+      "ac": "13",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "armor-and-shields"
+    },
+    {
+      "name": "Chain Mail",
+      "price": "60 gp",
+      "weight": "40",
+      "ac": "15",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "armor-and-shields"
+    },
+    {
+      "name": "Plate Mail",
+      "price": "300 gp",
+      "weight": "50",
+      "ac": "17",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "armor-and-shields"
+    },
+    {
+      "name": "Shield",
+      "price": "7 gp",
+      "weight": "5",
+      "ac": "+1",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "armor-and-shields"
+    }
+  ]
+}

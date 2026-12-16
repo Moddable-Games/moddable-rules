@@ -39,21 +39,31 @@ import { execFileSync } from 'child_process'
 import { dirname, join } from 'path'
 import { fileURLToPath } from 'url'
 import { pdfAssets } from './lib/pdf-assets.mjs'
+import { REPO, RECORD_TAG } from './lib/pdf-release.mjs'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..')
-const REPO = 'Moddable-Games/moddable-rules'
-const TAG = 'pdfs'
+const TAG = RECORD_TAG
 const MANIFEST_ASSET = 'release-manifest.json'
 const HASHES = join(dirname(fileURLToPath(import.meta.url)), '..', 'pdf-hashes.json')
 const quiet = process.argv.includes('--quiet')
 
+// Every PDF release (`pdfs` and the per-hub `pdfs-{slug}` ones), each asset
+// tagged with the release it sits in. A release lists at most 100 assets a page.
 function releaseAssets() {
   try {
     const json = execFileSync('gh', [
-      'api', `repos/${REPO}/releases/tags/${TAG}`, '--jq',
-      '[.assets[] | {name, size, digest}]',
+      'api', '--paginate', `repos/${REPO}/releases`, '--jq',
+      '.[] | select(.tag_name == "pdfs" or (.tag_name | startswith("pdfs-"))) | .id as $id | .tag_name as $tag | {tag: $tag, id: $id}',
     ], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] })
-    return JSON.parse(json)
+    const releases = json.trim().split('\n').filter(Boolean).map(line => JSON.parse(line))
+    const out = []
+    for (const { tag, id } of releases) {
+      const page = execFileSync('gh', [
+        'api', '--paginate', `repos/${REPO}/releases/${id}/assets?per_page=100`, '--jq', '.[] | {name, size}',
+      ], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] })
+      for (const line of page.trim().split('\n').filter(Boolean)) out.push({ ...JSON.parse(line), release: tag })
+    }
+    return out
   } catch (e) {
     return null
   }
@@ -66,23 +76,27 @@ if (!assets) {
   process.exit(0)
 }
 
-const published = new Map(assets.map(a => [a.name, a]))
+// Keyed by release and name: a file in the wrong release is as unreachable as a missing one
+const where = (release, name) => `${release}/${name}`
+const published = new Map(assets.map(a => [where(a.release, a.name), a]))
 const local = pdfAssets(ROOT)
 if (local.length === 0) {
   console.log('PDF release check skipped: no local PDFs. Run `npm run pdf` first.')
   process.exit(0)
 }
 
-const missing = local.filter(l => !published.has(l.asset)).map(l => l.asset)
+const missing = local.filter(l => !published.has(where(l.release, l.asset))).map(l => where(l.release, l.asset))
 
-// The manifest is itself an asset, so it is never an orphan.
+// The manifest is itself an asset, so it is never an orphan. A PDF left in a
+// release it no longer belongs to (an RPG hub's PDFs still in `pdfs`) is one.
+const wanted = new Set(local.map(l => where(l.release, l.asset)))
 const orphaned = assets
-  .filter(a => a.name !== MANIFEST_ASSET && !local.some(l => l.asset === a.name))
-  .map(a => a.name)
+  .filter(a => !(a.release === TAG && a.name === MANIFEST_ASSET) && !wanted.has(where(a.release, a.name)))
+  .map(a => where(a.release, a.name))
 
 // What content the release says it was built from.
 function publishedSources() {
-  if (!published.has(MANIFEST_ASSET)) return null
+  if (!published.has(where(TAG, MANIFEST_ASSET))) return null
   try {
     const raw = execFileSync('gh', [
       'release', 'download', TAG, '--repo', REPO, '--pattern', MANIFEST_ASSET, '--output', '-',

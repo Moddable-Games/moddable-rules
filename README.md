@@ -223,8 +223,31 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
+- RPG data records with no rules page of their own now have one: each data category without a `linkPath` gets `{hub}/data/{category}/`, printed from its data file (Knave's 100 spells, Cairn's bestiary, Dungeon World's monster settings, the Ironsworn and Starforged oracles). Records already printed on the rules pages get no copy: a category whose every record has a heading there, and a table that names its source page, as the Pathfinder generators do. Every search result and data card for those 9,114 records links to its own heading, on a rules page for its category or on the data page, instead of to the hub
+- The data pages have PDFs too, and each hub's complete PDF now ends with them: Knave's and Cairn's printed rulebooks carry their spells, bestiary and tables
+- Each RPG hub has a sub-page search file, `/api/rules/{slug}/search.json`: every heading of its pages with the text beneath it. The rules text of the RPG hubs was not searchable; it stays out of the site-wide index, which every client downloads whole
+- Ironsworn's moves and assets reach the search index: their categories were typed as tables, and their files key records by id, so both were skipped
+- Search results for Chaupar's rules pointed at a variant page that single-variant games do not have
+- Eleven broken links in the Maze Rats, Dungeon World, Cairn and D&D 5e pages fixed; Maze Rats and Knave link their tables and spell list to the new pages instead of raw JSON
+- PDFs are split across releases: each RPG hub's go to its own (`pdfs-{slug}`), every other game's stay in `pdfs`. One release holds at most 1,000 assets, and `pdfs` had reached it, so GitHub refused every upload past that and new hubs' PDF links went nowhere
+- Character sheets for Basic Fantasy, D100 Fantasy, the 3.5 SRD, Fate Condensed, Fate Accelerated and Forged in the Dark, each laid out from its own rules text. Where the Forged in the Dark SRD sets no number (stress and xp track lengths), the sheet leaves it to write in
+- Fate Core's sheet shows its aspects, skill pyramid, stress and consequences: the renderer skipped those section types without a word, so the published sheet had only a name, refresh, stunts and notes. Its stress note now gives the SRD's rule (box 3 at Average or Fair), not "+1 box at Fair"
+- `npm run sync:chargen` exports again: its file stub resolved every manifest two folders above the repo, so each sheet was skipped while the run reported success
+- A chargen block may name its page (`chargen.page`) for a hub whose character pages are not under `rules/`
+- D100 Fantasy skills data: the two headings naming two skills each (Culture, Language) now give a record per skill, and Sorcery Casting has its base (INT)
+- 3.5 SRD feats data drops the chapter's "Feat Name [Type of Feat]" key to reading an entry, which had been listed as a feat
+- Search index includes the entities of every RPG hub: it read only bare-array data files, so the records of thirteen hubs (wrapped with licence and attribution) were never searchable
+- API Explorer page deploys at /api/ (the homepage's API link returned raw JSON); every directory endpoint has an index.json file list, since a static host serves no folder listing
+- Board gallery shows a labelled card for entries without a diagram (RPG hubs, generated maps) instead of a broken image
+- D&D 5e cantrips link to the Cantrips page (they pointed at a level-0 page that does not exist)
+- D100 Fantasy System Resource Document hub: a CC BY 4.0 percentile SRD in full (characters, skills, equipment, three magic systems, combat, spot rules, loot, creatures) with skills, spells, weapons, armour, creatures and animals as data; its game's trademark appears only in the required attribution, enforced by the Product Identity check
+- OG images leave out a player count or length the source does not give, instead of printing "varies"
+- Basic Fantasy hub adds the Field Guide Omnibus (monsters, with their stat blocks as data) and the Equipment Emporium; the converter drops reviewers' comments and reads tracked edits as accepted
+- Basic Fantasy Role-Playing Game hub: the 4th Edition core rulebook (Release 142, CC BY-SA 4.0) transcribed from the official ODT with no artwork, print page references linked, and spells, monsters, weapons, armor and equipment as data
+- The three Fate hubs point to one another as editions of the same system; the SRD hub is titled 3.5 System Reference Document
+- Pathfinder 1e no longer names D&D: its Open Game Content comes from the 3.5 SRD, whose licence bars naming Wizards of the Coast's marks; it links the SRD 3.5 hub instead, and the Product Identity check now covers those marks there
 - Social previews fixed for every sub-page: rules pages and component games named a /variants/ URL and an image that did not exist; they now give their own URL and fall back to the hub's image. Hub titles no longer carry a literal <br> in their meta tags
-- New RPG hub: System Reference Document 3.5 (OGL 1.0a), all 86 files of the 2003 SRD as 86 pages: core rules, spells, magic items, monsters, psionics, epic and divine rules. Data for tools: 605 spells, 387 feats, 534 monster stat blocks, 286 psionic powers and 37 conditions
+- New RPG hub: System Reference Document 3.5 (OGL 1.0a), all 86 files of the 2003 SRD as 86 pages: core rules, spells, magic items, monsters, psionics, epic and divine rules. Data for tools: 605 spells, 386 feats, 534 monster stat blocks, 286 psionic powers and 37 conditions
 - The Product Identity check can exempt a hub's legal page and the copyright notice the licence requires word for word
 - Fate Condensed and Fate Accelerated gain their social preview images
 - Forged in the Dark gets a logo of its own (it shared Knave's); its hub, and the two Fate hubs, link each data and oracle file

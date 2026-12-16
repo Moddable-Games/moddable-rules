@@ -132,6 +132,17 @@
     "players": "2"
   },
   {
+    "family": "basic-fantasy",
+    "familyTitle": "Basic Fantasy Role-Playing Game",
+    "variant": "character-sheet",
+    "variantTitle": "Character Sheet",
+    "topology": "rpg",
+    "svg": "games/basic-fantasy/diagrams/svg/basic-fantasy-character-sheet.svg",
+    "rulesUrl": "basic-fantasy/rules/character-sheet/index.html",
+    "status": "rendered",
+    "reason": "rpg-chargen"
+  },
+  {
     "family": "bavarian-32",
     "familyTitle": "Bavarian 32-Card Games",
     "variant": "schafkopf",
@@ -2030,6 +2041,17 @@
     "players": 3
   },
   {
+    "family": "d100-fantasy",
+    "familyTitle": "D100 Fantasy System Resource Document",
+    "variant": "character-sheet",
+    "variantTitle": "Character Sheet",
+    "topology": "rpg",
+    "svg": "games/d100-fantasy/diagrams/svg/d100-fantasy-character-sheet.svg",
+    "rulesUrl": "d100-fantasy/characters/character-sheet/index.html",
+    "status": "rendered",
+    "reason": "rpg-chargen"
+  },
+  {
     "family": "dnd-5e",
     "familyTitle": "Dungeons & Dragons 5th Edition SRD",
     "variant": "character-sheet",
@@ -2420,12 +2442,34 @@
     "players": "2"
   },
   {
+    "family": "fate-accelerated",
+    "familyTitle": "Fate Accelerated",
+    "variant": "character-sheet",
+    "variantTitle": "Character Sheet",
+    "topology": "rpg",
+    "svg": "games/fate-accelerated/diagrams/svg/fate-accelerated-character-sheet.svg",
+    "rulesUrl": "fate-accelerated/rules/character-sheet/index.html",
+    "status": "rendered",
+    "reason": "rpg-chargen"
+  },
+  {
+    "family": "fate-condensed",
+    "familyTitle": "Fate Condensed",
+    "variant": "character-sheet",
+    "variantTitle": "Character Sheet",
+    "topology": "rpg",
+    "svg": "games/fate-condensed/diagrams/svg/fate-condensed-character-sheet.svg",
+    "rulesUrl": "fate-condensed/rules/character-sheet/index.html",
+    "status": "rendered",
+    "reason": "rpg-chargen"
+  },
+  {
     "family": "fate-core",
     "familyTitle": "Fate Core",
     "variant": "character-sheet",
     "variantTitle": "Character Sheet",
     "topology": "rpg",
-    "svg": "games/fate-core/diagrams/svg/fate-core-character-sheet.svg",
+    "svg": "games/fate-core/diagrams/svg/fate-core-character-sheet-page-1.svg",
     "rulesUrl": "fate-core/rules/character-sheet/index.html",
     "status": "rendered",
     "reason": "rpg-chargen"
@@ -2485,6 +2529,17 @@
     "reason": "component-game",
     "deckType": "hanafuda-48",
     "players": "2–8"
+  },
+  {
+    "family": "forged-in-the-dark",
+    "familyTitle": "Forged in the Dark",
+    "variant": "character-sheet",
+    "variantTitle": "Character Sheet",
+    "topology": "rpg",
+    "svg": "games/forged-in-the-dark/diagrams/svg/forged-in-the-dark-character-sheet-page-1.svg",
+    "rulesUrl": "forged-in-the-dark/rules/character-sheet/index.html",
+    "status": "rendered",
+    "reason": "rpg-chargen"
   },
   {
     "family": "go",
@@ -3662,6 +3717,17 @@
     "players": "2"
   },
   {
+    "family": "srd-35",
+    "familyTitle": "3.5 System Reference Document",
+    "variant": "character-sheet",
+    "variantTitle": "Character Sheet",
+    "topology": "rpg",
+    "svg": "games/srd-35/diagrams/svg/srd-35-character-sheet-page-1.svg",
+    "rulesUrl": "srd-35/rules/character-sheet/index.html",
+    "status": "rendered",
+    "reason": "rpg-chargen"
+  },
+  {
     "family": "standard-52",
     "familyTitle": "Standard 52-Card Deck",
     "variant": "big2",
@@ -4254,6 +4320,17 @@
     "players": 2
   },
   {
+    "family": "basic-fantasy",
+    "familyTitle": "Basic Fantasy Role-Playing Game",
+    "variant": "reference",
+    "variantTitle": "Basic Fantasy Role-Playing Game",
+    "topology": "rpg",
+    "svg": null,
+    "rulesUrl": "basic-fantasy/index.html",
+    "status": "generator",
+    "reason": "rpg-provider"
+  },
+  {
     "family": "brp",
     "familyTitle": "Basic Roleplaying",
     "variant": "reference",
@@ -4272,6 +4349,17 @@
     "topology": "rpg",
     "svg": null,
     "rulesUrl": "cairn/index.html",
+    "status": "generator",
+    "reason": "rpg-provider"
+  },
+  {
+    "family": "d100-fantasy",
+    "familyTitle": "D100 Fantasy System Resource Document",
+    "variant": "reference",
+    "variantTitle": "D100 Fantasy System Resource Document",
+    "topology": "rpg",
+    "svg": null,
+    "rulesUrl": "d100-fantasy/index.html",
     "status": "generator",
     "reason": "rpg-provider"
   },
@@ -4426,9 +4514,9 @@
   },
   {
     "family": "srd-35",
-    "familyTitle": "System Reference Document 3.5",
+    "familyTitle": "3.5 System Reference Document",
     "variant": "reference",
-    "variantTitle": "System Reference Document 3.5",
+    "variantTitle": "3.5 System Reference Document",
     "topology": "rpg",
     "svg": null,
     "rulesUrl": "srd-35/index.html",

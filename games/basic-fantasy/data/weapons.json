@@ -1,0 +1,336 @@
+{
+  "licence": "CC BY-SA 4.0",
+  "attribution": "Basic Fantasy Role-Playing Game, 4th Edition, Release 142. Copyright © 2006-2025 Chris Gonnerman. Text distributed under the Creative Commons Attribution-ShareAlike 4.0 International License.",
+  "weapons": [
+    {
+      "name": "Hand Axe",
+      "price": "4 gp",
+      "size": "S",
+      "weight": "5",
+      "dmg": "1d6",
+      "category": "Axes",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Battle Axe",
+      "price": "7 gp",
+      "size": "M",
+      "weight": "7",
+      "dmg": "1d8",
+      "category": "Axes",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Great Axe",
+      "price": "14 gp",
+      "size": "L",
+      "weight": "15",
+      "dmg": "1d10",
+      "category": "Axes",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Shortbow",
+      "price": "25 gp",
+      "size": "M",
+      "weight": "2",
+      "dmg": "",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Shortbow Arrow",
+      "price": "1 sp",
+      "size": "",
+      "weight": "*",
+      "dmg": "1d6",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Silver† Shortbow Arrow",
+      "price": "2 gp",
+      "size": "",
+      "weight": "*",
+      "dmg": "1d6",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Longbow",
+      "price": "60 gp",
+      "size": "L",
+      "weight": "3",
+      "dmg": "",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Longbow Arrow",
+      "price": "2 sp",
+      "size": "",
+      "weight": "*",
+      "dmg": "1d8",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Silver† Longbow Arrow",
+      "price": "4 gp",
+      "size": "",
+      "weight": "*",
+      "dmg": "1d8",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Light Crossbow",
+      "price": "30 gp",
+      "size": "M",
+      "weight": "7",
+      "dmg": "",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Light Quarrel",
+      "price": "2 sp",
+      "size": "",
+      "weight": "*",
+      "dmg": "1d6",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Silver† Light Quarrel",
+      "price": "5 gp",
+      "size": "",
+      "weight": "*",
+      "dmg": "1d6",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Heavy Crossbow",
+      "price": "50 gp",
+      "size": "L",
+      "weight": "14",
+      "dmg": "",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Heavy Quarrel",
+      "price": "4 sp",
+      "size": "",
+      "weight": "*",
+      "dmg": "1d8",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Silver† Heavy Quarrel",
+      "price": "10 gp",
+      "size": "",
+      "weight": "*",
+      "dmg": "1d8",
+      "category": "Bows",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Dagger",
+      "price": "2 gp",
+      "size": "S",
+      "weight": "1",
+      "dmg": "1d4",
+      "category": "Daggers",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Silver† Dagger",
+      "price": "25 gp",
+      "size": "S",
+      "weight": "1",
+      "dmg": "1d4",
+      "category": "Daggers",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Shortsword",
+      "price": "6 gp",
+      "size": "S",
+      "weight": "3",
+      "dmg": "1d6",
+      "category": "Swords",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Longsword/Scimitar",
+      "price": "10 gp",
+      "size": "M",
+      "weight": "4",
+      "dmg": "1d8",
+      "category": "Swords",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Two-Handed Sword",
+      "price": "18 gp",
+      "size": "L",
+      "weight": "10",
+      "dmg": "1d10",
+      "category": "Swords",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Warhammer",
+      "price": "4 gp",
+      "size": "S",
+      "weight": "6",
+      "dmg": "1d6",
+      "category": "Hammers and Maces",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Mace",
+      "price": "6 gp",
+      "size": "M",
+      "weight": "10",
+      "dmg": "1d8",
+      "category": "Hammers and Maces",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Maul",
+      "price": "10 gp",
+      "size": "L",
+      "weight": "16",
+      "dmg": "1d10",
+      "category": "Hammers and Maces",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Club/Cudgel/Walking Staff",
+      "price": "2 sp",
+      "size": "M",
+      "weight": "1",
+      "dmg": "1d4",
+      "category": "Other Weapons",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Quarterstaff",
+      "price": "2 gp",
+      "size": "L",
+      "weight": "4",
+      "dmg": "1d6",
+      "category": "Other Weapons",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Pole Arm",
+      "price": "9 gp",
+      "size": "L",
+      "weight": "15",
+      "dmg": "1d10",
+      "category": "Other Weapons",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Sling",
+      "price": "1 gp",
+      "size": "S",
+      "weight": "*",
+      "dmg": "",
+      "category": "Other Weapons",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Bullet",
+      "price": "1 sp",
+      "size": "",
+      "weight": "*",
+      "dmg": "1d4",
+      "category": "Other Weapons",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Stone",
+      "price": "n/a",
+      "size": "",
+      "weight": "*",
+      "dmg": "1d3",
+      "category": "Other Weapons",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Spear",
+      "price": "5 gp",
+      "size": "M",
+      "weight": "5",
+      "dmg": "",
+      "category": "Other Weapons",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Thrown (one handed)",
+      "price": "",
+      "size": "",
+      "weight": "",
+      "dmg": "1d6",
+      "category": "Other Weapons",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Melee (one handed)",
+      "price": "",
+      "size": "",
+      "weight": "",
+      "dmg": "1d6",
+      "category": "Other Weapons",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    },
+    {
+      "name": "Melee (two handed)",
+      "price": "",
+      "size": "",
+      "weight": "",
+      "dmg": "1d8",
+      "category": "Other Weapons",
+      "page": "cost-of-weapons-and-equipment",
+      "anchor": "weapons"
+    }
+  ]
+}
