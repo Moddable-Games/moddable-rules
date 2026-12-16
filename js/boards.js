@@ -43,9 +43,9 @@ async function init() {
 function renderIntro() {
   const families = [...new Set(BOARDS.map(b => b.family))]
   const rendered = BOARDS.filter(b => b.status === 'rendered').length
-  const missing = BOARDS.filter(b => b.status === 'missing').length
+  const missing = BOARDS.filter(b => !b.svg).length
   document.getElementById('gallery-intro').textContent =
-    `${BOARDS.length} game entries across ${families.length} families. ${rendered} boards rendered, ${missing} pending.`
+    `${BOARDS.length} game entries across ${families.length} families. ${rendered} boards rendered, ${missing} without a diagram.`
 }
 
 function populateFilters() {
@@ -89,6 +89,9 @@ const REASON_LABELS = {
   'unsupported-topology': 'Topology not yet supported',
   'multi-board': 'Multi-board (not yet supported)',
   'component-game': 'Card/tile/dice game (engine#8)',
+  'rpg-provider': 'Roleplaying rules: no board',
+  'rpg-chargen': 'Character sheet pending',
+  'hex-generator': 'Map generated in play',
 }
 
 function render() {
@@ -96,8 +99,8 @@ function render() {
   const filtered = getFiltered()
   const stats = document.getElementById('gallery-stats')
   const rendered = filtered.filter(b => b.status === 'rendered').length
-  const missing = filtered.filter(b => b.status === 'missing').length
-  stats.textContent = `Showing ${filtered.length} of ${BOARDS.length} — ${rendered} rendered, ${missing} pending`
+  const missing = filtered.filter(b => !b.svg).length
+  stats.textContent = `Showing ${filtered.length} of ${BOARDS.length} — ${rendered} rendered, ${missing} without a diagram`
 
   if (filtered.length === 0) {
     container.innerHTML = '<div class="gallery-empty">No boards match your filters</div>'
@@ -120,7 +123,8 @@ const playLinkFor = (b) => (b.playable
   ? `<a href="${playHref(b)}" class="board-card-link" title="Play this variant" target="_blank" rel="noopener">Play</a>`
   : '')
 
-  const isMissing = b.status === 'missing'
+  // Anything without an SVG (pending renders, RPG reference entries, generated maps) gets a labelled card, never an empty image
+  const isMissing = b.status === 'missing' || !b.svg
 
     if (isMissing) {
       const reason = REASON_LABELS[b.reason] || b.reason || 'Pending'

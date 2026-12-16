@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync } from 
 import { resolve } from 'path';
 import matter from 'gray-matter';
 import { listComponentGames } from './component-games.mjs';
+import { resolveArrayKey } from './rpg-data.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const GAMES_DIR = resolve(ROOT, 'games');
@@ -297,7 +298,7 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
     const raw = JSON.parse(readFileSync(filePath, 'utf8'));
 
     if (cat.dataType === 'entity') {
-      const items = Array.isArray(raw) ? raw : [];
+      const items = resolveArrayKey(raw, cat.arrayKey);
       for (const item of items) {
         const name = item.name || item.index || '';
         if (!name) continue;
@@ -376,7 +377,7 @@ function resolveLinkPath(template, item) {
     const raw = resolveField(item, field);
     const val = raw != null ? String(raw) : '';
     switch (transform) {
-      case 'levelSlug': return `level-${val}`;
+      case 'levelSlug': return val === '0' ? 'cantrips' : `level-${val}`;  // spell level 0 is the Cantrips page
       case 'alphaGroup': {
         const letter = (val[0] || 'a').toLowerCase();
         const groups = ['a-c','d-f','g-i','j-l','m-o','p-r','s-u','v-z'];

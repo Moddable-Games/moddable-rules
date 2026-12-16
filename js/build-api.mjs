@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, copyFi
 import { resolve } from 'path';
 import matter from 'gray-matter';
 import { listComponentGames } from './component-games.mjs';
+import { resolveArrayKey } from './rpg-data.mjs';
 
 const ROOT = resolve(import.meta.dirname, '..');
 const GAMES_DIR = resolve(ROOT, 'games');
@@ -384,23 +385,6 @@ writeJson(resolve(API_DIR, 'oracles.json'), allOracles);
 trackEndpoint('/api/oracles.json', `All oracle tables (${Object.keys(allOracles).length} games)`, 'json');
 
 // --- Aggregate: entities.json ---
-// Resolves arrayKey paths like "tables[0].entries", "monsters", or falls back to top-level array
-function resolveArrayKey(data, arrayKey) {
-  if (!arrayKey) return Array.isArray(data) ? data : [];
-  let result = data;
-  const parts = arrayKey.match(/[^.\[\]]+|\[\d+\]/g) || [];
-  for (const part of parts) {
-    if (result == null) return [];
-    const indexMatch = part.match(/^\[(\d+)\]$/);
-    if (indexMatch) {
-      result = result[parseInt(indexMatch[1])];
-    } else {
-      result = result[part];
-    }
-  }
-  return Array.isArray(result) ? result : [];
-}
-
 const allEntities = {};
 for (const slug of allSlugs) {
   const manifestPath = resolve(GAMES_DIR, slug, 'rpg-manifest.json');
@@ -515,6 +499,23 @@ for (const game of Object.values(allEntities)) {
   }
 }
 catalogueStats.totalEntities = totalEntities;
+
+// --- Directory listings ---
+// A static host serves no listing for a folder, so every directory endpoint gets
+// an index.json naming the files under it (paths relative to the folder).
+function filesBelow(dir, prefix = '') {
+  return readdirSync(dir, { withFileTypes: true }).flatMap(entry => {
+    if (entry.name === 'index.json' && !prefix) return [];
+    const rel = prefix + entry.name;
+    return entry.isDirectory() ? filesBelow(resolve(dir, entry.name), rel + '/') : [rel];
+  }).sort();
+}
+for (const ep of index.endpoints) {
+  if (ep.type !== 'directory') continue;
+  const dir = resolve(DIST_DIR, ep.path.replace(/^\//, ''));
+  writeJson(resolve(dir, 'index.json'), { path: ep.path, files: filesBelow(dir) });
+  ep.listing = `${ep.path}index.json`;
+}
 
 // --- Discovery: index.json ---
 index.endpoints.sort((a, b) => a.path.localeCompare(b.path));

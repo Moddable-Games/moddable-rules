@@ -223,6 +223,10 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-16
+- Search index includes the entities of every RPG hub: it read only bare-array data files, so the records of thirteen hubs (wrapped with licence and attribution) were never searchable
+- API Explorer page deploys at /api/ (the homepage's API link returned raw JSON); every directory endpoint has an index.json file list, since a static host serves no folder listing
+- Board gallery shows a labelled card for entries without a diagram (RPG hubs, generated maps) instead of a broken image
+- D&D 5e cantrips link to the Cantrips page (they pointed at a level-0 page that does not exist)
 - D100 Fantasy System Resource Document hub: a CC BY 4.0 percentile SRD in full (characters, skills, equipment, three magic systems, combat, spot rules, loot, creatures) with skills, spells, weapons, armour, creatures and animals as data; its game's trademark appears only in the required attribution, enforced by the Product Identity check
 - OG images leave out a player count or length the source does not give, instead of printing "varies"
 - Basic Fantasy hub adds the Field Guide Omnibus (monsters, with their stat blocks as data) and the Equipment Emporium; the converter drops reviewers' comments and reads tracked edits as accepted

@@ -31,7 +31,7 @@
         : ep.type === 'markdown' ? 'type-badge--markdown'
         : 'type-badge--directory';
       tr.innerHTML = `
-        <td class="endpoint-path"><a href="${resolveEndpointHref(ep.path)}" target="_blank" rel="noopener">${ep.path}</a></td>
+        <td class="endpoint-path"><a href="${resolveEndpointHref(ep.listing || ep.path)}" target="_blank" rel="noopener">${ep.path}</a></td>
         <td><span class="type-badge ${badgeClass}">${ep.type}</span></td>
         <td class="endpoint-desc">${ep.description}</td>
       `;
