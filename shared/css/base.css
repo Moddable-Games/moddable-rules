@@ -116,6 +116,9 @@ li{text-wrap:pretty;orphans:3;widows:3;}
 .highlight p{text-wrap:pretty;}
 .clar-a{text-wrap:pretty;}
 p:last-child{margin-bottom:0;}
+/* Quoted examples (RPG worked examples, designer notes): set off by an accent rule, spaced like a paragraph */
+blockquote{margin:0 0 13px;padding:2px 0 2px 18px;border-left:2px solid var(--accent-trans);}
+blockquote:last-child{margin-bottom:0;}
 strong{color:var(--text-primary);font-weight:600;}
 
 /* Links */

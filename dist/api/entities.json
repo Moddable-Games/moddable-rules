@@ -94434,6 +94434,1244 @@
       }
     }
   },
+  "forged-in-the-dark": {
+    "label": "Forged in the Dark",
+    "categories": {
+      "actions": {
+        "label": "Actions",
+        "color": "#2c3e50",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "description"
+        ],
+        "tag": {
+          "field": "attribute"
+        },
+        "cardFields": {
+          "title": "name",
+          "meta": [
+            "{attribute}"
+          ],
+          "description": "description"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 12,
+        "items": [
+          {
+            "name": "Attune",
+            "attribute": "Resolve",
+            "description": "When you Attune, you open your mind to arcane power.",
+            "examples": "You might communicate with a ghost. You could try to perceive beyond sight in order to better understand your situation (but Surveying might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          },
+          {
+            "name": "Command",
+            "attribute": "Resolve",
+            "description": "When you Command, you compel swift obedience.",
+            "examples": "You might intimidate or threaten to get what you want. You might lead a gang in a group action. You could try to order people around to persuade them (but Consorting might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          },
+          {
+            "name": "Consort",
+            "attribute": "Resolve",
+            "description": "When you Consort, you socialize with friends and contacts.",
+            "examples": "You might gain access to resources, information, people, or places. You might make a good impression or win someone over with your charm and style. You might make new friends or connect with your heritage or background. You could try to manipulate your friends with social pressure (but Sway might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          },
+          {
+            "name": "Finesse",
+            "attribute": "Prowess",
+            "description": "When you Finesse, you employ dextrous manipulation or subtle misdirection.",
+            "examples": "You might pick someone’s pocket. You might handle the controls of a vehicle or direct a mount. You might formally duel an opponent with graceful fighting arts. You could try to employ those arts in a chaotic melee (but Skirmishing might be better). You could try to pick a lock (but Tinkering might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          },
+          {
+            "name": "Hunt",
+            "attribute": "Insight",
+            "description": "When you Hunt, you carefully track a target.",
+            "examples": "You might follow a target or discover their location. You might arrange an ambush. You might attack with precision shooting from a distance. You could try to bring your guns to bear in a melee (but Skirmishing might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          },
+          {
+            "name": "Prowl",
+            "attribute": "Prowess",
+            "description": "When you Prowl, you traverse skillfully and quietly.",
+            "examples": "You might sneak past a guard or hide in the shadows. You might run and leap across the rooftops. You might attack someone from hiding with a back-stab or blackjack. You could try to waylay a victim in the midst of battle (but Skirmishing might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          },
+          {
+            "name": "Skirmish",
+            "attribute": "Prowess",
+            "description": "When you Skirmish, you entangle a target in close combat so they can’t easily escape.",
+            "examples": "You might brawl or wrestle with them. You might hack and slash. You might seize or hold a position in battle. You could try to fight in a formal duel (but Finessing might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          },
+          {
+            "name": "Study",
+            "attribute": "Insight",
+            "description": "When you Study, you scrutinize details and interpret evidence.",
+            "examples": "You might gather information from documents, newspapers, and books. You might do research on an esoteric topic. You might closely analyze a person to detect lies or true feelings. You could try to examine events to understand a pressing situation (but Surveying might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          },
+          {
+            "name": "Survey",
+            "attribute": "Insight",
+            "description": "When you Survey, you observe the situation and anticipate outcomes.",
+            "examples": "You might spot telltale signs of trouble before it happens. You might uncover opportunities or weaknesses. You might detect a person’s motivations or intentions. You could try to spot a good ambush point (but Hunting might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          },
+          {
+            "name": "Sway",
+            "attribute": "Resolve",
+            "description": "When you Sway, you influence with guile, charm, or argument.",
+            "examples": "You might lie convincingly. You might persuade someone to do what you want. You might argue a compelling case that leaves no clear rebuttal. You could try to trick people into affection or obedience (but Consorting or Commanding might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          },
+          {
+            "name": "Tinker",
+            "attribute": "Insight",
+            "description": "When you Tinker, you fiddle with devices and mechanisms.",
+            "examples": "You might create a new gadget or alter an existing item. You might pick a lock or crack a safe. You might disable an alarm or trap. You might turn the clockwork devices around the city to your advantage. You could try to use your technical expertise to control a vehicle (but Finessing might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          },
+          {
+            "name": "Wreck",
+            "attribute": "Prowess",
+            "description": "When you Wreck, you unleash savage force.",
+            "examples": "You might smash down a door or wall with a sledgehammer, or use an explosive to do the same. You might employ chaos or sabotage to create a distraction or overcome an obstacle. You could try to overwhelm an enemy with sheer force in battle (but Skirmishing might be better).",
+            "page": "actions-attributes",
+            "anchor": "actions"
+          }
+        ]
+      },
+      "special-abilities": {
+        "label": "Special Abilities",
+        "color": "#8e44ad",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "text"
+        ],
+        "tag": {
+          "field": "kind"
+        },
+        "cardFields": {
+          "title": "name",
+          "meta": [],
+          "description": "text"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 58,
+        "items": [
+          {
+            "name": "Battleborn",
+            "text": "You may expend your **special armor** to reduce harm from an attack in combat or to **push yourself** during a fight.\n\n> When you use this ability, tick the special armor box on your playbook sheet. If you “reduce harm” that means the level of harm you’re facing right now is reduced by one. If you use this ability to push yourself, you get one of the benefits (+1d, +1 effect, act despite severe harm) but you don’t take 2 stress. Your special armor is restored at the beginning of downtime.",
+            "page": "character-playbook",
+            "anchor": "battleborn",
+            "kind": "character"
+          },
+          {
+            "name": "Bodyguard",
+            "text": "When you **protect** a teammate, take **+1d** to your resistance roll. When you gather info to anticipate possible threats in the current situation, you get **+1 effect**.\n\n> The protect teamwork maneuver lets you face a consequence for a teammate. If you choose to resist that consequence, this ability gives you +1d to your resistance roll. Also, when you read a situation to gather information about hidden dangers or potential attackers, you get +1 effect—which means more detailed information.",
+            "page": "character-playbook",
+            "anchor": "bodyguard",
+            "kind": "character"
+          },
+          {
+            "name": "Arcane fighter",
+            "text": "You may imbue your hands, melee weapons, or tools with spirit energy. You gain **potency** in combat vs. the supernatural.\n\n> When you imbue yourself with arcane energy, how do you do it? What does it look like when the energy manifests?",
+            "page": "character-playbook",
+            "anchor": "arcane-fighter",
+            "kind": "character"
+          },
+          {
+            "name": "Leader",
+            "text": "When you Command a **cohort** in combat, they continue to fight when they would otherwise **break** (they’re not taken out when they suffer level 3 harm). They gain **+1 effect** and **1 armor**.\n\n> This ability makes your cohorts more effective in battle and also allows them to resist harm by using armor. While you lead your cohorts, they won’t stop fighting until they take fatal harm (level 4) or you order them to cease. What do you do to inspire such bravery in battle?",
+            "page": "character-playbook",
+            "anchor": "leader",
+            "kind": "character"
+          },
+          {
+            "name": "Mule",
+            "text": "Your load limits are higher. Light: 5. Normal: 7. Heavy: 8.\n\n> This ability is great if you want to wear heavy armor and pack a heavy weapon without attracting lots of attention. Since your exact gear is determined on-the-fly during an operation, having more load also gives you more options to get creative with when dealing with problems during a score.",
+            "page": "character-playbook",
+            "anchor": "mule",
+            "kind": "character"
+          },
+          {
+            "name": "Not to be trifled with",
+            "text": "You can **push yourself** to do one of the following: *perform a feat of physical force that verges on the superhuman—engage a small gang on equal footing in close combat.*\n\n> When you push yourself to activate this ability, you still get one of the normal benefits of pushing yourself (+1d, +1 effect, etc.) in addition to the special ability.\n\n> If you perform a feat that verges on the superhuman, you might break a metal weapon with your bare hands, tackle a galloping horse, lift a huge weight, etc. If you engage a small gang on equal footing, you don’t suffer reduced effect due to scale against a small gang (up to six people).",
+            "page": "character-playbook",
+            "anchor": "not-to-be-trifled-with",
+            "kind": "character"
+          },
+          {
+            "name": "Savage",
+            "text": "When you unleash physical violence, it’s especially frightening. When you Command a frightened target, take **+1d**.\n\n> You instill fear in those around you when you get violent. How they react depends on the person. Some people will flee from you, some will be impressed, some will get violent in return. The GM judges the response of a given NPC.\n\n> In addition, when you Command someone who’s affected by fear (from this ability or otherwise), take +1d to your roll.",
+            "page": "character-playbook",
+            "anchor": "savage",
+            "kind": "character"
+          },
+          {
+            "name": "Vigorous",
+            "text": "You recover from harm faster. Permanently fill in one of your healing clock segments. Take **+1d** to healing treatment rolls.\n\n> Your healing clock becomes a 3-clock, and you get a bonus die when you recover.",
+            "page": "character-playbook",
+            "anchor": "vigorous",
+            "kind": "character"
+          },
+          {
+            "name": "Sharpshooter",
+            "text": "You can **push yourself** to do one of the following: *make a ranged attack at extreme distance beyond what’s normal for the weapon—unleash a barrage of rapid fire to suppress the enemy.*\n\n> When you push yourself to activate this ability, you still get one of the normal benefits of pushing yourself (+1d, +1 effect, etc.) in addition to the special ability.\n\n> The first use of this ability allows you to attempt long-range sniper shots that would otherwise be impossible with typical rudimentary firearms. The second use allows you to keep up a steady rate of fire in a battle (enough to “suppress” a small gang up to six people), rather than stopping for a slow reload or discarding a gun after each shot. When an enemy is suppressed, they’re reluctant to maneuver or attack (usually calling for a fortune roll to see if they can manage it).",
+            "page": "character-playbook",
+            "anchor": "sharpshooter",
+            "kind": "character"
+          },
+          {
+            "name": "Focused",
+            "text": "You may expend your **special armor** to resist a consequence of surprise or mental harm (fear, confusion, losing track of someone) or to **push yourself** for ranged combat or tracking.\n\n> When you use this ability, tick the special armor box on your playbook sheet. If you “resist a consequence” of the appropriate type, you avoid it completely. If you use this ability to push yourself, you get one of the benefits (+1d, +1 effect, act despite severe harm) but you don’t take 2 stress. Your special armor is restored at the beginning of downtime.",
+            "page": "character-playbook",
+            "anchor": "focused",
+            "kind": "character"
+          },
+          {
+            "name": "Scout",
+            "text": "When you gather information to discover the location of a target, you get **+1 effect**. When you hide in a prepared position or use camouflage you get **+1d** to rolls to avoid detection.\n\n> A “target” can be a person, a destination, a good ambush spot, an item, etc.",
+            "page": "character-playbook",
+            "anchor": "scout",
+            "kind": "character"
+          },
+          {
+            "name": "Tough as nails",
+            "text": "Penalties from harm are one level less severe (though level 4 harm is still fatal).\n\n> With this ability, level 3 harm doesn’t incapacitate you; instead you take -1d to your rolls (as if it were level 2 harm). Level 2 harm affects you as if it were level 1 (less effect). Level 1 harm has no effect on you (but you still write it on your sheet, and must recover to heal it). Record the harm at its original level—for healing purposes, the original harm level applies.",
+            "page": "character-playbook",
+            "anchor": "tough-as-nails",
+            "kind": "character"
+          },
+          {
+            "name": "Vengeful",
+            "text": "You gain an additional **xp trigger**: *You got payback against someone who harmed you or someone you care about.* If your crew helped you get payback, also mark crew xp.",
+            "page": "character-playbook",
+            "anchor": "vengeful",
+            "kind": "character"
+          },
+          {
+            "name": "Alchemist",
+            "text": "When you **invent** or **craft** a creation with *alchemical* features, you get **+1 result level** to your roll (a 1-3 becomes a 4/5, etc.). You begin with one special formula already known.\n\n> Follow the Inventing procedure with the GM to define your first special alchemical formula.",
+            "page": "character-playbook",
+            "anchor": "alchemist",
+            "kind": "character"
+          },
+          {
+            "name": "Analyst",
+            "text": "During downtime, you get **two ticks** to distribute among any long term project clocks that involve investigation or learning a new formula or design plan.",
+            "page": "character-playbook",
+            "anchor": "analyst",
+            "kind": "character"
+          },
+          {
+            "name": "Artificer",
+            "text": "When you **invent** or **craft** a creation with *spark-craft* features, you get **+1 result level** to your roll (a 1-3 becomes a 4/5, etc.). You begin with one special design already known.\n\n> Follow the Inventing procedure with the GM to define your first spark-craft design.",
+            "page": "character-playbook",
+            "anchor": "artificer",
+            "kind": "character"
+          },
+          {
+            "name": "Fortitude",
+            "text": "You may expend your **special armor** to resist a consequence of fatigue, weakness, or chemical effects, or to **push yourself** when working with technical skill or handling alchemicals.\n\n> When you use this ability, tick the special armor box on your playbook sheet. If you “resist a consequence” of the appropriate type, you avoid it completely. If you use this ability to push yourself, you get one of the benefits (+1d, +1 effect, act despite severe harm) but you don’t take 2 stress. Your special armor is restored at the beginning of downtime.",
+            "page": "character-playbook",
+            "anchor": "fortitude",
+            "kind": "character"
+          },
+          {
+            "name": "Supernatural Ward",
+            "text": "When you Wreck an area with arcane substances, ruining it for any other use, it becomes anathema or enticing to the supernatural (your choice).\n\n> If you make an area anathema to the supernatural, they will do everything they can to avoid it, and will suffer torment if forced inside the area. If you make an area enticing to spirits, they will seek it out and linger in the area, and will suffer torment if forced to leave. This effect lasts for several days over an area the size of a small room. Particularly powerful or prepared entities may roll their quality or arcane magnitude to see how well they’re able to resist the effect.",
+            "page": "character-playbook",
+            "anchor": "supernatural-ward",
+            "kind": "character"
+          },
+          {
+            "name": "Saboteur",
+            "text": "When you Wreck, your work is much quieter than it should be and the damage is very well-hidden from casual inspection.\n\n> You can drill holes in things, melt stuff with acid, even use a muffled explosive, and it will all be very quiet and extremely hard to notice.",
+            "page": "character-playbook",
+            "anchor": "saboteur",
+            "kind": "character"
+          },
+          {
+            "name": "Infiltrator",
+            "text": "You are not affected by **quality** or **Tier** when you bypass security measures.\n\n> This ability lets you contend with higher-Tier enemies on equal footing. When you’re cracking a safe, picking a lock, or sneaking past elite guards, your effect level is never reduced due to superior Tier or quality level of your opposition.\n\n> Are you a renowned safe cracker? Do people tell stories of how you slipped under the noses of two Chief Inspectors, or are your exceptional talents yet to be discovered?",
+            "page": "character-playbook",
+            "anchor": "infiltrator",
+            "kind": "character"
+          },
+          {
+            "name": "Ambush",
+            "text": "When you attack from hiding or spring a trap, you get **+1d** to your roll.\n\n> This ability benefits from preparation— so don’t forget you can do that in a flashback.",
+            "page": "character-playbook",
+            "anchor": "ambush",
+            "kind": "character"
+          },
+          {
+            "name": "Daredevil",
+            "text": "When you roll a **desperate** action, you get **+1d** to your roll if you also take **-1d** to any resistance rolls against consequences from your action.\n\n> This special ability is a bit of a gamble. The bonus die helps you, but if you suffer consequences, they’ll probably be more costly to resist. But hey, you’re a daredevil, so no big deal, right?",
+            "page": "character-playbook",
+            "anchor": "daredevil",
+            "kind": "character"
+          },
+          {
+            "name": "The Devil’s Footsteps",
+            "text": "You can **push yourself** to do one of the following: *perform a feat of athletics that verges on the superhuman—maneuver to confuse your enemies so they mistakenly attack each other.*\n\n> When you push yourself to activate this ability, you still get one of the normal benefits of pushing yourself (+1d, +1 effect, etc.) if you’re making a roll, in addition to the special ability.\n\n> If you perform an athletic feat (running, tumbling, balance, climbing, etc.) that verges on the superhuman, you might climb a sheer surface that lacks good hand-holds, tumble safely out of a three-story fall, leap a shocking distance, etc.\n\n> If you maneuver to confuse your enemies, they attack each other for a moment before they realize their mistake. The GM might make a fortune roll to see how badly they harm or interfere with each other.",
+            "page": "character-playbook",
+            "anchor": "the-devils-footsteps",
+            "kind": "character"
+          },
+          {
+            "name": "Expertise",
+            "text": "Choose one of your action ratings. When you lead a group action using that action, you can suffer only 1 stress at most, regardless of the number of failed rolls.\n\n> This special ability is good for covering for your team. If they’re all terrible at your favored action, you don’t have to worry about suffering a lot of stress when you lead their group action.",
+            "page": "character-playbook",
+            "anchor": "expertise",
+            "kind": "character"
+          },
+          {
+            "name": "Reflexes",
+            "text": "When there’s a question about who acts first, the answer is you.\n\n> This ability gives you the initiative in most situations. Some specially trained NPCs might also have reflexes, but otherwise, you’re always the first to act, and can interrupt anyone else who tries to beat you to the punch. This ability usually doesn’t negate the need to make an action roll that you would otherwise have to make, but it may improve your position or effect.",
+            "page": "character-playbook",
+            "anchor": "reflexes",
+            "kind": "character"
+          },
+          {
+            "name": "Shadow",
+            "text": "You may expend your **special armor** to resist a consequence from detection or security measures, or to **push yourself** for a feat of athletics or stealth.\n\n> When you use this ability, tick the special armor box on your playbook sheet. If you “resist a consequence” of the appropriate type, you avoid it completely. If you use this ability to push yourself, you get one of the benefits (+1d, +1 effect, act despite severe harm) but you don’t take 2 stress. Your special armor is restored at the beginning of downtime.",
+            "page": "character-playbook",
+            "anchor": "shadow",
+            "kind": "character"
+          },
+          {
+            "name": "Rook’s gambit",
+            "text": "Take **2 stress** to roll your best action rating while performing a different action. Say how you adapt your skill to this use.\n\n> This is the “jack-of-all-trades” ability. If you want to attempt lots of different sorts of actions and still have a good dice pool to roll, this is the special ability for you.",
+            "page": "character-playbook",
+            "anchor": "rooks-gambit",
+            "kind": "character"
+          },
+          {
+            "name": "Like looking into a mirror",
+            "text": "You can always tell when someone is lying to you.\n\n> This ability works in all situations without restriction. It is very powerful, but also a bit of a curse. You see though every lie, even the kind ones.",
+            "page": "character-playbook",
+            "anchor": "like-looking-into-a-mirror",
+            "kind": "character"
+          },
+          {
+            "name": "A little something on the side",
+            "text": "At the end of each downtime phase, you earn **+2 stash**.\n\n> Since this money comes at the end of downtime, after all downtime actions are resolved, you can’t remove it from your stash and spend it on extra activities until your next downtime phase.",
+            "page": "character-playbook",
+            "anchor": "a-little-something-on-the-side",
+            "kind": "character"
+          },
+          {
+            "name": "Mesmerism",
+            "text": "When you Sway someone, you may cause them to forget that it’s happened until they next interact with you.\n\n> The victim’s memory “glosses over” the missing time, so it’s not suspicious that they’ve forgotten something. When you next interact with the victim, they remember everything clearly, including the strange effect of this ability.",
+            "page": "character-playbook",
+            "anchor": "mesmerism",
+            "kind": "character"
+          },
+          {
+            "name": "Subterfuge",
+            "text": "You may expend your **special armor** to resist a consequence from suspicion or persuasion, or to **push yourself** for subterfuge.\n\n> When you use this ability, tick the special armor box on your playbook sheet. If you “resist a consequence” of the appropriate type, you avoid it completely. If you use this ability to push yourself, you get one of the benefits (+1d, +1 effect, act despite severe harm) but you don’t take 2 stress. Your special armor is restored at the beginning of downtime.",
+            "page": "character-playbook",
+            "anchor": "subterfuge",
+            "kind": "character"
+          },
+          {
+            "name": "Trust in me",
+            "text": "You get **+1d** vs. a target with whom you have an intimate relationship.\n\n> This ability isn’t just for social interactions. Any action can get the bonus. “Intimate” is for you and the group to define, it need not exclusively mean romantic intimacy.",
+            "page": "character-playbook",
+            "anchor": "trust-in-me",
+            "kind": "character"
+          },
+          {
+            "name": "Foresight",
+            "text": "Two times per score you can **assist** a teammate without paying stress. Describe how you prepared for this.\n\n> You can narrate an event in the past that helps your teammate now, or you might explain how you expected this situation and planned a helpful contingency that you reveal now.",
+            "page": "character-playbook",
+            "anchor": "foresight",
+            "kind": "character"
+          },
+          {
+            "name": "Calculating",
+            "text": "Due to your careful planning, during downtime, you may give yourself or another crew member **+1 downtime activity**.\n\n> If you forget to use this ability during downtime, you can still activate it during the score and flashback to the previous downtime when the extra activity happened.",
+            "page": "character-playbook",
+            "anchor": "calculating",
+            "kind": "character"
+          },
+          {
+            "name": "Connected",
+            "text": "During downtime, you get **+1 result level** when you **acquire an asset** or **reduce heat**.\n\n> Your array of underworld connections can be leveraged to loan assets, pressure a vendor to give you a better deal, intimidate witnesses, etc.",
+            "page": "character-playbook",
+            "anchor": "connected",
+            "kind": "character"
+          },
+          {
+            "name": "Mastermind",
+            "text": "You may expend your **special armor** to **protect** a teammate, or to **push yourself** when you gather information or work on a long-term project.\n\n> When you use this ability, tick the special armor box on your playbook sheet. If you protect a teammate, this ability negates or reduces the severity of a consequence or harm that your teammate is facing. You don’t have to be present to use this ability—say how you prepared for this situation in the past. If you use this ability to push yourself, you get one of the benefits (+1d, +1 effect, act despite severe harm) but you don’t take 2 stress. Your special armor is restored at the beginning of downtime.",
+            "page": "character-playbook",
+            "anchor": "mastermind",
+            "kind": "character"
+          },
+          {
+            "name": "Weaving the web",
+            "text": "You gain **+1d** to Consort when you gather information on a target for a score. You get **+1d** to the **engagement roll** for that operation.\n\n> Your network of underworld connections can always be leveraged to gain insight for a job—even when your contacts aren’t aware that they’re helping you.",
+            "page": "character-playbook",
+            "anchor": "weaving-the-web",
+            "kind": "character"
+          },
+          {
+            "name": "Arcane mind",
+            "text": "You’re always aware of supernatural entities in your presence. Take **+1d** whenever you **gather information** about the supernatural by any means.",
+            "page": "character-playbook",
+            "anchor": "arcane-mind",
+            "kind": "character"
+          },
+          {
+            "name": "Iron Will",
+            "text": "You are immune to the terror that some supernatural entities inflict on sight. When you make a **resistance roll** with Resolve, take **+1d**.\n\n> With this ability, you do not freeze up or flee when confronted by any kind of supernatural entity or strange occult event.",
+            "page": "character-playbook",
+            "anchor": "iron-will",
+            "kind": "character"
+          },
+          {
+            "name": "Ritual",
+            "text": "You know the arcane methods to perform ritual sorcery. You can Study an occult ritual (or create a new one) to summon a supernatural effect or being. You begin with one ritual already learned.\n\n> Without this special ability, the study and practice of rituals leaves you utterly vulnerable to the powers you supplicate. Such endeavors are not recommended.",
+            "page": "character-playbook",
+            "anchor": "ritual",
+            "kind": "character"
+          },
+          {
+            "name": "Strange methods",
+            "text": "When you **invent** or **craft** a creation with *arcane* features, get **+1 result level** to your roll (a 1-3 becomes a 4/5, etc.). You begin with one arcane design already known.\n\n> Follow the Inventing procedure with the GM to define your first arcane design.",
+            "page": "character-playbook",
+            "anchor": "strange-methods",
+            "kind": "character"
+          },
+          {
+            "name": "Warded",
+            "text": "You may expend your **special armor** to resist a supernatural consequence, or to **push yourself** when you contend with or employ arcane forces.\n\n> When you use this ability, tick the special armor box on your playbook sheet. If you resist a consequence, this ability negates or reduces its severity. If you use this ability to push yourself, you get one of the benefits (+1d, +1 effect, act despite severe harm) but you don’t take 2 stress. Your special armor is restored at the beginning of downtime.",
+            "page": "character-playbook",
+            "anchor": "warded",
+            "kind": "character"
+          },
+          {
+            "name": "Deadly",
+            "text": "Each PC may add +1 action rating to Hunt, Prowl, or Skirmish (up to a max rating of 3).\n\n> Each player may choose the action they prefer (you don’t all have to choose the same one). If you take this ability during initial character and crew creation, it supersedes the normal starting limit for action ratings.",
+            "page": "crew-playbook",
+            "anchor": "deadly",
+            "kind": "crew"
+          },
+          {
+            "name": "Death veil",
+            "text": "Due to hard-won experience or occult ritual, you don’t take extra heat when killing is involved on a score.",
+            "page": "crew-playbook",
+            "anchor": "death-veil",
+            "kind": "crew"
+          },
+          {
+            "name": "No traces",
+            "text": "When you keep an operation quiet or make it look like an accident, you get half the rep value of the target (round up) instead of zero. When you end downtime with zero heat, take **+1** rep.\n\n> There are many clients who value quiet operations. This ability rewards you for keeping a low-profile.",
+            "page": "crew-playbook",
+            "anchor": "no-traces",
+            "kind": "crew"
+          },
+          {
+            "name": "Patron",
+            "text": "When you advance your **Tier**, it costs half the coin it normally would.\n\n> Who is your patron? Why do they help you?",
+            "page": "crew-playbook",
+            "anchor": "patron",
+            "kind": "crew"
+          },
+          {
+            "name": "Predators",
+            "text": "When you use a stealth or deception plan to commit murder, take **+1d** to the **engagement roll**.\n\n> This ability applies when the goal is murder. It doesn’t apply to other stealth or deception operations you attempt that happen to involve killing.",
+            "page": "crew-playbook",
+            "anchor": "predators",
+            "kind": "crew"
+          },
+          {
+            "name": "Fiends",
+            "text": "Fear is as good as respect. You may count each wanted level as if it were **turf**.\n\n> The maximum wanted level is 4. Regardless of how much turf you hold (from this ability or otherwise) the minimum rep cost to advance your Tier is always 6._",
+            "page": "crew-playbook",
+            "anchor": "fiends",
+            "kind": "crew"
+          },
+          {
+            "name": "Forged in the fire",
+            "text": "Each PC has been toughened by cruel experience. You get **+1d** to **resistance** rolls.\n\n> This ability applies to PCs in the crew. It doesn’t confer any special toughness to your cohorts.",
+            "page": "crew-playbook",
+            "anchor": "forged-in-the-fire",
+            "kind": "crew"
+          },
+          {
+            "name": "War dogs",
+            "text": "When you’re at war (-3 faction status), your crew does not suffer -1 hold and PCs still get two downtime activities, instead of just one.",
+            "page": "crew-playbook",
+            "anchor": "war-dogs",
+            "kind": "crew"
+          },
+          {
+            "name": "Anointed",
+            "text": "You gain **+1d** to **resistance** rolls against supernatural threats. You get **+1d** to healing rolls when you have supernatural harm.",
+            "page": "crew-playbook",
+            "anchor": "anointed",
+            "kind": "crew"
+          },
+          {
+            "name": "Accord",
+            "text": "Sometimes friends are as good as territory. You may treat up to three **+3 faction** statuses **you hold as if they are** turf\\*\\*.\n\n> If your status changes, you lose the turf until it becomes +3 again. Regardless of how much turf you hold (from this ability or otherwise) the minimum rep cost to advance your Tier is always 6.",
+            "page": "crew-playbook",
+            "anchor": "accord",
+            "kind": "crew"
+          },
+          {
+            "name": "High society",
+            "text": "It’s all about who you know. Take **-1** heat during downtime and **+1d** to **gather information** about the city’s elite.",
+            "page": "crew-playbook",
+            "anchor": "high-society",
+            "kind": "crew"
+          },
+          {
+            "name": "Pack rats",
+            "text": "Your lair is a jumble of stolen items. When you roll to **acquire an asset**, take **+1d**.\n\n> This ability might mean that you actually have the item you need in your pile of stuff, or it could mean you have extra odds and ends to barter with.",
+            "page": "crew-playbook",
+            "anchor": "pack-rats",
+            "kind": "crew"
+          },
+          {
+            "name": "Second story",
+            "text": "When you execute a clandestine infiltration, you get **+1d** to the **engagement roll**.",
+            "page": "crew-playbook",
+            "anchor": "second-story",
+            "kind": "crew"
+          },
+          {
+            "name": "Synchronized",
+            "text": "When you perform a **group action**, you may count multiple 6s from different rolls as a critical success.\n\n> For example, Lyric leads a group action to Attune to the ghost field to overcome a magical ward on the arcane locked door. Emily, Lyric’s player, rolls and gets a 6, and so does Matt! Because the crew has Synchronized, their two separate 6s count as a critical success on the roll.",
+            "page": "crew-playbook",
+            "anchor": "synchronized",
+            "kind": "crew"
+          },
+          {
+            "name": "All hands",
+            "text": "During **downtime**, one of your **cohorts** may perform a downtime activity for the crew to **acquire an asset**, **reduce** heat, or work on a **long-term project**.",
+            "page": "crew-playbook",
+            "anchor": "all-hands",
+            "kind": "crew"
+          },
+          {
+            "name": "Just passing through",
+            "text": "During **downtime**, take **-1** heat. When your heat is 4 or less, you get **+1d** to deceive people when you pass yourselves off as ordinary citizens.",
+            "page": "crew-playbook",
+            "anchor": "just-passing-through",
+            "kind": "crew"
+          }
+        ]
+      },
+      "crew-upgrades": {
+        "label": "Crew Upgrades",
+        "color": "#16a085",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "text"
+        ],
+        "tag": {
+          "field": "kind"
+        },
+        "cardFields": {
+          "title": "name",
+          "meta": [],
+          "description": "text"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 18,
+        "items": [
+          {
+            "name": "Boat house",
+            "text": "You have a boat, a dock on a waterway, and a small shack to store boating supplies. A second upgrade improves the boat with armor and more cargo capacity.",
+            "page": "crew",
+            "anchor": "crew-upgrade-examples",
+            "kind": "general"
+          },
+          {
+            "name": "Carriage House",
+            "text": "You have a carriage, and draft animals to pull it, and a stable. A second upgrade improves the carriage with armor and larger, swifter steeds.",
+            "page": "crew",
+            "anchor": "crew-upgrade-examples",
+            "kind": "general"
+          },
+          {
+            "name": "Cohort",
+            "text": "A cohort is a gang or a single expert NPC who works for your crew. For all the details on cohorts, see below.",
+            "page": "crew",
+            "anchor": "crew-upgrade-examples",
+            "kind": "general"
+          },
+          {
+            "name": "Hidden Lair",
+            "text": "Your lair has a secret location and is disguised to hide it from view. If your lair is discovered, use two downtime activities and pay coin equal to your Tier to relocate it and hide it once again.",
+            "page": "crew",
+            "anchor": "crew-upgrade-examples",
+            "kind": "general"
+          },
+          {
+            "name": "Mastery",
+            "text": "Your crew has access to master level training. You may advance your PCs’ action ratings to 4 (until you unlock this upgrade, PC action ratings are capped at 3). This costs four upgrade boxes to unlock.",
+            "page": "crew",
+            "anchor": "crew-upgrade-examples",
+            "kind": "general"
+          },
+          {
+            "name": "Quality",
+            "text": "Each upgrade improves the **quality rating** of all the PCs’ items of that type, beyond the quality established by the crew’s Tier and fine items. You can improve the quality of **Documents, Gear** (covers Burglary Gear and Climbing Gear), **Arcane Implements**, **Subterfuge Supplies, Tools** (covers Demolitions Tools and Tinkering Tools), and **Weapons**. *So, if you are Tier 0, with fine lockpicks (+1) and the Quality upgrade for gear (+1), you could contend equally with a Tier II quality lock.*",
+            "page": "crew",
+            "anchor": "crew-upgrade-examples",
+            "kind": "general"
+          },
+          {
+            "name": "Quarters",
+            "text": "Your lair includes living quarters for the crew. Without this upgrade, each PC sleeps elsewhere, and is vulnerable when they do so.",
+            "page": "crew",
+            "anchor": "crew-upgrade-examples",
+            "kind": "general"
+          },
+          {
+            "name": "Secure Lair",
+            "text": "Your lair has locks, alarms, and traps to thwart intruders. A second upgrade improves the defenses to include arcane measures that work against spirits. *You might roll your crew’s Tier if these measures are ever put to the test, to see how well they thwart an intruder.*",
+            "page": "crew",
+            "anchor": "crew-upgrade-examples",
+            "kind": "general"
+          },
+          {
+            "name": "Training",
+            "text": "If you have a Training upgrade, you earn 2 xp (instead of 1) when you train a given xp track during downtime (Insight, Prowess, Resolve, or Playbook xp). This upgrade essentially helps you advance more quickly. See Advancement. *If you have Insight Training, when you train Insight during downtime, you mark 2 xp on the Insight track (instead of just 1). If you have Playbook Training, you mark 2 xp on your playbook xp track when you train.*",
+            "page": "crew",
+            "anchor": "crew-upgrade-examples",
+            "kind": "general"
+          },
+          {
+            "name": "Vault",
+            "text": "Your lair has a secure vault, increasing your storage capacity for coin to 8. A second upgrade increases your capacity to 16. A separate part of your vault can be used as a holding cell.",
+            "page": "crew",
+            "anchor": "crew-upgrade-examples",
+            "kind": "general"
+          },
+          {
+            "name": "Workshop",
+            "text": "Your lair has a workshop appointed with tools for tinkering and alchemy, as well as a small library of books, documents, and maps. You may accomplish long-term projects with these assets without leaving your lair.",
+            "page": "crew",
+            "anchor": "crew-upgrade-examples",
+            "kind": "general"
+          },
+          {
+            "name": "Rigging",
+            "text": "You get 2 free load in two of the equipment categories (weapons, implements, supplies, gear, documents, and tools).",
+            "page": "crew-playbook",
+            "anchor": "crew-upgrades",
+            "kind": "crew type"
+          },
+          {
+            "name": "Prison Contacts",
+            "text": "Your Tier is effectively +1 higher in prison. *This counts for any Tier-related element in prison, including the incarceration roll.*",
+            "page": "crew-playbook",
+            "anchor": "crew-upgrades",
+            "kind": "crew type"
+          },
+          {
+            "name": "Elite Cohorts (specify type)",
+            "text": "All of your cohorts with the specified type get **+1d** to quality rolls for related actions.",
+            "page": "crew-playbook",
+            "anchor": "crew-upgrades",
+            "kind": "crew type"
+          },
+          {
+            "name": "Hardened",
+            "text": "Each PC gets **+1** trauma **box**. This costs three upgrades to unlock, not just one. *This may bring a PC with 4* trauma *back into play if you wish.*",
+            "page": "crew-playbook",
+            "anchor": "crew-upgrades",
+            "kind": "crew type"
+          },
+          {
+            "name": "Composed",
+            "text": "Each PC gets **+1 stress box**. This costs three upgrades to unlock, not just one.",
+            "page": "crew-playbook",
+            "anchor": "crew-upgrades",
+            "kind": "crew type"
+          },
+          {
+            "name": "Underground Maps and Passkeys",
+            "text": "You have easy passage through the underground canals, tunnels, and basements of the city.",
+            "page": "crew-playbook",
+            "anchor": "crew-upgrades",
+            "kind": "crew type"
+          },
+          {
+            "name": "Camouflage",
+            "text": "Your vehicles are perfectly concealed when at rest. They blend in as part of the environment, or as an uninteresting civilian vehicle (your choice).",
+            "page": "crew-playbook",
+            "anchor": "crew-upgrades",
+            "kind": "crew type"
+          }
+        ]
+      },
+      "claims": {
+        "label": "Claims",
+        "color": "#d35400",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "text"
+        ],
+        "tag": {
+          "field": "kind"
+        },
+        "cardFields": {
+          "title": "name",
+          "meta": [],
+          "description": "text"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 35,
+        "items": [
+          {
+            "name": "Turf",
+            "text": "You require one less Rep to advance in tier (max 6).",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "City Records",
+            "text": "You get **+1d** to the **engagement roll** for **stealth** plans. *You can use blueprints and other documents to determine a good approach for infiltrations.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Cover Identities",
+            "text": "You get **+1d** to the **engagement roll** for **deception** and **social** plans. *False identities help confuse the opposition.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Cover Operation",
+            "text": "You get **-2** heat per score. *The cover of a legitimate operation helps deflect some of the heat from law enforcement.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Envoy",
+            "text": "You get **+2** coin in **payoff** for scores that involve high-class clients. *This well-connected liaison will help arrange for a better payoff from rich clients.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Fixer",
+            "text": "You get **+2** coin in **payoff** for scores that involve lower-class clients. *This well-respected agent will help arrange for a better payoff from poorer clients.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Infirmary",
+            "text": "You get **+1d** to healing treatment rolls. *The infirmary also has beds for long-term convalescence.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Informants",
+            "text": "You get **+1d** to gather information for a score. *Your eyes and ears on the streets are always on the lookout for new targets.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Protection Racket",
+            "text": "Any time during downtime, roll dice equal to your Tier. You earn coin equal to the highest result, minus your heat. *Some of the locals are terrified of you and will gladly pay for “protection.”*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Training Rooms",
+            "text": "Your cohorts of a specific type get **+1 scale**. *Extra training enables them to fight like a larger gang.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Vice Den",
+            "text": "Any time during downtime, roll dice equal to your Tier. You earn coin equal to the highest result, minus your heat.",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Victim Trophies",
+            "text": "You get **+1 rep** per score. *Word of your grisly “collection” gets around, and your boldness boosts your rep in the underworld.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Fighting Pits",
+            "text": "During downtime, roll dice equal to your Tier. You earn coin equal to the highest result, minus your heat. *The locals love to gamble away their hard-won coin on the blood-sports you host.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Street Fence",
+            "text": "You get **+2** coin in your payoff for scores that involve lower-class targets. *An expert can find the treasure amid the trash you loot from your poorer victims.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Terrorized Citizens",
+            "text": "You get **+2** coin in your payoff for scores that involve battle or extortion. *The frightened locals offer you tribute whenever you lash out. They don’t want to be next.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Warehouses",
+            "text": "You get **+1d** to **acquire asset** rolls. *You have space to hold all the various spoils you end up with after your battles. It can be useful on its own or for barter when you need it.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Ancient Altar",
+            "text": "You get **+1d** to the **engagement roll** for **occult** plans. *Its blessing is with you.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Ancient Tower",
+            "text": "You get **+1d** to Consort with arcane entities on-site.",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Offertory",
+            "text": "You get **+2** coin in your payoff for scores that involve occult operations. *The frightened locals offer you tribute when you perform your dark practices. They don’t want to be next.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Local Graft",
+            "text": "You get **+2** coin in **payoff** for scores that involve a show of force or socializing. *A few city officials share bribe money with those who show that they’re players on the scene.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Lookouts",
+            "text": "You get **+1d** to Hunt or Survey on your turf.",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Luxury Venue",
+            "text": "**+1d** to Consort and Sway rolls on-site. *Silks, paintings, and crystal impress the clientele.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Surplus Cache",
+            "text": "You get **+2** coin in **payoff** for scores that involve product sale or supply. *You have an abundance of product, which pads your pockets every now and then.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Covert Drop",
+            "text": "You get **+2** coin in **payoff** for scores that involve espionage or sabotage. *The perfect hidden exchange point is worth the extra coin to discerning clientele.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Interrogation Chamber",
+            "text": "You get **+1d** to Command and Sway on-site. *Grisly business, but effective.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Loyal Fence",
+            "text": "You get **+2** coin in **payoff** for scores that involve burglary or robbery. *It requires a skilled eye and good contacts to move stolen goods.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Secret Pathways",
+            "text": "You get **+1d** to the **engagement roll** for **stealth** plans. *You might have access to long-forgotten underground canals, rooftop walkways, or some other route of your choosing.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Tavern",
+            "text": "You get **+1d** to Consort and Sway rolls on-site. *Some booze and friendly conversation can go a long way.*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Side Business",
+            "text": "Any time during downtime, roll dice equal to your Tier. You earn coin equal to the highest result, minus your heat. *What kind of legitimate business is this? How do you get paid in secret?*",
+            "page": "crew-playbook",
+            "anchor": "make-a-claim-map-for-the-crew-sample-claims-include",
+            "kind": "crew"
+          },
+          {
+            "name": "Allied claim",
+            "text": "One of your allies on the inside arranges for their faction to grant you a boon. Take a claim for your crew from a different crew type. You can’t take turf with this claim.",
+            "page": "heat",
+            "anchor": "allied-claim",
+            "kind": "prison"
+          },
+          {
+            "name": "Cell block control",
+            "text": "Your crew has a cell block under their total control—guards and all. You never take trauma from incarceration.",
+            "page": "heat",
+            "anchor": "cell-block-control",
+            "kind": "prison"
+          },
+          {
+            "name": "Guard payoff",
+            "text": "You claim several prison guards on your payroll. Take +1d to your Tier roll when a member of your crew is incarcerated.",
+            "page": "heat",
+            "anchor": "guard-payoff",
+            "kind": "prison"
+          },
+          {
+            "name": "Hardcase",
+            "text": "Your reputation as a tough inmate bolsters your crew’s image. When your crew advances Tier, it costs 2 fewer coins than it normally would.",
+            "page": "heat",
+            "anchor": "hardcase",
+            "kind": "prison"
+          },
+          {
+            "name": "Parole influence",
+            "text": "Political pressures of various sorts can be applied to the magistrates and warden who oversee sentences for crimes. With this claim, you’re always able to arrange for a shorter prison stay—as if your wanted level was 1 lower. So, if your wanted level was 3 when you went in, you’d spend only several months behind bars (equivalent to level 2) instead of a full year.",
+            "page": "heat",
+            "anchor": "parole-influence",
+            "kind": "prison"
+          },
+          {
+            "name": "Smuggling",
+            "text": "You arrange smuggling channels inside. You have **+2 load** while incarcerated, (starting from zero as a prisoner). If you take this claim twice, you’ll have 4 load while you’re serving time. Also, you may choose to carry coin in place of load for purposes of bribes or acquiring assets while in prison. You may reset the items in your prison loadout whenever your crew has downtime.",
+            "page": "heat",
+            "anchor": "smuggling",
+            "kind": "prison"
+          }
+        ]
+      },
+      "downtime-activities": {
+        "label": "Downtime Activities",
+        "color": "#27ae60",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "text"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "name",
+          "meta": [],
+          "description": "text"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 6,
+        "items": [
+          {
+            "name": "Acquire asset",
+            "text": "Gain temporary use of an **asset**:\n\n- One special **item** or set of common items (enough for a gang of your Tier scale).\n- A **cohort** (an expert or gang).\n- A **vehicle**.\n- A **service**. Transport from a smuggler or driver, use of a warehouse for temporary storage, legal representation, etc.\n\n“Temporary use” constitutes one significant period of usage that makes sense for the asset—typically the duration of one score. An asset may also be acquired for “standby” use in the future. You might hire a gang to guard your lair, for example, and they’ll stick around until after the first serious battle, or until a week goes by and they lose interest.\n\nTo acquire the asset, roll the crew’s Tier. The result indicates the **quality** of the asset you get, using the crew’s Tier as the base. 1-3: Tier -1, 4/5: Tier, 6: Tier +1, critical: Tier +2. You can spend coin to raise the result of this roll beyond critical by spending **2** coin per additional Tier level added.\n\nThe GM may set a **minimum quality** level that must be achieved to acquire a particular asset. For example, if you want to get a set of Warden uniforms and masks, you’d need to acquire a Tier IV asset. A lower result won’t do.\n\nIf you acquire the same asset again, you get **+1d** to your roll. If you continue to re-acquire an asset every time it’s used, you can effectively rent it indefinitely.\n\nAlchemicals, poisons, bombs, and dangerous gadgets are highly restricted. When you acquire one of these items (rather than crafting it yourself), you take **+2** heat.\n\nIf you want to acquire an asset permanently, you can either gain it as a crew upgrade or work on it as a **long-term project** to set up a permanent acquisition.\n\n> Zamira the Whisper is a duelist and would like a fine sword to add to her permanent items. Her player starts a long-term project: “Get My Family Sword Back from the Pawn Shop.” The GM says this is an 8-clock (she can work on it by Consorting or Swaying the pawn shop owner or maybe rolling her lifestyle level to represent small payments).",
+            "page": "downtime-activities",
+            "anchor": "acquire-asset"
+          },
+          {
+            "name": "Long-term project",
+            "text": "When you work on a long-term project (either a brand new one, or an already existing one), describe what your character does to advance the project clock, and roll one of your actions. Mark segments on the clock according to your result: 1-3: one segment, 4/5: two segments, 6: three segments, critical: five segments.\n\nA long-term project can cover a wide variety of activities, like doing research into an arcane ritual, investigating a mystery, establishing someone’s trust, courting a new friend or contact, changing your character’s vice, and so on.\n\nBased on the goal of the project, the GM will tell you the clock(s) to create and suggest a method by which you might make progress.\n\nIn order to work on a project, you might first have to achieve the means to pursue it—which can be a project in itself. For example, you might want to make friends with a member of the City Council, but you have no connection to them. You could first work on a project to Consort in their circles so you have the opportunity to meet one of them. Once that’s accomplished, you could start a new project to form a friendly relationship.",
+            "page": "downtime-activities",
+            "anchor": "long-term-project"
+          },
+          {
+            "name": "Recover",
+            "text": "When you recover, you seek treatment and heal your harm. You might visit a physicker who can stitch your wounds and soothe your mind with anatomical science or a witch who specializes in healing charms and restorative alchemy. If you don’t have a contact or fellow PC who can provide treatment, you can use the **acquire asset** activity to gain access to a healer, who can provide service for the whole crew.\n\nRecovery is like a long-term project. Your healer rolls (perhaps Tinker or Attune for a PC with the a healing special ability or the **quality** level of an NPC) and then you mark a number of segments on your **healing clock**. 1-3: one segment, 4/5: two segments, 6: three segments, critical: five segments.\n\nWhen you fill your healing clock, reduce each instance of harm on your sheet by one level, then clear the clock. If you have more segments to mark, they “roll over.”\n\n> Cross has two injuries: a level 3 “Shattered Right Leg” and level 1 “Battered.” During downtime, he gets treatment from Quellyn, a witch friend of the crew’s Whisper. Quellyn is a competent healer, so the GM says quality 2 makes sense. The player rolls 2d to recover and gets a 6: three segments on the healing clock. He decides to spend 1 coin to improve the result to a critical to get five segments instead. Four segments fill the clock—all of Cross’s harm is reduced by one level, then he clears the clock and marks one more segment. His level 3 harm “Shattered Right Leg” is reduced to level 2 harm. His level 1 harm “Battered” is reduced to zero and goes away. Cross is left with one injury on his sheet: level 2 “Broken Leg.”\n\nYou may heal yourself, but you take 2 stress when you do so. You can also choose to simply tough it out and attempt to heal without any treatment—in this case, take 1 stress and roll 0d.\n\nNote that it’s the recovering character that takes the recovery action. Healing someone else does not cost a downtime activity for the healer.\n\nWhenever you suffer new harm, clear any ticks on your healing clock.",
+            "page": "downtime-activities",
+            "anchor": "recover"
+          },
+          {
+            "name": "Reduce heat",
+            "text": "Say what your character does to reduce the heat level of the crew and make an action roll. Maybe you Consort with your friend who’s a officer and she arranges for a few incriminating Watch reports to disappear. Or maybe you Command the fear of the local citizens so they’re afraid to snitch.\n\nReduce heat according to the result: 1-3: one, 4/5: two, 6: three, critical: five.",
+            "page": "downtime-activities",
+            "anchor": "reduce-heat"
+          },
+          {
+            "name": "Train",
+            "text": "When you spend time in training, **mark 1 xp** on the xp track for an **attribute** or **playbook** advancement. If you have the appropriate crew Training upgrade unlocked, mark **+1** **xp** (2 total). See **Crew Upgrades**, page 65. *You can train a given xp track only once per downtime.*",
+            "page": "downtime-activities",
+            "anchor": "train"
+          },
+          {
+            "name": "Indulge vice",
+            "text": "Visit your **vice purveyor** to relieve **stress**. See Vice for details.",
+            "page": "downtime-activities",
+            "anchor": "indulge-vice"
+          }
+        ]
+      },
+      "entanglements": {
+        "label": "Entanglements",
+        "color": "#c0392b",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "text"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "name",
+          "meta": [],
+          "description": "text"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 12,
+        "items": [
+          {
+            "name": "Arrest",
+            "text": "An Inspector presents a case file of evidence to a magistrate, to begin prosecution of your crew. They send a detail to arrest you (a gang at least equal in **scale** to your wanted level). Pay them off with coin equal to your wanted level +3, hand someone over for arrest (this clears your heat), or try to evade capture.\n\n> A truncheon bangs on the shutters of the window. “Alright then! Come on out and let’s go quietly now!” It sounds like the bald Sergeant. When you peek out, you see a detail of about twenty constables, all geared up for a fight. The Sergeant mumbles under his breath, so only you inside can hear: “Or perhaps I have the wrong address?” He clears his throat and waits for some coin to appear.",
+            "page": "entanglements",
+            "anchor": "arrest"
+          },
+          {
+            "name": "Cooperation",
+            "text": "A +3 status faction asks you for a favor. Agree to do it, or forfeit 1 rep per Tier of the friendly faction, or lose **1 status** with them. If you don’t have a +3 faction status, you avoid entanglements right now.",
+            "page": "entanglements",
+            "anchor": "cooperation"
+          },
+          {
+            "name": "Demonic notice",
+            "text": "A demon approaches the crew with a dark offer. Accept their bargain, hide until it loses interest (forfeit 3 rep), or deal with it another way.",
+            "page": "entanglements",
+            "anchor": "demonic-notice"
+          },
+          {
+            "name": "Flipped",
+            "text": "One of the PCs’ rivals arranges for one of your contacts, patrons, clients, or a group of your customers to switch allegiances due to the heat on you. They’re loyal to another faction now.",
+            "page": "entanglements",
+            "anchor": "flipped"
+          },
+          {
+            "name": "Gang trouble",
+            "text": "One of your gangs (or other cohorts) causes trouble due to their flaw(s). You can lose face (forfeit rep equal to your Tier +1), make an example of one of the gang members, or face reprisals from the wronged party.",
+            "page": "entanglements",
+            "anchor": "gang-trouble"
+          },
+          {
+            "name": "Interrogation",
+            "text": "The officers round up one of the PCs to question them about the crew’s crimes. *How did they manage to capture you?* Either pay them off with 3 coin, or they beat you up (**level 2 harm**) and you tell them what they want to know (**+3** heat). You can **resist** each of those consequences separately.\n\n> Some players really hate it when their character gets captured! Just tell them that this is completely normal for a scoundrel of the underworld. You spend time in and out of jail, getting questioned and harassed by the law. It’s not the end of the world. But now that you’re here in the interrogation room, what kind of person are you? Do you talk? Do you stand up to them? Do you make a deal?",
+            "page": "entanglements",
+            "anchor": "interrogation"
+          },
+          {
+            "name": "Questioning",
+            "text": "The cops grab an NPC member of your crew or one of the crew’s contacts, to question them about your crimes. *Who do they think is most vulnerable?* Make a **fortune roll** to see how much they talk (1-3: **+2** heat, 4/5: **+1** heat), or pay the constables off with 2 coin.\n\n> Roll 2d for a normal person to see how well they keep quiet. If they’re an experienced underworld type or some kind of tough, give them 3d or 4d instead. If they’re soft or if they have some loyalty to the law, give them 1d or 0d.",
+            "page": "entanglements",
+            "anchor": "questioning"
+          },
+          {
+            "name": "Reprisals",
+            "text": "An enemy faction makes a move against you (or a friend, contact, or vice purveyor). Pay them (1 rep and 1 coin) per Tier of the enemy as an apology, allow them to mess with you or yours, or fight back and show them who’s boss.",
+            "page": "entanglements",
+            "anchor": "reprisals"
+          },
+          {
+            "name": "Rivals",
+            "text": "A neutral faction throws their weight around. They threaten you, a friend, a contact, or one of your vice purveyors. Forfeit (1 rep or 1 coin) per Tier of the rival, or stand up to them and lose **1 status** with them.",
+            "page": "entanglements",
+            "anchor": "rivals"
+          },
+          {
+            "name": "Show of force",
+            "text": "A faction with whom you have a negative status makes a play against your holdings. Give them 1 **claim** or go to war (drop to -3 status). If you have no claims, **lose 1 hold** instead.",
+            "page": "entanglements",
+            "anchor": "show-of-force"
+          },
+          {
+            "name": "Unquiet dead",
+            "text": "A rogue spirit is drawn to you—perhaps it’s a past victim? Acquire the services of an occultist to attempt to destroy or banish it, or deal with it yourself.\n\n> They can hire an NPC by using the acquire asset_ downtime activity. Roll the NPC’s quality level as a fortune roll to see how well they deal with the spirit.",
+            "page": "entanglements",
+            "anchor": "unquiet-dead"
+          },
+          {
+            "name": "The Usual Suspects",
+            "text": "The cops grab someone in the periphery of your crew. One player volunteers a friend or vice purveyor as the person most likely to be taken. Make a **fortune roll** to find out if they resist questioning (1-3: **+2** heat, 4/5: **level 2 harm**), or pay them off with 1 coin.",
+            "page": "entanglements",
+            "anchor": "the-usual-suspects"
+          }
+        ]
+      },
+      "trauma-conditions": {
+        "label": "Trauma Conditions",
+        "color": "#7f8c8d",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "text"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "name",
+          "meta": [],
+          "description": "text"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 8,
+        "items": [
+          {
+            "name": "Cold",
+            "text": "You’re not moved by emotional appeals or social bonds.",
+            "page": "stress-trauma",
+            "anchor": "trauma-conditions"
+          },
+          {
+            "name": "Haunted",
+            "text": "You’re often lost in reverie, reliving past horrors, seeing things.",
+            "page": "stress-trauma",
+            "anchor": "trauma-conditions"
+          },
+          {
+            "name": "Obsessed",
+            "text": "You’re enthralled by one thing: an activity, a person, an ideology.",
+            "page": "stress-trauma",
+            "anchor": "trauma-conditions"
+          },
+          {
+            "name": "Paranoid",
+            "text": "You imagine danger everywhere; you can’t trust others.",
+            "page": "stress-trauma",
+            "anchor": "trauma-conditions"
+          },
+          {
+            "name": "Reckless",
+            "text": "You have little regard for your own safety or best interests.",
+            "page": "stress-trauma",
+            "anchor": "trauma-conditions"
+          },
+          {
+            "name": "Soft",
+            "text": "You lose your edge; you become sentimental, passive, gentle.",
+            "page": "stress-trauma",
+            "anchor": "trauma-conditions"
+          },
+          {
+            "name": "Unstable",
+            "text": "Your emotional state is volatile. You can instantly rage, or fall into despair, act impulsively, or freeze up.",
+            "page": "stress-trauma",
+            "anchor": "trauma-conditions"
+          },
+          {
+            "name": "Vicious",
+            "text": "You seek out opportunities to hurt people, even for no good reason.",
+            "page": "stress-trauma",
+            "anchor": "trauma-conditions"
+          }
+        ]
+      },
+      "vices": {
+        "label": "Vices",
+        "color": "#b7950b",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "text"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "name",
+          "meta": [],
+          "description": "text"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 7,
+        "items": [
+          {
+            "name": "Faith",
+            "text": "You’re dedicated to an unseen power, forgotten god, ancestor, etc.",
+            "page": "character-creation",
+            "anchor": "choose-your-vice"
+          },
+          {
+            "name": "Gambling",
+            "text": "You crave games of chance, betting on sporting events, etc.",
+            "page": "character-creation",
+            "anchor": "choose-your-vice"
+          },
+          {
+            "name": "Luxury",
+            "text": "Expensive or ostentatious displays of opulence.",
+            "page": "character-creation",
+            "anchor": "choose-your-vice"
+          },
+          {
+            "name": "Obligation",
+            "text": "You’re devoted to a family, a cause, an organization, a charity, etc.",
+            "page": "character-creation",
+            "anchor": "choose-your-vice"
+          },
+          {
+            "name": "Pleasure",
+            "text": "Gratification from lovers, food, drink, drugs, art, theater, etc.",
+            "page": "character-creation",
+            "anchor": "choose-your-vice"
+          },
+          {
+            "name": "Stupor",
+            "text": "You seek oblivion in the abuse of drugs, drinking to excess, getting beaten to a pulp in the fighting pits, etc.",
+            "page": "character-creation",
+            "anchor": "choose-your-vice"
+          },
+          {
+            "name": "Weird",
+            "text": "You experiment with strange essences, consort with rogue spirits, observe bizarre rituals or taboos, etc.",
+            "page": "character-creation",
+            "anchor": "choose-your-vice"
+          }
+        ]
+      }
+    }
+  },
   "knave": {
     "label": "Knave",
     "categories": {

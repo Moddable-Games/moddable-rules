@@ -1,15 +1,15 @@
 {
   "generated": "2026-12-16",
-  "total": 359,
+  "total": 360,
   "rendered": 346,
-  "missing": 13,
-  "families": 47,
+  "missing": 14,
+  "families": 48,
   "topologies": {
     "hex": 23,
     "graph": 15,
     "track": 14,
     "tableau": 40,
-    "rpg": 20,
+    "rpg": 21,
     "grid": 236,
     "hexagonal-trisection": 2,
     "pit": 8,
@@ -4334,6 +4334,17 @@
       "topology": "rpg",
       "svg": null,
       "rulesUrl": "fate-core/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
+      "family": "forged-in-the-dark",
+      "familyTitle": "Forged in the Dark",
+      "variant": "reference",
+      "variantTitle": "Forged in the Dark",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "forged-in-the-dark/index.html",
       "status": "generator",
       "reason": "rpg-provider"
     },

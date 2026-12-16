@@ -1,0 +1,81 @@
+{
+  "name": "Forged in the Dark: Entanglements",
+  "usage_note": "After payoff and heat, find the column for the crew's heat and roll to see which entanglement comes calling.",
+  "game": "forged-in-the-dark",
+  "licence": "CC BY 3.0",
+  "attribution": "This work is based on Blades in the Dark (found at http://www.bladesinthedark.com/), product of One Seven Design, developed and authored by John Harper, and licensed for our use under the Creative Commons Attribution 3.0 Unported license (http://creativecommons.org/licenses/by/3.0/).",
+  "tables": [
+    {
+      "id": "heat-0-3",
+      "name": "Entanglements: Heat 0-3",
+      "section": "Entanglements",
+      "roll_type": "Roll dice equal to the crew's wanted level and read the highest; at wanted level 0, roll 2d6 and take the lowest.",
+      "page": "entanglements",
+      "entries": [
+        {
+          "min": 1,
+          "max": 3,
+          "result": "Gang Trouble or The Usual Suspects"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "result": "Rivals or Unquiet Dead"
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "result": "Cooperation"
+        }
+      ]
+    },
+    {
+      "id": "heat-4-5",
+      "name": "Entanglements: Heat 4-5",
+      "section": "Entanglements",
+      "roll_type": "Roll dice equal to the crew's wanted level and read the highest; at wanted level 0, roll 2d6 and take the lowest.",
+      "page": "entanglements",
+      "entries": [
+        {
+          "min": 1,
+          "max": 3,
+          "result": "Gang Trouble or Questioning"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "result": "Reprisals or Unquiet Dead"
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "result": "Show of Force"
+        }
+      ]
+    },
+    {
+      "id": "heat-6",
+      "name": "Entanglements: Heat 6",
+      "section": "Entanglements",
+      "roll_type": "Roll dice equal to the crew's wanted level and read the highest; at wanted level 0, roll 2d6 and take the lowest.",
+      "page": "entanglements",
+      "entries": [
+        {
+          "min": 1,
+          "max": 3,
+          "result": "Flipped or Interrogation"
+        },
+        {
+          "min": 4,
+          "max": 5,
+          "result": "Demonic Notice or Show of Force"
+        },
+        {
+          "min": 6,
+          "max": 6,
+          "result": "Arrest"
+        }
+      ]
+    }
+  ]
+}

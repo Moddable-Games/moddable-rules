@@ -1,24 +1,24 @@
 {
   "generated": "2026-12-16",
   "stats": {
-    "totalGames": 46,
+    "totalGames": 47,
     "totalVariants": 296,
     "totalComponentGames": 40,
-    "totalPages": 484,
-    "totalOracleTables": 680,
-    "totalDataFiles": 65,
+    "totalPages": 517,
+    "totalOracleTables": 693,
+    "totalDataFiles": 73,
     "byType": {
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "rpg": 10,
+      "rpg": 11,
       "component": 6,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 41,
+      "live": 42,
       "alpha": 2,
       "playtest": 3
     }
@@ -2987,6 +2987,223 @@
         "rulebook": "/api/rules/flower-48/rulebook.md",
         "meta": "/api/rules/flower-48/meta.json",
         "games": "/api/rules/flower-48/games/"
+      }
+    },
+    {
+      "slug": "forged-in-the-dark",
+      "title": "Forged in the Dark",
+      "players": "3-6",
+      "duration": "varies",
+      "age": "13+",
+      "tagline": "The Blades in the Dark system: dice pools, position and effect, progress clocks and a crew that rises or falls",
+      "type": "rpg",
+      "status": "live",
+      "updated": "2026-12-16",
+      "version": "0.1.0",
+      "mechanics": [
+        "dice",
+        "narrative",
+        "dice-pool",
+        "clocks",
+        "crew"
+      ],
+      "complexity": "moderate",
+      "how_to_play": "Roll a pool of d6s equal to an action rating and read the highest die: 6 is a full success, two 6s a critical, 4-5 success with a consequence, 1-3 a bad outcome. The GM sets position (controlled, risky, desperate) and effect before the roll. Push yourself or take a Devil's Bargain for an extra die, resist consequences with stress, and track everything else on progress clocks.",
+      "related": [
+        "dungeon-world",
+        "fate-core",
+        "ironsworn"
+      ],
+      "hub_type": null,
+      "variants": [],
+      "games": [],
+      "pages": [
+        {
+          "section": "rules",
+          "slug": "action-roll",
+          "title": "Action Roll"
+        },
+        {
+          "section": "rules",
+          "slug": "actions-attributes",
+          "title": "Actions & Attributes"
+        },
+        {
+          "section": "rules",
+          "slug": "advancement",
+          "title": "Advancement"
+        },
+        {
+          "section": "rules",
+          "slug": "basics",
+          "title": "The Basics"
+        },
+        {
+          "section": "rules",
+          "slug": "character-creation",
+          "title": "Character Creation"
+        },
+        {
+          "section": "rules",
+          "slug": "character-playbook",
+          "title": "Character Playbook"
+        },
+        {
+          "section": "rules",
+          "slug": "characters",
+          "title": "The Characters"
+        },
+        {
+          "section": "rules",
+          "slug": "coin-stash",
+          "title": "Coin & Stash"
+        },
+        {
+          "section": "rules",
+          "slug": "consequences-harm",
+          "title": "Consequences & Harm"
+        },
+        {
+          "section": "rules",
+          "slug": "core-system",
+          "title": "The Core System"
+        },
+        {
+          "section": "rules",
+          "slug": "crafting",
+          "title": "Crafting"
+        },
+        {
+          "section": "rules",
+          "slug": "crew-playbook",
+          "title": "Crew Playbook"
+        },
+        {
+          "section": "rules",
+          "slug": "crew",
+          "title": "The Crew"
+        },
+        {
+          "section": "rules",
+          "slug": "downtime-activities-play",
+          "title": "Downtime Activities in Play"
+        },
+        {
+          "section": "rules",
+          "slug": "downtime-activities",
+          "title": "Downtime Activities"
+        },
+        {
+          "section": "rules",
+          "slug": "downtime",
+          "title": "Downtime"
+        },
+        {
+          "section": "rules",
+          "slug": "effect",
+          "title": "Effect"
+        },
+        {
+          "section": "rules",
+          "slug": "entanglements",
+          "title": "Entanglements"
+        },
+        {
+          "section": "rules",
+          "slug": "faction-game",
+          "title": "The Faction Game"
+        },
+        {
+          "section": "rules",
+          "slug": "fortune-roll",
+          "title": "Fortune Roll"
+        },
+        {
+          "section": "rules",
+          "slug": "gathering-information",
+          "title": "Gathering Information"
+        },
+        {
+          "section": "rules",
+          "slug": "heat",
+          "title": "Heat"
+        },
+        {
+          "section": "rules",
+          "slug": "magnitude",
+          "title": "Magnitude"
+        },
+        {
+          "section": "rules",
+          "slug": "payoff",
+          "title": "Payoff"
+        },
+        {
+          "section": "rules",
+          "slug": "planning-engagement",
+          "title": "Planning & Engagement"
+        },
+        {
+          "section": "rules",
+          "slug": "progress-clocks",
+          "title": "Progress Clocks"
+        },
+        {
+          "section": "rules",
+          "slug": "resistance-armor",
+          "title": "Resistance & Armor"
+        },
+        {
+          "section": "rules",
+          "slug": "rituals",
+          "title": "Rituals"
+        },
+        {
+          "section": "rules",
+          "slug": "score",
+          "title": "The Score"
+        },
+        {
+          "section": "rules",
+          "slug": "setting-position-effect",
+          "title": "Setting Position & Effect"
+        },
+        {
+          "section": "rules",
+          "slug": "stress-trauma",
+          "title": "Stress & Trauma"
+        },
+        {
+          "section": "rules",
+          "slug": "teamwork",
+          "title": "Teamwork"
+        },
+        {
+          "section": "rules",
+          "slug": "vice",
+          "title": "Vice"
+        }
+      ],
+      "data": [
+        "actions",
+        "claims",
+        "crew-upgrades",
+        "downtime-activities",
+        "entanglements",
+        "special-abilities",
+        "trauma-conditions",
+        "vices"
+      ],
+      "oracleCount": 13,
+      "sections": [
+        "Forged in the Dark"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/forged-in-the-dark/rulebook.md",
+        "meta": "/api/rules/forged-in-the-dark/meta.json",
+        "pages": "/api/rules/forged-in-the-dark/pages/",
+        "data": "/api/rules/forged-in-the-dark/data/",
+        "oracles": "/api/rules/forged-in-the-dark/oracles.json"
       }
     },
     {
