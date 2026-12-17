@@ -1,14 +1,14 @@
 {
   "generated": "2026-12-17",
-  "total": 1374,
-  "totalPages": 47325,
-  "families": 57,
+  "total": 1399,
+  "totalPages": 48172,
+  "families": 58,
   "byType": {
-    "rulebook": 114,
+    "rulebook": 116,
     "library": 34,
     "variant": 284,
-    "complete": 46,
-    "subPage": 853,
+    "complete": 48,
+    "subPage": 874,
     "componentGame": 43
   },
   "files": [
@@ -3863,6 +3863,156 @@
       "family": "go",
       "type": "variant",
       "pages": 3
+    },
+    {
+      "path": "gumshoe/pdf/gm/designing-scenarios.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "gumshoe/pdf/gm/running-scenarios.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "gumshoe/pdf/gumshoe-complete-v0.1.0.pdf",
+      "family": "gumshoe",
+      "type": "complete",
+      "pages": 281
+    },
+    {
+      "path": "gumshoe/pdf/gumshoe-complete.pdf",
+      "family": "gumshoe",
+      "type": "complete",
+      "pages": 281
+    },
+    {
+      "path": "gumshoe/pdf/gumshoe-rulebook-v0.1.0.pdf",
+      "family": "gumshoe",
+      "type": "rulebook",
+      "pages": 4
+    },
+    {
+      "path": "gumshoe/pdf/gumshoe-rulebook.pdf",
+      "family": "gumshoe",
+      "type": "rulebook",
+      "pages": 4
+    },
+    {
+      "path": "gumshoe/pdf/one-2-one/general-abilities.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "gumshoe/pdf/one-2-one/gming-one-2-one.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "gumshoe/pdf/one-2-one/one-2-one-rules.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "gumshoe/pdf/one-2-one/sample-cards.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "gumshoe/pdf/one-2-one/tests.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "gumshoe/pdf/quickshock/fighting.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "gumshoe/pdf/quickshock/foes.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "gumshoe/pdf/quickshock/hazards-and-advancement.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "gumshoe/pdf/quickshock/injury-and-shock-cards.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 52
+    },
+    {
+      "path": "gumshoe/pdf/quickshock/quickshock-gumshoe.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "gumshoe/pdf/rules/contests.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 17
+    },
+    {
+      "path": "gumshoe/pdf/rules/gear.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "gumshoe/pdf/rules/general-abilities.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "gumshoe/pdf/rules/introduction.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "gumshoe/pdf/rules/investigative-abilities.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 29
+    },
+    {
+      "path": "gumshoe/pdf/rules/opponents-and-hazards.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "gumshoe/pdf/rules/pools-and-improvement.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "gumshoe/pdf/rules/the-gumshoe-rules-system.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "gumshoe/pdf/rules/your-character.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 6
     },
     {
       "path": "halma/pdf/halma-rulebook-v0.1.0.pdf",

@@ -223,8 +223,9 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-17
+- GUMSHOE SRD hub: the Creative Commons GUMSHOE SRD (version 3, CC BY 3.0) transcribed in full by `build/gumshoe/transcribe.py` from the publisher's Word file, which it refuses unless its hash matches. Standard GUMSHOE, QuickShock and One-2-One on 21 pages, with data files for 138 abilities, 43 foes, 596 Injury and Shock cards and 110 Problem and Edge cards. The licence forbids nine of the publisher's game titles in derived works: every sentence that named one is reworded in `build/gumshoe/wording.py`, and the run fails if a title survives or a listed sentence no longer matches the source
 - Mausritter hub: the Mausritter SRD 2.3.1 (CC BY 4.0) transcribed in full by `build/mausritter/transcribe.py`, which refuses any source file but the recorded one. Twelve pages, creature stat blocks framed, a character sheet, and data files for the 36 backgrounds, 15 spells, 11 creatures, 98 priced items and 52 roll tables. Every record links to the exact heading it is printed under
-- Oh Hell, Pitch and Casino join the Standard 52-Card Deck, written from Pagat and Wikipedia. Where the two disagree (Pitch's minimum bid, target and Low; Casino's sweeps, target and leftover cards) both readings are recorded and the one played is named. None is playable yet: each needs a kind of play the engine does not have
+- Oh Hell, Pitch and Casino join the Standard 52-Card Deck, written from Pagat and Wikipedia. Where the two disagree (Pitch's minimum bid, target and Low; Casino's sweeps, target and leftover cards) both readings are recorded and the one played is named. All three are playable, each with a table diagram
 - A roll table can name the heading it sits under, so search results for tables that share a heading (four seasons' Weather tables) land on the right one
 - Search results for roll tables whose rows are objects read `[object Object]` (59 entries across Cairn, Dungeon World, Knave and Maze Rats); they now show the rows' text
 

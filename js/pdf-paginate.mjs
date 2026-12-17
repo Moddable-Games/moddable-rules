@@ -196,8 +196,11 @@ export function buildPaginateScript(pageHMm, padMm) {
       groups.push({ els: [el, children[i + 1]], newPage: false });
       i += 2;
     } else if (el.tagName === 'DIV' && /box|highlight|meltdown/.test(el.className)) {
-      // Callout boxes: attach to preceding group if possible
-      if (groups.length > 0 && !groups[groups.length - 1].newPage) {
+      // Callout boxes: attach to preceding group if possible. Only while the
+      // group still fits a page: GUMSHOE's 64 card boxes under one heading
+      // chained into a single group three pages tall, which cannot break.
+      const previous = groups[groups.length - 1];
+      if (previous && !previous.newPage && fitsWith(previous.els, el)) {
         groups[groups.length - 1].els.push(el);
       } else {
         groups.push({ els: [el], newPage: false });

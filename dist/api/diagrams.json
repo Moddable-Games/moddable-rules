@@ -1,14 +1,14 @@
 {
   "generated": "2026-12-17",
-  "total": 376,
+  "total": 377,
   "rendered": 356,
-  "missing": 20,
-  "families": 54,
+  "missing": 21,
+  "families": 55,
   "topologies": {
     "hex": 23,
     "graph": 15,
     "track": 14,
-    "rpg": 34,
+    "rpg": 35,
     "tableau": 43,
     "grid": 236,
     "hexagonal-trisection": 2,
@@ -4508,6 +4508,17 @@
       "topology": "rpg",
       "svg": null,
       "rulesUrl": "forged-in-the-dark/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
+      "family": "gumshoe",
+      "familyTitle": "GUMSHOE SRD",
+      "variant": "reference",
+      "variantTitle": "GUMSHOE SRD",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "gumshoe/index.html",
       "status": "generator",
       "reason": "rpg-provider"
     },

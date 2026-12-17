@@ -1,0 +1,154 @@
+{
+  "slug": "gumshoe",
+  "title": "GUMSHOE SRD",
+  "players": "2+",
+  "duration": "varies",
+  "age": "varies",
+  "tagline": "Investigative roleplaying in which the clues are never left to a roll",
+  "type": "rpg",
+  "status": "live",
+  "updated": "2026-12-17",
+  "version": "0.1.0",
+  "mechanics": [
+    "dice",
+    "narrative",
+    "combat",
+    "investigation"
+  ],
+  "complexity": "moderate",
+  "how_to_play": "Investigative abilities always find the clues a scene needs, without a roll; points spent from them buy extra benefits. General abilities are tested with one six-sided die against a Difficulty Number the GM does not reveal beforehand. QuickShock swaps hit points for Injury and Shock cards and spends for Pushes; One-2-One is for one player and one GM, with Edge and Problem cards.",
+  "related": [
+    "forged-in-the-dark",
+    "fate-core",
+    "brp"
+  ],
+  "hub_type": null,
+  "variants": [],
+  "games": [],
+  "pages": [
+    {
+      "section": "gm",
+      "slug": "designing-scenarios",
+      "title": "Designing Scenarios"
+    },
+    {
+      "section": "gm",
+      "slug": "running-scenarios",
+      "title": "Running Scenarios"
+    },
+    {
+      "section": "one-2-one",
+      "slug": "general-abilities",
+      "title": "General Abilities"
+    },
+    {
+      "section": "one-2-one",
+      "slug": "gming-one-2-one",
+      "title": "GMing One-2-One"
+    },
+    {
+      "section": "one-2-one",
+      "slug": "one-2-one-rules",
+      "title": "GUMSHOE One-2-One"
+    },
+    {
+      "section": "one-2-one",
+      "slug": "sample-cards",
+      "title": "Sample Problem and Edge Cards"
+    },
+    {
+      "section": "one-2-one",
+      "slug": "tests",
+      "title": "Tests, Death and Improvements"
+    },
+    {
+      "section": "quickshock",
+      "slug": "fighting",
+      "title": "Fighting"
+    },
+    {
+      "section": "quickshock",
+      "slug": "foes",
+      "title": "Foes"
+    },
+    {
+      "section": "quickshock",
+      "slug": "hazards-and-advancement",
+      "title": "Hazards, Recovery and Advancement"
+    },
+    {
+      "section": "quickshock",
+      "slug": "injury-and-shock-cards",
+      "title": "Injury and Shock Cards"
+    },
+    {
+      "section": "quickshock",
+      "slug": "quickshock-gumshoe",
+      "title": "QuickShock GUMSHOE"
+    },
+    {
+      "section": "rules",
+      "slug": "contests",
+      "title": "Contests"
+    },
+    {
+      "section": "rules",
+      "slug": "gear",
+      "title": "Gear"
+    },
+    {
+      "section": "rules",
+      "slug": "general-abilities",
+      "title": "General Abilities"
+    },
+    {
+      "section": "rules",
+      "slug": "introduction",
+      "title": "Introduction"
+    },
+    {
+      "section": "rules",
+      "slug": "investigative-abilities",
+      "title": "Investigative Abilities"
+    },
+    {
+      "section": "rules",
+      "slug": "opponents-and-hazards",
+      "title": "Opponents and Hazards"
+    },
+    {
+      "section": "rules",
+      "slug": "pools-and-improvement",
+      "title": "Regaining Pool Points and Improvement"
+    },
+    {
+      "section": "rules",
+      "slug": "the-gumshoe-rules-system",
+      "title": "The GUMSHOE Rules System"
+    },
+    {
+      "section": "rules",
+      "slug": "your-character",
+      "title": "Your Character"
+    }
+  ],
+  "data": [
+    "general-abilities",
+    "investigative-abilities",
+    "one-2-one-abilities",
+    "one-2-one-cards",
+    "quickshock-cards",
+    "quickshock-foes"
+  ],
+  "oracleCount": 0,
+  "sections": [
+    "GUMSHOE SRD"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/gumshoe/rulebook.md",
+    "meta": "/api/rules/gumshoe/meta.json",
+    "pages": "/api/rules/gumshoe/pages/",
+    "search": "/api/rules/gumshoe/search.json",
+    "data": "/api/rules/gumshoe/data/"
+  }
+}

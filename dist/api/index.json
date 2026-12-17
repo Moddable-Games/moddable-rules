@@ -2,12 +2,12 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (53 games)",
+      "description": "Game catalogue (54 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (53 families, 296 variants)",
+      "description": "Global enriched data (54 families, 296 variants)",
       "type": "json"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "path": "/api/entities.json",
-      "description": "All RPG entities (15 games)",
+      "description": "All RPG entities (16 games)",
       "type": "json"
     },
     {
@@ -647,6 +647,38 @@
       "description": "Go variant files (14 md + json)",
       "type": "directory",
       "listing": "/api/rules/go/variants/index.json"
+    },
+    {
+      "path": "/api/rules/gumshoe/data.json",
+      "description": "GUMSHOE SRD enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/gumshoe/data/",
+      "description": "GUMSHOE SRD data files (6)",
+      "type": "directory",
+      "listing": "/api/rules/gumshoe/data/index.json"
+    },
+    {
+      "path": "/api/rules/gumshoe/meta.json",
+      "description": "GUMSHOE SRD metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/gumshoe/pages/",
+      "description": "GUMSHOE SRD sub-pages (21)",
+      "type": "directory",
+      "listing": "/api/rules/gumshoe/pages/index.json"
+    },
+    {
+      "path": "/api/rules/gumshoe/rulebook.md",
+      "description": "GUMSHOE SRD hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/gumshoe/search.json",
+      "description": "GUMSHOE SRD sub-page search (515 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/halma/data.json",
@@ -1359,14 +1391,14 @@
   ],
   "generated": "2026-12-17",
   "stats": {
-    "totalGames": 53,
+    "totalGames": 54,
     "totalVariants": 296,
     "totalComponentGames": 43,
-    "totalPages": 790,
+    "totalPages": 811,
     "totalOracleTables": 745,
-    "totalDataFiles": 105,
+    "totalDataFiles": 111,
     "byType": {
-      "rpg": 17,
+      "rpg": 18,
       "standalone": 3,
       "hub": 2,
       "classic": 19,
@@ -1376,11 +1408,11 @@
       "game": 1
     },
     "byStatus": {
-      "live": 48,
+      "live": 49,
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 15983
+    "totalEntities": 16870
   },
   "deprecations": [
     {

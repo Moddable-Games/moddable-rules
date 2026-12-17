@@ -2999,6 +2999,37 @@
         "setup": ""
       }
     },
+    "gumshoe": {
+      "title": "GUMSHOE SRD",
+      "type": "rpg",
+      "hub_type": null,
+      "players": "2+",
+      "status": "live",
+      "mechanics": [
+        "dice",
+        "narrative",
+        "combat",
+        "investigation"
+      ],
+      "complexity": "moderate",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 0,
+        "topologies": []
+      },
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "content": {
+          "source": "data/",
+          "schema": {
+            "type": "category-list"
+          }
+        }
+      }
+    },
     "halma": {
       "title": "Halma",
       "type": "classic",
@@ -6812,7 +6843,7 @@
     }
   },
   "stats": {
-    "totalFamilies": 53,
+    "totalFamilies": 54,
     "totalVariants": 296,
     "totalPlayable": 282,
     "totalDiagrams": 356,
@@ -6820,7 +6851,7 @@
       "hex": 23,
       "graph": 15,
       "track": 14,
-      "rpg": 34,
+      "rpg": 35,
       "tableau": 43,
       "grid": 236,
       "hexagonal-trisection": 2,
@@ -6831,7 +6862,7 @@
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "rpg": 17,
+      "rpg": 18,
       "component": 6,
       "platform": 1,
       "mod": 4,
