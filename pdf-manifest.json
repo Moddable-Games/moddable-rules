@@ -1,15 +1,15 @@
 {
   "generated": "2026-12-17",
-  "total": 1399,
-  "totalPages": 48172,
-  "families": 58,
+  "total": 1421,
+  "totalPages": 48298,
+  "families": 62,
   "byType": {
-    "rulebook": 116,
+    "rulebook": 124,
     "library": 34,
     "variant": 284,
-    "complete": 48,
+    "complete": 56,
     "subPage": 874,
-    "componentGame": 43
+    "componentGame": 49
   },
   "files": [
     {
@@ -3757,6 +3757,36 @@
       "pages": 2
     },
     {
+      "path": "french-32/pdf/french-32-complete-v0.1.0.pdf",
+      "family": "french-32",
+      "type": "complete",
+      "pages": 7
+    },
+    {
+      "path": "french-32/pdf/french-32-complete.pdf",
+      "family": "french-32",
+      "type": "complete",
+      "pages": 7
+    },
+    {
+      "path": "french-32/pdf/french-32-rulebook-v0.1.0.pdf",
+      "family": "french-32",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "french-32/pdf/french-32-rulebook.pdf",
+      "family": "french-32",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "french-32/pdf/games/belote.pdf",
+      "family": "french-32",
+      "type": "componentGame",
+      "pages": 4
+    },
+    {
       "path": "go/pdf/go-rulebook-v0.3.1.pdf",
       "family": "go",
       "type": "rulebook",
@@ -4271,6 +4301,42 @@
       "family": "ironsworn",
       "type": "subPage",
       "pages": 10
+    },
+    {
+      "path": "italian-40/pdf/games/briscola.pdf",
+      "family": "italian-40",
+      "type": "componentGame",
+      "pages": 3
+    },
+    {
+      "path": "italian-40/pdf/games/scopa.pdf",
+      "family": "italian-40",
+      "type": "componentGame",
+      "pages": 4
+    },
+    {
+      "path": "italian-40/pdf/italian-40-complete-v0.1.0.pdf",
+      "family": "italian-40",
+      "type": "complete",
+      "pages": 10
+    },
+    {
+      "path": "italian-40/pdf/italian-40-complete.pdf",
+      "family": "italian-40",
+      "type": "complete",
+      "pages": 10
+    },
+    {
+      "path": "italian-40/pdf/italian-40-rulebook-v0.1.0.pdf",
+      "family": "italian-40",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "italian-40/pdf/italian-40-rulebook.pdf",
+      "family": "italian-40",
+      "type": "rulebook",
+      "pages": 3
     },
     {
       "path": "knave/pdf/data/spells.pdf",
@@ -7087,6 +7153,36 @@
       "pages": 5
     },
     {
+      "path": "russian-36/pdf/games/durak.pdf",
+      "family": "russian-36",
+      "type": "componentGame",
+      "pages": 4
+    },
+    {
+      "path": "russian-36/pdf/russian-36-complete-v0.1.0.pdf",
+      "family": "russian-36",
+      "type": "complete",
+      "pages": 7
+    },
+    {
+      "path": "russian-36/pdf/russian-36-complete.pdf",
+      "family": "russian-36",
+      "type": "complete",
+      "pages": 7
+    },
+    {
+      "path": "russian-36/pdf/russian-36-rulebook-v0.1.0.pdf",
+      "family": "russian-36",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "russian-36/pdf/russian-36-rulebook.pdf",
+      "family": "russian-36",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
       "path": "senet/pdf/senet-rulebook-v0.1.0.pdf",
       "family": "senet",
       "type": "rulebook",
@@ -8321,6 +8417,42 @@
       "family": "talisman-worlds",
       "type": "rulebook",
       "pages": 11
+    },
+    {
+      "path": "tarot-78/pdf/games/french-tarot.pdf",
+      "family": "tarot-78",
+      "type": "componentGame",
+      "pages": 5
+    },
+    {
+      "path": "tarot-78/pdf/games/konigrufen.pdf",
+      "family": "tarot-78",
+      "type": "componentGame",
+      "pages": 6
+    },
+    {
+      "path": "tarot-78/pdf/tarot-78-complete-v0.1.0.pdf",
+      "family": "tarot-78",
+      "type": "complete",
+      "pages": 14
+    },
+    {
+      "path": "tarot-78/pdf/tarot-78-complete.pdf",
+      "family": "tarot-78",
+      "type": "complete",
+      "pages": 14
+    },
+    {
+      "path": "tarot-78/pdf/tarot-78-rulebook-v0.1.0.pdf",
+      "family": "tarot-78",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "tarot-78/pdf/tarot-78-rulebook.pdf",
+      "family": "tarot-78",
+      "type": "rulebook",
+      "pages": 3
     },
     {
       "path": "xiangqi/pdf/variants/banqi.pdf",

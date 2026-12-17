@@ -4495,6 +4495,18 @@
     "reason": "rpg-provider"
   },
   {
+    "family": "french-32",
+    "familyTitle": "French 32-Card Games",
+    "variant": "belote",
+    "variantTitle": "Belote",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "french-32/games/belote/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "4"
+  },
+  {
     "family": "gumshoe",
     "familyTitle": "GUMSHOE SRD",
     "variant": "reference",
@@ -4515,6 +4527,30 @@
     "rulesUrl": "ironsworn/index.html",
     "status": "generator",
     "reason": "rpg-provider"
+  },
+  {
+    "family": "italian-40",
+    "familyTitle": "Italian 40-Card Games",
+    "variant": "briscola",
+    "variantTitle": "Briscola",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "italian-40/games/briscola/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "2 or 4"
+  },
+  {
+    "family": "italian-40",
+    "familyTitle": "Italian 40-Card Games",
+    "variant": "scopa",
+    "variantTitle": "Scopa",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "italian-40/games/scopa/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "2 or 4"
   },
   {
     "family": "knave",
@@ -4588,6 +4624,18 @@
     "reason": "rpg-provider"
   },
   {
+    "family": "russian-36",
+    "familyTitle": "Russian 36-Card Games",
+    "variant": "durak",
+    "variantTitle": "Durak",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "russian-36/games/durak/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "2–6"
+  },
+  {
     "family": "srd-35",
     "familyTitle": "3.5 System Reference Document",
     "variant": "reference",
@@ -4620,5 +4668,29 @@
     "status": "generator",
     "reason": "hex-generator",
     "generator": "talisman"
+  },
+  {
+    "family": "tarot-78",
+    "familyTitle": "Tarot 78-Card Games",
+    "variant": "french-tarot",
+    "variantTitle": "French Tarot",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "tarot-78/games/french-tarot/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "4"
+  },
+  {
+    "family": "tarot-78",
+    "familyTitle": "Tarot 78-Card Games",
+    "variant": "konigrufen",
+    "variantTitle": "Königrufen",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "tarot-78/games/konigrufen/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "4"
   }
 ]

@@ -1,0 +1,65 @@
+{
+  "slug": "tarot-78",
+  "title": "Tarot 78-Card Games",
+  "type": "component",
+  "hub_type": "component",
+  "players": "4",
+  "status": "live",
+  "mechanics": [
+    "trick-taking",
+    "bidding",
+    "hand-management",
+    "card-play"
+  ],
+  "complexity": "complex",
+  "engine": null,
+  "variants": [],
+  "games": [
+    {
+      "slug": "french-tarot",
+      "title": "French Tarot",
+      "players": "4"
+    },
+    {
+      "slug": "konigrufen",
+      "title": "Königrufen",
+      "players": "4"
+    }
+  ],
+  "diagrams": {
+    "total": 2,
+    "rendered": 0,
+    "entries": [
+      {
+        "family": "tarot-78",
+        "familyTitle": "Tarot 78-Card Games",
+        "variant": "french-tarot",
+        "variantTitle": "French Tarot",
+        "topology": "cards",
+        "svg": null,
+        "rulesUrl": "tarot-78/games/french-tarot/index.html",
+        "status": "missing",
+        "reason": "component-game",
+        "players": "4"
+      },
+      {
+        "family": "tarot-78",
+        "familyTitle": "Tarot 78-Card Games",
+        "variant": "konigrufen",
+        "variantTitle": "Königrufen",
+        "topology": "cards",
+        "svg": null,
+        "rulesUrl": "tarot-78/games/konigrufen/index.html",
+        "status": "missing",
+        "reason": "component-game",
+        "players": "4"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 0,
+    "topologies": []
+  }
+}

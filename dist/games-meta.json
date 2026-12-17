@@ -1245,6 +1245,29 @@
     "howToPlay": null
   },
   {
+    "slug": "french-32",
+    "title": "French 32-Card Games",
+    "players": "4",
+    "duration": "45–60 min",
+    "age": "10+",
+    "tagline": "Games for the 32-card piquet pack, seven to ace",
+    "type": "component",
+    "status": "live",
+    "updated": "2026-12-17",
+    "variantHub": false,
+    "variants": [
+      {
+        "slug": "belote",
+        "title": "Belote"
+      }
+    ],
+    "sections": [
+      "French 32-Card Deck",
+      "Games"
+    ],
+    "howToPlay": null
+  },
+  {
     "slug": "go",
     "title": "Go",
     "players": "2",
@@ -1461,6 +1484,34 @@
     "variants": [],
     "sections": [
       "Ironsworn"
+    ],
+    "howToPlay": null
+  },
+  {
+    "slug": "italian-40",
+    "title": "Italian 40-Card Games",
+    "players": "2–4",
+    "duration": "15–30 min",
+    "age": "8+",
+    "tagline": "Fishing and trick-taking games for the 40-card Italian pack",
+    "type": "component",
+    "status": "live",
+    "updated": "2026-12-17",
+    "variantHub": false,
+    "variants": [
+      {
+        "slug": "briscola",
+        "title": "Briscola"
+      },
+      {
+        "slug": "scopa",
+        "title": "Scopa"
+      }
+    ],
+    "sections": [
+      "Italian 40-Card Deck",
+      "Games",
+      "The Cards"
     ],
     "howToPlay": null
   },
@@ -1894,6 +1945,30 @@
       "Winning",
       "Historical Variants and Scholarly Notes",
       "Attribution"
+    ],
+    "howToPlay": null
+  },
+  {
+    "slug": "russian-36",
+    "title": "Russian 36-Card Games",
+    "players": "2–6",
+    "duration": "10–20 min",
+    "age": "8+",
+    "tagline": "Games for the 36-card pack, six to ace",
+    "type": "component",
+    "status": "live",
+    "updated": "2026-12-17",
+    "variantHub": false,
+    "variants": [
+      {
+        "slug": "durak",
+        "title": "Durak"
+      }
+    ],
+    "sections": [
+      "Russian 36-Card Deck",
+      "Games",
+      "The Cards"
     ],
     "howToPlay": null
   },
@@ -2343,6 +2418,34 @@
       "The Dungeon"
     ],
     "howToPlay": "Talisman Worlds replaces the game boards used by Talisman with individual hexagonal tiles. This ensures that every game of Talisman has a completely different setup, whilst also laying important foundations for more easily introducing new expansions that are not just limited to the four corners as they are in traditional games.\n\n\n★ What This Mod Does\n\nReplaces: The Talisman board (outer, middle, and inner regions) with 61 hexagonal tiles arranged in four concentric rings around a hidden ending tile.\n\nKeeps: All characters, adventure cards, spell decks, purchase cards, stranger cards, warlock quests, and core rules. Your entire encounter library is untouched.\n\nResult: A different board every session. Same game, completely different journey.\n\n\nThis mod has been built and tested for Talisman 4th Edition (revised) by Fantasy Flight Games.\n\n### The Original Board\n\nAs a reference, the original core board has the following spaces:\n\n- Outer region = 24 spaces\n- Middle region = 16 spaces\n- Inner region = 9 spaces\n- Crown of Command = central space\n- Total of 50 spaces\n\nConverting spaces to hexagons around a hidden ending tile results in the following four-ringed board, which requires exactly 61 hexagonal tiles to complete:\n\n- 4th ring (24 hexes) — randomly place all 24 outer region tiles face-up\n- 3rd ring (18 hexes) — randomly place 18 river region tiles face-up\n- 2nd ring (12 hexes) — randomly place 12 middle region tiles face-up\n- 1st ring (6 hexes) — randomly place 6 of the 9 available inner region tiles face-up\n- Middle — randomly place one of the eight available ending tiles face down\n\nAn additional 14 tiles must be added to the middle region choices to account for missing hexes, whilst also creating the infamous river that separates the outer and middle regions:\n\n- 10 water tiles (cannot be crossed without a raft)\n- 4 additional desert tiles (act as desert spaces from original Talisman)\n\n\n\n\nRule Changes"
+  },
+  {
+    "slug": "tarot-78",
+    "title": "Tarot 78-Card Games",
+    "players": "4",
+    "duration": "45–90 min",
+    "age": "12+",
+    "tagline": "Trick-taking games for the 78-card tarot pack",
+    "type": "component",
+    "status": "live",
+    "updated": "2026-12-17",
+    "variantHub": false,
+    "variants": [
+      {
+        "slug": "french-tarot",
+        "title": "French Tarot"
+      },
+      {
+        "slug": "konigrufen",
+        "title": "Königrufen"
+      }
+    ],
+    "sections": [
+      "Tarot 78-Card Deck",
+      "Games",
+      "The Cards"
+    ],
+    "howToPlay": null
   },
   {
     "slug": "xiangqi",

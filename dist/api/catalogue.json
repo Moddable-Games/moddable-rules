@@ -1,9 +1,9 @@
 {
   "generated": "2026-12-17",
   "stats": {
-    "totalGames": 54,
+    "totalGames": 58,
     "totalVariants": 296,
-    "totalComponentGames": 43,
+    "totalComponentGames": 49,
     "totalPages": 811,
     "totalOracleTables": 745,
     "totalDataFiles": 111,
@@ -12,13 +12,13 @@
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "component": 6,
+      "component": 10,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 49,
+      "live": 53,
       "alpha": 2,
       "playtest": 3
     }
@@ -4757,6 +4757,52 @@
       }
     },
     {
+      "slug": "french-32",
+      "title": "French 32-Card Games",
+      "players": "4",
+      "duration": "45–60 min",
+      "age": "10+",
+      "tagline": "Games for the 32-card piquet pack, seven to ace",
+      "type": "component",
+      "status": "live",
+      "updated": "2026-12-17",
+      "version": "0.1.0",
+      "mechanics": [
+        "trick-taking",
+        "bidding",
+        "partnership",
+        "card-play"
+      ],
+      "complexity": "moderate",
+      "how_to_play": "The French-suited 32-card piquet pack (seven to ace) supports Belote, France's most popular card game: four players in two partnerships, a trump suit chosen in two rounds of bidding, and points for sequences, squares and the King and Queen of trumps.",
+      "related": [
+        "standard-52",
+        "bavarian-32",
+        "tarot-78"
+      ],
+      "hub_type": "component",
+      "variants": [],
+      "games": [
+        {
+          "slug": "belote",
+          "title": "Belote",
+          "players": "4"
+        }
+      ],
+      "pages": [],
+      "data": [],
+      "oracleCount": 0,
+      "sections": [
+        "French 32-Card Deck",
+        "Games"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/french-32/rulebook.md",
+        "meta": "/api/rules/french-32/meta.json",
+        "games": "/api/rules/french-32/games/"
+      }
+    },
+    {
       "slug": "go",
       "title": "Go",
       "players": "2",
@@ -5360,6 +5406,58 @@
         "pages": "/api/rules/ironsworn/pages/",
         "search": "/api/rules/ironsworn/search.json",
         "oracles": "/api/rules/ironsworn/oracles.json"
+      }
+    },
+    {
+      "slug": "italian-40",
+      "title": "Italian 40-Card Games",
+      "players": "2–4",
+      "duration": "15–30 min",
+      "age": "8+",
+      "tagline": "Fishing and trick-taking games for the 40-card Italian pack",
+      "type": "component",
+      "status": "live",
+      "updated": "2026-12-17",
+      "version": "0.1.0",
+      "mechanics": [
+        "card-play",
+        "set-collection",
+        "trick-taking",
+        "hand-management"
+      ],
+      "complexity": "moderate",
+      "how_to_play": "The 40-card Italian pack supports 2 games: Scopa, a fishing game in which cards from hand capture cards on the table, and Briscola, a trick-taking game with no duty to follow suit.",
+      "related": [
+        "standard-52",
+        "bavarian-32",
+        "tarot-78"
+      ],
+      "hub_type": "component",
+      "variants": [],
+      "games": [
+        {
+          "slug": "briscola",
+          "title": "Briscola",
+          "players": "2 or 4"
+        },
+        {
+          "slug": "scopa",
+          "title": "Scopa",
+          "players": "2 or 4"
+        }
+      ],
+      "pages": [],
+      "data": [],
+      "oracleCount": 0,
+      "sections": [
+        "Italian 40-Card Deck",
+        "Games",
+        "The Cards"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/italian-40/rulebook.md",
+        "meta": "/api/rules/italian-40/meta.json",
+        "games": "/api/rules/italian-40/games/"
       }
     },
     {
@@ -8083,6 +8181,52 @@
       }
     },
     {
+      "slug": "russian-36",
+      "title": "Russian 36-Card Games",
+      "players": "2–6",
+      "duration": "10–20 min",
+      "age": "8+",
+      "tagline": "Games for the 36-card pack, six to ace",
+      "type": "component",
+      "status": "live",
+      "updated": "2026-12-17",
+      "version": "0.1.0",
+      "mechanics": [
+        "card-play",
+        "hand-management",
+        "take-that"
+      ],
+      "complexity": "simple",
+      "how_to_play": "The 36-card pack (six to ace in four French suits) is the everyday pack in Russia. It supports Durak, the game of attack and defence in which the last player left holding cards is the fool.",
+      "related": [
+        "standard-52",
+        "french-32",
+        "italian-40"
+      ],
+      "hub_type": "component",
+      "variants": [],
+      "games": [
+        {
+          "slug": "durak",
+          "title": "Durak",
+          "players": "2–6"
+        }
+      ],
+      "pages": [],
+      "data": [],
+      "oracleCount": 0,
+      "sections": [
+        "Russian 36-Card Deck",
+        "Games",
+        "The Cards"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/russian-36/rulebook.md",
+        "meta": "/api/rules/russian-36/meta.json",
+        "games": "/api/rules/russian-36/games/"
+      }
+    },
+    {
       "slug": "senet",
       "title": "Senet",
       "players": "2",
@@ -8942,6 +9086,58 @@
       "urls": {
         "rulebook": "/api/rules/talisman-worlds/rulebook.md",
         "meta": "/api/rules/talisman-worlds/meta.json"
+      }
+    },
+    {
+      "slug": "tarot-78",
+      "title": "Tarot 78-Card Games",
+      "players": "4",
+      "duration": "45–90 min",
+      "age": "12+",
+      "tagline": "Trick-taking games for the 78-card tarot pack",
+      "type": "component",
+      "status": "live",
+      "updated": "2026-12-17",
+      "version": "0.1.0",
+      "mechanics": [
+        "trick-taking",
+        "bidding",
+        "hand-management",
+        "card-play"
+      ],
+      "complexity": "complex",
+      "how_to_play": "The 78-card tarot pack supports 2 games: French Tarot and Königrufen. Both are trick-taking games in which a fifth suit of trumps outranks the four ordinary suits and card points decide the hand.",
+      "related": [
+        "bavarian-32",
+        "standard-52",
+        "french-32"
+      ],
+      "hub_type": "component",
+      "variants": [],
+      "games": [
+        {
+          "slug": "french-tarot",
+          "title": "French Tarot",
+          "players": "4"
+        },
+        {
+          "slug": "konigrufen",
+          "title": "Königrufen",
+          "players": "4"
+        }
+      ],
+      "pages": [],
+      "data": [],
+      "oracleCount": 0,
+      "sections": [
+        "Tarot 78-Card Deck",
+        "Games",
+        "The Cards"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/tarot-78/rulebook.md",
+        "meta": "/api/rules/tarot-78/meta.json",
+        "games": "/api/rules/tarot-78/games/"
       }
     },
     {

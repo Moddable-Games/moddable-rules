@@ -1,0 +1,48 @@
+{
+  "slug": "french-32",
+  "title": "French 32-Card Games",
+  "type": "component",
+  "hub_type": "component",
+  "players": "4",
+  "status": "live",
+  "mechanics": [
+    "trick-taking",
+    "bidding",
+    "partnership",
+    "card-play"
+  ],
+  "complexity": "moderate",
+  "engine": null,
+  "variants": [],
+  "games": [
+    {
+      "slug": "belote",
+      "title": "Belote",
+      "players": "4"
+    }
+  ],
+  "diagrams": {
+    "total": 1,
+    "rendered": 0,
+    "entries": [
+      {
+        "family": "french-32",
+        "familyTitle": "French 32-Card Games",
+        "variant": "belote",
+        "variantTitle": "Belote",
+        "topology": "cards",
+        "svg": null,
+        "rulesUrl": "french-32/games/belote/index.html",
+        "status": "missing",
+        "reason": "component-game",
+        "players": "4"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 0,
+    "topologies": []
+  }
+}

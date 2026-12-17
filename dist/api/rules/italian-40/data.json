@@ -1,0 +1,65 @@
+{
+  "slug": "italian-40",
+  "title": "Italian 40-Card Games",
+  "type": "component",
+  "hub_type": "component",
+  "players": "2–4",
+  "status": "live",
+  "mechanics": [
+    "card-play",
+    "set-collection",
+    "trick-taking",
+    "hand-management"
+  ],
+  "complexity": "moderate",
+  "engine": null,
+  "variants": [],
+  "games": [
+    {
+      "slug": "briscola",
+      "title": "Briscola",
+      "players": "2 or 4"
+    },
+    {
+      "slug": "scopa",
+      "title": "Scopa",
+      "players": "2 or 4"
+    }
+  ],
+  "diagrams": {
+    "total": 2,
+    "rendered": 0,
+    "entries": [
+      {
+        "family": "italian-40",
+        "familyTitle": "Italian 40-Card Games",
+        "variant": "briscola",
+        "variantTitle": "Briscola",
+        "topology": "cards",
+        "svg": null,
+        "rulesUrl": "italian-40/games/briscola/index.html",
+        "status": "missing",
+        "reason": "component-game",
+        "players": "2 or 4"
+      },
+      {
+        "family": "italian-40",
+        "familyTitle": "Italian 40-Card Games",
+        "variant": "scopa",
+        "variantTitle": "Scopa",
+        "topology": "cards",
+        "svg": null,
+        "rulesUrl": "italian-40/games/scopa/index.html",
+        "status": "missing",
+        "reason": "component-game",
+        "players": "2 or 4"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 0,
+    "topologies": []
+  }
+}

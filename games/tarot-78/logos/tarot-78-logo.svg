@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>Tarot 78</title>
+  <!-- Stacked cards (same layout as standard-52) -->
+  <rect x="12" y="10" width="40" height="56" rx="4" fill="#1a1a2e" stroke="#2a6a2a" stroke-width="2"/>
+  <rect x="20" y="16" width="40" height="56" rx="4" fill="#f1faee" stroke="#5a3a1a" stroke-width="2"/>
+  <rect x="28" y="22" width="40" height="56" rx="4" fill="#fefae0" stroke="#264653" stroke-width="2"/>
+  <!-- Front card: a sun for the 21 of trumps -->
+  <circle cx="48" cy="44" r="6" fill="#d4a017"/>
+  <g stroke="#d4a017" stroke-width="2" stroke-linecap="round">
+    <line x1="48" y1="33" x2="48" y2="35"/><line x1="48" y1="53" x2="48" y2="55"/>
+    <line x1="37" y1="44" x2="39" y2="44"/><line x1="57" y1="44" x2="59" y2="44"/>
+  </g>
+  <text x="48" y="70" font-family="serif" font-size="12" font-weight="bold" fill="#3a2a6a" text-anchor="middle">21</text>
+</svg>

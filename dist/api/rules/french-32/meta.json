@@ -1,0 +1,46 @@
+{
+  "slug": "french-32",
+  "title": "French 32-Card Games",
+  "players": "4",
+  "duration": "45–60 min",
+  "age": "10+",
+  "tagline": "Games for the 32-card piquet pack, seven to ace",
+  "type": "component",
+  "status": "live",
+  "updated": "2026-12-17",
+  "version": "0.1.0",
+  "mechanics": [
+    "trick-taking",
+    "bidding",
+    "partnership",
+    "card-play"
+  ],
+  "complexity": "moderate",
+  "how_to_play": "The French-suited 32-card piquet pack (seven to ace) supports Belote, France's most popular card game: four players in two partnerships, a trump suit chosen in two rounds of bidding, and points for sequences, squares and the King and Queen of trumps.",
+  "related": [
+    "standard-52",
+    "bavarian-32",
+    "tarot-78"
+  ],
+  "hub_type": "component",
+  "variants": [],
+  "games": [
+    {
+      "slug": "belote",
+      "title": "Belote",
+      "players": "4"
+    }
+  ],
+  "pages": [],
+  "data": [],
+  "oracleCount": 0,
+  "sections": [
+    "French 32-Card Deck",
+    "Games"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/french-32/rulebook.md",
+    "meta": "/api/rules/french-32/meta.json",
+    "games": "/api/rules/french-32/games/"
+  }
+}

@@ -2,12 +2,12 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (54 games)",
+      "description": "Game catalogue (58 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (54 families, 296 variants)",
+      "description": "Global enriched data (58 families, 296 variants)",
       "type": "json"
     },
     {
@@ -628,6 +628,27 @@
       "type": "json"
     },
     {
+      "path": "/api/rules/french-32/data.json",
+      "description": "French 32-Card Games enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/french-32/games/",
+      "description": "French 32-Card Games component games (1)",
+      "type": "directory",
+      "listing": "/api/rules/french-32/games/index.json"
+    },
+    {
+      "path": "/api/rules/french-32/meta.json",
+      "description": "French 32-Card Games metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/french-32/rulebook.md",
+      "description": "French 32-Card Games hub rulebook",
+      "type": "markdown"
+    },
+    {
       "path": "/api/rules/go/data.json",
       "description": "Go enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -767,6 +788,27 @@
       "path": "/api/rules/ironsworn/search.json",
       "description": "Ironsworn sub-page search (212 sections)",
       "type": "json"
+    },
+    {
+      "path": "/api/rules/italian-40/data.json",
+      "description": "Italian 40-Card Games enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/italian-40/games/",
+      "description": "Italian 40-Card Games component games (2)",
+      "type": "directory",
+      "listing": "/api/rules/italian-40/games/index.json"
+    },
+    {
+      "path": "/api/rules/italian-40/meta.json",
+      "description": "Italian 40-Card Games metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/italian-40/rulebook.md",
+      "description": "Italian 40-Card Games hub rulebook",
+      "type": "markdown"
     },
     {
       "path": "/api/rules/knave/data.json",
@@ -1133,6 +1175,27 @@
       "listing": "/api/rules/royal-ur/variants/index.json"
     },
     {
+      "path": "/api/rules/russian-36/data.json",
+      "description": "Russian 36-Card Games enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/russian-36/games/",
+      "description": "Russian 36-Card Games component games (1)",
+      "type": "directory",
+      "listing": "/api/rules/russian-36/games/index.json"
+    },
+    {
+      "path": "/api/rules/russian-36/meta.json",
+      "description": "Russian 36-Card Games metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/russian-36/rulebook.md",
+      "description": "Russian 36-Card Games hub rulebook",
+      "type": "markdown"
+    },
+    {
       "path": "/api/rules/senet/data.json",
       "description": "Senet enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1358,6 +1421,27 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/tarot-78/data.json",
+      "description": "Tarot 78-Card Games enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/tarot-78/games/",
+      "description": "Tarot 78-Card Games component games (2)",
+      "type": "directory",
+      "listing": "/api/rules/tarot-78/games/index.json"
+    },
+    {
+      "path": "/api/rules/tarot-78/meta.json",
+      "description": "Tarot 78-Card Games metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/tarot-78/rulebook.md",
+      "description": "Tarot 78-Card Games hub rulebook",
+      "type": "markdown"
+    },
+    {
       "path": "/api/rules/xiangqi/data.json",
       "description": "Xiangqi enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1391,9 +1475,9 @@
   ],
   "generated": "2026-12-17",
   "stats": {
-    "totalGames": 54,
+    "totalGames": 58,
     "totalVariants": 296,
-    "totalComponentGames": 43,
+    "totalComponentGames": 49,
     "totalPages": 811,
     "totalOracleTables": 745,
     "totalDataFiles": 111,
@@ -1402,13 +1486,13 @@
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "component": 6,
+      "component": 10,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 49,
+      "live": 53,
       "alpha": 2,
       "playtest": 3
     },
