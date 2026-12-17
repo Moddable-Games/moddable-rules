@@ -7,6 +7,21 @@ players: "4"
 parent: tarot-78
 win: "Positive contracts: the declarer's side takes at least 36 of the 70 card points. Negative contracts: the declarer takes exactly the tricks the contract names, or none."
 special: "Austrian Tarock with a 54-card pack. An auction over fourteen contracts; in the commonest, the declarer calls a King and its holder becomes a secret partner. The six-card talon is shown in two halves of three, and the declarer takes one. Bonuses such as Pagat ultimo (winning the last trick with the lowest trump) are scored separately from the game."
+engine:
+  components:
+    deck:
+      type: tarot-78
+      pips: { red: [1, 2, 3, 4], black: [7, 8, 9, 10] }
+  topology:
+    type: tableau
+    layout: radial
+  players: [player1, player2, player3, player4]
+  deal:
+    minPlayers: 4
+    maxPlayers: 4
+    defaultPlayers: 4
+    perPlayer: 12
+    community: 0
 published: true
 ---
 
@@ -42,6 +57,8 @@ Cards are counted in groups of three: add the values of the three cards and subt
 The first dealer is chosen at random. The dealer shuffles, and the player on the dealer's left cuts. The dealer deals six cards to each player, starting with forehand, then six cards face down to the middle as the **talon**, then another six to each player. Everyone holds twelve.
 
 **Knocking:** instead of cutting, the player on the dealer's left may knock. The dealer then puts the top six cards out as the talon and lays the rest out in four packets of twelve. Starting with forehand, each player picks up a packet.
+
+{{svg:konigrufen-board.svg "Königrufen — table layout"}}
 
 ### Bidding
 

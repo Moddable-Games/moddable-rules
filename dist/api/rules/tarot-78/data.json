@@ -12,7 +12,29 @@
     "card-play"
   ],
   "complexity": "complex",
-  "engine": null,
+  "engine": {
+    "topology": {
+      "type": "none"
+    },
+    "surface": "felt-green",
+    "pieces": {
+      "set": "mce-tarot"
+    },
+    "components": {
+      "deck": {
+        "type": "tarot-78"
+      },
+      "layout": {
+        "type": "fan"
+      }
+    },
+    "players": [
+      "south",
+      "east",
+      "north",
+      "west"
+    ]
+  },
   "variants": [],
   "games": [
     {
@@ -28,18 +50,20 @@
   ],
   "diagrams": {
     "total": 2,
-    "rendered": 0,
+    "rendered": 2,
     "entries": [
       {
         "family": "tarot-78",
         "familyTitle": "Tarot 78-Card Games",
         "variant": "french-tarot",
         "variantTitle": "French Tarot",
-        "topology": "cards",
-        "svg": null,
+        "topology": "tableau",
+        "svg": "games/tarot-78/diagrams/svg/french-tarot-board.svg",
         "rulesUrl": "tarot-78/games/french-tarot/index.html",
-        "status": "missing",
+        "playable": false,
+        "status": "rendered",
         "reason": "component-game",
+        "deckType": "tarot-78",
         "players": "4"
       },
       {
@@ -47,11 +71,13 @@
         "familyTitle": "Tarot 78-Card Games",
         "variant": "konigrufen",
         "variantTitle": "Königrufen",
-        "topology": "cards",
-        "svg": null,
+        "topology": "tableau",
+        "svg": "games/tarot-78/diagrams/svg/konigrufen-board.svg",
         "rulesUrl": "tarot-78/games/konigrufen/index.html",
-        "status": "missing",
+        "playable": false,
+        "status": "rendered",
         "reason": "component-game",
+        "deckType": "tarot-78",
         "players": "4"
       }
     ]
@@ -59,7 +85,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 0,
+    "withDiagram": 2,
     "topologies": []
   }
 }

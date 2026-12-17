@@ -44,6 +44,8 @@ The dealer deals counter-clockwise in packets of three, giving each player **18 
 
 **Petit sec:** a player whose only trump is the 1, and who does not hold the Excuse, must say so at once. The hand is abandoned and the next dealer deals.
 
+{{svg:french-tarot-board.svg "French Tarot — table layout"}}
+
 ### Bidding
 
 Starting with the player to the dealer's right, each player has one chance to bid or pass. Each bid must be higher than any before it. The four contracts, from lowest to highest:

@@ -4309,6 +4309,34 @@
     "status": "rendered"
   },
   {
+    "family": "tarot-78",
+    "familyTitle": "Tarot 78-Card Games",
+    "variant": "french-tarot",
+    "variantTitle": "French Tarot",
+    "topology": "tableau",
+    "svg": "games/tarot-78/diagrams/svg/french-tarot-board.svg",
+    "rulesUrl": "tarot-78/games/french-tarot/index.html",
+    "playable": false,
+    "status": "rendered",
+    "reason": "component-game",
+    "deckType": "tarot-78",
+    "players": "4"
+  },
+  {
+    "family": "tarot-78",
+    "familyTitle": "Tarot 78-Card Games",
+    "variant": "konigrufen",
+    "variantTitle": "Königrufen",
+    "topology": "tableau",
+    "svg": "games/tarot-78/diagrams/svg/konigrufen-board.svg",
+    "rulesUrl": "tarot-78/games/konigrufen/index.html",
+    "playable": false,
+    "status": "rendered",
+    "reason": "component-game",
+    "deckType": "tarot-78",
+    "players": "4"
+  },
+  {
     "family": "xiangqi",
     "familyTitle": "Xiangqi",
     "variant": "banqi",
@@ -4676,29 +4704,5 @@
     "status": "generator",
     "reason": "hex-generator",
     "generator": "talisman"
-  },
-  {
-    "family": "tarot-78",
-    "familyTitle": "Tarot 78-Card Games",
-    "variant": "french-tarot",
-    "variantTitle": "French Tarot",
-    "topology": "cards",
-    "svg": null,
-    "rulesUrl": "tarot-78/games/french-tarot/index.html",
-    "status": "missing",
-    "reason": "component-game",
-    "players": "4"
-  },
-  {
-    "family": "tarot-78",
-    "familyTitle": "Tarot 78-Card Games",
-    "variant": "konigrufen",
-    "variantTitle": "Königrufen",
-    "topology": "cards",
-    "svg": null,
-    "rulesUrl": "tarot-78/games/konigrufen/index.html",
-    "status": "missing",
-    "reason": "component-game",
-    "players": "4"
   }
 ]

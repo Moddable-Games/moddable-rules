@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: French Tarot
 slug: french-tarot
 board: none
@@ -7,6 +7,54 @@ players: "4"
 parent: tarot-78
 win: "Highest running score when the agreed number of deals has been played; scores always total zero"
 special: "One player, the taker, plays alone against the other three. The taker's target in card points depends on how many oudlers (the 1 and 21 of trumps and the Excuse) they capture: 56 with none, 36 with all three. Four contracts with multipliers of 1, 2, 4 and 6 decide what happens to the six-card dog."
+approximations:
+  - feature: "Length of a game"
+    source: "Neither source sets a length for a game. The players agree how many deals to play."
+    engine: "A game is four deals, one for each dealer; the play page offers 4, 8, 12 or 16."
+  - feature: "Forming the dog"
+    source: "The dealer may put a card into the dog at any point, except that none of the first three or last three cards of the pack may go there."
+    engine: "The six cards of the dog are set aside from the shuffled pack before the deal, which leaves the same chance of any card being there."
+  - feature: "Choosing the first dealer"
+    source: "The first dealer is chosen at random; after each deal the turn to deal passes to the right."
+    engine: "The last seat deals the first hand; the deal then passes to the right."
+  - feature: "Announcing a handful"
+    source: "A player holding many trumps may show them before playing to the first trick, sorted, for a bonus."
+    engine: "A handful is shown lowest trumps first, with the Excuse only when the trumps alone fall short."
+engine:
+  components:
+    deck:
+      type: tarot-78
+  topology:
+    type: tableau
+    layout: radial
+  players: [player1, player2, player3, player4]
+  deal:
+    minPlayers: 4
+    maxPlayers: 4
+    defaultPlayers: 4
+    perPlayer: 18
+    community: 0
+  plugins:
+    tarot-78:
+      game: taker
+      packet: 3
+      dog: 6
+      contracts:
+        - { name: Petite, multiplier: 1, dog: exchange }
+        - { name: Garde, multiplier: 2, dog: exchange }
+        - { name: Garde sans le chien, multiplier: 4, dog: taker }
+        - { name: Garde contre le chien, multiplier: 6, dog: defence }
+      oudlers: [trumps_1, trumps_21, excuse]
+      targets: { 3: 36, 2: 41, 1: 51, 0: 56 }
+      cardPoints: { oudler: 4.5, K: 4.5, Q: 3.5, C: 2.5, J: 1.5, other: 0.5 }
+      base: 25
+      petitAuBout: 10
+      handfuls: { 10: 20, 13: 30, 15: 40 }
+      slam: { announced: 400, failed: -200, unannounced: 200 }
+      petitSec: true
+      deals: 4
+      options:
+        deals: { label: Deals, values: [4, 8, 12, 16] }
 published: true
 ---
 
@@ -55,6 +103,8 @@ The first dealer is chosen at random; after each deal the turn to deal passes to
 The dealer deals counter-clockwise in packets of three, giving each player **18 cards**, and during the deal places six cards one at a time face down in the middle: this is the **dog** (*chien*). The dealer may put a card into the dog at any point, except that none of the first three or last three cards of the pack may go there.
 
 **Petit sec:** a player whose only trump is the 1, and who does not hold the Excuse, must say so at once. The hand is abandoned and the next dealer deals.
+
+{{svg:french-tarot-board.svg "French Tarot — table layout"}}
 
 ### Bidding
 

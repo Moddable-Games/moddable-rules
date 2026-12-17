@@ -6862,10 +6862,32 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 0,
+        "withDiagram": 2,
         "topologies": []
       },
-      "engine": null
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "surface": "felt-green",
+        "pieces": {
+          "set": "mce-tarot"
+        },
+        "components": {
+          "deck": {
+            "type": "tarot-78"
+          },
+          "layout": {
+            "type": "fan"
+          }
+        },
+        "players": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
     },
     "xiangqi": {
       "title": "Xiangqi",
@@ -7011,18 +7033,17 @@
     "totalFamilies": 58,
     "totalVariants": 296,
     "totalPlayable": 282,
-    "totalDiagrams": 360,
+    "totalDiagrams": 362,
     "topologies": {
       "hex": 23,
       "graph": 15,
       "track": 14,
       "rpg": 35,
-      "tableau": 47,
+      "tableau": 49,
       "grid": 236,
       "hexagonal-trisection": 2,
       "pit": 8,
-      "triangular": 1,
-      "cards": 2
+      "triangular": 1
     },
     "byType": {
       "standalone": 3,

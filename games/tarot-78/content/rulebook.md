@@ -23,9 +23,20 @@ theme:
   cover: minimal
   typography: classical
   accent: purple
+engine:
+  topology:
+    type: none
+  surface: felt-green
+  pieces:
+    set: mce-tarot
+  components:
+    deck:
+      type: tarot-78
+    layout:
+      type: fan
+  players: [south, east, north, west]
 unsupported:
-  _family: "No tableau plugin plays a tarot game yet, and the card set itself is not yet in the engine's piece gallery (moddable-engine#238)."
-  french-tarot: "Tarot trick-taking: a one-round auction of four contracts with multipliers, a six-card dog exchanged or set aside by contract, the Excuse that leaves a trick and changes hands, compulsory overtrumping, card-point counting with targets set by the oudlers held, handful and slam bonuses. None of these is a trick-taking plugin option."
+  _family: "The tableau plugin plays French Tarot from its frontmatter (`game: taker`: the four contracts and the dog, the discard, trumping and overtrumping, the Excuse, oudler targets, petit au bout, handfuls and slams), with the engine's own tarot cards from its piece gallery. Königrufen is not yet played."
   konigrufen: "Austrian Tarock: an auction over fourteen contracts with priority by seat, a called king whose holder is a secret partner, a talon split into halves, negative contracts with a duty to beat the card on the table, suit-only contracts in which trumps do not win, announced bonuses and the Kontra ladder. No plugin plays any of these."
 ---
 
