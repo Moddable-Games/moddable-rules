@@ -23,9 +23,22 @@ theme:
   cover: minimal
   typography: classical
   accent: red
+engine:
+  topology:
+    type: none
+  surface: felt-green
+  pieces:
+    set: fomin-atlas
+    art:
+      card-back: mce-card-backs/russian
+  components:
+    deck:
+      type: russian-36
+    layout:
+      type: fan
+  players: [south, west, north, east]
 unsupported:
-  _family: "No tableau plugin plays a game with the 36-card pack yet, and the Atlas card set is not yet in the engine's piece gallery (moddable-engine#238)."
-  durak: "Attack and defence rather than tricks: each attacking card must be beaten by the defender, other players throw in cards of ranks already on the table up to a limit, a defender who cannot beat the attack picks up every card, hands are refilled from the stock, and the last player holding cards loses. No plugin plays bouts of attack and defence."
+  _family: "The tableau plugin plays Durak from its frontmatter (`game: bouts`: attack and defence, throwing in, picking up, refilling from the stock, the lowest trump exchanged), with the Atlas cards from the engine's piece gallery."
 ---
 
 <div class="section">

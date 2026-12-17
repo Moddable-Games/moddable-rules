@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: Scopa
 slug: scopa
 board: none
@@ -7,6 +7,46 @@ players: "2 or 4"
 parent: italian-40
 win: "First player or team to 11 points or more, with the highest score if more than one reaches it"
 special: "Fishing game: play a card from hand to capture a table card of the same value, or several table cards that add up to it. A capture that clears the table is a scopa and scores a point. At the end of the hand, points go for most cards, most coins, the seven of coins and the best primiera."
+approximations:
+  - feature: "Choosing the first dealer"
+    source: "The first dealer is chosen by any convenient method."
+    engine: "The last seat deals the first hand; the deal then passes to the right as the page says."
+  - feature: "The cut"
+    source: "The player on the dealer's left (the opponent, with two players) cuts."
+    engine: "The pack is shuffled from the game's seed; there is no cut."
+engine:
+  components:
+    deck:
+      type: italian-40
+  topology:
+    type: tableau
+    layout: radial
+  players: [player1, player2]
+  deal:
+    playerCounts: [2, 4]
+    defaultPlayers: 2
+    perPlayer: 3
+    community: 4
+  plugins:
+    italian-40:
+      game: building
+      cardsEach: 3
+      field: 4
+      values: { 1: 1, F: 8, C: 9, R: 10 }
+      builds: false
+      capture: one-set
+      mustCapture: true
+      sweep: 1
+      redeal: { rank: R, count: 3 }
+      partnerships: [[0, 2], [1, 3]]
+      scoring:
+        mostCards: 1
+        mostOf: { coins: 1 }
+        cards: { 7-coins: 1 }
+        primiera:
+          points: 1
+          values: { 7: 21, 6: 18, 1: 16, 5: 15, 4: 14, 3: 13, 2: 12, F: 10, C: 10, R: 10 }
+      target: 11
 published: true
 ---
 
@@ -37,6 +77,8 @@ The dealer deals **three cards to each player**, one at a time, and then **four 
 If the four table cards include three or four Kings, no sweep would be possible, so the cards are gathered and the same dealer deals again.
 
 When every player has played their three cards, the dealer deals three more to each player, but none to the table. This goes on until the pack is used up.
+
+{{svg:scopa-board.svg "Scopa — table layout"}}
 
 ### The Play
 

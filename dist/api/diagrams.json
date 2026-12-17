@@ -1,20 +1,20 @@
 {
   "generated": "2026-12-17",
   "total": 383,
-  "rendered": 356,
-  "missing": 27,
+  "rendered": 360,
+  "missing": 23,
   "families": 59,
   "topologies": {
     "hex": 23,
     "graph": 15,
     "track": 14,
     "rpg": 35,
-    "tableau": 43,
+    "tableau": 47,
     "grid": 236,
     "hexagonal-trisection": 2,
     "pit": 8,
     "triangular": 1,
-    "cards": 6
+    "cards": 2
   },
   "entries": [
     {
@@ -2560,6 +2560,20 @@
       "reason": "rpg-chargen"
     },
     {
+      "family": "french-32",
+      "familyTitle": "French 32-Card Games",
+      "variant": "belote",
+      "variantTitle": "Belote",
+      "topology": "tableau",
+      "svg": "games/french-32/diagrams/svg/belote-board.svg",
+      "rulesUrl": "french-32/games/belote/index.html",
+      "playable": false,
+      "status": "rendered",
+      "reason": "component-game",
+      "deckType": "standard-52",
+      "players": "4"
+    },
+    {
       "family": "go",
       "familyTitle": "Go",
       "variant": "13x13",
@@ -2910,6 +2924,34 @@
       "rulesUrl": "ironsworn/rules/character-sheet/index.html",
       "status": "rendered",
       "reason": "rpg-chargen"
+    },
+    {
+      "family": "italian-40",
+      "familyTitle": "Italian 40-Card Games",
+      "variant": "briscola",
+      "variantTitle": "Briscola",
+      "topology": "tableau",
+      "svg": "games/italian-40/diagrams/svg/briscola-board.svg",
+      "rulesUrl": "italian-40/games/briscola/index.html",
+      "playable": false,
+      "status": "rendered",
+      "reason": "component-game",
+      "deckType": "italian-40",
+      "players": "2 or 4"
+    },
+    {
+      "family": "italian-40",
+      "familyTitle": "Italian 40-Card Games",
+      "variant": "scopa",
+      "variantTitle": "Scopa",
+      "topology": "tableau",
+      "svg": "games/italian-40/diagrams/svg/scopa-board.svg",
+      "rulesUrl": "italian-40/games/scopa/index.html",
+      "playable": false,
+      "status": "rendered",
+      "reason": "component-game",
+      "deckType": "italian-40",
+      "players": "2 or 4"
     },
     {
       "family": "knave",
@@ -3444,6 +3486,20 @@
       "playable": true,
       "status": "rendered",
       "players": "2"
+    },
+    {
+      "family": "russian-36",
+      "familyTitle": "Russian 36-Card Games",
+      "variant": "durak",
+      "variantTitle": "Durak",
+      "topology": "tableau",
+      "svg": "games/russian-36/diagrams/svg/durak-board.svg",
+      "rulesUrl": "russian-36/games/durak/index.html",
+      "playable": false,
+      "status": "rendered",
+      "reason": "component-game",
+      "deckType": "russian-36",
+      "players": "2–6"
     },
     {
       "family": "senet",
@@ -4513,18 +4569,6 @@
       "reason": "rpg-provider"
     },
     {
-      "family": "french-32",
-      "familyTitle": "French 32-Card Games",
-      "variant": "belote",
-      "variantTitle": "Belote",
-      "topology": "cards",
-      "svg": null,
-      "rulesUrl": "french-32/games/belote/index.html",
-      "status": "missing",
-      "reason": "component-game",
-      "players": "4"
-    },
-    {
       "family": "gumshoe",
       "familyTitle": "GUMSHOE SRD",
       "variant": "reference",
@@ -4545,30 +4589,6 @@
       "rulesUrl": "ironsworn/index.html",
       "status": "generator",
       "reason": "rpg-provider"
-    },
-    {
-      "family": "italian-40",
-      "familyTitle": "Italian 40-Card Games",
-      "variant": "briscola",
-      "variantTitle": "Briscola",
-      "topology": "cards",
-      "svg": null,
-      "rulesUrl": "italian-40/games/briscola/index.html",
-      "status": "missing",
-      "reason": "component-game",
-      "players": "2 or 4"
-    },
-    {
-      "family": "italian-40",
-      "familyTitle": "Italian 40-Card Games",
-      "variant": "scopa",
-      "variantTitle": "Scopa",
-      "topology": "cards",
-      "svg": null,
-      "rulesUrl": "italian-40/games/scopa/index.html",
-      "status": "missing",
-      "reason": "component-game",
-      "players": "2 or 4"
     },
     {
       "family": "knave",
@@ -4640,18 +4660,6 @@
       "rulesUrl": "pathfinder-1e/index.html",
       "status": "generator",
       "reason": "rpg-provider"
-    },
-    {
-      "family": "russian-36",
-      "familyTitle": "Russian 36-Card Games",
-      "variant": "durak",
-      "variantTitle": "Durak",
-      "topology": "cards",
-      "svg": null,
-      "rulesUrl": "russian-36/games/durak/index.html",
-      "status": "missing",
-      "reason": "component-game",
-      "players": "2–6"
     },
     {
       "family": "srd-35",

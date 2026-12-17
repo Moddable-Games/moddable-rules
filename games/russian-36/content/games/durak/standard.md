@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: Durak
 slug: durak
 board: none
@@ -7,6 +7,41 @@ players: "2–6"
 parent: russian-36
 win: "There is no winner, only a loser: the last player still holding cards is the durak (fool)"
 special: "Attack and defence: the attacker plays a card, and the defender must beat it with a higher card of the same suit or with a trump. Other players may throw in cards of any rank already on the table, up to six. A defender who cannot beat every card picks them all up. Hands are refilled to six from the stock."
+approximations:
+  - feature: "Throwing in while cards are still to be beaten"
+    source: "Once the defender has beaten the first card, the attack may continue."
+    engine: "Cards are thrown in once the defender has beaten everything on the table, one card at a time, the first attacker first and then the others clockwise; the first attacker's permission is taken as given."
+  - feature: "Partnerships"
+    source: "Four players play as two teams of two, partners sitting opposite; six as two teams of three, sitting alternately."
+    engine: "Everyone plays for themselves, as in the standard form this page gives."
+  - feature: "Choosing the first dealer"
+    source: "In the first deal, the player with the lowest trump attacks first."
+    engine: "The last seat deals the first game. Where no trump has been dealt, the player on the dealer's left attacks first."
+  - feature: "Several games"
+    source: "When just one player is left holding cards, that player is the durak and deals the next game."
+    engine: "One game is played; the first player out of cards is shown as the winner, and the result names the durak."
+engine:
+  components:
+    deck:
+      type: russian-36
+  topology:
+    type: tableau
+    layout: radial
+  players: [player1, player2, player3, player4]
+  deal:
+    minPlayers: 2
+    maxPlayers: 6
+    defaultPlayers: 4
+    perPlayer: 6
+    community: 0
+  plugins:
+    russian-36:
+      game: bouts
+      rankOrder: [6, 7, 8, 9, 10, J, Q, K, A]
+      handSize: 6
+      boutLimit: 6
+      trumpExchange: true
+      neighboursFrom: 5
 published: true
 ---
 
@@ -27,6 +62,8 @@ The dealer deals **six cards** to each player, one at a time, clockwise, face do
 With six players all 36 cards are dealt, so there is no stock. The dealer's last card is shown to fix trumps and stays in the dealer's hand.
 
 A trump beats any card of another suit, and a trump can be beaten only by a higher trump.
+
+{{svg:durak-board.svg "Durak — table layout"}}
 
 ### Who Attacks First
 

@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: Briscola
 slug: briscola
 board: none
@@ -7,6 +7,37 @@ players: "2 or 4"
 parent: italian-40
 win: "61 or more of the 120 card points in the tricks taken; 60 each is a draw"
 special: "Trick-taking with a trump suit set by a card turned up from the stock. There is no obligation to follow suit or to trump. After each trick both players draw from the stock. Aces (11) and threes (10) carry most of the points."
+approximations:
+  - feature: "A match"
+    source: "A match is usually played as the best of three or five games."
+    engine: "One game is played; a match is the players' own count."
+  - feature: "Signals between partners"
+    source: "Most groups let partners pass a little information about their cards, by agreed signs or by permitted questions."
+    engine: "Partners pass no information: each seat sees only its own hand."
+engine:
+  components:
+    deck:
+      type: italian-40
+  topology:
+    type: tableau
+    layout: radial
+  players: [player1, player2]
+  deal:
+    playerCounts: [2, 4]
+    defaultPlayers: 2
+    perPlayer: 3
+    community: 0
+  plugins:
+    italian-40:
+      game: trick-taking
+      rankOrder: [2, 4, 5, 6, 7, F, C, R, 3, 1]
+      follow: free
+      trump: turned-under
+      refill: true
+      partnerships: [[0, 2], [1, 3]]
+      scoring:
+        type: card-points
+        values: { 1: 11, 3: 10, R: 4, C: 3, F: 2 }
 published: true
 ---
 
@@ -34,6 +65,8 @@ The pack holds 120 points. Note the three, which ranks second in every suit.
 ### The Deal
 
 One player shuffles and deals **three cards** to each player. The next card is turned face up: its suit is **trumps** (the *briscola*) for the hand. The rest of the pack is placed face down as the stock, beside the turned card, sometimes covering half of it.
+
+{{svg:briscola-board.svg "Briscola — table layout"}}
 
 ### The Play
 

@@ -25,6 +25,8 @@ The last trick is worth 10 extra points (**dix de der**), so each deal is worth 
 
 The pack is not shuffled between deals; the player on the dealer's left cuts. The dealer deals three cards to each player, then two to each, and turns the next card face up on the table.
 
+{{svg:belote-board.svg "Belote — table layout"}}
+
 ### Bidding
 
 **First round:** starting with the player on the dealer's right, each player in turn either passes or **takes**, accepting the suit of the turned-up card as trumps.

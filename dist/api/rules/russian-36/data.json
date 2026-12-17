@@ -11,7 +11,32 @@
     "take-that"
   ],
   "complexity": "simple",
-  "engine": null,
+  "engine": {
+    "topology": {
+      "type": "none"
+    },
+    "surface": "felt-green",
+    "pieces": {
+      "set": "fomin-atlas",
+      "art": {
+        "card-back": "mce-card-backs/russian"
+      }
+    },
+    "components": {
+      "deck": {
+        "type": "russian-36"
+      },
+      "layout": {
+        "type": "fan"
+      }
+    },
+    "players": [
+      "south",
+      "west",
+      "north",
+      "east"
+    ]
+  },
   "variants": [],
   "games": [
     {
@@ -22,18 +47,20 @@
   ],
   "diagrams": {
     "total": 1,
-    "rendered": 0,
+    "rendered": 1,
     "entries": [
       {
         "family": "russian-36",
         "familyTitle": "Russian 36-Card Games",
         "variant": "durak",
         "variantTitle": "Durak",
-        "topology": "cards",
-        "svg": null,
+        "topology": "tableau",
+        "svg": "games/russian-36/diagrams/svg/durak-board.svg",
         "rulesUrl": "russian-36/games/durak/index.html",
-        "status": "missing",
+        "playable": false,
+        "status": "rendered",
         "reason": "component-game",
+        "deckType": "russian-36",
         "players": "2–6"
       }
     ]
@@ -41,7 +68,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 0,
+    "withDiagram": 1,
     "topologies": []
   }
 }

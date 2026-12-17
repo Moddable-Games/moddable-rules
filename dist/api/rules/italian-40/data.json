@@ -12,7 +12,32 @@
     "hand-management"
   ],
   "complexity": "moderate",
-  "engine": null,
+  "engine": {
+    "topology": {
+      "type": "none"
+    },
+    "surface": "felt-green",
+    "pieces": {
+      "set": "zzandro-brescia",
+      "art": {
+        "card-back": "mce-card-backs/italian"
+      }
+    },
+    "components": {
+      "deck": {
+        "type": "italian-40"
+      },
+      "layout": {
+        "type": "fan"
+      }
+    },
+    "players": [
+      "south",
+      "east",
+      "north",
+      "west"
+    ]
+  },
   "variants": [],
   "games": [
     {
@@ -28,18 +53,20 @@
   ],
   "diagrams": {
     "total": 2,
-    "rendered": 0,
+    "rendered": 2,
     "entries": [
       {
         "family": "italian-40",
         "familyTitle": "Italian 40-Card Games",
         "variant": "briscola",
         "variantTitle": "Briscola",
-        "topology": "cards",
-        "svg": null,
+        "topology": "tableau",
+        "svg": "games/italian-40/diagrams/svg/briscola-board.svg",
         "rulesUrl": "italian-40/games/briscola/index.html",
-        "status": "missing",
+        "playable": false,
+        "status": "rendered",
         "reason": "component-game",
+        "deckType": "italian-40",
         "players": "2 or 4"
       },
       {
@@ -47,11 +74,13 @@
         "familyTitle": "Italian 40-Card Games",
         "variant": "scopa",
         "variantTitle": "Scopa",
-        "topology": "cards",
-        "svg": null,
+        "topology": "tableau",
+        "svg": "games/italian-40/diagrams/svg/scopa-board.svg",
         "rulesUrl": "italian-40/games/scopa/index.html",
-        "status": "missing",
+        "playable": false,
+        "status": "rendered",
         "reason": "component-game",
+        "deckType": "italian-40",
         "players": "2 or 4"
       }
     ]
@@ -59,7 +88,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 0,
+    "withDiagram": 2,
     "topologies": []
   }
 }

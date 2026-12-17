@@ -12,7 +12,39 @@
     "card-play"
   ],
   "complexity": "moderate",
-  "engine": null,
+  "engine": {
+    "topology": {
+      "type": "none"
+    },
+    "surface": "felt-green",
+    "pieces": {
+      "set": "letele-cards"
+    },
+    "components": {
+      "deck": {
+        "type": "standard-52",
+        "subset": [
+          7,
+          8,
+          9,
+          10,
+          "J",
+          "Q",
+          "K",
+          "A"
+        ]
+      },
+      "layout": {
+        "type": "fan"
+      }
+    },
+    "players": [
+      "south",
+      "east",
+      "north",
+      "west"
+    ]
+  },
   "variants": [],
   "games": [
     {
@@ -23,18 +55,20 @@
   ],
   "diagrams": {
     "total": 1,
-    "rendered": 0,
+    "rendered": 1,
     "entries": [
       {
         "family": "french-32",
         "familyTitle": "French 32-Card Games",
         "variant": "belote",
         "variantTitle": "Belote",
-        "topology": "cards",
-        "svg": null,
+        "topology": "tableau",
+        "svg": "games/french-32/diagrams/svg/belote-board.svg",
         "rulesUrl": "french-32/games/belote/index.html",
-        "status": "missing",
+        "playable": false,
+        "status": "rendered",
         "reason": "component-game",
+        "deckType": "standard-52",
         "players": "4"
       }
     ]
@@ -42,7 +76,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 0,
+    "withDiagram": 1,
     "topologies": []
   }
 }

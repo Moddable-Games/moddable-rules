@@ -2919,10 +2919,42 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 0,
+        "withDiagram": 1,
         "topologies": []
       },
-      "engine": null
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "surface": "felt-green",
+        "pieces": {
+          "set": "letele-cards"
+        },
+        "components": {
+          "deck": {
+            "type": "standard-52",
+            "subset": [
+              7,
+              8,
+              9,
+              10,
+              "J",
+              "Q",
+              "K",
+              "A"
+            ]
+          },
+          "layout": {
+            "type": "fan"
+          }
+        },
+        "players": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
     },
     "go": {
       "title": "Go",
@@ -3248,10 +3280,35 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 0,
+        "withDiagram": 2,
         "topologies": []
       },
-      "engine": null
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "surface": "felt-green",
+        "pieces": {
+          "set": "zzandro-brescia",
+          "art": {
+            "card-back": "mce-card-backs/italian"
+          }
+        },
+        "components": {
+          "deck": {
+            "type": "italian-40"
+          },
+          "layout": {
+            "type": "fan"
+          }
+        },
+        "players": [
+          "south",
+          "east",
+          "north",
+          "west"
+        ]
+      }
     },
     "knave": {
       "title": "Knave",
@@ -5795,10 +5852,35 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 0,
+        "withDiagram": 1,
         "topologies": []
       },
-      "engine": null
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "surface": "felt-green",
+        "pieces": {
+          "set": "fomin-atlas",
+          "art": {
+            "card-back": "mce-card-backs/russian"
+          }
+        },
+        "components": {
+          "deck": {
+            "type": "russian-36"
+          },
+          "layout": {
+            "type": "fan"
+          }
+        },
+        "players": [
+          "south",
+          "west",
+          "north",
+          "east"
+        ]
+      }
     },
     "senet": {
       "title": "Senet",
@@ -6929,18 +7011,18 @@
     "totalFamilies": 58,
     "totalVariants": 296,
     "totalPlayable": 282,
-    "totalDiagrams": 356,
+    "totalDiagrams": 360,
     "topologies": {
       "hex": 23,
       "graph": 15,
       "track": 14,
       "rpg": 35,
-      "tableau": 43,
+      "tableau": 47,
       "grid": 236,
       "hexagonal-trisection": 2,
       "pit": 8,
       "triangular": 1,
-      "cards": 6
+      "cards": 2
     },
     "byType": {
       "standalone": 3,

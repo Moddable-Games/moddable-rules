@@ -26,6 +26,8 @@ If the four table cards include three or four Kings, no sweep would be possible,
 
 When every player has played their three cards, the dealer deals three more to each player, but none to the table. This goes on until the pack is used up.
 
+{{svg:scopa-board.svg "Scopa — table layout"}}
+
 ### The Play
 
 The player on the dealer's right plays first. On your turn you play one card from your hand face up to the table.

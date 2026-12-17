@@ -16,6 +16,8 @@ With six players all 36 cards are dealt, so there is no stock. The dealer's last
 
 A trump beats any card of another suit, and a trump can be beaten only by a higher trump.
 
+{{svg:durak-board.svg "Durak — table layout"}}
+
 ### Who Attacks First
 
 In the first deal, the player with the lowest trump attacks first: whoever holds the 6 of trumps shows it, or failing that the 7, and so on. That player need not attack with it.
