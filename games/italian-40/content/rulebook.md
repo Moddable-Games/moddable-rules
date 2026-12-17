@@ -23,10 +23,22 @@ theme:
   cover: minimal
   typography: classical
   accent: gold
+engine:
+  topology:
+    type: none
+  surface: felt-green
+  pieces:
+    set: zzandro-brescia
+    art:
+      card-back: mce-card-backs/italian
+  components:
+    deck:
+      type: italian-40
+    layout:
+      type: fan
+  players: [south, east, north, west]
 unsupported:
-  _family: "No tableau plugin plays a game with the Italian pack yet, and the card set is not yet in the engine's piece gallery (moddable-engine#238)."
-  scopa: "A fishing game: a card from hand captures a table card of equal value or a set of table cards that add up to it, a sweep of the table scores a point, and the hand is scored for cards, coins, the seven of coins and the primiera. No plugin plays a shared layout captured by sums with these scores."
-  briscola: "Trick-taking with no obligation to follow suit or to trump, a trump card turned up from the stock, drawing from the stock after every trick, and card points counted to 61 of 120. The trick-taking plugin always requires following suit."
+  _family: "The tableau plugin plays both games from their frontmatter, with the Brescian-pattern cards from the engine's piece gallery: Scopa as a fishing game (`game: building` without builds, one set per capture, sweeps and the primiera) and Briscola as trick-taking (`follow: free`, a trump turned under the stock, a draw after every trick, card points)."
 ---
 
 <div class="section">

@@ -23,9 +23,21 @@ theme:
   cover: minimal
   typography: classical
   accent: blue
+engine:
+  topology:
+    type: none
+  surface: felt-green
+  pieces:
+    set: letele-cards
+  components:
+    deck:
+      type: standard-52
+      subset: [7, 8, 9, 10, J, Q, K, A]
+    layout:
+      type: fan
+  players: [south, east, north, west]
 unsupported:
-  _family: "No tableau plugin plays a game with the 32-card piquet pack yet."
-  belote: "Partnership trick-taking with trumps chosen in two rounds by taking a turned-up card, the rest of the deal given after the bidding, compulsory trumping and overtrumping except when a partner is winning, card values that differ in trumps, and declarations of sequences, squares and Belote-Rebelote scored by the side with the best. The trick-taking plugin has none of these."
+  _family: "The tableau plugin plays Belote from its frontmatter (`game: trump-points`: the turned card taken for trumps or another suit named, ranks and values that change in trumps, trumping and overtrumping, declarations and the contract), with the 7-to-Ace cards of a standard pack from the engine's piece gallery."
 ---
 
 <div class="section">

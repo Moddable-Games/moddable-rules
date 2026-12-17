@@ -31,6 +31,8 @@ The first dealer is chosen at random. The dealer shuffles, and the player on the
 
 **Knocking:** instead of cutting, the player on the dealer's left may knock. The dealer then puts the top six cards out as the talon and lays the rest out in four packets of twelve. Starting with forehand, each player picks up a packet.
 
+{{svg:konigrufen-board.svg "Königrufen — table layout"}}
+
 ### Bidding
 
 Forehand speaks first and may say **"Mein Spiel"** ("my game"), which keeps the right to choose a contract later. Then, in turn, each player bids a contract or passes. A player who has passed may not come back into the bidding. The bidding ends after three passes in a row, and the last player to bid becomes the declarer.

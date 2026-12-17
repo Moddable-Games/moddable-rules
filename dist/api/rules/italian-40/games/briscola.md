@@ -23,6 +23,8 @@ The pack holds 120 points. Note the three, which ranks second in every suit.
 
 One player shuffles and deals **three cards** to each player. The next card is turned face up: its suit is **trumps** (the *briscola*) for the hand. The rest of the pack is placed face down as the stock, beside the turned card, sometimes covering half of it.
 
+{{svg:briscola-board.svg "Briscola — table layout"}}
+
 ### The Play
 
 The player on the dealer's right leads to the first trick; with two players, this is the non-dealer. Each player in turn plays one card. You may play **any card**: there is no obligation to follow suit or to trump.

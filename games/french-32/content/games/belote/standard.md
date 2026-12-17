@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: Belote
 slug: belote
 board: none
@@ -7,6 +7,52 @@ players: "4"
 parent: french-32
 win: "First team to 1,000 points"
 special: "Four players in two partnerships. Trumps are chosen by taking a turned-up card or, in a second round, naming another suit. In trumps the Jack (20) and 9 (14) become the highest cards. Sequences, squares and the King and Queen of trumps (Belote-Rebelote) score as declarations. The taking side must score at least as much as the other, or lose everything to them."
+approximations:
+  - feature: "The pack between deals"
+    source: "The pack is not shuffled between deals; the player on the dealer's left cuts."
+    engine: "Each deal is shuffled from the game's seed."
+  - feature: "Announcing declarations"
+    source: "Each player announces their declaration as they play their card to the first trick."
+    engine: "Every declaration in a hand is announced for its holder when play begins, and shown on the table until the first trick is played."
+  - feature: "Choosing the first dealer"
+    source: "Play, the deal and the bidding go counter-clockwise."
+    engine: "The last seat deals the first hand; the deal then passes to the right."
+  - feature: "Two squares of the same value"
+    source: "A higher value beats a lower one, and a square beats a sequence of five. Between equal sequences, the one with the higher top card wins."
+    engine: "Two squares of the same value (four Aces and four Kings) are compared like sequences: the higher rank wins."
+engine:
+  components:
+    deck:
+      type: standard-52
+      subset: [7, 8, 9, 10, J, Q, K, A]
+  topology:
+    type: tableau
+    layout: radial
+  players: [player1, player2, player3, player4]
+  deal:
+    minPlayers: 4
+    maxPlayers: 4
+    defaultPlayers: 4
+    perPlayer: 5
+    community: 0
+  plugins:
+    french-32:
+      game: trump-points
+      rankOrder: [7, 8, 9, J, Q, K, 10, A]
+      trumpOrder: [7, 8, Q, K, 10, A, 9, J]
+      values: { A: 11, 10: 10, K: 4, Q: 3, J: 2 }
+      trumpValues: { J: 20, 9: 14, A: 11, 10: 10, K: 4, Q: 3 }
+      lastTrick: 10
+      capot: 100
+      dealBefore: [3, 2]
+      dealAfter: { taker: 2, others: 3 }
+      partnerships: [[0, 2], [1, 3]]
+      declarations:
+        sequenceOrder: [7, 8, 9, 10, J, Q, K, A]
+        sequences: { 3: 20, 4: 50, 5: 100 }
+        squares: { J: 200, 9: 150, A: 100, 10: 100, K: 100, Q: 100 }
+        royal: 20
+      target: 1000
 published: true
 ---
 
@@ -36,6 +82,8 @@ The last trick is worth 10 extra points (**dix de der**), so each deal is worth 
 ### The Deal
 
 The pack is not shuffled between deals; the player on the dealer's left cuts. The dealer deals three cards to each player, then two to each, and turns the next card face up on the table.
+
+{{svg:belote-board.svg "Belote — table layout"}}
 
 ### Bidding
 
