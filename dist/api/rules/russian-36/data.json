@@ -1,0 +1,47 @@
+{
+  "slug": "russian-36",
+  "title": "Russian 36-Card Games",
+  "type": "component",
+  "hub_type": "component",
+  "players": "2–6",
+  "status": "live",
+  "mechanics": [
+    "card-play",
+    "hand-management",
+    "take-that"
+  ],
+  "complexity": "simple",
+  "engine": null,
+  "variants": [],
+  "games": [
+    {
+      "slug": "durak",
+      "title": "Durak",
+      "players": "2–6"
+    }
+  ],
+  "diagrams": {
+    "total": 1,
+    "rendered": 0,
+    "entries": [
+      {
+        "family": "russian-36",
+        "familyTitle": "Russian 36-Card Games",
+        "variant": "durak",
+        "variantTitle": "Durak",
+        "topology": "cards",
+        "svg": null,
+        "rulesUrl": "russian-36/games/durak/index.html",
+        "status": "missing",
+        "reason": "component-game",
+        "players": "2–6"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 0,
+    "topologies": []
+  }
+}

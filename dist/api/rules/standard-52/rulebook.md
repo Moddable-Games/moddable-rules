@@ -28,11 +28,13 @@ Games played with the standard French-suited 52-card deck. Four suits (Spades, H
 
 - [Bridge — Rubber](games/bridge/) — Contract bridge for 4 players (2 partnerships). Bidding, declarer, dummy, and rubber scoring. Casting for a rubber requires winning 2 games.
 - [Euchre](games/euchre/) — 24-card trick-taking game (9 through Ace). Trump selected each round; Right Bower (Jack of trump) is highest. First to 10 points wins. 4 players.
+- [Pitch](games/pitch/) — All Fours with bidding: six cards each, the pitcher's first lead sets trumps, and four points (High, Low, Jack, Game) per hand. First to 21 on a hand the team bid and made. 4 players.
 - [Spades](games/spades/) — Partnership trick-taking; Spades always trump. Bid predicted tricks; bags accumulate penalties. First partnership to 500 points wins. 4 players.
 
 ### Individual Trick-Taking
 
 - [Hearts](games/hearts/) — Trick-avoidance game; Hearts and Queen of Spades score penalty points. Shoot the Moon to score zero and penalise opponents. First to 100 loses. 4 players.
+- [Oh Hell](games/oh-hell/) — Bid exactly how many tricks you will take; the hand size falls to one card and climbs back. 10-point bonus for an exact bid. 3–7 players.
 
 ### Draw-and-Discard / Melding
 
@@ -52,6 +54,10 @@ Games played with the standard French-suited 52-card deck. Four suits (Spades, H
 ### Banking / Casino
 
 - [Blackjack](games/blackjack/) — Beat the dealer: get closer to 21 without busting. Blackjack (natural 21) pays 3:2. Multiple decks; player options include double down, split, and surrender. 1–6 players vs dealer.
+
+### Fishing
+
+- [Casino](games/casino/) — Capture table cards by matching rank or sum, or build combinations to capture later. Points for cards, spades, aces and the two Casinos. First to 21. 2–4 players.
 
 ### Shedding
 

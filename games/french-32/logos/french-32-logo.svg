@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>French 32</title>
+  <!-- Stacked cards (same layout as standard-52) -->
+  <rect x="12" y="10" width="40" height="56" rx="4" fill="#1a1a2e" stroke="#2a6a2a" stroke-width="2"/>
+  <rect x="20" y="16" width="40" height="56" rx="4" fill="#f1faee" stroke="#5a3a1a" stroke-width="2"/>
+  <rect x="28" y="22" width="40" height="56" rx="4" fill="#fefae0" stroke="#264653" stroke-width="2"/>
+  <!-- Front card: a heart and the Jack, top trump in Belote -->
+  <path d="M48 52 C40 46 38 42 38 39 C38 36 40 34 43 34 C45 34 47 35 48 37 C49 35 51 34 53 34 C56 34 58 36 58 39 C58 42 56 46 48 52 Z" fill="#c0392b"/>
+  <text x="48" y="70" font-family="serif" font-size="14" font-weight="bold" fill="#c0392b" text-anchor="middle">J</text>
+</svg>

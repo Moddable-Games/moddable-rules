@@ -1,0 +1,52 @@
+{
+  "slug": "tarot-78",
+  "title": "Tarot 78-Card Games",
+  "players": "4",
+  "duration": "45–90 min",
+  "age": "12+",
+  "tagline": "Trick-taking games for the 78-card tarot pack",
+  "type": "component",
+  "status": "live",
+  "updated": "2026-12-17",
+  "version": "0.1.0",
+  "mechanics": [
+    "trick-taking",
+    "bidding",
+    "hand-management",
+    "card-play"
+  ],
+  "complexity": "complex",
+  "how_to_play": "The 78-card tarot pack supports 2 games: French Tarot and Königrufen. Both are trick-taking games in which a fifth suit of trumps outranks the four ordinary suits and card points decide the hand.",
+  "related": [
+    "bavarian-32",
+    "standard-52",
+    "french-32"
+  ],
+  "hub_type": "component",
+  "variants": [],
+  "games": [
+    {
+      "slug": "french-tarot",
+      "title": "French Tarot",
+      "players": "4"
+    },
+    {
+      "slug": "konigrufen",
+      "title": "Königrufen",
+      "players": "4"
+    }
+  ],
+  "pages": [],
+  "data": [],
+  "oracleCount": 0,
+  "sections": [
+    "Tarot 78-Card Deck",
+    "Games",
+    "The Cards"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/tarot-78/rulebook.md",
+    "meta": "/api/rules/tarot-78/meta.json",
+    "games": "/api/rules/tarot-78/games/"
+  }
+}

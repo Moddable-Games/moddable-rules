@@ -1,0 +1,30 @@
+<div class="section">
+
+## Tarot 78-Card Deck
+
+Games played with the French-suited tarot pack of 78 cards. The pack has four ordinary suits of fourteen cards and a fifth suit of twenty-one trumps, together with one special card, the Excuse.
+
+| Property | Value |
+|---|---|
+| Cards | 78 |
+| Ordinary suits | Spades, Hearts, Diamonds, Clubs |
+| Cards per suit | King, Queen, Cavalier, Jack, 10 down to 1 |
+| Trumps | 21 (high) down to 1 (low) |
+| Special card | The Excuse |
+
+The **Cavalier** (knight) is the court card the 52-card pack lacks: it ranks between the Queen and the Jack. The trumps carry numbers 1 to 21 and outrank every card of the ordinary suits.
+
+Königrufen does not use the whole pack. It is played with 54 cards: the 21 trumps and the Excuse, which in Königrufen is the highest trump (the Sküs), making 22 tarocks, and eight cards of each suit. The red suits keep King, Queen, Cavalier, Jack and 1 to 4; the black suits keep King, Queen, Cavalier, Jack and 10 to 7. A 78-card pack plays it with the other 24 cards set aside.
+
+## Games
+
+| Game | Players | Description |
+|---|---|---|
+| [French Tarot](games/french-tarot/) | 4 (3 or 5) | France's national tarot game. One player takes the dog and plays alone against three, needing between 36 and 56 card points depending on the oudlers held. |
+| [Königrufen](games/konigrufen/) | 4 | Austria's most popular tarock game, with the 54-card pack. The declarer calls a king, and its holder becomes a secret partner. |
+
+## The Cards
+
+This hub's card art is our own: all 78 cards are drawn in one style, so the Cavaliers match the rest of their suits.
+
+</div>

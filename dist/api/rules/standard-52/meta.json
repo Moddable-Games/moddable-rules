@@ -7,8 +7,8 @@
   "tagline": "Every game a standard deck of cards can play",
   "type": "component",
   "status": "live",
-  "updated": "2026-09-27",
-  "version": "0.2.2",
+  "updated": "2026-12-17",
+  "version": "0.2.3",
   "mechanics": [
     "trick-taking",
     "melding",
@@ -45,6 +45,11 @@
       "slug": "canasta",
       "title": "Canasta (Classic)",
       "players": "4"
+    },
+    {
+      "slug": "casino",
+      "title": "Casino",
+      "players": "2–4"
     },
     {
       "slug": "crazy-eights",
@@ -90,6 +95,16 @@
       "slug": "klondike",
       "title": "Klondike Solitaire",
       "players": "1"
+    },
+    {
+      "slug": "oh-hell",
+      "title": "Oh Hell",
+      "players": "3–7"
+    },
+    {
+      "slug": "pitch",
+      "title": "Pitch",
+      "players": "4"
     },
     {
       "slug": "poker",

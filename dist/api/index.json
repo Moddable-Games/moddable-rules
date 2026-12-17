@@ -2,27 +2,27 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (52 games)",
+      "description": "Game catalogue (58 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (52 families, 296 variants)",
+      "description": "Global enriched data (58 families, 296 variants)",
       "type": "json"
     },
     {
       "path": "/api/diagrams.json",
-      "description": "Board diagram manifest (352 rendered)",
+      "description": "Board diagram manifest (356 rendered)",
       "type": "json"
     },
     {
       "path": "/api/entities.json",
-      "description": "All RPG entities (14 games)",
+      "description": "All RPG entities (16 games)",
       "type": "json"
     },
     {
       "path": "/api/oracles.json",
-      "description": "All oracle tables (8 games)",
+      "description": "All oracle tables (9 games)",
       "type": "json"
     },
     {
@@ -628,6 +628,27 @@
       "type": "json"
     },
     {
+      "path": "/api/rules/french-32/data.json",
+      "description": "French 32-Card Games enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/french-32/games/",
+      "description": "French 32-Card Games component games (1)",
+      "type": "directory",
+      "listing": "/api/rules/french-32/games/index.json"
+    },
+    {
+      "path": "/api/rules/french-32/meta.json",
+      "description": "French 32-Card Games metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/french-32/rulebook.md",
+      "description": "French 32-Card Games hub rulebook",
+      "type": "markdown"
+    },
+    {
       "path": "/api/rules/go/data.json",
       "description": "Go enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -647,6 +668,38 @@
       "description": "Go variant files (14 md + json)",
       "type": "directory",
       "listing": "/api/rules/go/variants/index.json"
+    },
+    {
+      "path": "/api/rules/gumshoe/data.json",
+      "description": "GUMSHOE SRD enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/gumshoe/data/",
+      "description": "GUMSHOE SRD data files (6)",
+      "type": "directory",
+      "listing": "/api/rules/gumshoe/data/index.json"
+    },
+    {
+      "path": "/api/rules/gumshoe/meta.json",
+      "description": "GUMSHOE SRD metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/gumshoe/pages/",
+      "description": "GUMSHOE SRD sub-pages (21)",
+      "type": "directory",
+      "listing": "/api/rules/gumshoe/pages/index.json"
+    },
+    {
+      "path": "/api/rules/gumshoe/rulebook.md",
+      "description": "GUMSHOE SRD hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/gumshoe/search.json",
+      "description": "GUMSHOE SRD sub-page search (515 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/halma/data.json",
@@ -735,6 +788,27 @@
       "path": "/api/rules/ironsworn/search.json",
       "description": "Ironsworn sub-page search (212 sections)",
       "type": "json"
+    },
+    {
+      "path": "/api/rules/italian-40/data.json",
+      "description": "Italian 40-Card Games enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/italian-40/games/",
+      "description": "Italian 40-Card Games component games (2)",
+      "type": "directory",
+      "listing": "/api/rules/italian-40/games/index.json"
+    },
+    {
+      "path": "/api/rules/italian-40/meta.json",
+      "description": "Italian 40-Card Games metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/italian-40/rulebook.md",
+      "description": "Italian 40-Card Games hub rulebook",
+      "type": "markdown"
     },
     {
       "path": "/api/rules/knave/data.json",
@@ -862,6 +936,43 @@
       "description": "Mancala variant files (8 md + json)",
       "type": "directory",
       "listing": "/api/rules/mancala/variants/index.json"
+    },
+    {
+      "path": "/api/rules/mausritter/data.json",
+      "description": "Mausritter enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/mausritter/data/",
+      "description": "Mausritter data files (9)",
+      "type": "directory",
+      "listing": "/api/rules/mausritter/data/index.json"
+    },
+    {
+      "path": "/api/rules/mausritter/meta.json",
+      "description": "Mausritter metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/mausritter/oracles.json",
+      "description": "Mausritter oracle tables (52)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/mausritter/pages/",
+      "description": "Mausritter sub-pages (13)",
+      "type": "directory",
+      "listing": "/api/rules/mausritter/pages/index.json"
+    },
+    {
+      "path": "/api/rules/mausritter/rulebook.md",
+      "description": "Mausritter hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/mausritter/search.json",
+      "description": "Mausritter sub-page search (236 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/maze-rats/data.json",
@@ -1064,6 +1175,27 @@
       "listing": "/api/rules/royal-ur/variants/index.json"
     },
     {
+      "path": "/api/rules/russian-36/data.json",
+      "description": "Russian 36-Card Games enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/russian-36/games/",
+      "description": "Russian 36-Card Games component games (1)",
+      "type": "directory",
+      "listing": "/api/rules/russian-36/games/index.json"
+    },
+    {
+      "path": "/api/rules/russian-36/meta.json",
+      "description": "Russian 36-Card Games metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/russian-36/rulebook.md",
+      "description": "Russian 36-Card Games hub rulebook",
+      "type": "markdown"
+    },
+    {
       "path": "/api/rules/senet/data.json",
       "description": "Senet enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1144,7 +1276,7 @@
     },
     {
       "path": "/api/rules/standard-52/games/",
-      "description": "Standard 52-Card Deck component games (20)",
+      "description": "Standard 52-Card Deck component games (23)",
       "type": "directory",
       "listing": "/api/rules/standard-52/games/index.json"
     },
@@ -1289,6 +1421,27 @@
       "type": "markdown"
     },
     {
+      "path": "/api/rules/tarot-78/data.json",
+      "description": "Tarot 78-Card Games enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/tarot-78/games/",
+      "description": "Tarot 78-Card Games component games (2)",
+      "type": "directory",
+      "listing": "/api/rules/tarot-78/games/index.json"
+    },
+    {
+      "path": "/api/rules/tarot-78/meta.json",
+      "description": "Tarot 78-Card Games metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/tarot-78/rulebook.md",
+      "description": "Tarot 78-Card Games hub rulebook",
+      "type": "markdown"
+    },
+    {
       "path": "/api/rules/xiangqi/data.json",
       "description": "Xiangqi enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1320,30 +1473,30 @@
       "type": "json"
     }
   ],
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "stats": {
-    "totalGames": 52,
+    "totalGames": 58,
     "totalVariants": 296,
-    "totalComponentGames": 40,
-    "totalPages": 777,
-    "totalOracleTables": 693,
-    "totalDataFiles": 96,
+    "totalComponentGames": 49,
+    "totalPages": 811,
+    "totalOracleTables": 745,
+    "totalDataFiles": 111,
     "byType": {
-      "rpg": 16,
+      "rpg": 18,
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "component": 6,
+      "component": 10,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 47,
+      "live": 53,
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 15823
+    "totalEntities": 16870
   },
   "deprecations": [
     {

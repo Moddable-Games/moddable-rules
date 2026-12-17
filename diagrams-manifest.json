@@ -3179,6 +3179,17 @@
     "players": "2"
   },
   {
+    "family": "mausritter",
+    "familyTitle": "Mausritter",
+    "variant": "character-sheet",
+    "variantTitle": "Character Sheet",
+    "topology": "rpg",
+    "svg": "games/mausritter/diagrams/svg/mausritter-character-sheet.svg",
+    "rulesUrl": "mausritter/rules/character-sheet/index.html",
+    "status": "rendered",
+    "reason": "rpg-chargen"
+  },
+  {
     "family": "maze-rats",
     "familyTitle": "Maze Rats",
     "variant": "character-sheet",
@@ -3786,6 +3797,20 @@
   {
     "family": "standard-52",
     "familyTitle": "Standard 52-Card Deck",
+    "variant": "casino",
+    "variantTitle": "Casino",
+    "topology": "tableau",
+    "svg": "games/standard-52/diagrams/svg/casino-board.svg",
+    "rulesUrl": "standard-52/games/casino/index.html",
+    "playable": false,
+    "status": "rendered",
+    "reason": "component-game",
+    "deckType": "standard-52",
+    "players": "2–4"
+  },
+  {
+    "family": "standard-52",
+    "familyTitle": "Standard 52-Card Deck",
     "variant": "crazy-eights",
     "variantTitle": "Crazy Eights",
     "topology": "tableau",
@@ -3908,6 +3933,34 @@
     "reason": "component-game",
     "deckType": "standard-52",
     "players": "1"
+  },
+  {
+    "family": "standard-52",
+    "familyTitle": "Standard 52-Card Deck",
+    "variant": "oh-hell",
+    "variantTitle": "Oh Hell",
+    "topology": "tableau",
+    "svg": "games/standard-52/diagrams/svg/oh-hell-board.svg",
+    "rulesUrl": "standard-52/games/oh-hell/index.html",
+    "playable": false,
+    "status": "rendered",
+    "reason": "component-game",
+    "deckType": "standard-52",
+    "players": "3–7"
+  },
+  {
+    "family": "standard-52",
+    "familyTitle": "Standard 52-Card Deck",
+    "variant": "pitch",
+    "variantTitle": "Pitch",
+    "topology": "tableau",
+    "svg": "games/standard-52/diagrams/svg/pitch-board.svg",
+    "rulesUrl": "standard-52/games/pitch/index.html",
+    "playable": false,
+    "status": "rendered",
+    "reason": "component-game",
+    "deckType": "standard-52",
+    "players": "4"
   },
   {
     "family": "standard-52",
@@ -4442,6 +4495,29 @@
     "reason": "rpg-provider"
   },
   {
+    "family": "french-32",
+    "familyTitle": "French 32-Card Games",
+    "variant": "belote",
+    "variantTitle": "Belote",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "french-32/games/belote/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "4"
+  },
+  {
+    "family": "gumshoe",
+    "familyTitle": "GUMSHOE SRD",
+    "variant": "reference",
+    "variantTitle": "GUMSHOE SRD",
+    "topology": "rpg",
+    "svg": null,
+    "rulesUrl": "gumshoe/index.html",
+    "status": "generator",
+    "reason": "rpg-provider"
+  },
+  {
     "family": "ironsworn",
     "familyTitle": "Ironsworn",
     "variant": "reference",
@@ -4453,6 +4529,30 @@
     "reason": "rpg-provider"
   },
   {
+    "family": "italian-40",
+    "familyTitle": "Italian 40-Card Games",
+    "variant": "briscola",
+    "variantTitle": "Briscola",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "italian-40/games/briscola/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "2 or 4"
+  },
+  {
+    "family": "italian-40",
+    "familyTitle": "Italian 40-Card Games",
+    "variant": "scopa",
+    "variantTitle": "Scopa",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "italian-40/games/scopa/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "2 or 4"
+  },
+  {
     "family": "knave",
     "familyTitle": "Knave",
     "variant": "reference",
@@ -4460,6 +4560,17 @@
     "topology": "rpg",
     "svg": null,
     "rulesUrl": "knave/index.html",
+    "status": "generator",
+    "reason": "rpg-provider"
+  },
+  {
+    "family": "mausritter",
+    "familyTitle": "Mausritter",
+    "variant": "reference",
+    "variantTitle": "Mausritter",
+    "topology": "rpg",
+    "svg": null,
+    "rulesUrl": "mausritter/index.html",
     "status": "generator",
     "reason": "rpg-provider"
   },
@@ -4513,6 +4624,18 @@
     "reason": "rpg-provider"
   },
   {
+    "family": "russian-36",
+    "familyTitle": "Russian 36-Card Games",
+    "variant": "durak",
+    "variantTitle": "Durak",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "russian-36/games/durak/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "2–6"
+  },
+  {
     "family": "srd-35",
     "familyTitle": "3.5 System Reference Document",
     "variant": "reference",
@@ -4545,5 +4668,29 @@
     "status": "generator",
     "reason": "hex-generator",
     "generator": "talisman"
+  },
+  {
+    "family": "tarot-78",
+    "familyTitle": "Tarot 78-Card Games",
+    "variant": "french-tarot",
+    "variantTitle": "French Tarot",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "tarot-78/games/french-tarot/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "4"
+  },
+  {
+    "family": "tarot-78",
+    "familyTitle": "Tarot 78-Card Games",
+    "variant": "konigrufen",
+    "variantTitle": "Königrufen",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "tarot-78/games/konigrufen/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "4"
   }
 ]

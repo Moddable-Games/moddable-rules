@@ -1,0 +1,145 @@
+{
+  "label": "GUMSHOE SRD",
+  "version": "2",
+  "dataPath": "games/gumshoe/data/",
+  "rulesUrl": "gumshoe/",
+  "categories": [
+    {
+      "id": "investigative-abilities",
+      "label": "Investigative Abilities",
+      "file": "investigative-abilities.json",
+      "color": "#37474f",
+      "dataType": "entity",
+      "arrayKey": "abilities",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category",
+        "description",
+        "uses"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "{page}/#{anchor}"
+    },
+    {
+      "id": "general-abilities",
+      "label": "General Abilities",
+      "file": "general-abilities.json",
+      "color": "#455a64",
+      "dataType": "entity",
+      "arrayKey": "abilities",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category",
+        "description"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "{page}/#{anchor}"
+    },
+    {
+      "id": "quickshock-foes",
+      "label": "QuickShock Foes",
+      "file": "quickshock-foes.json",
+      "color": "#6d4c41",
+      "dataType": "entity",
+      "arrayKey": "foes",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "description",
+        "tags",
+        "injuries"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{difficulty}",
+          "Toll {toll}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "{page}/#{anchor}"
+    },
+    {
+      "id": "quickshock-cards",
+      "label": "Injury and Shock Cards",
+      "file": "quickshock-cards.json",
+      "color": "#8e2424",
+      "dataType": "entity",
+      "arrayKey": "cards",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "text",
+        "mate"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{kind}, {degree}"
+        ],
+        "description": "text"
+      },
+      "linkPath": "{page}/#{anchor}"
+    },
+    {
+      "id": "one-2-one-abilities",
+      "label": "One-2-One General Abilities",
+      "file": "one-2-one-abilities.json",
+      "color": "#546e7a",
+      "dataType": "entity",
+      "arrayKey": "abilities",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category",
+        "description",
+        "uses"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{category}"
+        ],
+        "description": "description"
+      },
+      "linkPath": "{page}/#{anchor}"
+    },
+    {
+      "id": "one-2-one-cards",
+      "label": "Problem and Edge Cards",
+      "file": "one-2-one-cards.json",
+      "color": "#5d4037",
+      "dataType": "entity",
+      "arrayKey": "cards",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "text",
+        "flavor",
+        "tag"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "{section}"
+        ],
+        "description": "text"
+      },
+      "linkPath": "{page}/#{anchor}"
+    }
+  ]
+}

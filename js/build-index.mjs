@@ -306,7 +306,8 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
   const tableUrl = (table, tableName, category) => {
     const source = tableSourcePage(ROOT, slug, table);
     if (!source) return headingUrl(tableName, category);
-    const heading = rulesSections.find(s => s.page === source && s.anchor === slugify(tableName));
+    // A table may name the heading it sits under; otherwise its own name is looked for
+    const heading = rulesSections.find(s => s.page === source && s.anchor === (table.anchor || slugify(tableName)));
     return `${slug}/${source}/${heading ? `#${heading.anchor}` : ''}`;
   };
 
@@ -384,7 +385,7 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
           ...(variantUrl ? { variantUrl } : {}),
           section: cat.label,
           heading: tableName,
-          content: entries.join(', '),
+          content: entries.map(entryText).join(', '),
           anchor: (table.id || tableName).toLowerCase().replace(/[^a-z0-9]+/g, '-'),
           dataType: 'table',
           category: cat.id,
@@ -392,6 +393,15 @@ for (const slug of readdirSync(GAMES_DIR, { withFileTypes: true }).filter(d => d
       }
     }
   }
+}
+
+/** A table row as text: a string as it is, a row object as its cells (the roll left out) */
+function entryText(entry) {
+  if (entry == null || typeof entry !== 'object') return String(entry ?? '');
+  return Object.entries(entry)
+    .filter(([key, value]) => !/^(roll|min|max)(_|$)/.test(key) && value !== '' && value != null)
+    .map(([, value]) => (typeof value === 'object' ? entryText(value) : String(value)))
+    .join(' / ');
 }
 
 function resolveLinkPath(template, item) {

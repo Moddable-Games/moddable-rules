@@ -1,0 +1,52 @@
+{
+  "slug": "italian-40",
+  "title": "Italian 40-Card Games",
+  "players": "2–4",
+  "duration": "15–30 min",
+  "age": "8+",
+  "tagline": "Fishing and trick-taking games for the 40-card Italian pack",
+  "type": "component",
+  "status": "live",
+  "updated": "2026-12-17",
+  "version": "0.1.0",
+  "mechanics": [
+    "card-play",
+    "set-collection",
+    "trick-taking",
+    "hand-management"
+  ],
+  "complexity": "moderate",
+  "how_to_play": "The 40-card Italian pack supports 2 games: Scopa, a fishing game in which cards from hand capture cards on the table, and Briscola, a trick-taking game with no duty to follow suit.",
+  "related": [
+    "standard-52",
+    "bavarian-32",
+    "tarot-78"
+  ],
+  "hub_type": "component",
+  "variants": [],
+  "games": [
+    {
+      "slug": "briscola",
+      "title": "Briscola",
+      "players": "2 or 4"
+    },
+    {
+      "slug": "scopa",
+      "title": "Scopa",
+      "players": "2 or 4"
+    }
+  ],
+  "pages": [],
+  "data": [],
+  "oracleCount": 0,
+  "sections": [
+    "Italian 40-Card Deck",
+    "Games",
+    "The Cards"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/italian-40/rulebook.md",
+    "meta": "/api/rules/italian-40/meta.json",
+    "games": "/api/rules/italian-40/games/"
+  }
+}

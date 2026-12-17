@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "families": {
     "agon": {
       "title": "Agon",
@@ -2903,6 +2903,27 @@
         }
       }
     },
+    "french-32": {
+      "title": "French 32-Card Games",
+      "type": "component",
+      "hub_type": "component",
+      "players": "4",
+      "status": "live",
+      "mechanics": [
+        "trick-taking",
+        "bidding",
+        "partnership",
+        "card-play"
+      ],
+      "complexity": "moderate",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 0,
+        "topologies": []
+      },
+      "engine": null
+    },
     "go": {
       "title": "Go",
       "type": "classic",
@@ -2997,6 +3018,37 @@
           "white"
         ],
         "setup": ""
+      }
+    },
+    "gumshoe": {
+      "title": "GUMSHOE SRD",
+      "type": "rpg",
+      "hub_type": null,
+      "players": "2+",
+      "status": "live",
+      "mechanics": [
+        "dice",
+        "narrative",
+        "combat",
+        "investigation"
+      ],
+      "complexity": "moderate",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 0,
+        "topologies": []
+      },
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "content": {
+          "source": "data/",
+          "schema": {
+            "type": "category-list"
+          }
+        }
       }
     },
     "halma": {
@@ -3179,6 +3231,27 @@
           }
         }
       }
+    },
+    "italian-40": {
+      "title": "Italian 40-Card Games",
+      "type": "component",
+      "hub_type": "component",
+      "players": "2–4",
+      "status": "live",
+      "mechanics": [
+        "card-play",
+        "set-collection",
+        "trick-taking",
+        "hand-management"
+      ],
+      "complexity": "moderate",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 0,
+        "topologies": []
+      },
+      "engine": null
     },
     "knave": {
       "title": "Knave",
@@ -3435,6 +3508,38 @@
           "south",
           "north"
         ]
+      }
+    },
+    "mausritter": {
+      "title": "Mausritter",
+      "type": "rpg",
+      "hub_type": null,
+      "players": "3–6",
+      "status": "live",
+      "mechanics": [
+        "dice",
+        "combat",
+        "exploration",
+        "narrative",
+        "classless"
+      ],
+      "complexity": "simple",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 1,
+        "topologies": []
+      },
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "content": {
+          "source": "data/",
+          "schema": {
+            "type": "category-list"
+          }
+        }
       }
     },
     "maze-rats": {
@@ -5675,6 +5780,26 @@
         }
       }
     },
+    "russian-36": {
+      "title": "Russian 36-Card Games",
+      "type": "component",
+      "hub_type": "component",
+      "players": "2–6",
+      "status": "live",
+      "mechanics": [
+        "card-play",
+        "hand-management",
+        "take-that"
+      ],
+      "complexity": "simple",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 0,
+        "topologies": []
+      },
+      "engine": null
+    },
     "senet": {
       "title": "Senet",
       "type": "classic",
@@ -6115,7 +6240,7 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 20,
+        "withDiagram": 23,
         "topologies": []
       },
       "engine": {
@@ -6639,6 +6764,27 @@
         "generator": "talisman"
       }
     },
+    "tarot-78": {
+      "title": "Tarot 78-Card Games",
+      "type": "component",
+      "hub_type": "component",
+      "players": "4",
+      "status": "live",
+      "mechanics": [
+        "trick-taking",
+        "bidding",
+        "hand-management",
+        "card-play"
+      ],
+      "complexity": "complex",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 0,
+        "topologies": []
+      },
+      "engine": null
+    },
     "xiangqi": {
       "title": "Xiangqi",
       "type": "classic",
@@ -6780,27 +6926,28 @@
     }
   },
   "stats": {
-    "totalFamilies": 52,
+    "totalFamilies": 58,
     "totalVariants": 296,
     "totalPlayable": 282,
-    "totalDiagrams": 352,
+    "totalDiagrams": 356,
     "topologies": {
       "hex": 23,
       "graph": 15,
       "track": 14,
-      "rpg": 32,
-      "tableau": 40,
+      "rpg": 35,
+      "tableau": 43,
       "grid": 236,
       "hexagonal-trisection": 2,
       "pit": 8,
-      "triangular": 1
+      "triangular": 1,
+      "cards": 6
     },
     "byType": {
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "rpg": 16,
-      "component": 6,
+      "rpg": 18,
+      "component": 10,
       "platform": 1,
       "mod": 4,
       "game": 1

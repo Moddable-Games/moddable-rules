@@ -1,7 +1,7 @@
 ---
 title: "Standard 52-Card Deck"
 short_title: "52 Cards"
-version: "0.2.2"
+version: "0.2.3"
 slug: "standard-52"
 players: "1–8"
 duration: "10–120 min"
@@ -9,7 +9,7 @@ age: "6+"
 tagline: "Every game a standard deck of cards can play"
 type: "component"
 status: "live"
-updated: "2026-09-27"
+updated: "2026-12-17"
 published: true
 hub_type: component
 theme:
@@ -44,7 +44,7 @@ related:
   - mahjong
   - standard-dice
 unsupported:
-  _family: "The tableau plugin (moddable-engine#176) plays a game whose frontmatter names its shape under `plugins.standard-52.game`: climbing (Big 2, and President played to a full finishing order), war, trick-taking (Whist, Hearts, Spades, and with an auction Euchre and Bridge), shedding (Crazy Eights) patience (Klondike, FreeCell, Spider), laying (Rummy), knocking (Gin Rummy), partnership melds (Canasta) pegging (Cribbage for two, three and four), and for play chips house (Blackjack) and holdem (Texas Hold'em). A seat holds its hand privately and sees only the backs of the others. The games below need a shape of play that has not been written."
+  _family: "The tableau plugin (moddable-engine#176) plays a game whose frontmatter names its shape under `plugins.standard-52.game`: climbing (Big 2, and President played to a full finishing order), war, trick-taking (Whist, Hearts, Spades, Oh Hell with its changing hand sizes and exact bids, and with an auction Euchre, Bridge and Pitch), building (Casino), shedding (Crazy Eights) patience (Klondike, FreeCell, Spider), laying (Rummy), knocking (Gin Rummy), partnership melds (Canasta) pegging (Cribbage for two, three and four), and for play chips house (Blackjack) and holdem (Texas Hold'em). A seat holds its hand privately and sees only the backs of the others. A game listed below needs a shape of play that has not been written."
 ---
 
 <div class="section">
@@ -77,11 +77,13 @@ Games played with the standard French-suited 52-card deck. Four suits (Spades, H
 
 - [Bridge — Rubber](games/bridge/) — Contract bridge for 4 players (2 partnerships). Bidding, declarer, dummy, and rubber scoring. Casting for a rubber requires winning 2 games.
 - [Euchre](games/euchre/) — 24-card trick-taking game (9 through Ace). Trump selected each round; Right Bower (Jack of trump) is highest. First to 10 points wins. 4 players.
+- [Pitch](games/pitch/) — All Fours with bidding: six cards each, the pitcher's first lead sets trumps, and four points (High, Low, Jack, Game) per hand. First to 21 on a hand the team bid and made. 4 players.
 - [Spades](games/spades/) — Partnership trick-taking; Spades always trump. Bid predicted tricks; bags accumulate penalties. First partnership to 500 points wins. 4 players.
 
 ### Individual Trick-Taking
 
 - [Hearts](games/hearts/) — Trick-avoidance game; Hearts and Queen of Spades score penalty points. Shoot the Moon to score zero and penalise opponents. First to 100 loses. 4 players.
+- [Oh Hell](games/oh-hell/) — Bid exactly how many tricks you will take; the hand size falls to one card and climbs back. 10-point bonus for an exact bid. 3–7 players.
 
 ### Draw-and-Discard / Melding
 
@@ -101,6 +103,10 @@ Games played with the standard French-suited 52-card deck. Four suits (Spades, H
 ### Banking / Casino
 
 - [Blackjack](games/blackjack/) — Beat the dealer: get closer to 21 without busting. Blackjack (natural 21) pays 3:2. Multiple decks; player options include double down, split, and surrender. 1–6 players vs dealer.
+
+### Fishing
+
+- [Casino](games/casino/) — Capture table cards by matching rank or sum, or build combinations to capture later. Points for cards, spades, aces and the two Casinos. First to 21. 2–4 players.
 
 ### Shedding
 

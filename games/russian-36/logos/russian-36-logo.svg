@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <title>Russian 36</title>
+  <!-- Stacked cards (same layout as standard-52) -->
+  <rect x="12" y="10" width="40" height="56" rx="4" fill="#1a1a2e" stroke="#2a6a2a" stroke-width="2"/>
+  <rect x="20" y="16" width="40" height="56" rx="4" fill="#f1faee" stroke="#5a3a1a" stroke-width="2"/>
+  <rect x="28" y="22" width="40" height="56" rx="4" fill="#fefae0" stroke="#264653" stroke-width="2"/>
+  <!-- Front card: a spade and the six, the lowest card -->
+  <path d="M48 35 C42 41 39 44 39 47 C39 50 42 52 45 50 L44 54 L52 54 L51 50 C54 52 57 50 57 47 C57 44 54 41 48 35 Z" fill="#1a1a2e"/>
+  <text x="48" y="70" font-family="serif" font-size="14" font-weight="bold" fill="#1a1a2e" text-anchor="middle">6</text>
+</svg>

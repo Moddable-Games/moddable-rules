@@ -1,24 +1,24 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "stats": {
-    "totalGames": 52,
+    "totalGames": 58,
     "totalVariants": 296,
-    "totalComponentGames": 40,
-    "totalPages": 777,
-    "totalOracleTables": 693,
-    "totalDataFiles": 96,
+    "totalComponentGames": 49,
+    "totalPages": 811,
+    "totalOracleTables": 745,
+    "totalDataFiles": 111,
     "byType": {
-      "rpg": 16,
+      "rpg": 18,
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "component": 6,
+      "component": 10,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 47,
+      "live": 53,
       "alpha": 2,
       "playtest": 3
     }
@@ -4757,6 +4757,52 @@
       }
     },
     {
+      "slug": "french-32",
+      "title": "French 32-Card Games",
+      "players": "4",
+      "duration": "45–60 min",
+      "age": "10+",
+      "tagline": "Games for the 32-card piquet pack, seven to ace",
+      "type": "component",
+      "status": "live",
+      "updated": "2026-12-17",
+      "version": "0.1.0",
+      "mechanics": [
+        "trick-taking",
+        "bidding",
+        "partnership",
+        "card-play"
+      ],
+      "complexity": "moderate",
+      "how_to_play": "The French-suited 32-card piquet pack (seven to ace) supports Belote, France's most popular card game: four players in two partnerships, a trump suit chosen in two rounds of bidding, and points for sequences, squares and the King and Queen of trumps.",
+      "related": [
+        "standard-52",
+        "bavarian-32",
+        "tarot-78"
+      ],
+      "hub_type": "component",
+      "variants": [],
+      "games": [
+        {
+          "slug": "belote",
+          "title": "Belote",
+          "players": "4"
+        }
+      ],
+      "pages": [],
+      "data": [],
+      "oracleCount": 0,
+      "sections": [
+        "French 32-Card Deck",
+        "Games"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/french-32/rulebook.md",
+        "meta": "/api/rules/french-32/meta.json",
+        "games": "/api/rules/french-32/games/"
+      }
+    },
+    {
       "slug": "go",
       "title": "Go",
       "players": "2",
@@ -4908,6 +4954,160 @@
         "rulebook": "/api/rules/go/rulebook.md",
         "meta": "/api/rules/go/meta.json",
         "variants": "/api/rules/go/variants/"
+      }
+    },
+    {
+      "slug": "gumshoe",
+      "title": "GUMSHOE SRD",
+      "players": "2+",
+      "duration": "varies",
+      "age": "varies",
+      "tagline": "Investigative roleplaying in which the clues are never left to a roll",
+      "type": "rpg",
+      "status": "live",
+      "updated": "2026-12-17",
+      "version": "0.1.0",
+      "mechanics": [
+        "dice",
+        "narrative",
+        "combat",
+        "investigation"
+      ],
+      "complexity": "moderate",
+      "how_to_play": "Investigative abilities always find the clues a scene needs, without a roll; points spent from them buy extra benefits. General abilities are tested with one six-sided die against a Difficulty Number the GM does not reveal beforehand. QuickShock swaps hit points for Injury and Shock cards and spends for Pushes; One-2-One is for one player and one GM, with Edge and Problem cards.",
+      "related": [
+        "forged-in-the-dark",
+        "fate-core",
+        "brp"
+      ],
+      "hub_type": null,
+      "variants": [],
+      "games": [],
+      "pages": [
+        {
+          "section": "gm",
+          "slug": "designing-scenarios",
+          "title": "Designing Scenarios"
+        },
+        {
+          "section": "gm",
+          "slug": "running-scenarios",
+          "title": "Running Scenarios"
+        },
+        {
+          "section": "one-2-one",
+          "slug": "general-abilities",
+          "title": "General Abilities"
+        },
+        {
+          "section": "one-2-one",
+          "slug": "gming-one-2-one",
+          "title": "GMing One-2-One"
+        },
+        {
+          "section": "one-2-one",
+          "slug": "one-2-one-rules",
+          "title": "GUMSHOE One-2-One"
+        },
+        {
+          "section": "one-2-one",
+          "slug": "sample-cards",
+          "title": "Sample Problem and Edge Cards"
+        },
+        {
+          "section": "one-2-one",
+          "slug": "tests",
+          "title": "Tests, Death and Improvements"
+        },
+        {
+          "section": "quickshock",
+          "slug": "fighting",
+          "title": "Fighting"
+        },
+        {
+          "section": "quickshock",
+          "slug": "foes",
+          "title": "Foes"
+        },
+        {
+          "section": "quickshock",
+          "slug": "hazards-and-advancement",
+          "title": "Hazards, Recovery and Advancement"
+        },
+        {
+          "section": "quickshock",
+          "slug": "injury-and-shock-cards",
+          "title": "Injury and Shock Cards"
+        },
+        {
+          "section": "quickshock",
+          "slug": "quickshock-gumshoe",
+          "title": "QuickShock GUMSHOE"
+        },
+        {
+          "section": "rules",
+          "slug": "contests",
+          "title": "Contests"
+        },
+        {
+          "section": "rules",
+          "slug": "gear",
+          "title": "Gear"
+        },
+        {
+          "section": "rules",
+          "slug": "general-abilities",
+          "title": "General Abilities"
+        },
+        {
+          "section": "rules",
+          "slug": "introduction",
+          "title": "Introduction"
+        },
+        {
+          "section": "rules",
+          "slug": "investigative-abilities",
+          "title": "Investigative Abilities"
+        },
+        {
+          "section": "rules",
+          "slug": "opponents-and-hazards",
+          "title": "Opponents and Hazards"
+        },
+        {
+          "section": "rules",
+          "slug": "pools-and-improvement",
+          "title": "Regaining Pool Points and Improvement"
+        },
+        {
+          "section": "rules",
+          "slug": "the-gumshoe-rules-system",
+          "title": "The GUMSHOE Rules System"
+        },
+        {
+          "section": "rules",
+          "slug": "your-character",
+          "title": "Your Character"
+        }
+      ],
+      "data": [
+        "general-abilities",
+        "investigative-abilities",
+        "one-2-one-abilities",
+        "one-2-one-cards",
+        "quickshock-cards",
+        "quickshock-foes"
+      ],
+      "oracleCount": 0,
+      "sections": [
+        "GUMSHOE SRD"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/gumshoe/rulebook.md",
+        "meta": "/api/rules/gumshoe/meta.json",
+        "pages": "/api/rules/gumshoe/pages/",
+        "search": "/api/rules/gumshoe/search.json",
+        "data": "/api/rules/gumshoe/data/"
       }
     },
     {
@@ -5206,6 +5406,58 @@
         "pages": "/api/rules/ironsworn/pages/",
         "search": "/api/rules/ironsworn/search.json",
         "oracles": "/api/rules/ironsworn/oracles.json"
+      }
+    },
+    {
+      "slug": "italian-40",
+      "title": "Italian 40-Card Games",
+      "players": "2–4",
+      "duration": "15–30 min",
+      "age": "8+",
+      "tagline": "Fishing and trick-taking games for the 40-card Italian pack",
+      "type": "component",
+      "status": "live",
+      "updated": "2026-12-17",
+      "version": "0.1.0",
+      "mechanics": [
+        "card-play",
+        "set-collection",
+        "trick-taking",
+        "hand-management"
+      ],
+      "complexity": "moderate",
+      "how_to_play": "The 40-card Italian pack supports 2 games: Scopa, a fishing game in which cards from hand capture cards on the table, and Briscola, a trick-taking game with no duty to follow suit.",
+      "related": [
+        "standard-52",
+        "bavarian-32",
+        "tarot-78"
+      ],
+      "hub_type": "component",
+      "variants": [],
+      "games": [
+        {
+          "slug": "briscola",
+          "title": "Briscola",
+          "players": "2 or 4"
+        },
+        {
+          "slug": "scopa",
+          "title": "Scopa",
+          "players": "2 or 4"
+        }
+      ],
+      "pages": [],
+      "data": [],
+      "oracleCount": 0,
+      "sections": [
+        "Italian 40-Card Deck",
+        "Games",
+        "The Cards"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/italian-40/rulebook.md",
+        "meta": "/api/rules/italian-40/meta.json",
+        "games": "/api/rules/italian-40/games/"
       }
     },
     {
@@ -5528,6 +5780,125 @@
         "rulebook": "/api/rules/mancala/rulebook.md",
         "meta": "/api/rules/mancala/meta.json",
         "variants": "/api/rules/mancala/variants/"
+      }
+    },
+    {
+      "slug": "mausritter",
+      "title": "Mausritter",
+      "players": "3–6",
+      "duration": "varies",
+      "age": "varies",
+      "tagline": "Sword-and-whiskers role-playing: brave mice in a dangerous world",
+      "type": "rpg",
+      "status": "live",
+      "updated": "2026-12-17",
+      "version": "0.1.0",
+      "mechanics": [
+        "dice",
+        "combat",
+        "exploration",
+        "narrative",
+        "classless"
+      ],
+      "complexity": "simple",
+      "how_to_play": "Roll a d20 equal to or under STR, DEX or WIL to Save. Attacks always hit: damage comes off HP, then STR. Inventory is a grid of paw, body and pack slots, and Conditions take up slots too. Spells are physical objects that run out and must be recharged.",
+      "related": [
+        "cairn",
+        "knave",
+        "maze-rats"
+      ],
+      "hub_type": null,
+      "variants": [],
+      "games": [],
+      "pages": [
+        {
+          "section": "gm",
+          "slug": "adventure-site-toolbox",
+          "title": "Adventure Site Toolbox"
+        },
+        {
+          "section": "gm",
+          "slug": "creatures",
+          "title": "Creatures"
+        },
+        {
+          "section": "gm",
+          "slug": "hexcrawl-toolbox",
+          "title": "Hexcrawl Toolbox"
+        },
+        {
+          "section": "gm",
+          "slug": "running-mausritter",
+          "title": "Running Mausritter"
+        },
+        {
+          "section": "gm",
+          "slug": "useful-tables",
+          "title": "Useful Tables"
+        },
+        {
+          "section": "rules",
+          "slug": "brave-mice",
+          "title": "Brave Mice in a Dangerous World"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
+        },
+        {
+          "section": "rules",
+          "slug": "gear-and-prices",
+          "title": "Gear and Prices"
+        },
+        {
+          "section": "rules",
+          "slug": "how-to-play",
+          "title": "How to Play"
+        },
+        {
+          "section": "rules",
+          "slug": "inventory",
+          "title": "Inventory"
+        },
+        {
+          "section": "rules",
+          "slug": "magic",
+          "title": "Magic"
+        },
+        {
+          "section": "rules",
+          "slug": "make-a-mouse",
+          "title": "Make a Mouse"
+        },
+        {
+          "section": "rules",
+          "slug": "recruiting-help",
+          "title": "Recruiting Help"
+        }
+      ],
+      "data": [
+        "adventure-site-tables",
+        "backgrounds",
+        "character-tables",
+        "creatures",
+        "gear",
+        "hexcrawl-tables",
+        "running-tables",
+        "spells",
+        "useful-tables"
+      ],
+      "oracleCount": 52,
+      "sections": [
+        "Mausritter"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/mausritter/rulebook.md",
+        "meta": "/api/rules/mausritter/meta.json",
+        "pages": "/api/rules/mausritter/pages/",
+        "search": "/api/rules/mausritter/search.json",
+        "data": "/api/rules/mausritter/data/",
+        "oracles": "/api/rules/mausritter/oracles.json"
       }
     },
     {
@@ -7810,6 +8181,52 @@
       }
     },
     {
+      "slug": "russian-36",
+      "title": "Russian 36-Card Games",
+      "players": "2–6",
+      "duration": "10–20 min",
+      "age": "8+",
+      "tagline": "Games for the 36-card pack, six to ace",
+      "type": "component",
+      "status": "live",
+      "updated": "2026-12-17",
+      "version": "0.1.0",
+      "mechanics": [
+        "card-play",
+        "hand-management",
+        "take-that"
+      ],
+      "complexity": "simple",
+      "how_to_play": "The 36-card pack (six to ace in four French suits) is the everyday pack in Russia. It supports Durak, the game of attack and defence in which the last player left holding cards is the fool.",
+      "related": [
+        "standard-52",
+        "french-32",
+        "italian-40"
+      ],
+      "hub_type": "component",
+      "variants": [],
+      "games": [
+        {
+          "slug": "durak",
+          "title": "Durak",
+          "players": "2–6"
+        }
+      ],
+      "pages": [],
+      "data": [],
+      "oracleCount": 0,
+      "sections": [
+        "Russian 36-Card Deck",
+        "Games",
+        "The Cards"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/russian-36/rulebook.md",
+        "meta": "/api/rules/russian-36/meta.json",
+        "games": "/api/rules/russian-36/games/"
+      }
+    },
+    {
       "slug": "senet",
       "title": "Senet",
       "players": "2",
@@ -8100,8 +8517,8 @@
       "tagline": "Every game a standard deck of cards can play",
       "type": "component",
       "status": "live",
-      "updated": "2026-09-27",
-      "version": "0.2.2",
+      "updated": "2026-12-17",
+      "version": "0.2.3",
       "mechanics": [
         "trick-taking",
         "melding",
@@ -8138,6 +8555,11 @@
           "slug": "canasta",
           "title": "Canasta (Classic)",
           "players": "4"
+        },
+        {
+          "slug": "casino",
+          "title": "Casino",
+          "players": "2–4"
         },
         {
           "slug": "crazy-eights",
@@ -8183,6 +8605,16 @@
           "slug": "klondike",
           "title": "Klondike Solitaire",
           "players": "1"
+        },
+        {
+          "slug": "oh-hell",
+          "title": "Oh Hell",
+          "players": "3–7"
+        },
+        {
+          "slug": "pitch",
+          "title": "Pitch",
+          "players": "4"
         },
         {
           "slug": "poker",
@@ -8654,6 +9086,58 @@
       "urls": {
         "rulebook": "/api/rules/talisman-worlds/rulebook.md",
         "meta": "/api/rules/talisman-worlds/meta.json"
+      }
+    },
+    {
+      "slug": "tarot-78",
+      "title": "Tarot 78-Card Games",
+      "players": "4",
+      "duration": "45–90 min",
+      "age": "12+",
+      "tagline": "Trick-taking games for the 78-card tarot pack",
+      "type": "component",
+      "status": "live",
+      "updated": "2026-12-17",
+      "version": "0.1.0",
+      "mechanics": [
+        "trick-taking",
+        "bidding",
+        "hand-management",
+        "card-play"
+      ],
+      "complexity": "complex",
+      "how_to_play": "The 78-card tarot pack supports 2 games: French Tarot and Königrufen. Both are trick-taking games in which a fifth suit of trumps outranks the four ordinary suits and card points decide the hand.",
+      "related": [
+        "bavarian-32",
+        "standard-52",
+        "french-32"
+      ],
+      "hub_type": "component",
+      "variants": [],
+      "games": [
+        {
+          "slug": "french-tarot",
+          "title": "French Tarot",
+          "players": "4"
+        },
+        {
+          "slug": "konigrufen",
+          "title": "Königrufen",
+          "players": "4"
+        }
+      ],
+      "pages": [],
+      "data": [],
+      "oracleCount": 0,
+      "sections": [
+        "Tarot 78-Card Deck",
+        "Games",
+        "The Cards"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/tarot-78/rulebook.md",
+        "meta": "/api/rules/tarot-78/meta.json",
+        "games": "/api/rules/tarot-78/games/"
       }
     },
     {

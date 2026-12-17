@@ -59,6 +59,11 @@
       "players": "4"
     },
     {
+      "slug": "casino",
+      "title": "Casino",
+      "players": "2–4"
+    },
+    {
       "slug": "crazy-eights",
       "title": "Crazy Eights",
       "players": "2–5"
@@ -104,6 +109,16 @@
       "players": "1"
     },
     {
+      "slug": "oh-hell",
+      "title": "Oh Hell",
+      "players": "3–7"
+    },
+    {
+      "slug": "pitch",
+      "title": "Pitch",
+      "players": "4"
+    },
+    {
       "slug": "poker",
       "title": "Texas Hold'em Poker",
       "players": "2-10"
@@ -140,8 +155,8 @@
     }
   ],
   "diagrams": {
-    "total": 20,
-    "rendered": 20,
+    "total": 23,
+    "rendered": 23,
     "entries": [
       {
         "family": "standard-52",
@@ -198,6 +213,20 @@
         "reason": "component-game",
         "deckType": "standard-52",
         "players": "4"
+      },
+      {
+        "family": "standard-52",
+        "familyTitle": "Standard 52-Card Deck",
+        "variant": "casino",
+        "variantTitle": "Casino",
+        "topology": "tableau",
+        "svg": "games/standard-52/diagrams/svg/casino-board.svg",
+        "rulesUrl": "standard-52/games/casino/index.html",
+        "playable": false,
+        "status": "rendered",
+        "reason": "component-game",
+        "deckType": "standard-52",
+        "players": "2–4"
       },
       {
         "family": "standard-52",
@@ -328,6 +357,34 @@
       {
         "family": "standard-52",
         "familyTitle": "Standard 52-Card Deck",
+        "variant": "oh-hell",
+        "variantTitle": "Oh Hell",
+        "topology": "tableau",
+        "svg": "games/standard-52/diagrams/svg/oh-hell-board.svg",
+        "rulesUrl": "standard-52/games/oh-hell/index.html",
+        "playable": false,
+        "status": "rendered",
+        "reason": "component-game",
+        "deckType": "standard-52",
+        "players": "3–7"
+      },
+      {
+        "family": "standard-52",
+        "familyTitle": "Standard 52-Card Deck",
+        "variant": "pitch",
+        "variantTitle": "Pitch",
+        "topology": "tableau",
+        "svg": "games/standard-52/diagrams/svg/pitch-board.svg",
+        "rulesUrl": "standard-52/games/pitch/index.html",
+        "playable": false,
+        "status": "rendered",
+        "reason": "component-game",
+        "deckType": "standard-52",
+        "players": "4"
+      },
+      {
+        "family": "standard-52",
+        "familyTitle": "Standard 52-Card Deck",
         "variant": "poker",
         "variantTitle": "Texas Hold'em Poker",
         "topology": "tableau",
@@ -428,7 +485,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 20,
+    "withDiagram": 23,
     "topologies": []
   }
 }

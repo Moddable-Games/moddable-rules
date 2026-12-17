@@ -1,0 +1,46 @@
+{
+  "slug": "russian-36",
+  "title": "Russian 36-Card Games",
+  "players": "2–6",
+  "duration": "10–20 min",
+  "age": "8+",
+  "tagline": "Games for the 36-card pack, six to ace",
+  "type": "component",
+  "status": "live",
+  "updated": "2026-12-17",
+  "version": "0.1.0",
+  "mechanics": [
+    "card-play",
+    "hand-management",
+    "take-that"
+  ],
+  "complexity": "simple",
+  "how_to_play": "The 36-card pack (six to ace in four French suits) is the everyday pack in Russia. It supports Durak, the game of attack and defence in which the last player left holding cards is the fool.",
+  "related": [
+    "standard-52",
+    "french-32",
+    "italian-40"
+  ],
+  "hub_type": "component",
+  "variants": [],
+  "games": [
+    {
+      "slug": "durak",
+      "title": "Durak",
+      "players": "2–6"
+    }
+  ],
+  "pages": [],
+  "data": [],
+  "oracleCount": 0,
+  "sections": [
+    "Russian 36-Card Deck",
+    "Games",
+    "The Cards"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/russian-36/rulebook.md",
+    "meta": "/api/rules/russian-36/meta.json",
+    "games": "/api/rules/russian-36/games/"
+  }
+}

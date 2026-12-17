@@ -1,0 +1,119 @@
+{
+  "slug": "mausritter",
+  "title": "Mausritter",
+  "players": "3–6",
+  "duration": "varies",
+  "age": "varies",
+  "tagline": "Sword-and-whiskers role-playing: brave mice in a dangerous world",
+  "type": "rpg",
+  "status": "live",
+  "updated": "2026-12-17",
+  "version": "0.1.0",
+  "mechanics": [
+    "dice",
+    "combat",
+    "exploration",
+    "narrative",
+    "classless"
+  ],
+  "complexity": "simple",
+  "how_to_play": "Roll a d20 equal to or under STR, DEX or WIL to Save. Attacks always hit: damage comes off HP, then STR. Inventory is a grid of paw, body and pack slots, and Conditions take up slots too. Spells are physical objects that run out and must be recharged.",
+  "related": [
+    "cairn",
+    "knave",
+    "maze-rats"
+  ],
+  "hub_type": null,
+  "variants": [],
+  "games": [],
+  "pages": [
+    {
+      "section": "gm",
+      "slug": "adventure-site-toolbox",
+      "title": "Adventure Site Toolbox"
+    },
+    {
+      "section": "gm",
+      "slug": "creatures",
+      "title": "Creatures"
+    },
+    {
+      "section": "gm",
+      "slug": "hexcrawl-toolbox",
+      "title": "Hexcrawl Toolbox"
+    },
+    {
+      "section": "gm",
+      "slug": "running-mausritter",
+      "title": "Running Mausritter"
+    },
+    {
+      "section": "gm",
+      "slug": "useful-tables",
+      "title": "Useful Tables"
+    },
+    {
+      "section": "rules",
+      "slug": "brave-mice",
+      "title": "Brave Mice in a Dangerous World"
+    },
+    {
+      "section": "rules",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
+    },
+    {
+      "section": "rules",
+      "slug": "gear-and-prices",
+      "title": "Gear and Prices"
+    },
+    {
+      "section": "rules",
+      "slug": "how-to-play",
+      "title": "How to Play"
+    },
+    {
+      "section": "rules",
+      "slug": "inventory",
+      "title": "Inventory"
+    },
+    {
+      "section": "rules",
+      "slug": "magic",
+      "title": "Magic"
+    },
+    {
+      "section": "rules",
+      "slug": "make-a-mouse",
+      "title": "Make a Mouse"
+    },
+    {
+      "section": "rules",
+      "slug": "recruiting-help",
+      "title": "Recruiting Help"
+    }
+  ],
+  "data": [
+    "adventure-site-tables",
+    "backgrounds",
+    "character-tables",
+    "creatures",
+    "gear",
+    "hexcrawl-tables",
+    "running-tables",
+    "spells",
+    "useful-tables"
+  ],
+  "oracleCount": 52,
+  "sections": [
+    "Mausritter"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/mausritter/rulebook.md",
+    "meta": "/api/rules/mausritter/meta.json",
+    "pages": "/api/rules/mausritter/pages/",
+    "search": "/api/rules/mausritter/search.json",
+    "data": "/api/rules/mausritter/data/",
+    "oracles": "/api/rules/mausritter/oracles.json"
+  }
+}

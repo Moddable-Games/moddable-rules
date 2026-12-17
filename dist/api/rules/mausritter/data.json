@@ -1,0 +1,63 @@
+{
+  "slug": "mausritter",
+  "title": "Mausritter",
+  "type": "rpg",
+  "hub_type": null,
+  "players": "3–6",
+  "status": "live",
+  "mechanics": [
+    "dice",
+    "combat",
+    "exploration",
+    "narrative",
+    "classless"
+  ],
+  "complexity": "simple",
+  "engine": {
+    "topology": {
+      "type": "none"
+    },
+    "content": {
+      "source": "data/",
+      "schema": {
+        "type": "category-list"
+      }
+    }
+  },
+  "variants": [],
+  "games": [],
+  "diagrams": {
+    "total": 2,
+    "rendered": 1,
+    "entries": [
+      {
+        "family": "mausritter",
+        "familyTitle": "Mausritter",
+        "variant": "character-sheet",
+        "variantTitle": "Character Sheet",
+        "topology": "rpg",
+        "svg": "games/mausritter/diagrams/svg/mausritter-character-sheet.svg",
+        "rulesUrl": "mausritter/rules/character-sheet/index.html",
+        "status": "rendered",
+        "reason": "rpg-chargen"
+      },
+      {
+        "family": "mausritter",
+        "familyTitle": "Mausritter",
+        "variant": "reference",
+        "variantTitle": "Mausritter",
+        "topology": "rpg",
+        "svg": null,
+        "rulesUrl": "mausritter/index.html",
+        "status": "generator",
+        "reason": "rpg-provider"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 1,
+    "topologies": []
+  }
+}

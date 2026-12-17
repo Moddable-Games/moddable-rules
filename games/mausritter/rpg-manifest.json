@@ -1,0 +1,287 @@
+{
+  "label": "Mausritter",
+  "version": "2",
+  "dataPath": "games/mausritter/data/",
+  "rulesUrl": "mausritter/",
+  "categories": [
+    {
+      "id": "backgrounds",
+      "label": "Backgrounds",
+      "file": "backgrounds.json",
+      "color": "#558b2f",
+      "dataType": "entity",
+      "arrayKey": "backgrounds",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "item_a",
+        "item_b"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "HP {hp}, {pips} pips"
+        ],
+        "description": "item_a"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "spells",
+      "label": "Spells",
+      "file": "spells.json",
+      "color": "#33691e",
+      "dataType": "entity",
+      "arrayKey": "spells",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "effect",
+        "recharge"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "Spell #{roll}"
+        ],
+        "description": "effect"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "creatures",
+      "label": "Creatures",
+      "file": "creatures.json",
+      "color": "#827717",
+      "dataType": "entity",
+      "arrayKey": "creatures",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "wants",
+        "attacks"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "stats"
+        ],
+        "description": "wants"
+      },
+      "linkPath": "gm/{page}/#{anchor}"
+    },
+    {
+      "id": "gear",
+      "label": "Gear",
+      "file": "gear.json",
+      "color": "#9e9d24",
+      "dataType": "entity",
+      "arrayKey": "items",
+      "displayField": "name",
+      "searchFields": [
+        "name",
+        "category"
+      ],
+      "cardFields": {
+        "title": "name",
+        "meta": [
+          "category",
+          "price"
+        ],
+        "description": "category"
+      },
+      "linkPath": "rules/{page}/#{anchor}"
+    },
+    {
+      "id": "character-tables",
+      "label": "Mouse Details",
+      "file": "character-tables.json",
+      "color": "#689f38",
+      "dataType": "table",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "linkPath": null
+    },
+    {
+      "id": "running-tables",
+      "label": "Weather and Reactions",
+      "file": "running-tables.json",
+      "color": "#7cb342",
+      "dataType": "table",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "linkPath": null
+    },
+    {
+      "id": "hexcrawl-tables",
+      "label": "Hexcrawl Tables",
+      "file": "hexcrawl-tables.json",
+      "color": "#8bc34a",
+      "dataType": "table",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "linkPath": null
+    },
+    {
+      "id": "adventure-site-tables",
+      "label": "Adventure Site Tables",
+      "file": "adventure-site-tables.json",
+      "color": "#9ccc65",
+      "dataType": "table",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "linkPath": null
+    },
+    {
+      "id": "useful-tables",
+      "label": "Useful Tables",
+      "file": "useful-tables.json",
+      "color": "#aed581",
+      "dataType": "table",
+      "arrayKey": "tables",
+      "displayField": "result",
+      "linkPath": null
+    }
+  ],
+  "chargen": {
+    "title": "Mouse",
+    "layout": "portrait",
+    "theme": {
+      "accent": "#558b2f",
+      "background": "#faf6f0",
+      "borderStyle": "ornate"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "background",
+            "label": "Background",
+            "gen": "backgrounds"
+          },
+          {
+            "id": "birthsign",
+            "label": "Birthsign",
+            "gen": "birthsign"
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "layout": "row",
+        "stats": [
+          {
+            "label": "STR",
+            "gen": "3d6kh2",
+            "range": "2-12"
+          },
+          {
+            "label": "DEX",
+            "gen": "3d6kh2",
+            "range": "2-12"
+          },
+          {
+            "label": "WIL",
+            "gen": "3d6kh2",
+            "range": "2-12"
+          }
+        ]
+      },
+      {
+        "type": "track",
+        "label": "Hit Protection",
+        "max": 6,
+        "gen": "1d6",
+        "style": "boxes"
+      },
+      {
+        "type": "list",
+        "label": "Pips and Advancement",
+        "style": "lined",
+        "columns": [
+          "Pips",
+          "Level",
+          "XP",
+          "Grit"
+        ]
+      },
+      {
+        "type": "inventory",
+        "label": "Inventory",
+        "model": "location",
+        "sections": [
+          {
+            "label": "Paw",
+            "slots": 2
+          },
+          {
+            "label": "Body",
+            "slots": 2
+          },
+          {
+            "label": "Pack",
+            "slots": 6
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Details",
+        "gen": "details",
+        "style": "lined",
+        "columns": [
+          "Color",
+          "Pattern",
+          "Detail"
+        ]
+      },
+      {
+        "type": "notes",
+        "label": "Banked items and pips",
+        "lines": 3
+      },
+      {
+        "type": "notes",
+        "label": "Notes",
+        "lines": 4
+      }
+    ],
+    "tables": {
+      "names": {
+        "source": "../_shared/names.json",
+        "arrayKey": "tables[0].entries",
+        "pickMethod": "random"
+      },
+      "backgrounds": {
+        "source": "data/backgrounds.json",
+        "arrayKey": "backgrounds",
+        "pickMethod": "random"
+      },
+      "birthsign": {
+        "source": "data/character-tables.json",
+        "arrayKey": "tables",
+        "pickMethod": "rollPerTable",
+        "tables": [
+          "Birthsign"
+        ]
+      },
+      "details": {
+        "source": "data/character-tables.json",
+        "arrayKey": "tables",
+        "pickMethod": "rollPerTable",
+        "tables": [
+          "Color",
+          "Pattern",
+          "Detail"
+        ]
+      }
+    }
+  }
+}

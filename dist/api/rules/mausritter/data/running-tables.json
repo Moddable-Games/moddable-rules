@@ -1,0 +1,91 @@
+{
+  "name": "Mausritter: Weather and Reactions",
+  "game": "mausritter",
+  "licence": "CC BY 4.0",
+  "attribution": "This work is based on Mausritter (https://mausritter.com), a product of Losing Games and Isaac Williams, and is licensed for use under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
+  "source": "Mausritter SRD 2.3.1, Running Mausritter",
+  "tables": [
+    {
+      "id": "weather",
+      "name": "Weather",
+      "roll": "2d6",
+      "page": "running-mausritter",
+      "anchor": "weather",
+      "columns": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "spring": "Rain storm",
+          "summer": "Thunder storm",
+          "autumn": "Wild winds",
+          "winter": "Snow storm"
+        },
+        {
+          "roll": "3-5",
+          "spring": "Drizzle",
+          "summer": "Very hot",
+          "autumn": "Heavy rain",
+          "winter": "Sleet"
+        },
+        {
+          "roll": "6-8",
+          "spring": "Overcast",
+          "summer": "Clear, hot",
+          "autumn": "Cool",
+          "winter": "Bitter cold"
+        },
+        {
+          "roll": "9-11",
+          "spring": "Bright and sunny",
+          "summer": "Pleasantly sunny",
+          "autumn": "Patchy rain",
+          "winter": "Overcast"
+        },
+        {
+          "roll": "12",
+          "spring": "Clear and warm",
+          "summer": "Beautifully warm",
+          "autumn": "Clear and crisp",
+          "winter": "Clear and crisp"
+        }
+      ]
+    },
+    {
+      "id": "reactions",
+      "name": "Reactions",
+      "roll": "2d6",
+      "page": "running-mausritter",
+      "anchor": "reactions",
+      "columns": [
+        "reaction"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "result": "Hostile. How have the mice angered them?"
+        },
+        {
+          "roll": "3-5",
+          "result": "Unfriendly. How can they be appeased?"
+        },
+        {
+          "roll": "6-8",
+          "result": "Unsure. What could win them over?"
+        },
+        {
+          "roll": "9-11",
+          "result": "Talkative. What could they trade?"
+        },
+        {
+          "roll": "12",
+          "result": "Helpful. How can they help the mice?"
+        }
+      ]
+    }
+  ]
+}

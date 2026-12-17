@@ -1,15 +1,15 @@
 {
-  "generated": "2026-12-16",
-  "total": 1354,
-  "totalPages": 47056,
-  "families": 56,
+  "generated": "2026-12-17",
+  "total": 1421,
+  "totalPages": 48298,
+  "families": 62,
   "byType": {
-    "rulebook": 112,
+    "rulebook": 124,
     "library": 34,
     "variant": 284,
-    "complete": 44,
-    "subPage": 840,
-    "componentGame": 40
+    "complete": 56,
+    "subPage": 874,
+    "componentGame": 49
   },
   "files": [
     {
@@ -3757,6 +3757,36 @@
       "pages": 2
     },
     {
+      "path": "french-32/pdf/french-32-complete-v0.1.0.pdf",
+      "family": "french-32",
+      "type": "complete",
+      "pages": 7
+    },
+    {
+      "path": "french-32/pdf/french-32-complete.pdf",
+      "family": "french-32",
+      "type": "complete",
+      "pages": 7
+    },
+    {
+      "path": "french-32/pdf/french-32-rulebook-v0.1.0.pdf",
+      "family": "french-32",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "french-32/pdf/french-32-rulebook.pdf",
+      "family": "french-32",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "french-32/pdf/games/belote.pdf",
+      "family": "french-32",
+      "type": "componentGame",
+      "pages": 4
+    },
+    {
       "path": "go/pdf/go-rulebook-v0.3.1.pdf",
       "family": "go",
       "type": "rulebook",
@@ -3863,6 +3893,156 @@
       "family": "go",
       "type": "variant",
       "pages": 3
+    },
+    {
+      "path": "gumshoe/pdf/gm/designing-scenarios.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "gumshoe/pdf/gm/running-scenarios.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "gumshoe/pdf/gumshoe-complete-v0.1.0.pdf",
+      "family": "gumshoe",
+      "type": "complete",
+      "pages": 281
+    },
+    {
+      "path": "gumshoe/pdf/gumshoe-complete.pdf",
+      "family": "gumshoe",
+      "type": "complete",
+      "pages": 281
+    },
+    {
+      "path": "gumshoe/pdf/gumshoe-rulebook-v0.1.0.pdf",
+      "family": "gumshoe",
+      "type": "rulebook",
+      "pages": 4
+    },
+    {
+      "path": "gumshoe/pdf/gumshoe-rulebook.pdf",
+      "family": "gumshoe",
+      "type": "rulebook",
+      "pages": 4
+    },
+    {
+      "path": "gumshoe/pdf/one-2-one/general-abilities.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "gumshoe/pdf/one-2-one/gming-one-2-one.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "gumshoe/pdf/one-2-one/one-2-one-rules.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "gumshoe/pdf/one-2-one/sample-cards.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "gumshoe/pdf/one-2-one/tests.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "gumshoe/pdf/quickshock/fighting.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 21
+    },
+    {
+      "path": "gumshoe/pdf/quickshock/foes.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "gumshoe/pdf/quickshock/hazards-and-advancement.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "gumshoe/pdf/quickshock/injury-and-shock-cards.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 52
+    },
+    {
+      "path": "gumshoe/pdf/quickshock/quickshock-gumshoe.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "gumshoe/pdf/rules/contests.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 17
+    },
+    {
+      "path": "gumshoe/pdf/rules/gear.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "gumshoe/pdf/rules/general-abilities.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "gumshoe/pdf/rules/introduction.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 1
+    },
+    {
+      "path": "gumshoe/pdf/rules/investigative-abilities.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 29
+    },
+    {
+      "path": "gumshoe/pdf/rules/opponents-and-hazards.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "gumshoe/pdf/rules/pools-and-improvement.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "gumshoe/pdf/rules/the-gumshoe-rules-system.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "gumshoe/pdf/rules/your-character.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 6
     },
     {
       "path": "halma/pdf/halma-rulebook-v0.1.0.pdf",
@@ -4121,6 +4301,42 @@
       "family": "ironsworn",
       "type": "subPage",
       "pages": 10
+    },
+    {
+      "path": "italian-40/pdf/games/briscola.pdf",
+      "family": "italian-40",
+      "type": "componentGame",
+      "pages": 3
+    },
+    {
+      "path": "italian-40/pdf/games/scopa.pdf",
+      "family": "italian-40",
+      "type": "componentGame",
+      "pages": 4
+    },
+    {
+      "path": "italian-40/pdf/italian-40-complete-v0.1.0.pdf",
+      "family": "italian-40",
+      "type": "complete",
+      "pages": 10
+    },
+    {
+      "path": "italian-40/pdf/italian-40-complete.pdf",
+      "family": "italian-40",
+      "type": "complete",
+      "pages": 10
+    },
+    {
+      "path": "italian-40/pdf/italian-40-rulebook-v0.1.0.pdf",
+      "family": "italian-40",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "italian-40/pdf/italian-40-rulebook.pdf",
+      "family": "italian-40",
+      "type": "rulebook",
+      "pages": 3
     },
     {
       "path": "knave/pdf/data/spells.pdf",
@@ -4420,6 +4636,108 @@
       "path": "mancala/pdf/variants/toguz-korgool.pdf",
       "family": "mancala",
       "type": "variant",
+      "pages": 3
+    },
+    {
+      "path": "mausritter/pdf/gm/adventure-site-toolbox.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "mausritter/pdf/gm/creatures.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "mausritter/pdf/gm/hexcrawl-toolbox.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 15
+    },
+    {
+      "path": "mausritter/pdf/gm/running-mausritter.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "mausritter/pdf/gm/useful-tables.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "mausritter/pdf/mausritter-complete-v0.1.0.pdf",
+      "family": "mausritter",
+      "type": "complete",
+      "pages": 75
+    },
+    {
+      "path": "mausritter/pdf/mausritter-complete.pdf",
+      "family": "mausritter",
+      "type": "complete",
+      "pages": 75
+    },
+    {
+      "path": "mausritter/pdf/mausritter-rulebook-v0.1.0.pdf",
+      "family": "mausritter",
+      "type": "rulebook",
+      "pages": 4
+    },
+    {
+      "path": "mausritter/pdf/mausritter-rulebook.pdf",
+      "family": "mausritter",
+      "type": "rulebook",
+      "pages": 4
+    },
+    {
+      "path": "mausritter/pdf/rules/brave-mice.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "mausritter/pdf/rules/character-sheet.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "mausritter/pdf/rules/gear-and-prices.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "mausritter/pdf/rules/how-to-play.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "mausritter/pdf/rules/inventory.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "mausritter/pdf/rules/magic.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "mausritter/pdf/rules/make-a-mouse.pdf",
+      "family": "mausritter",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "mausritter/pdf/rules/recruiting-help.pdf",
+      "family": "mausritter",
+      "type": "subPage",
       "pages": 3
     },
     {
@@ -6835,6 +7153,36 @@
       "pages": 5
     },
     {
+      "path": "russian-36/pdf/games/durak.pdf",
+      "family": "russian-36",
+      "type": "componentGame",
+      "pages": 4
+    },
+    {
+      "path": "russian-36/pdf/russian-36-complete-v0.1.0.pdf",
+      "family": "russian-36",
+      "type": "complete",
+      "pages": 7
+    },
+    {
+      "path": "russian-36/pdf/russian-36-complete.pdf",
+      "family": "russian-36",
+      "type": "complete",
+      "pages": 7
+    },
+    {
+      "path": "russian-36/pdf/russian-36-rulebook-v0.1.0.pdf",
+      "family": "russian-36",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "russian-36/pdf/russian-36-rulebook.pdf",
+      "family": "russian-36",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
       "path": "senet/pdf/senet-rulebook-v0.1.0.pdf",
       "family": "senet",
       "type": "rulebook",
@@ -7585,6 +7933,12 @@
       "pages": 5
     },
     {
+      "path": "standard-52/pdf/games/casino.pdf",
+      "family": "standard-52",
+      "type": "componentGame",
+      "pages": 4
+    },
+    {
       "path": "standard-52/pdf/games/crazy-eights.pdf",
       "family": "standard-52",
       "type": "componentGame",
@@ -7628,6 +7982,18 @@
     },
     {
       "path": "standard-52/pdf/games/klondike.pdf",
+      "family": "standard-52",
+      "type": "componentGame",
+      "pages": 4
+    },
+    {
+      "path": "standard-52/pdf/games/oh-hell.pdf",
+      "family": "standard-52",
+      "type": "componentGame",
+      "pages": 4
+    },
+    {
+      "path": "standard-52/pdf/games/pitch.pdf",
       "family": "standard-52",
       "type": "componentGame",
       "pages": 4
@@ -7681,28 +8047,28 @@
       "pages": 3
     },
     {
-      "path": "standard-52/pdf/standard-52-complete-v0.2.2.pdf",
+      "path": "standard-52/pdf/standard-52-complete-v0.2.3.pdf",
       "family": "standard-52",
       "type": "complete",
-      "pages": 84
+      "pages": 97
     },
     {
       "path": "standard-52/pdf/standard-52-complete.pdf",
       "family": "standard-52",
       "type": "complete",
-      "pages": 84
+      "pages": 97
     },
     {
-      "path": "standard-52/pdf/standard-52-rulebook-v0.2.2.pdf",
+      "path": "standard-52/pdf/standard-52-rulebook-v0.2.3.pdf",
       "family": "standard-52",
       "type": "rulebook",
-      "pages": 5
+      "pages": 6
     },
     {
       "path": "standard-52/pdf/standard-52-rulebook.pdf",
       "family": "standard-52",
       "type": "rulebook",
-      "pages": 5
+      "pages": 6
     },
     {
       "path": "standard-dice/pdf/games/bunco.pdf",
@@ -8051,6 +8417,42 @@
       "family": "talisman-worlds",
       "type": "rulebook",
       "pages": 11
+    },
+    {
+      "path": "tarot-78/pdf/games/french-tarot.pdf",
+      "family": "tarot-78",
+      "type": "componentGame",
+      "pages": 5
+    },
+    {
+      "path": "tarot-78/pdf/games/konigrufen.pdf",
+      "family": "tarot-78",
+      "type": "componentGame",
+      "pages": 6
+    },
+    {
+      "path": "tarot-78/pdf/tarot-78-complete-v0.1.0.pdf",
+      "family": "tarot-78",
+      "type": "complete",
+      "pages": 14
+    },
+    {
+      "path": "tarot-78/pdf/tarot-78-complete.pdf",
+      "family": "tarot-78",
+      "type": "complete",
+      "pages": 14
+    },
+    {
+      "path": "tarot-78/pdf/tarot-78-rulebook-v0.1.0.pdf",
+      "family": "tarot-78",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "tarot-78/pdf/tarot-78-rulebook.pdf",
+      "family": "tarot-78",
+      "type": "rulebook",
+      "pages": 3
     },
     {
       "path": "xiangqi/pdf/variants/banqi.pdf",
