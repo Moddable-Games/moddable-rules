@@ -1,0 +1,752 @@
+{
+  "name": "Mausritter: Useful Tables",
+  "game": "mausritter",
+  "licence": "CC BY 4.0",
+  "attribution": "This work is based on Mausritter (https://mausritter.com), a product of Losing Games and Isaac Williams, and is licensed for use under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
+  "source": "Mausritter SRD 2.3.1, Useful tables",
+  "tables": [
+    {
+      "id": "social-position",
+      "name": "Social position",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "social-position",
+      "columns": [
+        "social_position",
+        "payment_for_service"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "social_position": "Poor",
+          "payment_for_service": "d6p"
+        },
+        {
+          "roll": "2",
+          "social_position": "Common",
+          "payment_for_service": "d6 x 10p"
+        },
+        {
+          "roll": "3",
+          "social_position": "Common",
+          "payment_for_service": "d6 x 10p"
+        },
+        {
+          "roll": "4",
+          "social_position": "Burghermouse",
+          "payment_for_service": "d6 x 50p"
+        },
+        {
+          "roll": "5",
+          "social_position": "Guildmouse",
+          "payment_for_service": "d4 x 100p"
+        },
+        {
+          "roll": "6",
+          "social_position": "Noblemouse",
+          "payment_for_service": "d4 x 1000p"
+        }
+      ]
+    },
+    {
+      "id": "birthsign",
+      "name": "Birthsign",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "birthsign",
+      "columns": [
+        "birthsign",
+        "disposition"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "birthsign": "Star",
+          "disposition": "Brave / Reckless"
+        },
+        {
+          "roll": "2",
+          "birthsign": "Wheel",
+          "disposition": "Industrious / Unimaginative"
+        },
+        {
+          "roll": "3",
+          "birthsign": "Acorn",
+          "disposition": "Inquisitive / Stubborn"
+        },
+        {
+          "roll": "4",
+          "birthsign": "Storm",
+          "disposition": "Generous / Wrathful"
+        },
+        {
+          "roll": "5",
+          "birthsign": "Moon",
+          "disposition": "Wise / Mysterious"
+        },
+        {
+          "roll": "6",
+          "birthsign": "Mother",
+          "disposition": "Nurturing / Worrying"
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "name": "Details",
+      "roll": "d20",
+      "page": "useful-tables",
+      "anchor": "details",
+      "columns": [
+        "appearance",
+        "quirk",
+        "wants",
+        "relationship"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "appearance": "Soulful eyes",
+          "quirk": "Constantly grooming",
+          "wants": "Freedom",
+          "relationship": "Parent"
+        },
+        {
+          "roll": "2",
+          "appearance": "Bright, patched clothes",
+          "quirk": "Obsessed with weather",
+          "wants": "Safety",
+          "relationship": "Sibling"
+        },
+        {
+          "roll": "3",
+          "appearance": "Wreath of daisies",
+          "quirk": "Very high energy",
+          "wants": "Escape",
+          "relationship": "Cousin"
+        },
+        {
+          "roll": "4",
+          "appearance": "Grubby clothes",
+          "quirk": "Traveled, knowledgeable",
+          "wants": "Excitement",
+          "relationship": "Second cousin"
+        },
+        {
+          "roll": "5",
+          "appearance": "Large floppy hat",
+          "quirk": "Cursed by a wizard",
+          "wants": "Power",
+          "relationship": "Grandparent"
+        },
+        {
+          "roll": "6",
+          "appearance": "Pockets full of seed",
+          "quirk": "Scares easily",
+          "wants": "Meaning",
+          "relationship": "Related, but don’t know it"
+        },
+        {
+          "roll": "7",
+          "appearance": "Bent twig walking stick",
+          "quirk": "Ashamed of past crimes",
+          "wants": "Health",
+          "relationship": "Married"
+        },
+        {
+          "roll": "8",
+          "appearance": "Carries rusted pinsword",
+          "quirk": "Very competitive",
+          "wants": "Wealth",
+          "relationship": "Former lovers"
+        },
+        {
+          "roll": "9",
+          "appearance": "Long, wild fur",
+          "quirk": "Flamboyant drunkard",
+          "wants": "Protection",
+          "relationship": "In love, unrequited"
+        },
+        {
+          "roll": "10",
+          "appearance": "Very, very old",
+          "quirk": "Extremely polite",
+          "wants": "Love",
+          "relationship": "Drinking buddies"
+        },
+        {
+          "roll": "11",
+          "appearance": "Bandaged tail",
+          "quirk": "Unreservedly honest",
+          "wants": "To protect",
+          "relationship": "Debt owed"
+        },
+        {
+          "roll": "12",
+          "appearance": "Tail tied with a bow",
+          "quirk": "Slow, careful speech",
+          "wants": "Food",
+          "relationship": "Long and tumultuous"
+        },
+        {
+          "roll": "13",
+          "appearance": "Missing an ear",
+          "quirk": "Quick, erratic speech",
+          "wants": "Friendship",
+          "relationship": "Sworn enemies"
+        },
+        {
+          "roll": "14",
+          "appearance": "Long whiskers",
+          "quirk": "Secret servant of a cat",
+          "wants": "Rest",
+          "relationship": "Guild brothers"
+        },
+        {
+          "roll": "15",
+          "appearance": "Twinkling eyes",
+          "quirk": "Raised by rats",
+          "wants": "Knowledge",
+          "relationship": "Childhood friends"
+        },
+        {
+          "roll": "16",
+          "appearance": "Huge, heavy black cloak",
+          "quirk": "Outcast from home",
+          "wants": "Savagery",
+          "relationship": "One stole from the other"
+        },
+        {
+          "roll": "17",
+          "appearance": "Old battle scars",
+          "quirk": "Many pet insects",
+          "wants": "Beauty",
+          "relationship": "Worked together"
+        },
+        {
+          "roll": "18",
+          "appearance": "Very young",
+          "quirk": "Hates being outdoors",
+          "wants": "Revenge",
+          "relationship": "Grew up together"
+        },
+        {
+          "roll": "19",
+          "appearance": "Shaved fur",
+          "quirk": "Local hero",
+          "wants": "To serve",
+          "relationship": "Serve the same lord"
+        },
+        {
+          "roll": "20",
+          "appearance": "Braided fur",
+          "quirk": "Very twitchy whiskers",
+          "wants": "Fun",
+          "relationship": "Never met before"
+        }
+      ]
+    },
+    {
+      "id": "adventure-seeds",
+      "name": "Adventure seeds",
+      "roll": "d66",
+      "page": "useful-tables",
+      "anchor": "adventure-seeds",
+      "columns": [
+        "creature",
+        "problem",
+        "complication"
+      ],
+      "entries": [
+        {
+          "roll": "11",
+          "creature": "Fishermouse",
+          "problem": "Have been accused of a crime",
+          "complication": "A player’s hireling is responsible"
+        },
+        {
+          "roll": "12",
+          "creature": "Unruly family",
+          "problem": "Looking for a new home",
+          "complication": "Need to cross a river"
+        },
+        {
+          "roll": "13",
+          "creature": "Wizard",
+          "problem": "Is being followed",
+          "complication": "Antagonist is their own shadow"
+        },
+        {
+          "roll": "14",
+          "creature": "Roach wrangler",
+          "problem": "Discovered a strange artifact",
+          "complication": "They have amnesia"
+        },
+        {
+          "roll": "15",
+          "creature": "Farmer",
+          "problem": "Experienced an unsettling omen",
+          "complication": "The antagonist is in disguise"
+        },
+        {
+          "roll": "16",
+          "creature": "Burghermaster",
+          "problem": "Want to assassinate a rival",
+          "complication": "Player mouse’s home is involved"
+        },
+        {
+          "roll": "21",
+          "creature": "Forager",
+          "problem": "Want to retrieve lost treasure",
+          "complication": "It is protected by strange beasts"
+        },
+        {
+          "roll": "22",
+          "creature": "Shopkeeper",
+          "problem": "Home has been destroyed",
+          "complication": "Antagonist is their closest friend"
+        },
+        {
+          "roll": "23",
+          "creature": "Traveling merchant",
+          "problem": "Most valued possession was stolen",
+          "complication": "They are the true antagonist"
+        },
+        {
+          "roll": "24",
+          "creature": "Pigeon rider",
+          "problem": "Has been kidnapped",
+          "complication": "Player mouse’s friend is involved"
+        },
+        {
+          "roll": "25",
+          "creature": "Ale brewer",
+          "problem": "Has been exiled from settlement",
+          "complication": "They've been framed"
+        },
+        {
+          "roll": "26",
+          "creature": "Herbalist",
+          "problem": "Searching for a rare cure",
+          "complication": "It's very urgent"
+        },
+        {
+          "roll": "31",
+          "creature": "Message runner",
+          "problem": "Have lost their way",
+          "complication": "They have vital information"
+        },
+        {
+          "roll": "32",
+          "creature": "Vagrant",
+          "problem": "Have had all their food stolen",
+          "complication": "The antagonist had a good reason"
+        },
+        {
+          "roll": "33",
+          "creature": "Test subject",
+          "problem": "Are on the run from humans",
+          "complication": "They’re being tracked by a chip"
+        },
+        {
+          "roll": "34",
+          "creature": "Tin miner",
+          "problem": "Have been waylaid by bandits",
+          "complication": "The antagonist is very drunk"
+        },
+        {
+          "roll": "35",
+          "creature": "Baker",
+          "problem": "Have eaten a poisonous berry",
+          "complication": "Antagonist is a family member"
+        },
+        {
+          "roll": "36",
+          "creature": "Hedge knight",
+          "problem": "Family member is missing",
+          "complication": "They’re dying"
+        },
+        {
+          "roll": "41",
+          "creature": "Tax collector",
+          "problem": "Have lost of a lot of pips",
+          "complication": "They’re very drunk"
+        },
+        {
+          "roll": "42",
+          "creature": "Matriarch",
+          "problem": "Has been accused of murder",
+          "complication": "Antagonist is a shape-shifter"
+        },
+        {
+          "roll": "43",
+          "creature": "Prospector",
+          "problem": "Pack tortoise is stuck",
+          "complication": "They’re much richer than they look"
+        },
+        {
+          "roll": "44",
+          "creature": "Tunnellers Guild boss",
+          "problem": "Has been murdered",
+          "complication": "Player mouse's rival is involved"
+        },
+        {
+          "roll": "45",
+          "creature": "Noblemouse",
+          "problem": "Their home is under attack",
+          "complication": "Antagonist wants retribution"
+        },
+        {
+          "roll": "46",
+          "creature": "Rat bandit",
+          "problem": "Want to steal from a rival",
+          "complication": "A ghost is haunting the location"
+        },
+        {
+          "roll": "51",
+          "creature": "Queen bee",
+          "problem": "Traveling to a new home",
+          "complication": "Their followers disagree"
+        },
+        {
+          "roll": "52",
+          "creature": "Ant army officer",
+          "problem": "Is hunted by enemies",
+          "complication": "They are badly injured"
+        },
+        {
+          "roll": "53",
+          "creature": "Owl sorcerer",
+          "problem": "Want to retrieve a rare spell",
+          "complication": "It is deep in a cave"
+        },
+        {
+          "roll": "54",
+          "creature": "Cat lord",
+          "problem": "Want to be entertained",
+          "complication": "They've trapped the player mice"
+        },
+        {
+          "roll": "55",
+          "creature": "Duckling",
+          "problem": "Has lost their mother",
+          "complication": "Need to get to an island"
+        },
+        {
+          "roll": "56",
+          "creature": "Giant millipede",
+          "problem": "Want somewhere warm to sleep",
+          "complication": "Need item carried by a player mouse"
+        },
+        {
+          "roll": "61",
+          "creature": "Lilliputian ambassador",
+          "problem": "Want to reach the mouse queen",
+          "complication": "They don’t understand local customs"
+        },
+        {
+          "roll": "62",
+          "creature": "Trapped ghost",
+          "problem": "Want to find their true love",
+          "complication": "They can’t leave their current location"
+        },
+        {
+          "roll": "63",
+          "creature": "Faerie envoy",
+          "problem": "Want to kidnap a mouse",
+          "complication": "A player mouse is their target"
+        },
+        {
+          "roll": "64",
+          "creature": "Swarm of midges",
+          "problem": "Want to steal from a player mouse",
+          "complication": "Antagonist is unusually skilled"
+        },
+        {
+          "roll": "65",
+          "creature": "Grandmother spider",
+          "problem": "Has lost an ancient treasure",
+          "complication": "They’ve eaten it"
+        },
+        {
+          "roll": "66",
+          "creature": "Baby bird",
+          "problem": "Cannot get home",
+          "complication": "Need to climb a tree"
+        }
+      ]
+    },
+    {
+      "id": "spring-weather",
+      "name": "Spring: Weather",
+      "roll": "2d6",
+      "page": "useful-tables",
+      "anchor": "weather",
+      "columns": [
+        "weather"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "result": "Rain storm"
+        },
+        {
+          "roll": "3-5",
+          "result": "Drizzle"
+        },
+        {
+          "roll": "6-8",
+          "result": "Overcast"
+        },
+        {
+          "roll": "9-11",
+          "result": "Bright and sunny"
+        },
+        {
+          "roll": "12",
+          "result": "Clear and warm"
+        }
+      ]
+    },
+    {
+      "id": "spring-seasonal-events",
+      "name": "Spring: Seasonal events",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "seasonal-events",
+      "columns": [
+        "seasonal_event"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Flooding washes away an important landmark"
+        },
+        {
+          "roll": "2",
+          "result": "Mother bird, very protective of her eggs"
+        },
+        {
+          "roll": "3",
+          "result": "Merchant’s cart sunken in a pool of mud"
+        },
+        {
+          "roll": "4",
+          "result": "Migrating butterflies, hungry for nectar"
+        },
+        {
+          "roll": "5",
+          "result": "Mice weaving wreathes of flowers to prepare for..."
+        },
+        {
+          "roll": "6",
+          "result": "Wedding festival, a joyous procession"
+        }
+      ]
+    },
+    {
+      "id": "summer-weather",
+      "name": "Summer: Weather",
+      "roll": "2d6",
+      "page": "useful-tables",
+      "anchor": "weather-2",
+      "columns": [
+        "weather"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "result": "Thunder storm"
+        },
+        {
+          "roll": "3-5",
+          "result": "Very hot"
+        },
+        {
+          "roll": "6-8",
+          "result": "Clear, hot"
+        },
+        {
+          "roll": "9-11",
+          "result": "Pleasantly sunny"
+        },
+        {
+          "roll": "12",
+          "result": "Beautifully warm"
+        }
+      ]
+    },
+    {
+      "id": "summer-seasonal-events",
+      "name": "Summer: Seasonal events",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "seasonal-events-2",
+      "columns": [
+        "seasonal_event"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Heat wave makes travel exhausting for next week"
+        },
+        {
+          "roll": "2",
+          "result": "Baby bird, fallen from nest"
+        },
+        {
+          "roll": "3",
+          "result": "Pleasant and refreshing sun shower"
+        },
+        {
+          "roll": "4",
+          "result": "Swarm of locusts destroy a settlement’s crops"
+        },
+        {
+          "roll": "5",
+          "result": "Mice building elaborate costumes to prepare for..."
+        },
+        {
+          "roll": "6",
+          "result": "Midsummer festival, a wild dance"
+        }
+      ]
+    },
+    {
+      "id": "autumn-weather",
+      "name": "Autumn: Weather",
+      "roll": "2d6",
+      "page": "useful-tables",
+      "anchor": "weather-3",
+      "columns": [
+        "weather"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "result": "Wild winds"
+        },
+        {
+          "roll": "3-5",
+          "result": "Heavy rain"
+        },
+        {
+          "roll": "6-8",
+          "result": "Cool"
+        },
+        {
+          "roll": "9-11",
+          "result": "Patchy rain"
+        },
+        {
+          "roll": "12",
+          "result": "Clear and crisp"
+        }
+      ]
+    },
+    {
+      "id": "autumn-seasonal-events",
+      "name": "Autumn: Seasonal events",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "seasonal-events-3",
+      "columns": [
+        "seasonal_event"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "An important tree is felled by wild winds"
+        },
+        {
+          "roll": "2",
+          "result": "Mother bird, distraught from children leaving home"
+        },
+        {
+          "roll": "3",
+          "result": "A large patch of mushrooms emerges overnight"
+        },
+        {
+          "roll": "4",
+          "result": "Rumors that truffles are growing nearby"
+        },
+        {
+          "roll": "5",
+          "result": "Mice carrying bundles of grain and baking pies for..."
+        },
+        {
+          "roll": "6",
+          "result": "Harvest festival, a grand feast"
+        }
+      ]
+    },
+    {
+      "id": "winter-weather",
+      "name": "Winter: Weather",
+      "roll": "2d6",
+      "page": "useful-tables",
+      "anchor": "weather-4",
+      "columns": [
+        "weather"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "result": "Snow storm"
+        },
+        {
+          "roll": "3-5",
+          "result": "Sleet"
+        },
+        {
+          "roll": "6-8",
+          "result": "Bitter cold"
+        },
+        {
+          "roll": "9-11",
+          "result": "Overcast"
+        },
+        {
+          "roll": "12",
+          "result": "Clear and crisp"
+        }
+      ]
+    },
+    {
+      "id": "winter-seasonal-events",
+      "name": "Winter: Seasonal events",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "seasonal-events-4",
+      "columns": [
+        "seasonal_event"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Snow prevents above-ground movement for a week"
+        },
+        {
+          "roll": "2",
+          "result": "Bird with a broken wing, old and grey"
+        },
+        {
+          "roll": "3",
+          "result": "Lost migrating duck, separated by the flock"
+        },
+        {
+          "roll": "4",
+          "result": "Travellers disappear in a fast moving storm"
+        },
+        {
+          "roll": "5",
+          "result": "Mice building an effigy of old Winter to prepare for..."
+        },
+        {
+          "roll": "6",
+          "result": "Midwinter festival, a magnificent bonfire"
+        }
+      ]
+    }
+  ]
+}

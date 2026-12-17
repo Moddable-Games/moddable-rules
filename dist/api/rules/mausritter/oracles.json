@@ -1,0 +1,3226 @@
+{
+  "game": "mausritter",
+  "label": "Mausritter",
+  "tableCount": 52,
+  "tables": [
+    {
+      "id": "birthsign",
+      "name": "Birthsign",
+      "roll": "d6",
+      "page": "make-a-mouse",
+      "anchor": "birthsign",
+      "columns": [
+        "sign",
+        "disposition"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "sign": "Star",
+          "disposition": "Brave / Reckless"
+        },
+        {
+          "roll": "2",
+          "sign": "Wheel",
+          "disposition": "Industrious / Unimaginative"
+        },
+        {
+          "roll": "3",
+          "sign": "Acorn",
+          "disposition": "Inquisitive / Stubborn"
+        },
+        {
+          "roll": "4",
+          "sign": "Storm",
+          "disposition": "Generous / Wrathful"
+        },
+        {
+          "roll": "5",
+          "sign": "Moon",
+          "disposition": "Wise / Mysterious"
+        },
+        {
+          "roll": "6",
+          "sign": "Mother",
+          "disposition": "Nurturing / Worrying"
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "name": "Color",
+      "roll": "d6",
+      "page": "make-a-mouse",
+      "anchor": "color",
+      "columns": [
+        "color"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Chocolate"
+        },
+        {
+          "roll": "2",
+          "result": "Black"
+        },
+        {
+          "roll": "3",
+          "result": "White"
+        },
+        {
+          "roll": "4",
+          "result": "Tan"
+        },
+        {
+          "roll": "5",
+          "result": "Grey"
+        },
+        {
+          "roll": "6",
+          "result": "Blue"
+        }
+      ]
+    },
+    {
+      "id": "pattern",
+      "name": "Pattern",
+      "roll": "d6",
+      "page": "make-a-mouse",
+      "anchor": "pattern",
+      "columns": [
+        "pattern"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Solid"
+        },
+        {
+          "roll": "2",
+          "result": "Brindle"
+        },
+        {
+          "roll": "3",
+          "result": "Patchy"
+        },
+        {
+          "roll": "4",
+          "result": "Banded"
+        },
+        {
+          "roll": "5",
+          "result": "Marbled"
+        },
+        {
+          "roll": "6",
+          "result": "Flecked"
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "name": "Detail",
+      "roll": "d66",
+      "page": "make-a-mouse",
+      "anchor": "detail",
+      "columns": [
+        "detail"
+      ],
+      "entries": [
+        {
+          "roll": "11",
+          "result": "Scarred body"
+        },
+        {
+          "roll": "12",
+          "result": "Corpulent body"
+        },
+        {
+          "roll": "13",
+          "result": "Skeletal body"
+        },
+        {
+          "roll": "14",
+          "result": "Willowy body"
+        },
+        {
+          "roll": "15",
+          "result": "Tiny body"
+        },
+        {
+          "roll": "16",
+          "result": "Massive body"
+        },
+        {
+          "roll": "21",
+          "result": "War paint"
+        },
+        {
+          "roll": "22",
+          "result": "Foreign clothes"
+        },
+        {
+          "roll": "23",
+          "result": "Elegant clothes"
+        },
+        {
+          "roll": "24",
+          "result": "Patched clothes"
+        },
+        {
+          "roll": "25",
+          "result": "Fashionable clothes"
+        },
+        {
+          "roll": "26",
+          "result": "Unwashed clothes"
+        },
+        {
+          "roll": "31",
+          "result": "Missing ear"
+        },
+        {
+          "roll": "32",
+          "result": "Lumpy face"
+        },
+        {
+          "roll": "33",
+          "result": "Beautiful face"
+        },
+        {
+          "roll": "34",
+          "result": "Round face"
+        },
+        {
+          "roll": "35",
+          "result": "Delicate face"
+        },
+        {
+          "roll": "36",
+          "result": "Elongated face"
+        },
+        {
+          "roll": "41",
+          "result": "Groomed fur"
+        },
+        {
+          "roll": "42",
+          "result": "Dreadlocks"
+        },
+        {
+          "roll": "43",
+          "result": "Dyed fur"
+        },
+        {
+          "roll": "44",
+          "result": "Shaved fur"
+        },
+        {
+          "roll": "45",
+          "result": "Frizzy fur"
+        },
+        {
+          "roll": "46",
+          "result": "Silky fur"
+        },
+        {
+          "roll": "51",
+          "result": "Night black eyes"
+        },
+        {
+          "roll": "52",
+          "result": "Eye patch"
+        },
+        {
+          "roll": "53",
+          "result": "Blood red eyes"
+        },
+        {
+          "roll": "54",
+          "result": "Wise eyes"
+        },
+        {
+          "roll": "55",
+          "result": "Sharp eyes"
+        },
+        {
+          "roll": "56",
+          "result": "Luminous eyes"
+        },
+        {
+          "roll": "61",
+          "result": "Cropped tail"
+        },
+        {
+          "roll": "62",
+          "result": "Whip-like tail"
+        },
+        {
+          "roll": "63",
+          "result": "Tufted tail"
+        },
+        {
+          "roll": "64",
+          "result": "Stubby tail"
+        },
+        {
+          "roll": "65",
+          "result": "Prehensile tail"
+        },
+        {
+          "roll": "66",
+          "result": "Curly tail"
+        }
+      ]
+    },
+    {
+      "id": "weather",
+      "name": "Weather",
+      "roll": "2d6",
+      "page": "running-mausritter",
+      "anchor": "weather",
+      "columns": [
+        "spring",
+        "summer",
+        "autumn",
+        "winter"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "spring": "Rain storm",
+          "summer": "Thunder storm",
+          "autumn": "Wild winds",
+          "winter": "Snow storm"
+        },
+        {
+          "roll": "3-5",
+          "spring": "Drizzle",
+          "summer": "Very hot",
+          "autumn": "Heavy rain",
+          "winter": "Sleet"
+        },
+        {
+          "roll": "6-8",
+          "spring": "Overcast",
+          "summer": "Clear, hot",
+          "autumn": "Cool",
+          "winter": "Bitter cold"
+        },
+        {
+          "roll": "9-11",
+          "spring": "Bright and sunny",
+          "summer": "Pleasantly sunny",
+          "autumn": "Patchy rain",
+          "winter": "Overcast"
+        },
+        {
+          "roll": "12",
+          "spring": "Clear and warm",
+          "summer": "Beautifully warm",
+          "autumn": "Clear and crisp",
+          "winter": "Clear and crisp"
+        }
+      ]
+    },
+    {
+      "id": "reactions",
+      "name": "Reactions",
+      "roll": "2d6",
+      "page": "running-mausritter",
+      "anchor": "reactions",
+      "columns": [
+        "reaction"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "result": "Hostile. How have the mice angered them?"
+        },
+        {
+          "roll": "3-5",
+          "result": "Unfriendly. How can they be appeased?"
+        },
+        {
+          "roll": "6-8",
+          "result": "Unsure. What could win them over?"
+        },
+        {
+          "roll": "9-11",
+          "result": "Talkative. What could they trade?"
+        },
+        {
+          "roll": "12",
+          "result": "Helpful. How can they help the mice?"
+        }
+      ]
+    },
+    {
+      "id": "first-session",
+      "name": "First session",
+      "roll": "d6",
+      "page": "hexcrawl-toolbox",
+      "anchor": "first-session",
+      "columns": [
+        "starting_adventure_site_hook"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Searching for a lost family member"
+        },
+        {
+          "roll": "2",
+          "result": "Investigating on orders of a noblemouse"
+        },
+        {
+          "roll": "3",
+          "result": "Mouse wizard requires a certain spell component"
+        },
+        {
+          "roll": "4",
+          "result": "Site is lair of a creature harassing a settlement"
+        },
+        {
+          "roll": "5",
+          "result": "Following an inherited treasure map"
+        },
+        {
+          "roll": "6",
+          "result": "Seeking shelter from a terrible storm"
+        }
+      ]
+    },
+    {
+      "id": "hex-type",
+      "name": "Hex type",
+      "roll": "d6",
+      "page": "hexcrawl-toolbox",
+      "anchor": "hex-type",
+      "columns": [
+        "type"
+      ],
+      "entries": [
+        {
+          "roll": "1-2",
+          "result": "Countryside"
+        },
+        {
+          "roll": "3-4",
+          "result": "Forest"
+        },
+        {
+          "roll": "5",
+          "result": "River"
+        },
+        {
+          "roll": "6",
+          "result": "Human town"
+        }
+      ]
+    },
+    {
+      "id": "landmarks",
+      "name": "Landmarks",
+      "roll": "d20",
+      "page": "hexcrawl-toolbox",
+      "anchor": "landmarks",
+      "columns": [
+        "countryside",
+        "forest",
+        "river",
+        "human_town"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "countryside": "Anthill",
+          "forest": "Abandoned shack",
+          "river": "Canal lock",
+          "human_town": "Abandoned car"
+        },
+        {
+          "roll": "2",
+          "countryside": "Beech, lightning split",
+          "forest": "Bright clearing",
+          "river": "Converging tributaries",
+          "human_town": "Apartment balcony"
+        },
+        {
+          "roll": "3",
+          "countryside": "Bone-white tree",
+          "forest": "Cascading waterfalls",
+          "river": "Draping willow",
+          "human_town": "Blackberry hedge"
+        },
+        {
+          "roll": "4",
+          "countryside": "Cow skeleton",
+          "forest": "Cliff face",
+          "river": "Eroded riverbank",
+          "human_town": "Busy road"
+        },
+        {
+          "roll": "5",
+          "countryside": "Field of flowers",
+          "forest": "Cold, fresh spring",
+          "river": "Fallen tree crossing",
+          "human_town": "Drainpipe outlet"
+        },
+        {
+          "roll": "6",
+          "countryside": "Field of wheat",
+          "forest": "Dense underbrush",
+          "river": "High waterfall",
+          "human_town": "Dumped furniture"
+        },
+        {
+          "roll": "7",
+          "countryside": "Hedge row",
+          "forest": "Face in ancient oak",
+          "river": "Huge boulder",
+          "human_town": "Greenhouse"
+        },
+        {
+          "roll": "8",
+          "countryside": "Hollow tree stump",
+          "forest": "Fox hole",
+          "river": "Huge concrete dam",
+          "human_town": "Mouse ruins"
+        },
+        {
+          "roll": "9",
+          "countryside": "Huge flat rock",
+          "forest": "Grove of ferns",
+          "river": "Isolated island",
+          "human_town": "Newly built house"
+        },
+        {
+          "roll": "10",
+          "countryside": "Lily-lined pond",
+          "forest": "Hollow tree stump",
+          "river": "Muddy flats",
+          "human_town": "Overgrown garden bed"
+        },
+        {
+          "roll": "11",
+          "countryside": "Massive fallen tree",
+          "forest": "Huge pine tree",
+          "river": "Rocky rapids",
+          "human_town": "Pigeon nest"
+        },
+        {
+          "roll": "12",
+          "countryside": "Old craggy oak",
+          "forest": "Human walking track",
+          "river": "Row of dead trees",
+          "human_town": "Pile of trash"
+        },
+        {
+          "roll": "13",
+          "countryside": "Old farmhouse",
+          "forest": "Human-made clearing",
+          "river": "Silty dam",
+          "human_town": "Rocky riverbed"
+        },
+        {
+          "roll": "14",
+          "countryside": "Quiet dirt road",
+          "forest": "Meandering brook",
+          "river": "Stepping-stones",
+          "human_town": "Shopping trolley"
+        },
+        {
+          "roll": "15",
+          "countryside": "Rabbit warren",
+          "forest": "Overgrown ruins",
+          "river": "Stone bridge",
+          "human_town": "Stagnant pond"
+        },
+        {
+          "roll": "16",
+          "countryside": "Sparrow nest",
+          "forest": "Ring of stones",
+          "river": "Stony shallows",
+          "human_town": "Steel bridge"
+        },
+        {
+          "roll": "17",
+          "countryside": "Stand of pine trees",
+          "forest": "Rocky outcropping",
+          "river": "Submerged trash",
+          "human_town": "Trash-filled skip"
+        },
+        {
+          "roll": "18",
+          "countryside": "Steep hill",
+          "forest": "Sunken hollow",
+          "river": "Sunken barge",
+          "human_town": "Tree-lined footpath"
+        },
+        {
+          "roll": "19",
+          "countryside": "Stone wall",
+          "forest": "Tangle of roots",
+          "river": "Twisted roots",
+          "human_town": "Underground car park"
+        },
+        {
+          "roll": "20",
+          "countryside": "Tangle of fig roots",
+          "forest": "Termite-riddled tree",
+          "river": "Wooden bridge",
+          "human_town": "Woodshed"
+        }
+      ]
+    },
+    {
+      "id": "landmark-details",
+      "name": "Landmark details",
+      "roll": "d6+d8",
+      "page": "hexcrawl-toolbox",
+      "anchor": "landmark-details",
+      "columns": [
+        "detail"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "roll_d8": "-",
+          "result": "Mouse settlement..."
+        },
+        {
+          "roll": "2",
+          "roll_d8": "1",
+          "result": "Small mouse farm (What threatens their crops?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "2",
+          "result": "Noblemouse’s castle (What does it defend against?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "3",
+          "result": "Friendly mouse roadhouse (What is in the basement?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "4",
+          "result": "Mouse hunting lodge (What is their quarry?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "5",
+          "result": "Mining outpost (What have they uncovered?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "6",
+          "result": "Mouse hermit’s hut (Why do they shun society?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "7",
+          "result": "Natural caves (What is living here?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "8",
+          "result": "Hedge-knight’s tower (What is their quest?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "1",
+          "result": "Songbird’s nest (What sad tales do they sing of?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "2",
+          "result": "Tribe of huge, peaceful beasts (What do they fear?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "3",
+          "result": "Rat bandit hideout (Who do they prey on?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "4",
+          "result": "Crow coven’s spire (What spells do they caw?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "5",
+          "result": "Hive of insects (What do they hunger for?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "6",
+          "result": "Den of a great predator (What treasure do they guard?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "7",
+          "result": "Frog fortress (What lies hidden in the dungeon?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "8",
+          "result": "Mouse wizard’s tower (What is spell almost finished?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "1",
+          "result": "Dangerous natural feature (How can it be avoided?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "2",
+          "result": "Lonely shrine (Who maintains it? What do they worship?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "3",
+          "result": "Noblemouse’s manor (Why was it abandoned?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "4",
+          "result": "Abandoned settlement (What clues did they leave?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "5",
+          "result": "Ruined watchtower (What did it guard from?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "6",
+          "result": "Natural feature, peaceful and safe (Who gathers here?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "7",
+          "result": "Natural feature, out of place (How did it form?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "8",
+          "result": "Rickety bridge (What does it cross over?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "1",
+          "result": "Ancient bat cult temple (What was summoned?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "2",
+          "result": "Faerie ring (What business do the faeries have here?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "3",
+          "result": "Beetle graveyard (What do the ghosts want?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "4",
+          "result": "Mouse witch’s hut (What does she brew?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "5",
+          "result": "Small, deep pond (What is at the bottom?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "6",
+          "result": "Out-of-season plantlife (Why are they growing here?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "7",
+          "result": "Owl sorcerer’s nest (What are they searching for?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "8",
+          "result": "Strange magical anomaly (Why is it spreading?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "1",
+          "result": "Crashed Lilliputian airship (How can it be repaired?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "2",
+          "result": "Humming stone (What happens when touched?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "3",
+          "result": "Completely lifeless (What disaster has occurred?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "4",
+          "result": "Regularly used by humans (What do they do here?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "5",
+          "result": "Damaged by humans (What have they done?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "6",
+          "result": "Ancient ruins of a past civilisation (Who built this?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "7",
+          "result": "Cat lord’s hunting ground (What trophies remain?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "8",
+          "result": "Repurposed human construction (How is it used?)"
+        }
+      ]
+    },
+    {
+      "id": "settlement-size",
+      "name": "Settlement size",
+      "roll": "d6",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-size",
+      "columns": [
+        "size"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Farm/manor (1-3 families)"
+        },
+        {
+          "roll": "2",
+          "result": "Crossroads (3-5 families)"
+        },
+        {
+          "roll": "3",
+          "result": "Hamlet (50-150 mice)"
+        },
+        {
+          "roll": "4",
+          "result": "Village (150-300 mice)"
+        },
+        {
+          "roll": "5",
+          "result": "Town (300-1000 mice)"
+        },
+        {
+          "roll": "6",
+          "result": "City (1000+ mice)"
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "name": "Governance",
+      "roll": "d6+",
+      "page": "hexcrawl-toolbox",
+      "anchor": "governance",
+      "columns": [
+        "size"
+      ],
+      "entries": [
+        {
+          "roll": "2-3",
+          "result": "Guided by village elders"
+        },
+        {
+          "roll": "4-5",
+          "result": "Administered by a knight or lower-caste lord"
+        },
+        {
+          "roll": "6-7",
+          "result": "Organised by a guild committee"
+        },
+        {
+          "roll": "8-9",
+          "result": "Free settlement, governed by council of burghermice"
+        },
+        {
+          "roll": "10-11",
+          "result": "House of an upper caste noblemouse"
+        },
+        {
+          "roll": "12",
+          "result": "Seat of baronial power"
+        }
+      ]
+    },
+    {
+      "id": "settlement-details-inhabitants",
+      "name": "Settlement details: Inhabitants",
+      "roll": "d20",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-details",
+      "columns": [
+        "inhabitants"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Shave elaborate patterns in their fur"
+        },
+        {
+          "roll": "2",
+          "result": "Intoxicated by strange plants"
+        },
+        {
+          "roll": "3",
+          "result": "Wary of doing business with outsiders"
+        },
+        {
+          "roll": "4",
+          "result": "Curious for news from afar"
+        },
+        {
+          "roll": "5",
+          "result": "Believe grooming their fur is bad luck"
+        },
+        {
+          "roll": "6",
+          "result": "Wear finely embroidered clothes"
+        },
+        {
+          "roll": "7",
+          "result": "Brew honey-mead, flavoured with pungent herbs"
+        },
+        {
+          "roll": "8",
+          "result": "Cover their faces with long hoods"
+        },
+        {
+          "roll": "9",
+          "result": "Impoverished by a cat lord’s tithes"
+        },
+        {
+          "roll": "10",
+          "result": "Ceremonially crop their tails"
+        },
+        {
+          "roll": "11",
+          "result": "Brave hunters of large beasts"
+        },
+        {
+          "roll": "12",
+          "result": "All descended from single matriarch"
+        },
+        {
+          "roll": "13",
+          "result": "Bake delicious berry pies"
+        },
+        {
+          "roll": "14",
+          "result": "Lab escapees, naive about the world"
+        },
+        {
+          "roll": "15",
+          "result": "Spend their days lazing by a stream"
+        },
+        {
+          "roll": "16",
+          "result": "Long-standing blood feud with another settlement"
+        },
+        {
+          "roll": "17",
+          "result": "Dig grand tunnels, overseen by the guild"
+        },
+        {
+          "roll": "18",
+          "result": "Wear large, wide-brimmed hats"
+        },
+        {
+          "roll": "19",
+          "result": "Have laws and customs confusing to outsiders"
+        },
+        {
+          "roll": "20",
+          "result": "On friendly terms with a predator"
+        }
+      ]
+    },
+    {
+      "id": "settlement-details-notable-feature",
+      "name": "Settlement details: Notable feature",
+      "roll": "d20",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-details",
+      "columns": [
+        "notable_feature"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Maze of defensive, trap-filled tunnels"
+        },
+        {
+          "roll": "2",
+          "result": "Exceedingly comfortable, well-appointed inn"
+        },
+        {
+          "roll": "3",
+          "result": "Shrine carved of black wood"
+        },
+        {
+          "roll": "4",
+          "result": "Meditative mushroom garden"
+        },
+        {
+          "roll": "5",
+          "result": "Cow skull, repurposed as a guildhouse"
+        },
+        {
+          "roll": "6",
+          "result": "Mess of closely packed shanties"
+        },
+        {
+          "roll": "7",
+          "result": "Neat rows of hanging wooden houses"
+        },
+        {
+          "roll": "8",
+          "result": "Ornate gate, guarded by statues"
+        },
+        {
+          "roll": "9",
+          "result": "Secret bat cult temple"
+        },
+        {
+          "roll": "10",
+          "result": "Beetle racing rink"
+        },
+        {
+          "roll": "11",
+          "result": "Storehouse, stocked with preserves"
+        },
+        {
+          "roll": "12",
+          "result": "Hidden riverboat dock"
+        },
+        {
+          "roll": "13",
+          "result": "Crumbling marble palace, built by ancient mice"
+        },
+        {
+          "roll": "14",
+          "result": "Scavenged human machine, working"
+        },
+        {
+          "roll": "15",
+          "result": "Wooden bridge connects the settlement"
+        },
+        {
+          "roll": "16",
+          "result": "Unnervingly tall, twisting tower"
+        },
+        {
+          "roll": "17",
+          "result": "Beautiful flower garden"
+        },
+        {
+          "roll": "18",
+          "result": "Pigeon rider’s roost"
+        },
+        {
+          "roll": "19",
+          "result": "Overgrown statue of an ancient hero"
+        },
+        {
+          "roll": "20",
+          "result": "Spiral stairwell, leading deep underground"
+        }
+      ]
+    },
+    {
+      "id": "settlement-details-industry",
+      "name": "Settlement details: Industry",
+      "roll": "d20",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-details",
+      "columns": [
+        "industry"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Farmers, tending to towering crops"
+        },
+        {
+          "roll": "2",
+          "result": "Woodcutters, with saws and harnesses"
+        },
+        {
+          "roll": "3",
+          "result": "Rough and scarred fishermice, with nets and rafts"
+        },
+        {
+          "roll": "4",
+          "result": "Dark and musty mushroom farm"
+        },
+        {
+          "roll": "5",
+          "result": "Grains drying on every flat surface"
+        },
+        {
+          "roll": "6",
+          "result": "Pungent cheese, cured for years"
+        },
+        {
+          "roll": "7",
+          "result": "Gardens of rare herbs. Drying racks are guarded"
+        },
+        {
+          "roll": "8",
+          "result": "Hive of bees and their veiled keepers"
+        },
+        {
+          "roll": "9",
+          "result": "Merchants and traders, often in need of guards"
+        },
+        {
+          "roll": "10",
+          "result": "Stonemasons, working a nearby quarry"
+        },
+        {
+          "roll": "11",
+          "result": "Flour mill, driven by a large water-wheel"
+        },
+        {
+          "roll": "12",
+          "result": "Deep mine for iron, silver or tin"
+        },
+        {
+          "roll": "13",
+          "result": "Keep silkworms and weave fine cloth"
+        },
+        {
+          "roll": "14",
+          "result": "Expert explorers of caves and tunnels"
+        },
+        {
+          "roll": "15",
+          "result": "Kiln-fired pottery, glazed in cheerful colours"
+        },
+        {
+          "roll": "16",
+          "result": "Wool mill, draped in bright cloth"
+        },
+        {
+          "roll": "17",
+          "result": "Excellent school, rowdy pupils"
+        },
+        {
+          "roll": "18",
+          "result": "Bustling, well-stocked market"
+        },
+        {
+          "roll": "19",
+          "result": "Smelly scavenged trash pile, carefully picked over"
+        },
+        {
+          "roll": "20",
+          "result": "Beautiful furniture of carved and polished wood"
+        }
+      ]
+    },
+    {
+      "id": "settlement-details-event",
+      "name": "Settlement details: Event",
+      "roll": "d20",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-details",
+      "columns": [
+        "event"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Disaster, everyone packing to leave"
+        },
+        {
+          "roll": "2",
+          "result": "Wedding, streets decked in flowers"
+        },
+        {
+          "roll": "3",
+          "result": "Preparing for grand seasonal feast"
+        },
+        {
+          "roll": "4",
+          "result": "An illness has struck"
+        },
+        {
+          "roll": "5",
+          "result": "Storehouse has been plundered by insects"
+        },
+        {
+          "roll": "6",
+          "result": "Market day, farmers flock to the settlement"
+        },
+        {
+          "roll": "7",
+          "result": "Mice are at each other’s throats"
+        },
+        {
+          "roll": "8",
+          "result": "Warband forming to defeat a beast"
+        },
+        {
+          "roll": "9",
+          "result": "Several children have gone missing"
+        },
+        {
+          "roll": "10",
+          "result": "Noblemouse makes a frivolous demand"
+        },
+        {
+          "roll": "11",
+          "result": "Traveling theatre troupe arrives"
+        },
+        {
+          "roll": "12",
+          "result": "Funeral, streets thick with smoke"
+        },
+        {
+          "roll": "13",
+          "result": "Conman whips up an irrational scheme"
+        },
+        {
+          "roll": "14",
+          "result": "Pet beetle gone mad, attacking mice"
+        },
+        {
+          "roll": "15",
+          "result": "Faerie emissary with an impossible request"
+        },
+        {
+          "roll": "16",
+          "result": "Strangely quick-growing plant nearby"
+        },
+        {
+          "roll": "17",
+          "result": "Valuable heirloom has a been stolen"
+        },
+        {
+          "roll": "18",
+          "result": "Cat lord demands a heavy tithe"
+        },
+        {
+          "roll": "19",
+          "result": "Coming of age ceremony for the young mice"
+        },
+        {
+          "roll": "20",
+          "result": "Wizard tower arrives on tortoise-back"
+        }
+      ]
+    },
+    {
+      "id": "settlement-name-seeds",
+      "name": "Settlement name seeds",
+      "roll": "d12",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-name-seeds",
+      "columns": [
+        "start_a",
+        "start_b",
+        "end_a",
+        "end_b"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "start_a": "Oaks",
+          "start_b": "Swamp",
+          "end_a": "thorpe",
+          "end_b": "stand"
+        },
+        {
+          "roll": "2",
+          "start_a": "Berry",
+          "start_b": "Owl",
+          "end_a": "ville",
+          "end_b": "hill"
+        },
+        {
+          "roll": "3",
+          "start_a": "Willow",
+          "start_b": "Fox",
+          "end_a": "mill",
+          "end_b": "tower"
+        },
+        {
+          "roll": "4",
+          "start_a": "Stump",
+          "start_b": "Acorn",
+          "end_a": "dale",
+          "end_b": "farm"
+        },
+        {
+          "roll": "5",
+          "start_a": "Pine",
+          "start_b": "Copper",
+          "end_a": "grove",
+          "end_b": "bridge"
+        },
+        {
+          "roll": "6",
+          "start_a": "Moon",
+          "start_b": "Robber",
+          "end_a": "town",
+          "end_b": "gate"
+        },
+        {
+          "roll": "7",
+          "start_a": "Green",
+          "start_b": "Colby",
+          "end_a": "vale",
+          "end_b": "creek"
+        },
+        {
+          "roll": "8",
+          "start_a": "Black",
+          "start_b": "Drain",
+          "end_a": "seed",
+          "end_b": "pond"
+        },
+        {
+          "roll": "9",
+          "start_a": "Stone",
+          "start_b": "Rose",
+          "end_a": "ashe",
+          "end_b": "nest"
+        },
+        {
+          "roll": "10",
+          "start_a": "Hill",
+          "start_b": "Copper",
+          "end_a": "bush",
+          "end_b": "ford"
+        },
+        {
+          "roll": "11",
+          "start_a": "Fig",
+          "start_b": "Friend",
+          "end_a": "stitch",
+          "end_b": "grave"
+        },
+        {
+          "roll": "12",
+          "start_a": "Apple",
+          "start_b": "Trunk",
+          "end_a": "shine",
+          "end_b": "burn"
+        }
+      ]
+    },
+    {
+      "id": "taverns-and-inns",
+      "name": "Taverns and inns",
+      "roll": "d12",
+      "page": "hexcrawl-toolbox",
+      "anchor": "taverns-and-inns",
+      "columns": [
+        "name_a",
+        "name_b",
+        "specialty_meal"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "name_a": "White",
+          "name_b": "Beetle",
+          "specialty_meal": "Spiced baked carrot"
+        },
+        {
+          "roll": "2",
+          "name_a": "Green",
+          "name_b": "Fox",
+          "specialty_meal": "Boiled worm broth"
+        },
+        {
+          "roll": "3",
+          "name_a": "Black",
+          "name_b": "Wedge",
+          "specialty_meal": "Blackberry pie"
+        },
+        {
+          "roll": "4",
+          "name_a": "Red",
+          "name_b": "Kernel",
+          "specialty_meal": "Pungent aged cheese"
+        },
+        {
+          "roll": "5",
+          "name_a": "Silver",
+          "name_b": "Rat",
+          "specialty_meal": "Barley porridge"
+        },
+        {
+          "roll": "6",
+          "name_a": "Crooked",
+          "name_b": "Cheese",
+          "specialty_meal": "Thick river-fish steak"
+        },
+        {
+          "roll": "7",
+          "name_a": "Friendly",
+          "name_b": "Eagle",
+          "specialty_meal": "Baked apple"
+        },
+        {
+          "roll": "8",
+          "name_a": "Hidden",
+          "name_b": "Worm",
+          "specialty_meal": "Fried, crumbed insect legs"
+        },
+        {
+          "roll": "9",
+          "name_a": "Wiley",
+          "name_b": "Bee",
+          "specialty_meal": "Fresh buttered bread"
+        },
+        {
+          "roll": "10",
+          "name_a": "Glass",
+          "name_b": "Lantern",
+          "specialty_meal": "Scavenged candy"
+        },
+        {
+          "roll": "11",
+          "name_a": "Thorny",
+          "name_b": "Rose",
+          "specialty_meal": "Honey-roasted seeds"
+        },
+        {
+          "roll": "12",
+          "name_a": "Broken",
+          "name_b": "Knight",
+          "specialty_meal": "Mushroom stew"
+        }
+      ]
+    },
+    {
+      "id": "construction",
+      "name": "Construction",
+      "roll": "d20",
+      "page": "adventure-site-toolbox",
+      "anchor": "construction",
+      "columns": [
+        "construction"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Ancient bat cult temple"
+        },
+        {
+          "roll": "2",
+          "result": "Long-abandoned watchtower"
+        },
+        {
+          "roll": "3",
+          "result": "Noblemouse’s country manor"
+        },
+        {
+          "roll": "4",
+          "result": "Hidden winter storehouse"
+        },
+        {
+          "roll": "5",
+          "result": "Burial site of ancient mice"
+        },
+        {
+          "roll": "6",
+          "result": "Warren dug by rabbits or foxes"
+        },
+        {
+          "roll": "7",
+          "result": "Human house or other building"
+        },
+        {
+          "roll": "8",
+          "result": "Sewer or drainage pipes"
+        },
+        {
+          "roll": "9",
+          "result": "Claustrophobic ant-dug tunnels"
+        },
+        {
+          "roll": "10",
+          "result": "Massive tree, carved out by mice"
+        },
+        {
+          "roll": "11",
+          "result": "Wizard’s tower"
+        },
+        {
+          "roll": "12",
+          "result": "Settlement’s grain mill"
+        },
+        {
+          "roll": "13",
+          "result": "Rat King’s nest"
+        },
+        {
+          "roll": "14",
+          "result": "Skeleton of a great beast"
+        },
+        {
+          "roll": "15",
+          "result": "Witch’s academy"
+        },
+        {
+          "roll": "16",
+          "result": "Gatehouse to faerie realm"
+        },
+        {
+          "roll": "17",
+          "result": "Deep mine"
+        },
+        {
+          "roll": "18",
+          "result": "Bandit’s hideout"
+        },
+        {
+          "roll": "19",
+          "result": "Natural cave"
+        },
+        {
+          "roll": "20",
+          "result": "Mouse settlement"
+        }
+      ]
+    },
+    {
+      "id": "ruination",
+      "name": "Ruination",
+      "roll": "d12",
+      "page": "adventure-site-toolbox",
+      "anchor": "ruination",
+      "columns": [
+        "ruination"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Flooding"
+        },
+        {
+          "roll": "2",
+          "result": "Magical mishap"
+        },
+        {
+          "roll": "3",
+          "result": "Age and rot"
+        },
+        {
+          "roll": "4",
+          "result": "Human destruction"
+        },
+        {
+          "roll": "5",
+          "result": "Overrun by mold"
+        },
+        {
+          "roll": "6",
+          "result": "Shifted between realms"
+        },
+        {
+          "roll": "7",
+          "result": "Attacked by great beast"
+        },
+        {
+          "roll": "8",
+          "result": "Disastrous storm"
+        },
+        {
+          "roll": "9",
+          "result": "Haunting spirits"
+        },
+        {
+          "roll": "10",
+          "result": "Mysterious abandonment"
+        },
+        {
+          "roll": "11",
+          "result": "Internal warfare"
+        },
+        {
+          "roll": "12",
+          "result": "Disease"
+        }
+      ]
+    },
+    {
+      "id": "inhabitants",
+      "name": "Inhabitants...",
+      "roll": "d10",
+      "page": "adventure-site-toolbox",
+      "anchor": "inhabitants",
+      "columns": [
+        "inhabitants"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Mice, driven mad or desperate"
+        },
+        {
+          "roll": "2",
+          "result": "Mice, magically altered"
+        },
+        {
+          "roll": "3",
+          "result": "Rat bandits"
+        },
+        {
+          "roll": "4",
+          "result": "Creatures from a distant land"
+        },
+        {
+          "roll": "5",
+          "result": "Original residents, strangely twisted"
+        },
+        {
+          "roll": "6",
+          "result": "Ghostly spirits"
+        },
+        {
+          "roll": "7",
+          "result": "Faerie advance guard"
+        },
+        {
+          "roll": "8",
+          "result": "Foul-tempered snake"
+        },
+        {
+          "roll": "9",
+          "result": "Infestation of insects"
+        },
+        {
+          "roll": "10",
+          "result": "Cat lord and their servants"
+        }
+      ]
+    },
+    {
+      "id": "searching-for-or-protecting",
+      "name": "Searching for or protecting",
+      "roll": "d8",
+      "page": "adventure-site-toolbox",
+      "anchor": "searching-for-or-protecting",
+      "columns": [
+        "searching_forprotecting"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "A safe place to live or hide"
+        },
+        {
+          "roll": "2",
+          "result": "Cache of fine food"
+        },
+        {
+          "roll": "3",
+          "result": "Lost family or friend"
+        },
+        {
+          "roll": "4",
+          "result": "Ancient, valuable artworks"
+        },
+        {
+          "roll": "5",
+          "result": "The last scraps in a picked-over ruin"
+        },
+        {
+          "roll": "6",
+          "result": "Rare alchemical mushrooms"
+        },
+        {
+          "roll": "7",
+          "result": "Strange and powerful spell"
+        },
+        {
+          "roll": "8",
+          "result": "Vast horde of pips"
+        }
+      ]
+    },
+    {
+      "id": "secret",
+      "name": "Secret",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "secret",
+      "columns": [
+        "secret"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Monolith humming with arcane energy"
+        },
+        {
+          "roll": "2",
+          "result": "Preserved precursor beast"
+        },
+        {
+          "roll": "3",
+          "result": "Signs of human experimentation"
+        },
+        {
+          "roll": "4",
+          "result": "Forgotten grave of an ancient queen"
+        },
+        {
+          "roll": "5",
+          "result": "Path into the veins of the earth"
+        },
+        {
+          "roll": "6",
+          "result": "Portal to faerie realm"
+        }
+      ]
+    },
+    {
+      "id": "room-type",
+      "name": "Room type",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "room-type",
+      "columns": [
+        "type"
+      ],
+      "entries": [
+        {
+          "roll": "1-2",
+          "result": "Empty"
+        },
+        {
+          "roll": "3",
+          "result": "Obstacle"
+        },
+        {
+          "roll": "4",
+          "result": "Trap"
+        },
+        {
+          "roll": "5",
+          "result": "Puzzle"
+        },
+        {
+          "roll": "6",
+          "result": "Lair"
+        }
+      ]
+    },
+    {
+      "id": "room-has-a-creature",
+      "name": "Room has a creature?",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "room-has-a-creature",
+      "columns": [
+        "empty",
+        "obstacle",
+        "trap",
+        "puzzle",
+        "lair"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "empty": "X",
+          "obstacle": "X",
+          "trap": "X",
+          "puzzle": "X",
+          "lair": "X"
+        },
+        {
+          "roll": "2",
+          "empty": "X",
+          "obstacle": "X",
+          "trap": "",
+          "puzzle": "",
+          "lair": "X"
+        },
+        {
+          "roll": "3",
+          "empty": "X",
+          "obstacle": "",
+          "trap": "",
+          "puzzle": "",
+          "lair": "X"
+        },
+        {
+          "roll": "4",
+          "empty": "",
+          "obstacle": "",
+          "trap": "",
+          "puzzle": "",
+          "lair": "X"
+        },
+        {
+          "roll": "5",
+          "empty": "",
+          "obstacle": "",
+          "trap": "",
+          "puzzle": "",
+          "lair": "X"
+        },
+        {
+          "roll": "6",
+          "empty": "",
+          "obstacle": "",
+          "trap": "",
+          "puzzle": "",
+          "lair": ""
+        }
+      ]
+    },
+    {
+      "id": "room-has-treasure",
+      "name": "Room has treasure?",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "room-has-treasure",
+      "columns": [
+        "empty",
+        "obstacle",
+        "trap",
+        "puzzle",
+        "lair"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "empty": "X",
+          "obstacle": "X",
+          "trap": "X",
+          "puzzle": "X",
+          "lair": "X"
+        },
+        {
+          "roll": "2",
+          "empty": "",
+          "obstacle": "",
+          "trap": "X",
+          "puzzle": "X",
+          "lair": "X"
+        },
+        {
+          "roll": "3",
+          "empty": "",
+          "obstacle": "",
+          "trap": "",
+          "puzzle": "X",
+          "lair": "X"
+        },
+        {
+          "roll": "4",
+          "empty": "",
+          "obstacle": "",
+          "trap": "",
+          "puzzle": "X",
+          "lair": "X"
+        },
+        {
+          "roll": "5",
+          "empty": "",
+          "obstacle": "",
+          "trap": "",
+          "puzzle": "X",
+          "lair": ""
+        },
+        {
+          "roll": "6",
+          "empty": "",
+          "obstacle": "",
+          "trap": "",
+          "puzzle": "",
+          "lair": ""
+        }
+      ]
+    },
+    {
+      "id": "creatures-and-lairs",
+      "name": "Creatures and lairs",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "creatures-and-lairs",
+      "columns": [
+        "lair"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Temporary encampment"
+        },
+        {
+          "roll": "2",
+          "result": "Recently taken from another creature"
+        },
+        {
+          "roll": "3",
+          "result": "Built by mice to hold the creature"
+        },
+        {
+          "roll": "4",
+          "result": "Protecting young"
+        },
+        {
+          "roll": "5",
+          "result": "Permanent home, newly settled"
+        },
+        {
+          "roll": "6",
+          "result": "Permanent home, comfortably appointed"
+        }
+      ]
+    },
+    {
+      "id": "empty-rooms",
+      "name": "Empty rooms",
+      "roll": "d20",
+      "page": "adventure-site-toolbox",
+      "anchor": "empty-rooms",
+      "columns": [
+        "empty_room_feature"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Abandoned insect nest"
+        },
+        {
+          "roll": "2",
+          "result": "Cluster of mushrooms"
+        },
+        {
+          "roll": "3",
+          "result": "Collapsed wall or ceiling"
+        },
+        {
+          "roll": "4",
+          "result": "Dried bug shells on the walls"
+        },
+        {
+          "roll": "5",
+          "result": "Furniture made of repurposed trash"
+        },
+        {
+          "roll": "6",
+          "result": "Huge drawing of bat face on wall"
+        },
+        {
+          "roll": "7",
+          "result": "Mess of tables and chairs"
+        },
+        {
+          "roll": "8",
+          "result": "Newspaper clipping wallpaper"
+        },
+        {
+          "roll": "9",
+          "result": "Overgrown with moss"
+        },
+        {
+          "roll": "10",
+          "result": "Painted mural, now faded"
+        },
+        {
+          "roll": "11",
+          "result": "Platforms hanging over rapidly flowing water"
+        },
+        {
+          "roll": "12",
+          "result": "Roots bursting out of walls/floor/ceiling"
+        },
+        {
+          "roll": "13",
+          "result": "Rotting pile of acorns"
+        },
+        {
+          "roll": "14",
+          "result": "Scattering of animal teeth"
+        },
+        {
+          "roll": "15",
+          "result": "Shiny candy-wrapper banners"
+        },
+        {
+          "roll": "16",
+          "result": "Snake skull doorway"
+        },
+        {
+          "roll": "17",
+          "result": "Steady drip of water from ceiling"
+        },
+        {
+          "roll": "18",
+          "result": "Stern statue of an ancient mouse"
+        },
+        {
+          "roll": "19",
+          "result": "Uneven and deeply cracked floor"
+        },
+        {
+          "roll": "20",
+          "result": "White quartz altar"
+        }
+      ]
+    },
+    {
+      "id": "obstacles",
+      "name": "Obstacles",
+      "roll": "d8",
+      "page": "adventure-site-toolbox",
+      "anchor": "obstacles",
+      "columns": [
+        "obstacle"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Locked door. Key can be found in another room. Knocking the door down takes time and makes noise."
+        },
+        {
+          "roll": "2",
+          "result": "Steep climb. Without special equipment, mice risk exhaustion or falling."
+        },
+        {
+          "roll": "3",
+          "result": "Room with an exit in the centre of the roof, 6\" away from any wall."
+        },
+        {
+          "roll": "4",
+          "result": "Device that creates an high-pitched scream. Each Turn spent here or in adjacent rooms gives Frightened Condition."
+        },
+        {
+          "roll": "5",
+          "result": "Caved-in section of tunnel, leaving a gap too small to crawl through."
+        },
+        {
+          "roll": "6",
+          "result": "Tunnel completely filled with water."
+        },
+        {
+          "roll": "7",
+          "result": "Wide, deep puddle of mud blocking the way. Gives an Exhausted Condition per 6\" traveled."
+        },
+        {
+          "roll": "8",
+          "result": "Long, smooth, upwards sloping metal or plastic tube."
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "name": "Traps",
+      "roll": "d8",
+      "page": "adventure-site-toolbox",
+      "anchor": "traps",
+      "columns": [
+        "trap"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Large stone door, chiseled loose from frame. Device behind the door tips it forward when handle is turned."
+        },
+        {
+          "roll": "2",
+          "result": "Long hallway flooded with water, electrified by large battery in an alcove."
+        },
+        {
+          "roll": "3",
+          "result": "Dark room filled with noxious, explosive gas. Distinct smell of rotten eggs. d20 damage if ignited."
+        },
+        {
+          "roll": "4",
+          "result": "Thin thread stretched across deadly fall. Safe if traveling slowly, one at a time."
+        },
+        {
+          "roll": "5",
+          "result": "Pit blocking the way. A snake is asleep at the bottom."
+        },
+        {
+          "roll": "6",
+          "result": "Door with three handles in the shape of mushrooms, one safe, the others poison. Poison handles deal d12 magical damage."
+        },
+        {
+          "roll": "7",
+          "result": "Circle of enchanted mushrooms, with a young mouse inside. Those within try desperately to get others to enter."
+        },
+        {
+          "roll": "8",
+          "result": "Floor is covered in sticky glue. Requires a STR save to break a foot loose."
+        }
+      ]
+    },
+    {
+      "id": "puzzles",
+      "name": "Puzzles",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "puzzles",
+      "columns": [
+        "puzzle"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Room with a floor made of an electrified copper plate. A piece of valuable treasure sits in the centre."
+        },
+        {
+          "roll": "2",
+          "result": "Three feeding bottles with different-colored liquid inside. Each is inert individually but powerful/dangerous when mixed."
+        },
+        {
+          "roll": "3",
+          "result": "A crystal, a magic sword embedded inside. The crystal is very hard, but will dissolve in stomach acid."
+        },
+        {
+          "roll": "4",
+          "result": "Treasure is at the bottom of deep well."
+        },
+        {
+          "roll": "5",
+          "result": "Large smooth steel bowl, upside down. Treasure taped to the inside ceiling of the bowl."
+        },
+        {
+          "roll": "6",
+          "result": "Baited mousetrap. The lever is wired to a stone in the wall and will collapse the corridor if triggered"
+        }
+      ]
+    },
+    {
+      "id": "treasure-tables-treasure",
+      "name": "Treasure tables: Treasure",
+      "roll": "d20",
+      "page": "adventure-site-toolbox",
+      "anchor": "treasure-tables",
+      "columns": [
+        "treasure"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Magic sword"
+        },
+        {
+          "roll": "2",
+          "result": "Random spell"
+        },
+        {
+          "roll": "3",
+          "result": "Roll for Trinket"
+        },
+        {
+          "roll": "4",
+          "result": "Roll for Valuable treasure"
+        },
+        {
+          "roll": "5",
+          "result": "Roll for Unusual treasure"
+        },
+        {
+          "roll": "6-8",
+          "result": "Roll for Large treasure"
+        },
+        {
+          "roll": "9-10",
+          "result": "Roll for Useful treasure"
+        },
+        {
+          "roll": "11",
+          "result": "Box containing d6 x 100 pips"
+        },
+        {
+          "roll": "12-14",
+          "result": "Bag containing d6 x 50 pips"
+        },
+        {
+          "roll": "15-17",
+          "result": "Purse containing d6 x 10 pips"
+        },
+        {
+          "roll": "18-20",
+          "result": "Loose scattering of d6 x 5 pips"
+        }
+      ]
+    },
+    {
+      "id": "treasure-tables-trinkets",
+      "name": "Treasure tables: Trinkets",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "treasure-tables",
+      "columns": [
+        "trinkets"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Ghost lantern (casts a light that banishes ghosts)"
+        },
+        {
+          "roll": "2",
+          "result": "Speaking shells (one speaks what the other hears)"
+        },
+        {
+          "roll": "3",
+          "result": "Breathing straw (tube that always contains air)"
+        },
+        {
+          "roll": "4",
+          "result": "Bat cultist’s dagger (grants passage into sanctum)"
+        },
+        {
+          "roll": "5",
+          "result": "Magic beans (grow fully in d6 Turns)"
+        },
+        {
+          "roll": "6",
+          "result": "Working human device (make up something fun)"
+        }
+      ]
+    },
+    {
+      "id": "treasure-tables-valuable-treasure",
+      "name": "Treasure tables: Valuable treasure",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "treasure-tables",
+      "columns": [
+        "valuable_treasure"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Wheel of fine aged cheese (100p)"
+        },
+        {
+          "roll": "2",
+          "result": "Silver chain (2 slots, 500p)"
+        },
+        {
+          "roll": "3",
+          "result": "Jeweled pendant (400p)"
+        },
+        {
+          "roll": "4",
+          "result": "Gold ring (500p)"
+        },
+        {
+          "roll": "5",
+          "result": "Polished diamond (1000p)"
+        },
+        {
+          "roll": "6",
+          "result": "String of pearls (2 slots, 1500p)"
+        }
+      ]
+    },
+    {
+      "id": "treasure-tables-large-treasure",
+      "name": "Treasure tables: Large treasure",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "treasure-tables",
+      "columns": [
+        "large_treasure"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Oversized silver spoon (2 slots, 300p)"
+        },
+        {
+          "roll": "2",
+          "result": "Ivory comb (4 slots, 400p)"
+        },
+        {
+          "roll": "3",
+          "result": "Huge bottle of fine brandy (4 slots, 500p)"
+        },
+        {
+          "roll": "4",
+          "result": "Ancient mouse statue (4 slots, 500p)"
+        },
+        {
+          "roll": "5",
+          "result": "Ancient mouse throne (6 slots, 1000p)"
+        },
+        {
+          "roll": "6",
+          "result": "Giant golden wristwatch (4 slots, 1000p)"
+        }
+      ]
+    },
+    {
+      "id": "treasure-tables-unusual-treasure",
+      "name": "Treasure tables: Unusual treasure",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "treasure-tables",
+      "columns": [
+        "unusual_treasure"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Bundle of pungent herbs (200p to an apothecary)"
+        },
+        {
+          "roll": "2",
+          "result": "Odd-coloured dried mushrooms (200p to a witch)"
+        },
+        {
+          "roll": "3",
+          "result": "Eerily glowing stone (300p to a wizard)"
+        },
+        {
+          "roll": "4",
+          "result": "Heirloom of sentimental value to a noblemouse"
+        },
+        {
+          "roll": "5",
+          "result": "Legal documents granting land rights to the holder"
+        },
+        {
+          "roll": "6",
+          "result": "Treasure map"
+        }
+      ]
+    },
+    {
+      "id": "treasure-tables-useful-treasure",
+      "name": "Treasure tables: Useful treasure",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "treasure-tables",
+      "columns": [
+        "useful_treasure"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "d6 packs of rations, well preserved"
+        },
+        {
+          "roll": "2",
+          "result": "d6 bundles of torches"
+        },
+        {
+          "roll": "3",
+          "result": "Mundane weapon"
+        },
+        {
+          "roll": "4",
+          "result": "Mundane armour"
+        },
+        {
+          "roll": "5",
+          "result": "Mundane utility item"
+        },
+        {
+          "roll": "6",
+          "result": "Lost mouse, willing to help"
+        }
+      ]
+    },
+    {
+      "id": "magic-swords-weapon-class",
+      "name": "Magic swords: Weapon class",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "magic-swords",
+      "columns": [
+        "weapon_class"
+      ],
+      "entries": [
+        {
+          "roll": "1-4",
+          "result": "Medium (d6 one paw/d8 both paws)"
+        },
+        {
+          "roll": "5",
+          "result": "Light (d6 one paw, can be dual-wielded)"
+        },
+        {
+          "roll": "6",
+          "result": "Heavy (d10 both paws)"
+        }
+      ]
+    },
+    {
+      "id": "magic-swords-sword",
+      "name": "Magic swords: Sword",
+      "roll": "d10",
+      "page": "adventure-site-toolbox",
+      "anchor": "magic-swords",
+      "columns": [
+        "sword",
+        "power"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "sword": "Wrought iron",
+          "power": "While wielded: You roll critical damage Saves with Advantage"
+        },
+        {
+          "roll": "2",
+          "sword": "Intricate Fae design",
+          "power": "While wielded: You may disguise yourself as any mouse-sized creature"
+        },
+        {
+          "roll": "3",
+          "sword": "Rusty nail",
+          "power": "Critical damage: Give a Frightened Condition"
+        },
+        {
+          "roll": "4",
+          "sword": "Snake fang",
+          "power": "Critical damage: Deal d6 additional damage to DEX"
+        },
+        {
+          "roll": "5",
+          "sword": "Toy soldier’s sabre",
+          "power": "While wielded: If you lead a warband, they have +1 Armour"
+        },
+        {
+          "roll": "6",
+          "sword": "Water-worn glass",
+          "power": "While wielded: You can hold breath underwater for 1 Turn"
+        },
+        {
+          "roll": "7",
+          "sword": "Wolf tooth",
+          "power": "Critical damage: Your next attack is Enhanced"
+        },
+        {
+          "roll": "8",
+          "sword": "Silver sewing needle",
+          "power": "Critical damage: Clear all usage dots from a non-spell item in your inventory"
+        },
+        {
+          "roll": "9",
+          "sword": "Thorny rose stem",
+          "power": "Critical damage: Remove a Condition"
+        },
+        {
+          "roll": "10",
+          "sword": "Congealed shadow",
+          "power": "While wielded: You are invisible when standing perfectly still"
+        }
+      ]
+    },
+    {
+      "id": "cursed-swords",
+      "name": "Cursed swords",
+      "roll": "d6",
+      "page": "adventure-site-toolbox",
+      "anchor": "cursed-swords",
+      "columns": [
+        "curse",
+        "lifted_by"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "curse": "Roll critical damage saves with Disadvantage",
+          "lifted_by": "Making a selfless sacrifice in a life or death situation"
+        },
+        {
+          "roll": "2",
+          "curse": "When you gain an Exhausted Condition, gain another",
+          "lifted_by": "Trading places with a poor farmer for a season"
+        },
+        {
+          "roll": "3",
+          "curse": "Make a WIL save to not attack when threatened",
+          "lifted_by": "Making lasting peace with a mortal enemy"
+        },
+        {
+          "roll": "4",
+          "curse": "Reaction rolls are made with -1 modifier",
+          "lifted_by": "Giving away everything you own, no cheating"
+        },
+        {
+          "roll": "5",
+          "curse": "If you see an ally take damage, take a Frightened Condition",
+          "lifted_by": "Fulfilling a mouse’s dying wish"
+        },
+        {
+          "roll": "6",
+          "curse": "Spells cast in your presence always mark usage",
+          "lifted_by": "Destroying an owl sorcerer’s source of power"
+        }
+      ]
+    },
+    {
+      "id": "social-position",
+      "name": "Social position",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "social-position",
+      "columns": [
+        "social_position",
+        "payment_for_service"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "social_position": "Poor",
+          "payment_for_service": "d6p"
+        },
+        {
+          "roll": "2",
+          "social_position": "Common",
+          "payment_for_service": "d6 x 10p"
+        },
+        {
+          "roll": "3",
+          "social_position": "Common",
+          "payment_for_service": "d6 x 10p"
+        },
+        {
+          "roll": "4",
+          "social_position": "Burghermouse",
+          "payment_for_service": "d6 x 50p"
+        },
+        {
+          "roll": "5",
+          "social_position": "Guildmouse",
+          "payment_for_service": "d4 x 100p"
+        },
+        {
+          "roll": "6",
+          "social_position": "Noblemouse",
+          "payment_for_service": "d4 x 1000p"
+        }
+      ]
+    },
+    {
+      "id": "birthsign",
+      "name": "Birthsign",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "birthsign",
+      "columns": [
+        "birthsign",
+        "disposition"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "birthsign": "Star",
+          "disposition": "Brave / Reckless"
+        },
+        {
+          "roll": "2",
+          "birthsign": "Wheel",
+          "disposition": "Industrious / Unimaginative"
+        },
+        {
+          "roll": "3",
+          "birthsign": "Acorn",
+          "disposition": "Inquisitive / Stubborn"
+        },
+        {
+          "roll": "4",
+          "birthsign": "Storm",
+          "disposition": "Generous / Wrathful"
+        },
+        {
+          "roll": "5",
+          "birthsign": "Moon",
+          "disposition": "Wise / Mysterious"
+        },
+        {
+          "roll": "6",
+          "birthsign": "Mother",
+          "disposition": "Nurturing / Worrying"
+        }
+      ]
+    },
+    {
+      "id": "details",
+      "name": "Details",
+      "roll": "d20",
+      "page": "useful-tables",
+      "anchor": "details",
+      "columns": [
+        "appearance",
+        "quirk",
+        "wants",
+        "relationship"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "appearance": "Soulful eyes",
+          "quirk": "Constantly grooming",
+          "wants": "Freedom",
+          "relationship": "Parent"
+        },
+        {
+          "roll": "2",
+          "appearance": "Bright, patched clothes",
+          "quirk": "Obsessed with weather",
+          "wants": "Safety",
+          "relationship": "Sibling"
+        },
+        {
+          "roll": "3",
+          "appearance": "Wreath of daisies",
+          "quirk": "Very high energy",
+          "wants": "Escape",
+          "relationship": "Cousin"
+        },
+        {
+          "roll": "4",
+          "appearance": "Grubby clothes",
+          "quirk": "Traveled, knowledgeable",
+          "wants": "Excitement",
+          "relationship": "Second cousin"
+        },
+        {
+          "roll": "5",
+          "appearance": "Large floppy hat",
+          "quirk": "Cursed by a wizard",
+          "wants": "Power",
+          "relationship": "Grandparent"
+        },
+        {
+          "roll": "6",
+          "appearance": "Pockets full of seed",
+          "quirk": "Scares easily",
+          "wants": "Meaning",
+          "relationship": "Related, but don’t know it"
+        },
+        {
+          "roll": "7",
+          "appearance": "Bent twig walking stick",
+          "quirk": "Ashamed of past crimes",
+          "wants": "Health",
+          "relationship": "Married"
+        },
+        {
+          "roll": "8",
+          "appearance": "Carries rusted pinsword",
+          "quirk": "Very competitive",
+          "wants": "Wealth",
+          "relationship": "Former lovers"
+        },
+        {
+          "roll": "9",
+          "appearance": "Long, wild fur",
+          "quirk": "Flamboyant drunkard",
+          "wants": "Protection",
+          "relationship": "In love, unrequited"
+        },
+        {
+          "roll": "10",
+          "appearance": "Very, very old",
+          "quirk": "Extremely polite",
+          "wants": "Love",
+          "relationship": "Drinking buddies"
+        },
+        {
+          "roll": "11",
+          "appearance": "Bandaged tail",
+          "quirk": "Unreservedly honest",
+          "wants": "To protect",
+          "relationship": "Debt owed"
+        },
+        {
+          "roll": "12",
+          "appearance": "Tail tied with a bow",
+          "quirk": "Slow, careful speech",
+          "wants": "Food",
+          "relationship": "Long and tumultuous"
+        },
+        {
+          "roll": "13",
+          "appearance": "Missing an ear",
+          "quirk": "Quick, erratic speech",
+          "wants": "Friendship",
+          "relationship": "Sworn enemies"
+        },
+        {
+          "roll": "14",
+          "appearance": "Long whiskers",
+          "quirk": "Secret servant of a cat",
+          "wants": "Rest",
+          "relationship": "Guild brothers"
+        },
+        {
+          "roll": "15",
+          "appearance": "Twinkling eyes",
+          "quirk": "Raised by rats",
+          "wants": "Knowledge",
+          "relationship": "Childhood friends"
+        },
+        {
+          "roll": "16",
+          "appearance": "Huge, heavy black cloak",
+          "quirk": "Outcast from home",
+          "wants": "Savagery",
+          "relationship": "One stole from the other"
+        },
+        {
+          "roll": "17",
+          "appearance": "Old battle scars",
+          "quirk": "Many pet insects",
+          "wants": "Beauty",
+          "relationship": "Worked together"
+        },
+        {
+          "roll": "18",
+          "appearance": "Very young",
+          "quirk": "Hates being outdoors",
+          "wants": "Revenge",
+          "relationship": "Grew up together"
+        },
+        {
+          "roll": "19",
+          "appearance": "Shaved fur",
+          "quirk": "Local hero",
+          "wants": "To serve",
+          "relationship": "Serve the same lord"
+        },
+        {
+          "roll": "20",
+          "appearance": "Braided fur",
+          "quirk": "Very twitchy whiskers",
+          "wants": "Fun",
+          "relationship": "Never met before"
+        }
+      ]
+    },
+    {
+      "id": "adventure-seeds",
+      "name": "Adventure seeds",
+      "roll": "d66",
+      "page": "useful-tables",
+      "anchor": "adventure-seeds",
+      "columns": [
+        "creature",
+        "problem",
+        "complication"
+      ],
+      "entries": [
+        {
+          "roll": "11",
+          "creature": "Fishermouse",
+          "problem": "Have been accused of a crime",
+          "complication": "A player’s hireling is responsible"
+        },
+        {
+          "roll": "12",
+          "creature": "Unruly family",
+          "problem": "Looking for a new home",
+          "complication": "Need to cross a river"
+        },
+        {
+          "roll": "13",
+          "creature": "Wizard",
+          "problem": "Is being followed",
+          "complication": "Antagonist is their own shadow"
+        },
+        {
+          "roll": "14",
+          "creature": "Roach wrangler",
+          "problem": "Discovered a strange artifact",
+          "complication": "They have amnesia"
+        },
+        {
+          "roll": "15",
+          "creature": "Farmer",
+          "problem": "Experienced an unsettling omen",
+          "complication": "The antagonist is in disguise"
+        },
+        {
+          "roll": "16",
+          "creature": "Burghermaster",
+          "problem": "Want to assassinate a rival",
+          "complication": "Player mouse’s home is involved"
+        },
+        {
+          "roll": "21",
+          "creature": "Forager",
+          "problem": "Want to retrieve lost treasure",
+          "complication": "It is protected by strange beasts"
+        },
+        {
+          "roll": "22",
+          "creature": "Shopkeeper",
+          "problem": "Home has been destroyed",
+          "complication": "Antagonist is their closest friend"
+        },
+        {
+          "roll": "23",
+          "creature": "Traveling merchant",
+          "problem": "Most valued possession was stolen",
+          "complication": "They are the true antagonist"
+        },
+        {
+          "roll": "24",
+          "creature": "Pigeon rider",
+          "problem": "Has been kidnapped",
+          "complication": "Player mouse’s friend is involved"
+        },
+        {
+          "roll": "25",
+          "creature": "Ale brewer",
+          "problem": "Has been exiled from settlement",
+          "complication": "They've been framed"
+        },
+        {
+          "roll": "26",
+          "creature": "Herbalist",
+          "problem": "Searching for a rare cure",
+          "complication": "It's very urgent"
+        },
+        {
+          "roll": "31",
+          "creature": "Message runner",
+          "problem": "Have lost their way",
+          "complication": "They have vital information"
+        },
+        {
+          "roll": "32",
+          "creature": "Vagrant",
+          "problem": "Have had all their food stolen",
+          "complication": "The antagonist had a good reason"
+        },
+        {
+          "roll": "33",
+          "creature": "Test subject",
+          "problem": "Are on the run from humans",
+          "complication": "They’re being tracked by a chip"
+        },
+        {
+          "roll": "34",
+          "creature": "Tin miner",
+          "problem": "Have been waylaid by bandits",
+          "complication": "The antagonist is very drunk"
+        },
+        {
+          "roll": "35",
+          "creature": "Baker",
+          "problem": "Have eaten a poisonous berry",
+          "complication": "Antagonist is a family member"
+        },
+        {
+          "roll": "36",
+          "creature": "Hedge knight",
+          "problem": "Family member is missing",
+          "complication": "They’re dying"
+        },
+        {
+          "roll": "41",
+          "creature": "Tax collector",
+          "problem": "Have lost of a lot of pips",
+          "complication": "They’re very drunk"
+        },
+        {
+          "roll": "42",
+          "creature": "Matriarch",
+          "problem": "Has been accused of murder",
+          "complication": "Antagonist is a shape-shifter"
+        },
+        {
+          "roll": "43",
+          "creature": "Prospector",
+          "problem": "Pack tortoise is stuck",
+          "complication": "They’re much richer than they look"
+        },
+        {
+          "roll": "44",
+          "creature": "Tunnellers Guild boss",
+          "problem": "Has been murdered",
+          "complication": "Player mouse's rival is involved"
+        },
+        {
+          "roll": "45",
+          "creature": "Noblemouse",
+          "problem": "Their home is under attack",
+          "complication": "Antagonist wants retribution"
+        },
+        {
+          "roll": "46",
+          "creature": "Rat bandit",
+          "problem": "Want to steal from a rival",
+          "complication": "A ghost is haunting the location"
+        },
+        {
+          "roll": "51",
+          "creature": "Queen bee",
+          "problem": "Traveling to a new home",
+          "complication": "Their followers disagree"
+        },
+        {
+          "roll": "52",
+          "creature": "Ant army officer",
+          "problem": "Is hunted by enemies",
+          "complication": "They are badly injured"
+        },
+        {
+          "roll": "53",
+          "creature": "Owl sorcerer",
+          "problem": "Want to retrieve a rare spell",
+          "complication": "It is deep in a cave"
+        },
+        {
+          "roll": "54",
+          "creature": "Cat lord",
+          "problem": "Want to be entertained",
+          "complication": "They've trapped the player mice"
+        },
+        {
+          "roll": "55",
+          "creature": "Duckling",
+          "problem": "Has lost their mother",
+          "complication": "Need to get to an island"
+        },
+        {
+          "roll": "56",
+          "creature": "Giant millipede",
+          "problem": "Want somewhere warm to sleep",
+          "complication": "Need item carried by a player mouse"
+        },
+        {
+          "roll": "61",
+          "creature": "Lilliputian ambassador",
+          "problem": "Want to reach the mouse queen",
+          "complication": "They don’t understand local customs"
+        },
+        {
+          "roll": "62",
+          "creature": "Trapped ghost",
+          "problem": "Want to find their true love",
+          "complication": "They can’t leave their current location"
+        },
+        {
+          "roll": "63",
+          "creature": "Faerie envoy",
+          "problem": "Want to kidnap a mouse",
+          "complication": "A player mouse is their target"
+        },
+        {
+          "roll": "64",
+          "creature": "Swarm of midges",
+          "problem": "Want to steal from a player mouse",
+          "complication": "Antagonist is unusually skilled"
+        },
+        {
+          "roll": "65",
+          "creature": "Grandmother spider",
+          "problem": "Has lost an ancient treasure",
+          "complication": "They’ve eaten it"
+        },
+        {
+          "roll": "66",
+          "creature": "Baby bird",
+          "problem": "Cannot get home",
+          "complication": "Need to climb a tree"
+        }
+      ]
+    },
+    {
+      "id": "spring-weather",
+      "name": "Spring: Weather",
+      "roll": "2d6",
+      "page": "useful-tables",
+      "anchor": "weather",
+      "columns": [
+        "weather"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "result": "Rain storm"
+        },
+        {
+          "roll": "3-5",
+          "result": "Drizzle"
+        },
+        {
+          "roll": "6-8",
+          "result": "Overcast"
+        },
+        {
+          "roll": "9-11",
+          "result": "Bright and sunny"
+        },
+        {
+          "roll": "12",
+          "result": "Clear and warm"
+        }
+      ]
+    },
+    {
+      "id": "spring-seasonal-events",
+      "name": "Spring: Seasonal events",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "seasonal-events",
+      "columns": [
+        "seasonal_event"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Flooding washes away an important landmark"
+        },
+        {
+          "roll": "2",
+          "result": "Mother bird, very protective of her eggs"
+        },
+        {
+          "roll": "3",
+          "result": "Merchant’s cart sunken in a pool of mud"
+        },
+        {
+          "roll": "4",
+          "result": "Migrating butterflies, hungry for nectar"
+        },
+        {
+          "roll": "5",
+          "result": "Mice weaving wreathes of flowers to prepare for..."
+        },
+        {
+          "roll": "6",
+          "result": "Wedding festival, a joyous procession"
+        }
+      ]
+    },
+    {
+      "id": "summer-weather",
+      "name": "Summer: Weather",
+      "roll": "2d6",
+      "page": "useful-tables",
+      "anchor": "weather-2",
+      "columns": [
+        "weather"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "result": "Thunder storm"
+        },
+        {
+          "roll": "3-5",
+          "result": "Very hot"
+        },
+        {
+          "roll": "6-8",
+          "result": "Clear, hot"
+        },
+        {
+          "roll": "9-11",
+          "result": "Pleasantly sunny"
+        },
+        {
+          "roll": "12",
+          "result": "Beautifully warm"
+        }
+      ]
+    },
+    {
+      "id": "summer-seasonal-events",
+      "name": "Summer: Seasonal events",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "seasonal-events-2",
+      "columns": [
+        "seasonal_event"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Heat wave makes travel exhausting for next week"
+        },
+        {
+          "roll": "2",
+          "result": "Baby bird, fallen from nest"
+        },
+        {
+          "roll": "3",
+          "result": "Pleasant and refreshing sun shower"
+        },
+        {
+          "roll": "4",
+          "result": "Swarm of locusts destroy a settlement’s crops"
+        },
+        {
+          "roll": "5",
+          "result": "Mice building elaborate costumes to prepare for..."
+        },
+        {
+          "roll": "6",
+          "result": "Midsummer festival, a wild dance"
+        }
+      ]
+    },
+    {
+      "id": "autumn-weather",
+      "name": "Autumn: Weather",
+      "roll": "2d6",
+      "page": "useful-tables",
+      "anchor": "weather-3",
+      "columns": [
+        "weather"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "result": "Wild winds"
+        },
+        {
+          "roll": "3-5",
+          "result": "Heavy rain"
+        },
+        {
+          "roll": "6-8",
+          "result": "Cool"
+        },
+        {
+          "roll": "9-11",
+          "result": "Patchy rain"
+        },
+        {
+          "roll": "12",
+          "result": "Clear and crisp"
+        }
+      ]
+    },
+    {
+      "id": "autumn-seasonal-events",
+      "name": "Autumn: Seasonal events",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "seasonal-events-3",
+      "columns": [
+        "seasonal_event"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "An important tree is felled by wild winds"
+        },
+        {
+          "roll": "2",
+          "result": "Mother bird, distraught from children leaving home"
+        },
+        {
+          "roll": "3",
+          "result": "A large patch of mushrooms emerges overnight"
+        },
+        {
+          "roll": "4",
+          "result": "Rumors that truffles are growing nearby"
+        },
+        {
+          "roll": "5",
+          "result": "Mice carrying bundles of grain and baking pies for..."
+        },
+        {
+          "roll": "6",
+          "result": "Harvest festival, a grand feast"
+        }
+      ]
+    },
+    {
+      "id": "winter-weather",
+      "name": "Winter: Weather",
+      "roll": "2d6",
+      "page": "useful-tables",
+      "anchor": "weather-4",
+      "columns": [
+        "weather"
+      ],
+      "entries": [
+        {
+          "roll": "2",
+          "result": "Snow storm"
+        },
+        {
+          "roll": "3-5",
+          "result": "Sleet"
+        },
+        {
+          "roll": "6-8",
+          "result": "Bitter cold"
+        },
+        {
+          "roll": "9-11",
+          "result": "Overcast"
+        },
+        {
+          "roll": "12",
+          "result": "Clear and crisp"
+        }
+      ]
+    },
+    {
+      "id": "winter-seasonal-events",
+      "name": "Winter: Seasonal events",
+      "roll": "d6",
+      "page": "useful-tables",
+      "anchor": "seasonal-events-4",
+      "columns": [
+        "seasonal_event"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Snow prevents above-ground movement for a week"
+        },
+        {
+          "roll": "2",
+          "result": "Bird with a broken wing, old and grey"
+        },
+        {
+          "roll": "3",
+          "result": "Lost migrating duck, separated by the flock"
+        },
+        {
+          "roll": "4",
+          "result": "Travellers disappear in a fast moving storm"
+        },
+        {
+          "roll": "5",
+          "result": "Mice building an effigy of old Winter to prepare for..."
+        },
+        {
+          "roll": "6",
+          "result": "Midwinter festival, a magnificent bonfire"
+        }
+      ]
+    }
+  ]
+}

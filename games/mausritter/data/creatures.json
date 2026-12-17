@@ -1,0 +1,327 @@
+{
+  "name": "Mausritter: Creatures",
+  "game": "mausritter",
+  "licence": "CC BY 4.0",
+  "attribution": "This work is based on Mausritter (https://mausritter.com), a product of Losing Games and Isaac Williams, and is licensed for use under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
+  "source": "Mausritter SRD 2.3.1, Creatures",
+  "creatures": [
+    {
+      "name": "Cat",
+      "statblock": [
+        "Warband scale",
+        "15hp, STR 15, DEX 15, WIL 10, Armour 1",
+        "Attacks: d6 swipe, d8 bite"
+      ],
+      "wants": "Wants to be served. If mice pledge fealty and give bribes, they may be allowed to live",
+      "table": {
+        "name": "Cat lords",
+        "roll": "d6",
+        "entries": [
+          "Balthazar — Loves to eat the finest delicacies",
+          "Melchior — Loves gold, jewels and wealth",
+          "Solomon — Plays cruel games with captives",
+          "Hammurabi — Rules with harsh, unbending logic",
+          "Nefertiti — Loves art, poetry and beautiful things",
+          "Zenobia — Forming an army of conquest, wants to rule"
+        ]
+      },
+      "page": "creatures",
+      "anchor": "cat",
+      "scale": "Warband scale",
+      "stats": "15hp, STR 15, DEX 15, WIL 10, Armour 1",
+      "attacks": "d6 swipe, d8 bite",
+      "critical_damage": "",
+      "special": []
+    },
+    {
+      "name": "Centipede",
+      "statblock": [
+        "8hp, STR 10, DEX 12, WIL 8, Armour 1",
+        "Attacks: d6 venomous bite (damages DEX instead of STR)",
+        "Critical damage: Venom takes effect, d12 damage to STR"
+      ],
+      "wants": "Wants to wander and devour",
+      "table": {
+        "name": "Chilling centipedes",
+        "roll": "d6",
+        "entries": [
+          "Giant — As big as a snake. 12hp, STR 15, Armour 2",
+          "Swimming — Drags prey under water",
+          "Tiger — Yellow and black bands, d8 damage bite",
+          "Glutton — Always hungry, never stops growing",
+          "Racer — A delicacy, if you can catch them",
+          "Feathered — Can glide short distances"
+        ]
+      },
+      "page": "creatures",
+      "anchor": "centipede",
+      "scale": "",
+      "stats": "8hp, STR 10, DEX 12, WIL 8, Armour 1",
+      "attacks": "d6 venomous bite (damages DEX instead of STR)",
+      "critical_damage": "Venom takes effect, d12 damage to STR",
+      "special": []
+    },
+    {
+      "name": "Crow",
+      "statblock": [
+        "12hp, STR 12, DEX 15, WIL 15, Armour 1",
+        "Attacks: d8 peck",
+        "Flies 3x normal speed, knows two songs"
+      ],
+      "wants": "Wants to protect the secret hallowed places from those that would do them harm",
+      "table": {
+        "name": "Crow songs",
+        "roll": "d6",
+        "entries": [
+          "Dawn — Create a blindingly bright light",
+          "Sorrow — All who hear: Make WIL save or take Frightened",
+          "Sight — Vaguely foretell a future event",
+          "Wind — Powerful gust. Make STR save or knocked down.",
+          "Past — See past event concerning those present",
+          "Truth — All who hear: Cannot lie while the song lasts"
+        ]
+      },
+      "page": "creatures",
+      "anchor": "crow",
+      "scale": "",
+      "stats": "12hp, STR 12, DEX 15, WIL 15, Armour 1",
+      "attacks": "d8 peck",
+      "critical_damage": "",
+      "special": [
+        "Flies 3x normal speed, knows two songs"
+      ]
+    },
+    {
+      "name": "Faerie",
+      "statblock": [
+        "6hp, STR 10, DEX 15, WIL 15",
+        "Attacks: d8 silver rapier",
+        "Knows one spell"
+      ],
+      "wants": "Wants to further the Faerie Queen’s strange agenda",
+      "table": {
+        "name": "Faerie agendas",
+        "roll": "d6",
+        "entries": [
+          "Kidnapping baby mice, to raise as their own",
+          "Giving gifts that cause violent jealousy",
+          "Playing music that bewitches mice into their service",
+          "Using a glamour to appear as a mouse in distress",
+          "Rotting the food in winter storehouses",
+          "Tricking a settlement out of their legal standing"
+        ]
+      },
+      "page": "creatures",
+      "anchor": "faerie",
+      "scale": "",
+      "stats": "6hp, STR 10, DEX 15, WIL 15",
+      "attacks": "d8 silver rapier",
+      "critical_damage": "",
+      "special": [
+        "Knows one spell"
+      ]
+    },
+    {
+      "name": "Frog",
+      "statblock": [
+        "6hp, STR 12, DEX 15, WIL 8, Armour 1",
+        "Attacks: d10 spear or d6 tongue",
+        "Critical damage: Leap out of reach",
+        "Always goes first unless surprised, leaps 2x normal speed"
+      ],
+      "wants": "Wants to gallantly complete their quest",
+      "table": {
+        "name": "Frog knights-errant",
+        "roll": "d6",
+        "entries": [
+          "Gwal — Strong, kind of heart and simple of mind",
+          "Phillip — Cursed human, searching for a cure",
+          "Lurf — Unsound sense of honor, rash in anger",
+          "Slup — Set on slaying a great beast, no matter the cost",
+          "Uuu — Desperate to prove their strength at jousting",
+          "Puc — Searching for the legendary Mug of Truth"
+        ]
+      },
+      "page": "creatures",
+      "anchor": "frog",
+      "scale": "",
+      "stats": "6hp, STR 12, DEX 15, WIL 8, Armour 1",
+      "attacks": "d10 spear or d6 tongue",
+      "critical_damage": "Leap out of reach",
+      "special": [
+        "Always goes first unless surprised, leaps 2x normal speed"
+      ]
+    },
+    {
+      "name": "Ghost",
+      "statblock": [
+        "9hp, STR 5, DEX 10, WIL 10",
+        "Attacks: ghostly power, d8 chilling touch (damages WIL)",
+        "Critical damage: Possess the creature",
+        "Only harmed by silver or magic weapons"
+      ],
+      "wants": "Wants freedom from the pain that binds them to the mortal realm",
+      "table": {
+        "name": "Ghostly powers",
+        "roll": "d6",
+        "entries": [
+          "Shimmer — Create d3 illusions of itself",
+          "Poltergeist — Throws a creature/object d6 x 6\"",
+          "Entrap — Pull a creature into the spirit realm for a Round",
+          "Doom — Give Frightened Condition to a creature",
+          "Rot — Destroys all rations carried by a creature",
+          "Incorporeal — Float into wall/floor, reappear elsewhere"
+        ]
+      },
+      "page": "creatures",
+      "anchor": "ghost",
+      "scale": "",
+      "stats": "9hp, STR 5, DEX 10, WIL 10",
+      "attacks": "ghostly power, d8 chilling touch (damages WIL)",
+      "critical_damage": "Possess the creature",
+      "special": [
+        "Only harmed by silver or magic weapons"
+      ]
+    },
+    {
+      "name": "Mouse",
+      "statblock": [
+        "3hp, STR 9, DEX 9, WIL 9",
+        "Attacks: d6 sword or d6 bow"
+      ],
+      "wants": "Wants to feel safe",
+      "table": {
+        "name": "Rival mouse adventurers",
+        "roll": "d6",
+        "entries": [
+          "Thistle — Disgraced knight, still haughty",
+          "Belladonna — Off-kilter wizard, looking for spells",
+          "Hayseed — Trying to steal enough to buy back their farm",
+          "Mandrake — Con artist. Appears unthreatening",
+          "Marigold — Loves fire. Fears its absence",
+          "Leif — Massive mouse exiled from far away land"
+        ]
+      },
+      "page": "creatures",
+      "anchor": "mouse",
+      "scale": "",
+      "stats": "3hp, STR 9, DEX 9, WIL 9",
+      "attacks": "d6 sword or d6 bow",
+      "critical_damage": "",
+      "special": []
+    },
+    {
+      "name": "Owl",
+      "statblock": [
+        "15hp, STR 15, DEX 15, WIL 15, Armour 1",
+        "Attacks: d10 bite",
+        "Flies 3x normal speed. Knows two spells"
+      ],
+      "wants": "Wants to collect rare knowledge and spells",
+      "table": {
+        "name": "Owl sorcerers",
+        "roll": "d6",
+        "entries": [
+          "Bezalel — Builds mechanical servants",
+          "Morgana — In league with a faerie kingdom",
+          "Prospero — Creates chimeric servants",
+          "Sparrowhawk — Can shape-shift into any other bird",
+          "Crowley — Binds ghosts into spells",
+          "Lechuza — Human witch trapped in owl form"
+        ]
+      },
+      "page": "creatures",
+      "anchor": "owl",
+      "scale": "",
+      "stats": "15hp, STR 15, DEX 15, WIL 15, Armour 1",
+      "attacks": "d10 bite",
+      "critical_damage": "",
+      "special": [
+        "Flies 3x normal speed. Knows two spells"
+      ]
+    },
+    {
+      "name": "Rat",
+      "statblock": [
+        "3hp, STR 12, DEX 8, WIL 8",
+        "Attacks: d6 cleaver"
+      ],
+      "wants": "Wants easy wealth, to take from the weak",
+      "table": {
+        "name": "Rat gangs",
+        "roll": "d6",
+        "entries": [
+          "Dedratz — Construct elaborate scavenged traps",
+          "Water Rats — Expert riverboat navigators",
+          "Lab Rats — Bizarre looks, innate magical abilities",
+          "Trashknights — 1 armour tin breastplates and helms",
+          "Gentlerats — Top hats and rumpled suits",
+          "The Kings — Tails locked together in gordian knot"
+        ]
+      },
+      "page": "creatures",
+      "anchor": "rat",
+      "scale": "",
+      "stats": "3hp, STR 12, DEX 8, WIL 8",
+      "attacks": "d6 cleaver",
+      "critical_damage": "",
+      "special": []
+    },
+    {
+      "name": "Snake",
+      "statblock": [
+        "12hp, STR 12, DEX 10, WIL 10, Armour 2",
+        "Attacks: d8 bite",
+        "Critical damage: Swallow whole, d4 STR damage per Round until rescued or escape"
+      ],
+      "wants": "Wants to sleep undisturbed",
+      "table": {
+        "name": "Strange snakes",
+        "roll": "d6",
+        "entries": [
+          "Wood — Carved stick of wood, ensorcelled into life",
+          "Shadow — Slithers always just out of sight",
+          "Bone — Snake skeleton, raised from the dead",
+          "Eel — Lives underwater. Raises stolen snake eggs",
+          "Scroll — Born with a spell etched into its scales",
+          "Drake — Has wings, breathes small gouts of fame"
+        ]
+      },
+      "page": "creatures",
+      "anchor": "snake",
+      "scale": "",
+      "stats": "12hp, STR 12, DEX 10, WIL 10, Armour 2",
+      "attacks": "d8 bite",
+      "critical_damage": "Swallow whole, d4 STR damage per Round until rescued or escape",
+      "special": []
+    },
+    {
+      "name": "Spider",
+      "statblock": [
+        "6hp, STR 8, DEX 15, WIL 10, Armour 1",
+        "Attacks: d6 poison bite (damages DEX instead of STR)",
+        "Critical damage: Carry away in web"
+      ],
+      "wants": "Wants to feed its babies",
+      "table": {
+        "name": "Spider species",
+        "roll": "d6",
+        "entries": [
+          "Widow — Bright red markings, d10 damage bite",
+          "Wolf — Furry, hunts in packs of d6 spiders",
+          "Longlegs — Mostly peaceful, can walk on water",
+          "Architect — Weave confusing tunnels of webs",
+          "Blink — As an action, can teleport d6 x 10\"",
+          "Ghost — Can only be harmed by silver or magic weapons"
+        ]
+      },
+      "page": "creatures",
+      "anchor": "spider",
+      "scale": "",
+      "stats": "6hp, STR 8, DEX 15, WIL 10, Armour 1",
+      "attacks": "d6 poison bite (damages DEX instead of STR)",
+      "critical_damage": "Carry away in web",
+      "special": []
+    }
+  ]
+}

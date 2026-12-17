@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "families": {
     "agon": {
       "title": "Agon",
@@ -3437,6 +3437,38 @@
         ]
       }
     },
+    "mausritter": {
+      "title": "Mausritter",
+      "type": "rpg",
+      "hub_type": null,
+      "players": "3–6",
+      "status": "live",
+      "mechanics": [
+        "dice",
+        "combat",
+        "exploration",
+        "narrative",
+        "classless"
+      ],
+      "complexity": "simple",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 1,
+        "topologies": []
+      },
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "content": {
+          "source": "data/",
+          "schema": {
+            "type": "category-list"
+          }
+        }
+      }
+    },
     "maze-rats": {
       "title": "Maze Rats",
       "type": "rpg",
@@ -6780,26 +6812,27 @@
     }
   },
   "stats": {
-    "totalFamilies": 52,
+    "totalFamilies": 53,
     "totalVariants": 296,
     "totalPlayable": 282,
-    "totalDiagrams": 352,
+    "totalDiagrams": 353,
     "topologies": {
       "hex": 23,
       "graph": 15,
       "track": 14,
-      "rpg": 32,
+      "rpg": 34,
       "tableau": 40,
       "grid": 236,
       "hexagonal-trisection": 2,
       "pit": 8,
-      "triangular": 1
+      "triangular": 1,
+      "cards": 3
     },
     "byType": {
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "rpg": 16,
+      "rpg": 17,
       "component": 6,
       "platform": 1,
       "mod": 4,

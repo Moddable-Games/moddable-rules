@@ -1,0 +1,280 @@
+{
+  "name": "Mausritter: Mouse Details",
+  "game": "mausritter",
+  "licence": "CC BY 4.0",
+  "attribution": "This work is based on Mausritter (https://mausritter.com), a product of Losing Games and Isaac Williams, and is licensed for use under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
+  "source": "Mausritter SRD 2.3.1, Make a mouse",
+  "tables": [
+    {
+      "id": "birthsign",
+      "name": "Birthsign",
+      "roll": "d6",
+      "page": "make-a-mouse",
+      "anchor": "birthsign",
+      "columns": [
+        "sign",
+        "disposition"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "sign": "Star",
+          "disposition": "Brave / Reckless"
+        },
+        {
+          "roll": "2",
+          "sign": "Wheel",
+          "disposition": "Industrious / Unimaginative"
+        },
+        {
+          "roll": "3",
+          "sign": "Acorn",
+          "disposition": "Inquisitive / Stubborn"
+        },
+        {
+          "roll": "4",
+          "sign": "Storm",
+          "disposition": "Generous / Wrathful"
+        },
+        {
+          "roll": "5",
+          "sign": "Moon",
+          "disposition": "Wise / Mysterious"
+        },
+        {
+          "roll": "6",
+          "sign": "Mother",
+          "disposition": "Nurturing / Worrying"
+        }
+      ]
+    },
+    {
+      "id": "color",
+      "name": "Color",
+      "roll": "d6",
+      "page": "make-a-mouse",
+      "anchor": "color",
+      "columns": [
+        "color"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Chocolate"
+        },
+        {
+          "roll": "2",
+          "result": "Black"
+        },
+        {
+          "roll": "3",
+          "result": "White"
+        },
+        {
+          "roll": "4",
+          "result": "Tan"
+        },
+        {
+          "roll": "5",
+          "result": "Grey"
+        },
+        {
+          "roll": "6",
+          "result": "Blue"
+        }
+      ]
+    },
+    {
+      "id": "pattern",
+      "name": "Pattern",
+      "roll": "d6",
+      "page": "make-a-mouse",
+      "anchor": "pattern",
+      "columns": [
+        "pattern"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Solid"
+        },
+        {
+          "roll": "2",
+          "result": "Brindle"
+        },
+        {
+          "roll": "3",
+          "result": "Patchy"
+        },
+        {
+          "roll": "4",
+          "result": "Banded"
+        },
+        {
+          "roll": "5",
+          "result": "Marbled"
+        },
+        {
+          "roll": "6",
+          "result": "Flecked"
+        }
+      ]
+    },
+    {
+      "id": "detail",
+      "name": "Detail",
+      "roll": "d66",
+      "page": "make-a-mouse",
+      "anchor": "detail",
+      "columns": [
+        "detail"
+      ],
+      "entries": [
+        {
+          "roll": "11",
+          "result": "Scarred body"
+        },
+        {
+          "roll": "12",
+          "result": "Corpulent body"
+        },
+        {
+          "roll": "13",
+          "result": "Skeletal body"
+        },
+        {
+          "roll": "14",
+          "result": "Willowy body"
+        },
+        {
+          "roll": "15",
+          "result": "Tiny body"
+        },
+        {
+          "roll": "16",
+          "result": "Massive body"
+        },
+        {
+          "roll": "21",
+          "result": "War paint"
+        },
+        {
+          "roll": "22",
+          "result": "Foreign clothes"
+        },
+        {
+          "roll": "23",
+          "result": "Elegant clothes"
+        },
+        {
+          "roll": "24",
+          "result": "Patched clothes"
+        },
+        {
+          "roll": "25",
+          "result": "Fashionable clothes"
+        },
+        {
+          "roll": "26",
+          "result": "Unwashed clothes"
+        },
+        {
+          "roll": "31",
+          "result": "Missing ear"
+        },
+        {
+          "roll": "32",
+          "result": "Lumpy face"
+        },
+        {
+          "roll": "33",
+          "result": "Beautiful face"
+        },
+        {
+          "roll": "34",
+          "result": "Round face"
+        },
+        {
+          "roll": "35",
+          "result": "Delicate face"
+        },
+        {
+          "roll": "36",
+          "result": "Elongated face"
+        },
+        {
+          "roll": "41",
+          "result": "Groomed fur"
+        },
+        {
+          "roll": "42",
+          "result": "Dreadlocks"
+        },
+        {
+          "roll": "43",
+          "result": "Dyed fur"
+        },
+        {
+          "roll": "44",
+          "result": "Shaved fur"
+        },
+        {
+          "roll": "45",
+          "result": "Frizzy fur"
+        },
+        {
+          "roll": "46",
+          "result": "Silky fur"
+        },
+        {
+          "roll": "51",
+          "result": "Night black eyes"
+        },
+        {
+          "roll": "52",
+          "result": "Eye patch"
+        },
+        {
+          "roll": "53",
+          "result": "Blood red eyes"
+        },
+        {
+          "roll": "54",
+          "result": "Wise eyes"
+        },
+        {
+          "roll": "55",
+          "result": "Sharp eyes"
+        },
+        {
+          "roll": "56",
+          "result": "Luminous eyes"
+        },
+        {
+          "roll": "61",
+          "result": "Cropped tail"
+        },
+        {
+          "roll": "62",
+          "result": "Whip-like tail"
+        },
+        {
+          "roll": "63",
+          "result": "Tufted tail"
+        },
+        {
+          "roll": "64",
+          "result": "Stubby tail"
+        },
+        {
+          "roll": "65",
+          "result": "Prehensile tail"
+        },
+        {
+          "roll": "66",
+          "result": "Curly tail"
+        }
+      ]
+    }
+  ]
+}

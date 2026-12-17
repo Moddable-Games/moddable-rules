@@ -1,19 +1,20 @@
 {
-  "generated": "2026-12-16",
-  "total": 371,
-  "rendered": 352,
-  "missing": 19,
-  "families": 53,
+  "generated": "2026-12-17",
+  "total": 376,
+  "rendered": 353,
+  "missing": 23,
+  "families": 54,
   "topologies": {
     "hex": 23,
     "graph": 15,
     "track": 14,
-    "rpg": 32,
+    "rpg": 34,
     "tableau": 40,
     "grid": 236,
     "hexagonal-trisection": 2,
     "pit": 8,
-    "triangular": 1
+    "triangular": 1,
+    "cards": 3
   },
   "entries": [
     {
@@ -3196,6 +3197,17 @@
       "players": "2"
     },
     {
+      "family": "mausritter",
+      "familyTitle": "Mausritter",
+      "variant": "character-sheet",
+      "variantTitle": "Character Sheet",
+      "topology": "rpg",
+      "svg": "games/mausritter/diagrams/svg/mausritter-character-sheet.svg",
+      "rulesUrl": "mausritter/rules/character-sheet/index.html",
+      "status": "rendered",
+      "reason": "rpg-chargen"
+    },
+    {
       "family": "maze-rats",
       "familyTitle": "Maze Rats",
       "variant": "character-sheet",
@@ -4481,6 +4493,17 @@
       "reason": "rpg-provider"
     },
     {
+      "family": "mausritter",
+      "familyTitle": "Mausritter",
+      "variant": "reference",
+      "variantTitle": "Mausritter",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "mausritter/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
       "family": "maze-rats",
       "familyTitle": "Maze Rats",
       "variant": "reference",
@@ -4539,6 +4562,45 @@
       "rulesUrl": "srd-35/index.html",
       "status": "generator",
       "reason": "rpg-provider"
+    },
+    {
+      "family": "standard-52",
+      "familyTitle": "Standard 52-Card Deck",
+      "variant": "casino",
+      "variantTitle": "Casino",
+      "topology": "cards",
+      "svg": null,
+      "rulesUrl": "standard-52/games/casino/index.html",
+      "status": "missing",
+      "reason": "component-game",
+      "deckType": "standard-52",
+      "players": "2–4"
+    },
+    {
+      "family": "standard-52",
+      "familyTitle": "Standard 52-Card Deck",
+      "variant": "oh-hell",
+      "variantTitle": "Oh Hell",
+      "topology": "cards",
+      "svg": null,
+      "rulesUrl": "standard-52/games/oh-hell/index.html",
+      "status": "missing",
+      "reason": "component-game",
+      "deckType": "standard-52",
+      "players": "3–7"
+    },
+    {
+      "family": "standard-52",
+      "familyTitle": "Standard 52-Card Deck",
+      "variant": "pitch",
+      "variantTitle": "Pitch",
+      "topology": "cards",
+      "svg": null,
+      "rulesUrl": "standard-52/games/pitch/index.html",
+      "status": "missing",
+      "reason": "component-game",
+      "deckType": "standard-52",
+      "players": "4"
     },
     {
       "family": "starforged",

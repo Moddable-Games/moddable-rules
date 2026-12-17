@@ -222,6 +222,12 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 ## Changelog
 
+#### 2026-12-17
+- Mausritter hub: the Mausritter SRD 2.3.1 (CC BY 4.0) transcribed in full by `build/mausritter/transcribe.py`, which refuses any source file but the recorded one. Twelve pages, creature stat blocks framed, a character sheet, and data files for the 36 backgrounds, 15 spells, 11 creatures, 98 priced items and 52 roll tables. Every record links to the exact heading it is printed under
+- Oh Hell, Pitch and Casino join the Standard 52-Card Deck, written from Pagat and Wikipedia. Where the two disagree (Pitch's minimum bid, target and Low; Casino's sweeps, target and leftover cards) both readings are recorded and the one played is named. None is playable yet: each needs a kind of play the engine does not have
+- A roll table can name the heading it sits under, so search results for tables that share a heading (four seasons' Weather tables) land on the right one
+- Search results for roll tables whose rows are objects read `[object Object]` (59 entries across Cairn, Dungeon World, Knave and Maze Rats); they now show the rows' text
+
 #### 2026-12-16
 - RPG data records with no rules page of their own now have one: each data category without a `linkPath` gets `{hub}/data/{category}/`, printed from its data file (Knave's 100 spells, Cairn's bestiary, Dungeon World's monster settings, the Ironsworn and Starforged oracles). Records already printed on the rules pages get no copy: a category whose every record has a heading there, and a table that names its source page, as the Pathfinder generators do. Every search result and data card for those 9,114 records links to its own heading, on a rules page for its category or on the data page, instead of to the hub
 - The data pages have PDFs too, and each hub's complete PDF now ends with them: Knave's and Cairn's printed rulebooks carry their spells, bestiary and tables

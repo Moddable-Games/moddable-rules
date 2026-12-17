@@ -1630,6 +1630,23 @@
     "howToPlay": null
   },
   {
+    "slug": "mausritter",
+    "title": "Mausritter",
+    "players": "3–6",
+    "duration": "varies",
+    "age": "varies",
+    "tagline": "Sword-and-whiskers role-playing: brave mice in a dangerous world",
+    "type": "rpg",
+    "status": "live",
+    "updated": "2026-12-17",
+    "variantHub": false,
+    "variants": [],
+    "sections": [
+      "Mausritter"
+    ],
+    "howToPlay": null
+  },
+  {
     "slug": "maze-rats",
     "title": "Maze Rats",
     "players": "2–5",
@@ -2025,7 +2042,7 @@
     "tagline": "Every game a standard deck of cards can play",
     "type": "component",
     "status": "live",
-    "updated": "2026-09-27",
+    "updated": "2026-12-17",
     "variantHub": false,
     "variants": [
       {
@@ -2043,6 +2060,10 @@
       {
         "slug": "canasta",
         "title": "Canasta (Classic)"
+      },
+      {
+        "slug": "casino",
+        "title": "Casino"
       },
       {
         "slug": "crazy-eights",
@@ -2079,6 +2100,14 @@
       {
         "slug": "klondike",
         "title": "Klondike Solitaire"
+      },
+      {
+        "slug": "oh-hell",
+        "title": "Oh Hell"
+      },
+      {
+        "slug": "pitch",
+        "title": "Pitch"
       },
       {
         "slug": "poker",

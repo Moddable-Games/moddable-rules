@@ -119762,6 +119762,1556 @@
       }
     }
   },
+  "mausritter": {
+    "label": "Mausritter",
+    "categories": {
+      "backgrounds": {
+        "label": "Backgrounds",
+        "color": "#558b2f",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "item_a",
+          "item_b"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "name",
+          "meta": [
+            "HP {hp}, {pips} pips"
+          ],
+          "description": "item_a"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 36,
+        "items": [
+          {
+            "name": "Test subject",
+            "hp": "1",
+            "pips": "1",
+            "item_a": "Spell: Magic missile",
+            "item_b": "Lead coat (Heavy armour)",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Kitchen forager",
+            "hp": "1",
+            "pips": "2",
+            "item_a": "Shield & jerkin (Light armour)",
+            "item_b": "Cookpots",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Cage dweller",
+            "hp": "1",
+            "pips": "3",
+            "item_a": "Spell: Be understood",
+            "item_b": "Bottle of milk",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Hedge witch",
+            "hp": "1",
+            "pips": "4",
+            "item_a": "Spell: Heal",
+            "item_b": "Incense stick",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Leatherworker",
+            "hp": "1",
+            "pips": "5",
+            "item_a": "Shield & jerkin (Light armour)",
+            "item_b": "Shears",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Street tough",
+            "hp": "1",
+            "pips": "6",
+            "item_a": "Dagger (Light, d6)",
+            "item_b": "Flask of coffee",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Mendicant priest",
+            "hp": "2",
+            "pips": "1",
+            "item_a": "Spell: Restore",
+            "item_b": "Holy symbol",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Beetleherd",
+            "hp": "2",
+            "pips": "2",
+            "item_a": "Hireling: Loyal beetle",
+            "item_b": "Pole, 6\"",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Ale brewer",
+            "hp": "2",
+            "pips": "3",
+            "item_a": "Hireling: Drunken torchbearer",
+            "item_b": "Small barrel of ale",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Fishermouse",
+            "hp": "2",
+            "pips": "4",
+            "item_a": "Net",
+            "item_b": "Needle (Light, d6)",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Blacksmith",
+            "hp": "2",
+            "pips": "5",
+            "item_a": "Hammer (Medium, d6/d8)",
+            "item_b": "Metal file",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Wireworker",
+            "hp": "2",
+            "pips": "6",
+            "item_a": "Wire, spool",
+            "item_b": "Electric lantern",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Woodcutter",
+            "hp": "3",
+            "pips": "1",
+            "item_a": "Axe (Medium, d6/d8)",
+            "item_b": "Twine, roll",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Bat cultist",
+            "hp": "3",
+            "pips": "2",
+            "item_a": "Spell: Darkness",
+            "item_b": "Bag of bat teeth",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Tin miner",
+            "hp": "3",
+            "pips": "3",
+            "item_a": "Pickaxe (Medium, d6/d8)",
+            "item_b": "Lantern",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Trash collector",
+            "hp": "3",
+            "pips": "4",
+            "item_a": "Trashhook (Heavy, d10)",
+            "item_b": "Mirror",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Wall rover",
+            "hp": "3",
+            "pips": "5",
+            "item_a": "Fishhook",
+            "item_b": "Thread, spool",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Merchant",
+            "hp": "3",
+            "pips": "6",
+            "item_a": "Hireling: Pack rat",
+            "item_b": "20p IOU from a noblemouse",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Raft crew",
+            "hp": "4",
+            "pips": "1",
+            "item_a": "Hammer (Medium, d6/d8)",
+            "item_b": "Wooden spikes",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Worm wrangler",
+            "hp": "4",
+            "pips": "2",
+            "item_a": "Pole, 6\"",
+            "item_b": "Soap",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Sparrow rider",
+            "hp": "4",
+            "pips": "3",
+            "item_a": "Fishhook",
+            "item_b": "Goggles",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Sewer guide",
+            "hp": "4",
+            "pips": "4",
+            "item_a": "Metal file",
+            "item_b": "Thread, spool",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Prison guard",
+            "hp": "4",
+            "pips": "5",
+            "item_a": "Chain, 6\"",
+            "item_b": "Spear (Heavy, d10)",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Fungus farmer",
+            "hp": "4",
+            "pips": "6",
+            "item_a": "Dried mushroom (as rations)",
+            "item_b": "Spore mask",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Dam builder",
+            "hp": "5",
+            "pips": "1",
+            "item_a": "Shovel",
+            "item_b": "Wooden spikes",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Cartographer",
+            "hp": "5",
+            "pips": "2",
+            "item_a": "Quill & ink",
+            "item_b": "Compass",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Trap thief",
+            "hp": "5",
+            "pips": "3",
+            "item_a": "Block of cheese",
+            "item_b": "Glue",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Vagabond",
+            "hp": "5",
+            "pips": "4",
+            "item_a": "Tent",
+            "item_b": "Treasure map, dubious",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Grain farmer",
+            "hp": "5",
+            "pips": "5",
+            "item_a": "Spear (Heavy, d10)",
+            "item_b": "Whistle",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Message runner",
+            "hp": "5",
+            "pips": "6",
+            "item_a": "Bedroll",
+            "item_b": "Documents, sealed",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Troubadour",
+            "hp": "6",
+            "pips": "1",
+            "item_a": "Musical instrument",
+            "item_b": "Disguise kit",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Gambler",
+            "hp": "6",
+            "pips": "2",
+            "item_a": "Set of loaded dice",
+            "item_b": "Mirror",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Sap tapper",
+            "hp": "6",
+            "pips": "3",
+            "item_a": "Bucket",
+            "item_b": "Wooden spikes",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Bee keeper",
+            "hp": "6",
+            "pips": "4",
+            "item_a": "Jar of honey",
+            "item_b": "Net",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Librarian",
+            "hp": "6",
+            "pips": "5",
+            "item_a": "Scrap of obscure book",
+            "item_b": "Quill & ink",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          },
+          {
+            "name": "Pauper noblemouse",
+            "hp": "6",
+            "pips": "6",
+            "item_a": "Felt hat",
+            "item_b": "Perfume",
+            "page": "make-a-mouse",
+            "anchor": "backgrounds"
+          }
+        ]
+      },
+      "spells": {
+        "label": "Spells",
+        "color": "#33691e",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "effect",
+          "recharge"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "name",
+          "meta": [
+            "Spell #{roll}"
+          ],
+          "description": "effect"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 15,
+        "items": [
+          {
+            "name": "Fireball",
+            "roll": "2",
+            "effect": "Shoot a fireball up to 24\". Deal [SUM] + [DICE] damage to all creatures within 6\".",
+            "recharge": "Burn in the heart of a raging fire for three days and nights.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Heal",
+            "roll": "3",
+            "effect": "Heal [SUM] STR damage and remove the Injured Condition from a creature.",
+            "recharge": "Cut self for d6 STR damage, sprinkle the spell with the blood.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Magic Missile",
+            "roll": "4",
+            "effect": "Deal [SUM] + [DICE] damage to a creature within sight.",
+            "recharge": "Drop from a height of at least 30ft. Touch the spell within one Turn.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Fear",
+            "roll": "5",
+            "effect": "Give the Frightened Condition to [DICE] creatures.",
+            "recharge": "Receive the Frightened Condition from a hostile creature while carrying the spell.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Darkness",
+            "roll": "6",
+            "effect": "Create a [SUM] x 2\" diameter sphere of pure darkness for [DICE] Turns.",
+            "recharge": "Leave uncovered in a lightless place for three days.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Restore",
+            "roll": "7",
+            "effect": "Remove Exhausted or Frightened Condition from [DICE] + 1 creatures",
+            "recharge": "Bury in a peaceful field or riverbank for three days.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Be Understood",
+            "roll": "8",
+            "effect": "Make your meaning clear to [DICE] creatures of another species for [DICE] Turns.",
+            "recharge": "Give away freely to a creature of another species.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Ghost Beetle",
+            "roll": "9",
+            "effect": "Create an illusory beetle that can carry 6 inventory slots for [DICE] x 6 Turns.",
+            "recharge": "Bury in a beetle graveyard for three nights.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Light",
+            "roll": "10",
+            "effect": "Force [DICE] creatures to make a WIL save or become stunned. Alternately, create light as bright as a torch for [SUM] turns.",
+            "recharge": "Catch in the first light of a sunrise and the last light of sunset for three days.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Invisible Ring",
+            "roll": "11",
+            "effect": "Creates [DICE] x 6\" ring of force. It is invisible and immovable. Lasts [DICE] Turns.",
+            "recharge": "Build an iron ring the same size as last cast. Pass the spell though it. Dissolves the ring.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Knock",
+            "roll": "12",
+            "effect": "Open a door or container, as if a Save were made with STR score of 10 + [DICE] x 4.",
+            "recharge": "Put in a locked box, inside a locked box, inside a locked box. Leave for three days.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Grease",
+            "roll": "13",
+            "effect": "Cover [DICE] x 6\" area in slippery, flammable grease. Creatures in the area must make a DEX save or fall prone.",
+            "recharge": "Rub all over in animal fat. Leave until it putrefies.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Grow",
+            "roll": "14",
+            "effect": "Grow a creature to [DICE] + 1 times its original size for 1 Turn.",
+            "recharge": "Leave in the highest branches of a tall tree for three days.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Invisibility",
+            "roll": "15",
+            "effect": "Make creature invisible for [DICE] Turns. Any movement reduces duration by 1 Turn.",
+            "recharge": "Go a day without opening your eyes once, while holding the spell.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          },
+          {
+            "name": "Catnip",
+            "roll": "16",
+            "effect": "Turn object into an irresistible lure for cats. Lasts [DICE] Turns.",
+            "recharge": "Give a cat a gift it truly desires.",
+            "page": "magic",
+            "anchor": "list-of-spells"
+          }
+        ]
+      },
+      "creatures": {
+        "label": "Creatures",
+        "color": "#827717",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "wants",
+          "attacks"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "name",
+          "meta": [
+            "stats"
+          ],
+          "description": "wants"
+        },
+        "linkPath": "gm/{page}/#{anchor}",
+        "count": 11,
+        "items": [
+          {
+            "name": "Cat",
+            "statblock": [
+              "Warband scale",
+              "15hp, STR 15, DEX 15, WIL 10, Armour 1",
+              "Attacks: d6 swipe, d8 bite"
+            ],
+            "wants": "Wants to be served. If mice pledge fealty and give bribes, they may be allowed to live",
+            "table": {
+              "name": "Cat lords",
+              "roll": "d6",
+              "entries": [
+                "Balthazar — Loves to eat the finest delicacies",
+                "Melchior — Loves gold, jewels and wealth",
+                "Solomon — Plays cruel games with captives",
+                "Hammurabi — Rules with harsh, unbending logic",
+                "Nefertiti — Loves art, poetry and beautiful things",
+                "Zenobia — Forming an army of conquest, wants to rule"
+              ]
+            },
+            "page": "creatures",
+            "anchor": "cat",
+            "scale": "Warband scale",
+            "stats": "15hp, STR 15, DEX 15, WIL 10, Armour 1",
+            "attacks": "d6 swipe, d8 bite",
+            "critical_damage": "",
+            "special": []
+          },
+          {
+            "name": "Centipede",
+            "statblock": [
+              "8hp, STR 10, DEX 12, WIL 8, Armour 1",
+              "Attacks: d6 venomous bite (damages DEX instead of STR)",
+              "Critical damage: Venom takes effect, d12 damage to STR"
+            ],
+            "wants": "Wants to wander and devour",
+            "table": {
+              "name": "Chilling centipedes",
+              "roll": "d6",
+              "entries": [
+                "Giant — As big as a snake. 12hp, STR 15, Armour 2",
+                "Swimming — Drags prey under water",
+                "Tiger — Yellow and black bands, d8 damage bite",
+                "Glutton — Always hungry, never stops growing",
+                "Racer — A delicacy, if you can catch them",
+                "Feathered — Can glide short distances"
+              ]
+            },
+            "page": "creatures",
+            "anchor": "centipede",
+            "scale": "",
+            "stats": "8hp, STR 10, DEX 12, WIL 8, Armour 1",
+            "attacks": "d6 venomous bite (damages DEX instead of STR)",
+            "critical_damage": "Venom takes effect, d12 damage to STR",
+            "special": []
+          },
+          {
+            "name": "Crow",
+            "statblock": [
+              "12hp, STR 12, DEX 15, WIL 15, Armour 1",
+              "Attacks: d8 peck",
+              "Flies 3x normal speed, knows two songs"
+            ],
+            "wants": "Wants to protect the secret hallowed places from those that would do them harm",
+            "table": {
+              "name": "Crow songs",
+              "roll": "d6",
+              "entries": [
+                "Dawn — Create a blindingly bright light",
+                "Sorrow — All who hear: Make WIL save or take Frightened",
+                "Sight — Vaguely foretell a future event",
+                "Wind — Powerful gust. Make STR save or knocked down.",
+                "Past — See past event concerning those present",
+                "Truth — All who hear: Cannot lie while the song lasts"
+              ]
+            },
+            "page": "creatures",
+            "anchor": "crow",
+            "scale": "",
+            "stats": "12hp, STR 12, DEX 15, WIL 15, Armour 1",
+            "attacks": "d8 peck",
+            "critical_damage": "",
+            "special": [
+              "Flies 3x normal speed, knows two songs"
+            ]
+          },
+          {
+            "name": "Faerie",
+            "statblock": [
+              "6hp, STR 10, DEX 15, WIL 15",
+              "Attacks: d8 silver rapier",
+              "Knows one spell"
+            ],
+            "wants": "Wants to further the Faerie Queen’s strange agenda",
+            "table": {
+              "name": "Faerie agendas",
+              "roll": "d6",
+              "entries": [
+                "Kidnapping baby mice, to raise as their own",
+                "Giving gifts that cause violent jealousy",
+                "Playing music that bewitches mice into their service",
+                "Using a glamour to appear as a mouse in distress",
+                "Rotting the food in winter storehouses",
+                "Tricking a settlement out of their legal standing"
+              ]
+            },
+            "page": "creatures",
+            "anchor": "faerie",
+            "scale": "",
+            "stats": "6hp, STR 10, DEX 15, WIL 15",
+            "attacks": "d8 silver rapier",
+            "critical_damage": "",
+            "special": [
+              "Knows one spell"
+            ]
+          },
+          {
+            "name": "Frog",
+            "statblock": [
+              "6hp, STR 12, DEX 15, WIL 8, Armour 1",
+              "Attacks: d10 spear or d6 tongue",
+              "Critical damage: Leap out of reach",
+              "Always goes first unless surprised, leaps 2x normal speed"
+            ],
+            "wants": "Wants to gallantly complete their quest",
+            "table": {
+              "name": "Frog knights-errant",
+              "roll": "d6",
+              "entries": [
+                "Gwal — Strong, kind of heart and simple of mind",
+                "Phillip — Cursed human, searching for a cure",
+                "Lurf — Unsound sense of honor, rash in anger",
+                "Slup — Set on slaying a great beast, no matter the cost",
+                "Uuu — Desperate to prove their strength at jousting",
+                "Puc — Searching for the legendary Mug of Truth"
+              ]
+            },
+            "page": "creatures",
+            "anchor": "frog",
+            "scale": "",
+            "stats": "6hp, STR 12, DEX 15, WIL 8, Armour 1",
+            "attacks": "d10 spear or d6 tongue",
+            "critical_damage": "Leap out of reach",
+            "special": [
+              "Always goes first unless surprised, leaps 2x normal speed"
+            ]
+          },
+          {
+            "name": "Ghost",
+            "statblock": [
+              "9hp, STR 5, DEX 10, WIL 10",
+              "Attacks: ghostly power, d8 chilling touch (damages WIL)",
+              "Critical damage: Possess the creature",
+              "Only harmed by silver or magic weapons"
+            ],
+            "wants": "Wants freedom from the pain that binds them to the mortal realm",
+            "table": {
+              "name": "Ghostly powers",
+              "roll": "d6",
+              "entries": [
+                "Shimmer — Create d3 illusions of itself",
+                "Poltergeist — Throws a creature/object d6 x 6\"",
+                "Entrap — Pull a creature into the spirit realm for a Round",
+                "Doom — Give Frightened Condition to a creature",
+                "Rot — Destroys all rations carried by a creature",
+                "Incorporeal — Float into wall/floor, reappear elsewhere"
+              ]
+            },
+            "page": "creatures",
+            "anchor": "ghost",
+            "scale": "",
+            "stats": "9hp, STR 5, DEX 10, WIL 10",
+            "attacks": "ghostly power, d8 chilling touch (damages WIL)",
+            "critical_damage": "Possess the creature",
+            "special": [
+              "Only harmed by silver or magic weapons"
+            ]
+          },
+          {
+            "name": "Mouse",
+            "statblock": [
+              "3hp, STR 9, DEX 9, WIL 9",
+              "Attacks: d6 sword or d6 bow"
+            ],
+            "wants": "Wants to feel safe",
+            "table": {
+              "name": "Rival mouse adventurers",
+              "roll": "d6",
+              "entries": [
+                "Thistle — Disgraced knight, still haughty",
+                "Belladonna — Off-kilter wizard, looking for spells",
+                "Hayseed — Trying to steal enough to buy back their farm",
+                "Mandrake — Con artist. Appears unthreatening",
+                "Marigold — Loves fire. Fears its absence",
+                "Leif — Massive mouse exiled from far away land"
+              ]
+            },
+            "page": "creatures",
+            "anchor": "mouse",
+            "scale": "",
+            "stats": "3hp, STR 9, DEX 9, WIL 9",
+            "attacks": "d6 sword or d6 bow",
+            "critical_damage": "",
+            "special": []
+          },
+          {
+            "name": "Owl",
+            "statblock": [
+              "15hp, STR 15, DEX 15, WIL 15, Armour 1",
+              "Attacks: d10 bite",
+              "Flies 3x normal speed. Knows two spells"
+            ],
+            "wants": "Wants to collect rare knowledge and spells",
+            "table": {
+              "name": "Owl sorcerers",
+              "roll": "d6",
+              "entries": [
+                "Bezalel — Builds mechanical servants",
+                "Morgana — In league with a faerie kingdom",
+                "Prospero — Creates chimeric servants",
+                "Sparrowhawk — Can shape-shift into any other bird",
+                "Crowley — Binds ghosts into spells",
+                "Lechuza — Human witch trapped in owl form"
+              ]
+            },
+            "page": "creatures",
+            "anchor": "owl",
+            "scale": "",
+            "stats": "15hp, STR 15, DEX 15, WIL 15, Armour 1",
+            "attacks": "d10 bite",
+            "critical_damage": "",
+            "special": [
+              "Flies 3x normal speed. Knows two spells"
+            ]
+          },
+          {
+            "name": "Rat",
+            "statblock": [
+              "3hp, STR 12, DEX 8, WIL 8",
+              "Attacks: d6 cleaver"
+            ],
+            "wants": "Wants easy wealth, to take from the weak",
+            "table": {
+              "name": "Rat gangs",
+              "roll": "d6",
+              "entries": [
+                "Dedratz — Construct elaborate scavenged traps",
+                "Water Rats — Expert riverboat navigators",
+                "Lab Rats — Bizarre looks, innate magical abilities",
+                "Trashknights — 1 armour tin breastplates and helms",
+                "Gentlerats — Top hats and rumpled suits",
+                "The Kings — Tails locked together in gordian knot"
+              ]
+            },
+            "page": "creatures",
+            "anchor": "rat",
+            "scale": "",
+            "stats": "3hp, STR 12, DEX 8, WIL 8",
+            "attacks": "d6 cleaver",
+            "critical_damage": "",
+            "special": []
+          },
+          {
+            "name": "Snake",
+            "statblock": [
+              "12hp, STR 12, DEX 10, WIL 10, Armour 2",
+              "Attacks: d8 bite",
+              "Critical damage: Swallow whole, d4 STR damage per Round until rescued or escape"
+            ],
+            "wants": "Wants to sleep undisturbed",
+            "table": {
+              "name": "Strange snakes",
+              "roll": "d6",
+              "entries": [
+                "Wood — Carved stick of wood, ensorcelled into life",
+                "Shadow — Slithers always just out of sight",
+                "Bone — Snake skeleton, raised from the dead",
+                "Eel — Lives underwater. Raises stolen snake eggs",
+                "Scroll — Born with a spell etched into its scales",
+                "Drake — Has wings, breathes small gouts of fame"
+              ]
+            },
+            "page": "creatures",
+            "anchor": "snake",
+            "scale": "",
+            "stats": "12hp, STR 12, DEX 10, WIL 10, Armour 2",
+            "attacks": "d8 bite",
+            "critical_damage": "Swallow whole, d4 STR damage per Round until rescued or escape",
+            "special": []
+          },
+          {
+            "name": "Spider",
+            "statblock": [
+              "6hp, STR 8, DEX 15, WIL 10, Armour 1",
+              "Attacks: d6 poison bite (damages DEX instead of STR)",
+              "Critical damage: Carry away in web"
+            ],
+            "wants": "Wants to feed its babies",
+            "table": {
+              "name": "Spider species",
+              "roll": "d6",
+              "entries": [
+                "Widow — Bright red markings, d10 damage bite",
+                "Wolf — Furry, hunts in packs of d6 spiders",
+                "Longlegs — Mostly peaceful, can walk on water",
+                "Architect — Weave confusing tunnels of webs",
+                "Blink — As an action, can teleport d6 x 10\"",
+                "Ghost — Can only be harmed by silver or magic weapons"
+              ]
+            },
+            "page": "creatures",
+            "anchor": "spider",
+            "scale": "",
+            "stats": "6hp, STR 8, DEX 15, WIL 10, Armour 1",
+            "attacks": "d6 poison bite (damages DEX instead of STR)",
+            "critical_damage": "Carry away in web",
+            "special": []
+          }
+        ]
+      },
+      "gear": {
+        "label": "Gear",
+        "color": "#9e9d24",
+        "displayField": "name",
+        "searchFields": [
+          "name",
+          "category"
+        ],
+        "tag": null,
+        "cardFields": {
+          "title": "name",
+          "meta": [
+            "category",
+            "price"
+          ],
+          "description": "category"
+        },
+        "linkPath": "rules/{page}/#{anchor}",
+        "count": 98,
+        "items": [
+          {
+            "name": "Bedroll",
+            "category": "Tools, mouse made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Bellows",
+            "category": "Tools, mouse made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Book, blank",
+            "category": "Tools, mouse made",
+            "price": "300p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Book, reading",
+            "category": "Tools, mouse made",
+            "price": "600p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Bottle",
+            "category": "Tools, mouse made",
+            "price": "1p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Bucket",
+            "category": "Tools, mouse made",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Caltrops, bag",
+            "category": "Tools, mouse made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Chalk",
+            "category": "Tools, mouse made",
+            "price": "1p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Chisel",
+            "category": "Tools, mouse made",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Cookpots",
+            "category": "Tools, mouse made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Crowbar",
+            "category": "Tools, mouse made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Drill",
+            "category": "Tools, mouse made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Glue",
+            "category": "Tools, mouse made",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Grease",
+            "category": "Tools, mouse made",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Hammer",
+            "category": "Tools, mouse made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Horn",
+            "category": "Tools, mouse made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Hourglass",
+            "category": "Tools, mouse made",
+            "price": "300p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Lockpicks",
+            "category": "Tools, mouse made",
+            "price": "100p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Metal file",
+            "category": "Tools, mouse made",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Mirror",
+            "category": "Tools, mouse made",
+            "price": "200p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Musical instrument",
+            "category": "Tools, mouse made",
+            "price": "200p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Net",
+            "category": "Tools, mouse made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Padlock and key, small",
+            "category": "Tools, mouse made",
+            "price": "20p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Perfume",
+            "category": "Tools, mouse made",
+            "price": "50p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Pick",
+            "category": "Tools, mouse made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Set of loaded dice",
+            "category": "Tools, mouse made",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Shovel",
+            "category": "Tools, mouse made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Tent",
+            "category": "Tools, mouse made",
+            "price": "80p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Waterskin",
+            "category": "Tools, mouse made",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Whistle",
+            "category": "Tools, mouse made",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Wooden pole, 6\"",
+            "category": "Tools, mouse made",
+            "price": "1p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Wooden spikes",
+            "category": "Tools, mouse made",
+            "price": "1p",
+            "page": "gear-and-prices",
+            "anchor": "tools-mouse-made"
+          },
+          {
+            "name": "Fishing hook",
+            "category": "Tools, human made",
+            "price": "20p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Incense stick",
+            "category": "Tools, human made",
+            "price": "20p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Lens",
+            "category": "Tools, human made",
+            "price": "200p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Necklace chain",
+            "category": "Tools, human made",
+            "price": "40p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Needle",
+            "category": "Tools, human made",
+            "price": "20p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Matches, packet",
+            "category": "Tools, human made",
+            "price": "80p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Padlock and key, large",
+            "category": "Tools, human made",
+            "price": "100p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Twine, roll",
+            "category": "Tools, human made",
+            "price": "40p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Soap, small block",
+            "category": "Tools, human made",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Thread, spool",
+            "category": "Tools, human made",
+            "price": "20p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Mouse trap",
+            "category": "Tools, human made",
+            "price": "100p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Poison",
+            "category": "Tools, human made",
+            "price": "100p",
+            "page": "gear-and-prices",
+            "anchor": "tools-human-made"
+          },
+          {
+            "name": "Improvised (twig, rock, etc.)",
+            "category": "Weapons and armour",
+            "price": "1p",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Light (dagger, needle, etc.)",
+            "category": "Weapons and armour",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Medium (sword, axe, etc.)",
+            "category": "Weapons and armour",
+            "price": "20p",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Heavy (spear, hooklance, etc.)",
+            "category": "Weapons and armour",
+            "price": "40p",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Light ranged (sling, hand crossbow, etc.)",
+            "category": "Weapons and armour",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Heavy ranged (bow, crossbow, etc.)",
+            "category": "Weapons and armour",
+            "price": "40p",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Arrows, quiver",
+            "category": "Weapons and armour",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Stones, pouch",
+            "category": "Weapons and armour",
+            "price": "1p",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Light armour",
+            "category": "Weapons and armour",
+            "price": "150p",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Heavy armour",
+            "category": "Weapons and armour",
+            "price": "500p",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Silvered weapons (always mark usage after fight)",
+            "category": "Weapons and armour",
+            "price": "x10p",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Repairs, per dot",
+            "category": "Weapons and armour",
+            "price": "10%",
+            "page": "gear-and-prices",
+            "anchor": "weapons-and-armour"
+          },
+          {
+            "name": "Torches",
+            "category": "Light sources",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "light-sources"
+          },
+          {
+            "name": "Lantern",
+            "category": "Light sources",
+            "price": "50p",
+            "page": "gear-and-prices",
+            "anchor": "light-sources"
+          },
+          {
+            "name": "Oil, for lantern",
+            "category": "Light sources",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "light-sources"
+          },
+          {
+            "name": "Electric lantern (has six usage dots)",
+            "category": "Light sources",
+            "price": "200p",
+            "page": "gear-and-prices",
+            "anchor": "light-sources"
+          },
+          {
+            "name": "Batteries, for electric lantern",
+            "category": "Light sources",
+            "price": "50p",
+            "page": "gear-and-prices",
+            "anchor": "light-sources"
+          },
+          {
+            "name": "Poor",
+            "category": "Clothing",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "clothing"
+          },
+          {
+            "name": "Standard",
+            "category": "Clothing",
+            "price": "50p",
+            "page": "gear-and-prices",
+            "anchor": "clothing"
+          },
+          {
+            "name": "Noble",
+            "category": "Clothing",
+            "price": "1000p",
+            "page": "gear-and-prices",
+            "anchor": "clothing"
+          },
+          {
+            "name": "Winter cloak",
+            "category": "Clothing",
+            "price": "150p",
+            "page": "gear-and-prices",
+            "anchor": "clothing"
+          },
+          {
+            "name": "Waterproof cloak",
+            "category": "Clothing",
+            "price": "100p",
+            "page": "gear-and-prices",
+            "anchor": "clothing"
+          },
+          {
+            "name": "Bunkhouse bed (per night)",
+            "category": "Lodging and food",
+            "price": "1p",
+            "page": "gear-and-prices",
+            "anchor": "lodging-and-food"
+          },
+          {
+            "name": "Private room (per night)",
+            "category": "Lodging and food",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "lodging-and-food"
+          },
+          {
+            "name": "Hot bath",
+            "category": "Lodging and food",
+            "price": "2p",
+            "page": "gear-and-prices",
+            "anchor": "lodging-and-food"
+          },
+          {
+            "name": "Travel rations",
+            "category": "Lodging and food",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "lodging-and-food"
+          },
+          {
+            "name": "Meal",
+            "category": "Lodging and food",
+            "price": "2p",
+            "page": "gear-and-prices",
+            "anchor": "lodging-and-food"
+          },
+          {
+            "name": "Grand meal",
+            "category": "Lodging and food",
+            "price": "50p",
+            "page": "gear-and-prices",
+            "anchor": "lodging-and-food"
+          },
+          {
+            "name": "Night out on the town",
+            "category": "Lodging and food",
+            "price": "100p",
+            "page": "gear-and-prices",
+            "anchor": "lodging-and-food"
+          },
+          {
+            "name": "Rabbit wagon",
+            "category": "Transport hire",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "transport-hire"
+          },
+          {
+            "name": "River raft",
+            "category": "Transport hire",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "transport-hire"
+          },
+          {
+            "name": "Pigeon flight",
+            "category": "Transport hire",
+            "price": "200p",
+            "page": "gear-and-prices",
+            "anchor": "transport-hire"
+          },
+          {
+            "name": "Torchbearer",
+            "category": "Hired help",
+            "price": "1p",
+            "page": "gear-and-prices",
+            "anchor": "hired-help"
+          },
+          {
+            "name": "Labourer",
+            "category": "Hired help",
+            "price": "2p",
+            "page": "gear-and-prices",
+            "anchor": "hired-help"
+          },
+          {
+            "name": "Tunnel digger",
+            "category": "Hired help",
+            "price": "5p",
+            "page": "gear-and-prices",
+            "anchor": "hired-help"
+          },
+          {
+            "name": "Armourer/blacksmith",
+            "category": "Hired help",
+            "price": "8p",
+            "page": "gear-and-prices",
+            "anchor": "hired-help"
+          },
+          {
+            "name": "Local guide",
+            "category": "Hired help",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "hired-help"
+          },
+          {
+            "name": "Mouse-at-arms",
+            "category": "Hired help",
+            "price": "10p",
+            "page": "gear-and-prices",
+            "anchor": "hired-help"
+          },
+          {
+            "name": "Scholar",
+            "category": "Hired help",
+            "price": "20p",
+            "page": "gear-and-prices",
+            "anchor": "hired-help"
+          },
+          {
+            "name": "Knight",
+            "category": "Hired help",
+            "price": "25p",
+            "page": "gear-and-prices",
+            "anchor": "hired-help"
+          },
+          {
+            "name": "Interpreter",
+            "category": "Hired help",
+            "price": "30p",
+            "page": "gear-and-prices",
+            "anchor": "hired-help"
+          },
+          {
+            "name": "Torchbearer",
+            "category": "Recruiting hirelings",
+            "number": "d6",
+            "wagesday": "1p",
+            "page": "recruiting-help",
+            "anchor": "recruiting-hirelings"
+          },
+          {
+            "name": "Labourer",
+            "category": "Recruiting hirelings",
+            "number": "d6",
+            "wagesday": "2p",
+            "page": "recruiting-help",
+            "anchor": "recruiting-hirelings"
+          },
+          {
+            "name": "Tunnel digger",
+            "category": "Recruiting hirelings",
+            "number": "d4",
+            "wagesday": "5p",
+            "page": "recruiting-help",
+            "anchor": "recruiting-hirelings"
+          },
+          {
+            "name": "Armourer/blacksmith",
+            "category": "Recruiting hirelings",
+            "number": "d2",
+            "wagesday": "8p",
+            "page": "recruiting-help",
+            "anchor": "recruiting-hirelings"
+          },
+          {
+            "name": "Local guide",
+            "category": "Recruiting hirelings",
+            "number": "d4",
+            "wagesday": "10p",
+            "page": "recruiting-help",
+            "anchor": "recruiting-hirelings"
+          },
+          {
+            "name": "Mouse-at-arms",
+            "category": "Recruiting hirelings",
+            "number": "d6",
+            "wagesday": "10p",
+            "page": "recruiting-help",
+            "anchor": "recruiting-hirelings"
+          },
+          {
+            "name": "Scholar",
+            "category": "Recruiting hirelings",
+            "number": "d2",
+            "wagesday": "20p",
+            "page": "recruiting-help",
+            "anchor": "recruiting-hirelings"
+          },
+          {
+            "name": "Knight",
+            "category": "Recruiting hirelings",
+            "number": "d3",
+            "wagesday": "25p",
+            "page": "recruiting-help",
+            "anchor": "recruiting-hirelings"
+          },
+          {
+            "name": "Interpreter",
+            "category": "Recruiting hirelings",
+            "number": "d2",
+            "wagesday": "30p",
+            "page": "recruiting-help",
+            "anchor": "recruiting-hirelings"
+          },
+          {
+            "name": "Tunnel, per 6\"",
+            "category": "Constructions",
+            "cost": "10p",
+            "page": "recruiting-help",
+            "anchor": "constructions"
+          },
+          {
+            "name": "Poor room, per 6\" cube",
+            "category": "Constructions",
+            "cost": "100p",
+            "page": "recruiting-help",
+            "anchor": "constructions"
+          },
+          {
+            "name": "Standard room, per 6\" cube",
+            "category": "Constructions",
+            "cost": "500p",
+            "page": "recruiting-help",
+            "anchor": "constructions"
+          },
+          {
+            "name": "Grand room, per 6\" cube",
+            "category": "Constructions",
+            "cost": "2000p",
+            "page": "recruiting-help",
+            "anchor": "constructions"
+          }
+        ]
+      }
+    }
+  },
   "pathfinder-1e": {
     "label": "Pathfinder 1e (PFSRD)",
     "categories": {

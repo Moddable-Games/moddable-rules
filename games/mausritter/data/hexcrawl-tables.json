@@ -1,0 +1,1070 @@
+{
+  "name": "Mausritter: Hexcrawl Tables",
+  "game": "mausritter",
+  "licence": "CC BY 4.0",
+  "attribution": "This work is based on Mausritter (https://mausritter.com), a product of Losing Games and Isaac Williams, and is licensed for use under the Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
+  "source": "Mausritter SRD 2.3.1, Hexcrawl toolbox",
+  "tables": [
+    {
+      "id": "first-session",
+      "name": "First session",
+      "roll": "d6",
+      "page": "hexcrawl-toolbox",
+      "anchor": "first-session",
+      "columns": [
+        "starting_adventure_site_hook"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Searching for a lost family member"
+        },
+        {
+          "roll": "2",
+          "result": "Investigating on orders of a noblemouse"
+        },
+        {
+          "roll": "3",
+          "result": "Mouse wizard requires a certain spell component"
+        },
+        {
+          "roll": "4",
+          "result": "Site is lair of a creature harassing a settlement"
+        },
+        {
+          "roll": "5",
+          "result": "Following an inherited treasure map"
+        },
+        {
+          "roll": "6",
+          "result": "Seeking shelter from a terrible storm"
+        }
+      ]
+    },
+    {
+      "id": "hex-type",
+      "name": "Hex type",
+      "roll": "d6",
+      "page": "hexcrawl-toolbox",
+      "anchor": "hex-type",
+      "columns": [
+        "type"
+      ],
+      "entries": [
+        {
+          "roll": "1-2",
+          "result": "Countryside"
+        },
+        {
+          "roll": "3-4",
+          "result": "Forest"
+        },
+        {
+          "roll": "5",
+          "result": "River"
+        },
+        {
+          "roll": "6",
+          "result": "Human town"
+        }
+      ]
+    },
+    {
+      "id": "landmarks",
+      "name": "Landmarks",
+      "roll": "d20",
+      "page": "hexcrawl-toolbox",
+      "anchor": "landmarks",
+      "columns": [
+        "countryside",
+        "forest",
+        "river",
+        "human_town"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "countryside": "Anthill",
+          "forest": "Abandoned shack",
+          "river": "Canal lock",
+          "human_town": "Abandoned car"
+        },
+        {
+          "roll": "2",
+          "countryside": "Beech, lightning split",
+          "forest": "Bright clearing",
+          "river": "Converging tributaries",
+          "human_town": "Apartment balcony"
+        },
+        {
+          "roll": "3",
+          "countryside": "Bone-white tree",
+          "forest": "Cascading waterfalls",
+          "river": "Draping willow",
+          "human_town": "Blackberry hedge"
+        },
+        {
+          "roll": "4",
+          "countryside": "Cow skeleton",
+          "forest": "Cliff face",
+          "river": "Eroded riverbank",
+          "human_town": "Busy road"
+        },
+        {
+          "roll": "5",
+          "countryside": "Field of flowers",
+          "forest": "Cold, fresh spring",
+          "river": "Fallen tree crossing",
+          "human_town": "Drainpipe outlet"
+        },
+        {
+          "roll": "6",
+          "countryside": "Field of wheat",
+          "forest": "Dense underbrush",
+          "river": "High waterfall",
+          "human_town": "Dumped furniture"
+        },
+        {
+          "roll": "7",
+          "countryside": "Hedge row",
+          "forest": "Face in ancient oak",
+          "river": "Huge boulder",
+          "human_town": "Greenhouse"
+        },
+        {
+          "roll": "8",
+          "countryside": "Hollow tree stump",
+          "forest": "Fox hole",
+          "river": "Huge concrete dam",
+          "human_town": "Mouse ruins"
+        },
+        {
+          "roll": "9",
+          "countryside": "Huge flat rock",
+          "forest": "Grove of ferns",
+          "river": "Isolated island",
+          "human_town": "Newly built house"
+        },
+        {
+          "roll": "10",
+          "countryside": "Lily-lined pond",
+          "forest": "Hollow tree stump",
+          "river": "Muddy flats",
+          "human_town": "Overgrown garden bed"
+        },
+        {
+          "roll": "11",
+          "countryside": "Massive fallen tree",
+          "forest": "Huge pine tree",
+          "river": "Rocky rapids",
+          "human_town": "Pigeon nest"
+        },
+        {
+          "roll": "12",
+          "countryside": "Old craggy oak",
+          "forest": "Human walking track",
+          "river": "Row of dead trees",
+          "human_town": "Pile of trash"
+        },
+        {
+          "roll": "13",
+          "countryside": "Old farmhouse",
+          "forest": "Human-made clearing",
+          "river": "Silty dam",
+          "human_town": "Rocky riverbed"
+        },
+        {
+          "roll": "14",
+          "countryside": "Quiet dirt road",
+          "forest": "Meandering brook",
+          "river": "Stepping-stones",
+          "human_town": "Shopping trolley"
+        },
+        {
+          "roll": "15",
+          "countryside": "Rabbit warren",
+          "forest": "Overgrown ruins",
+          "river": "Stone bridge",
+          "human_town": "Stagnant pond"
+        },
+        {
+          "roll": "16",
+          "countryside": "Sparrow nest",
+          "forest": "Ring of stones",
+          "river": "Stony shallows",
+          "human_town": "Steel bridge"
+        },
+        {
+          "roll": "17",
+          "countryside": "Stand of pine trees",
+          "forest": "Rocky outcropping",
+          "river": "Submerged trash",
+          "human_town": "Trash-filled skip"
+        },
+        {
+          "roll": "18",
+          "countryside": "Steep hill",
+          "forest": "Sunken hollow",
+          "river": "Sunken barge",
+          "human_town": "Tree-lined footpath"
+        },
+        {
+          "roll": "19",
+          "countryside": "Stone wall",
+          "forest": "Tangle of roots",
+          "river": "Twisted roots",
+          "human_town": "Underground car park"
+        },
+        {
+          "roll": "20",
+          "countryside": "Tangle of fig roots",
+          "forest": "Termite-riddled tree",
+          "river": "Wooden bridge",
+          "human_town": "Woodshed"
+        }
+      ]
+    },
+    {
+      "id": "landmark-details",
+      "name": "Landmark details",
+      "roll": "d6+d8",
+      "page": "hexcrawl-toolbox",
+      "anchor": "landmark-details",
+      "columns": [
+        "detail"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "roll_d8": "-",
+          "result": "Mouse settlement..."
+        },
+        {
+          "roll": "2",
+          "roll_d8": "1",
+          "result": "Small mouse farm (What threatens their crops?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "2",
+          "result": "Noblemouse’s castle (What does it defend against?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "3",
+          "result": "Friendly mouse roadhouse (What is in the basement?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "4",
+          "result": "Mouse hunting lodge (What is their quarry?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "5",
+          "result": "Mining outpost (What have they uncovered?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "6",
+          "result": "Mouse hermit’s hut (Why do they shun society?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "7",
+          "result": "Natural caves (What is living here?)"
+        },
+        {
+          "roll": "2",
+          "roll_d8": "8",
+          "result": "Hedge-knight’s tower (What is their quest?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "1",
+          "result": "Songbird’s nest (What sad tales do they sing of?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "2",
+          "result": "Tribe of huge, peaceful beasts (What do they fear?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "3",
+          "result": "Rat bandit hideout (Who do they prey on?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "4",
+          "result": "Crow coven’s spire (What spells do they caw?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "5",
+          "result": "Hive of insects (What do they hunger for?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "6",
+          "result": "Den of a great predator (What treasure do they guard?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "7",
+          "result": "Frog fortress (What lies hidden in the dungeon?)"
+        },
+        {
+          "roll": "3",
+          "roll_d8": "8",
+          "result": "Mouse wizard’s tower (What is spell almost finished?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "1",
+          "result": "Dangerous natural feature (How can it be avoided?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "2",
+          "result": "Lonely shrine (Who maintains it? What do they worship?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "3",
+          "result": "Noblemouse’s manor (Why was it abandoned?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "4",
+          "result": "Abandoned settlement (What clues did they leave?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "5",
+          "result": "Ruined watchtower (What did it guard from?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "6",
+          "result": "Natural feature, peaceful and safe (Who gathers here?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "7",
+          "result": "Natural feature, out of place (How did it form?)"
+        },
+        {
+          "roll": "4",
+          "roll_d8": "8",
+          "result": "Rickety bridge (What does it cross over?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "1",
+          "result": "Ancient bat cult temple (What was summoned?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "2",
+          "result": "Faerie ring (What business do the faeries have here?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "3",
+          "result": "Beetle graveyard (What do the ghosts want?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "4",
+          "result": "Mouse witch’s hut (What does she brew?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "5",
+          "result": "Small, deep pond (What is at the bottom?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "6",
+          "result": "Out-of-season plantlife (Why are they growing here?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "7",
+          "result": "Owl sorcerer’s nest (What are they searching for?)"
+        },
+        {
+          "roll": "5",
+          "roll_d8": "8",
+          "result": "Strange magical anomaly (Why is it spreading?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "1",
+          "result": "Crashed Lilliputian airship (How can it be repaired?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "2",
+          "result": "Humming stone (What happens when touched?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "3",
+          "result": "Completely lifeless (What disaster has occurred?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "4",
+          "result": "Regularly used by humans (What do they do here?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "5",
+          "result": "Damaged by humans (What have they done?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "6",
+          "result": "Ancient ruins of a past civilisation (Who built this?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "7",
+          "result": "Cat lord’s hunting ground (What trophies remain?)"
+        },
+        {
+          "roll": "6",
+          "roll_d8": "8",
+          "result": "Repurposed human construction (How is it used?)"
+        }
+      ]
+    },
+    {
+      "id": "settlement-size",
+      "name": "Settlement size",
+      "roll": "d6",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-size",
+      "columns": [
+        "size"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Farm/manor (1-3 families)"
+        },
+        {
+          "roll": "2",
+          "result": "Crossroads (3-5 families)"
+        },
+        {
+          "roll": "3",
+          "result": "Hamlet (50-150 mice)"
+        },
+        {
+          "roll": "4",
+          "result": "Village (150-300 mice)"
+        },
+        {
+          "roll": "5",
+          "result": "Town (300-1000 mice)"
+        },
+        {
+          "roll": "6",
+          "result": "City (1000+ mice)"
+        }
+      ]
+    },
+    {
+      "id": "governance",
+      "name": "Governance",
+      "roll": "d6+",
+      "page": "hexcrawl-toolbox",
+      "anchor": "governance",
+      "columns": [
+        "size"
+      ],
+      "entries": [
+        {
+          "roll": "2-3",
+          "result": "Guided by village elders"
+        },
+        {
+          "roll": "4-5",
+          "result": "Administered by a knight or lower-caste lord"
+        },
+        {
+          "roll": "6-7",
+          "result": "Organised by a guild committee"
+        },
+        {
+          "roll": "8-9",
+          "result": "Free settlement, governed by council of burghermice"
+        },
+        {
+          "roll": "10-11",
+          "result": "House of an upper caste noblemouse"
+        },
+        {
+          "roll": "12",
+          "result": "Seat of baronial power"
+        }
+      ]
+    },
+    {
+      "id": "settlement-details-inhabitants",
+      "name": "Settlement details: Inhabitants",
+      "roll": "d20",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-details",
+      "columns": [
+        "inhabitants"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Shave elaborate patterns in their fur"
+        },
+        {
+          "roll": "2",
+          "result": "Intoxicated by strange plants"
+        },
+        {
+          "roll": "3",
+          "result": "Wary of doing business with outsiders"
+        },
+        {
+          "roll": "4",
+          "result": "Curious for news from afar"
+        },
+        {
+          "roll": "5",
+          "result": "Believe grooming their fur is bad luck"
+        },
+        {
+          "roll": "6",
+          "result": "Wear finely embroidered clothes"
+        },
+        {
+          "roll": "7",
+          "result": "Brew honey-mead, flavoured with pungent herbs"
+        },
+        {
+          "roll": "8",
+          "result": "Cover their faces with long hoods"
+        },
+        {
+          "roll": "9",
+          "result": "Impoverished by a cat lord’s tithes"
+        },
+        {
+          "roll": "10",
+          "result": "Ceremonially crop their tails"
+        },
+        {
+          "roll": "11",
+          "result": "Brave hunters of large beasts"
+        },
+        {
+          "roll": "12",
+          "result": "All descended from single matriarch"
+        },
+        {
+          "roll": "13",
+          "result": "Bake delicious berry pies"
+        },
+        {
+          "roll": "14",
+          "result": "Lab escapees, naive about the world"
+        },
+        {
+          "roll": "15",
+          "result": "Spend their days lazing by a stream"
+        },
+        {
+          "roll": "16",
+          "result": "Long-standing blood feud with another settlement"
+        },
+        {
+          "roll": "17",
+          "result": "Dig grand tunnels, overseen by the guild"
+        },
+        {
+          "roll": "18",
+          "result": "Wear large, wide-brimmed hats"
+        },
+        {
+          "roll": "19",
+          "result": "Have laws and customs confusing to outsiders"
+        },
+        {
+          "roll": "20",
+          "result": "On friendly terms with a predator"
+        }
+      ]
+    },
+    {
+      "id": "settlement-details-notable-feature",
+      "name": "Settlement details: Notable feature",
+      "roll": "d20",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-details",
+      "columns": [
+        "notable_feature"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Maze of defensive, trap-filled tunnels"
+        },
+        {
+          "roll": "2",
+          "result": "Exceedingly comfortable, well-appointed inn"
+        },
+        {
+          "roll": "3",
+          "result": "Shrine carved of black wood"
+        },
+        {
+          "roll": "4",
+          "result": "Meditative mushroom garden"
+        },
+        {
+          "roll": "5",
+          "result": "Cow skull, repurposed as a guildhouse"
+        },
+        {
+          "roll": "6",
+          "result": "Mess of closely packed shanties"
+        },
+        {
+          "roll": "7",
+          "result": "Neat rows of hanging wooden houses"
+        },
+        {
+          "roll": "8",
+          "result": "Ornate gate, guarded by statues"
+        },
+        {
+          "roll": "9",
+          "result": "Secret bat cult temple"
+        },
+        {
+          "roll": "10",
+          "result": "Beetle racing rink"
+        },
+        {
+          "roll": "11",
+          "result": "Storehouse, stocked with preserves"
+        },
+        {
+          "roll": "12",
+          "result": "Hidden riverboat dock"
+        },
+        {
+          "roll": "13",
+          "result": "Crumbling marble palace, built by ancient mice"
+        },
+        {
+          "roll": "14",
+          "result": "Scavenged human machine, working"
+        },
+        {
+          "roll": "15",
+          "result": "Wooden bridge connects the settlement"
+        },
+        {
+          "roll": "16",
+          "result": "Unnervingly tall, twisting tower"
+        },
+        {
+          "roll": "17",
+          "result": "Beautiful flower garden"
+        },
+        {
+          "roll": "18",
+          "result": "Pigeon rider’s roost"
+        },
+        {
+          "roll": "19",
+          "result": "Overgrown statue of an ancient hero"
+        },
+        {
+          "roll": "20",
+          "result": "Spiral stairwell, leading deep underground"
+        }
+      ]
+    },
+    {
+      "id": "settlement-details-industry",
+      "name": "Settlement details: Industry",
+      "roll": "d20",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-details",
+      "columns": [
+        "industry"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Farmers, tending to towering crops"
+        },
+        {
+          "roll": "2",
+          "result": "Woodcutters, with saws and harnesses"
+        },
+        {
+          "roll": "3",
+          "result": "Rough and scarred fishermice, with nets and rafts"
+        },
+        {
+          "roll": "4",
+          "result": "Dark and musty mushroom farm"
+        },
+        {
+          "roll": "5",
+          "result": "Grains drying on every flat surface"
+        },
+        {
+          "roll": "6",
+          "result": "Pungent cheese, cured for years"
+        },
+        {
+          "roll": "7",
+          "result": "Gardens of rare herbs. Drying racks are guarded"
+        },
+        {
+          "roll": "8",
+          "result": "Hive of bees and their veiled keepers"
+        },
+        {
+          "roll": "9",
+          "result": "Merchants and traders, often in need of guards"
+        },
+        {
+          "roll": "10",
+          "result": "Stonemasons, working a nearby quarry"
+        },
+        {
+          "roll": "11",
+          "result": "Flour mill, driven by a large water-wheel"
+        },
+        {
+          "roll": "12",
+          "result": "Deep mine for iron, silver or tin"
+        },
+        {
+          "roll": "13",
+          "result": "Keep silkworms and weave fine cloth"
+        },
+        {
+          "roll": "14",
+          "result": "Expert explorers of caves and tunnels"
+        },
+        {
+          "roll": "15",
+          "result": "Kiln-fired pottery, glazed in cheerful colours"
+        },
+        {
+          "roll": "16",
+          "result": "Wool mill, draped in bright cloth"
+        },
+        {
+          "roll": "17",
+          "result": "Excellent school, rowdy pupils"
+        },
+        {
+          "roll": "18",
+          "result": "Bustling, well-stocked market"
+        },
+        {
+          "roll": "19",
+          "result": "Smelly scavenged trash pile, carefully picked over"
+        },
+        {
+          "roll": "20",
+          "result": "Beautiful furniture of carved and polished wood"
+        }
+      ]
+    },
+    {
+      "id": "settlement-details-event",
+      "name": "Settlement details: Event",
+      "roll": "d20",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-details",
+      "columns": [
+        "event"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "result": "Disaster, everyone packing to leave"
+        },
+        {
+          "roll": "2",
+          "result": "Wedding, streets decked in flowers"
+        },
+        {
+          "roll": "3",
+          "result": "Preparing for grand seasonal feast"
+        },
+        {
+          "roll": "4",
+          "result": "An illness has struck"
+        },
+        {
+          "roll": "5",
+          "result": "Storehouse has been plundered by insects"
+        },
+        {
+          "roll": "6",
+          "result": "Market day, farmers flock to the settlement"
+        },
+        {
+          "roll": "7",
+          "result": "Mice are at each other’s throats"
+        },
+        {
+          "roll": "8",
+          "result": "Warband forming to defeat a beast"
+        },
+        {
+          "roll": "9",
+          "result": "Several children have gone missing"
+        },
+        {
+          "roll": "10",
+          "result": "Noblemouse makes a frivolous demand"
+        },
+        {
+          "roll": "11",
+          "result": "Traveling theatre troupe arrives"
+        },
+        {
+          "roll": "12",
+          "result": "Funeral, streets thick with smoke"
+        },
+        {
+          "roll": "13",
+          "result": "Conman whips up an irrational scheme"
+        },
+        {
+          "roll": "14",
+          "result": "Pet beetle gone mad, attacking mice"
+        },
+        {
+          "roll": "15",
+          "result": "Faerie emissary with an impossible request"
+        },
+        {
+          "roll": "16",
+          "result": "Strangely quick-growing plant nearby"
+        },
+        {
+          "roll": "17",
+          "result": "Valuable heirloom has a been stolen"
+        },
+        {
+          "roll": "18",
+          "result": "Cat lord demands a heavy tithe"
+        },
+        {
+          "roll": "19",
+          "result": "Coming of age ceremony for the young mice"
+        },
+        {
+          "roll": "20",
+          "result": "Wizard tower arrives on tortoise-back"
+        }
+      ]
+    },
+    {
+      "id": "settlement-name-seeds",
+      "name": "Settlement name seeds",
+      "roll": "d12",
+      "page": "hexcrawl-toolbox",
+      "anchor": "settlement-name-seeds",
+      "columns": [
+        "start_a",
+        "start_b",
+        "end_a",
+        "end_b"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "start_a": "Oaks",
+          "start_b": "Swamp",
+          "end_a": "thorpe",
+          "end_b": "stand"
+        },
+        {
+          "roll": "2",
+          "start_a": "Berry",
+          "start_b": "Owl",
+          "end_a": "ville",
+          "end_b": "hill"
+        },
+        {
+          "roll": "3",
+          "start_a": "Willow",
+          "start_b": "Fox",
+          "end_a": "mill",
+          "end_b": "tower"
+        },
+        {
+          "roll": "4",
+          "start_a": "Stump",
+          "start_b": "Acorn",
+          "end_a": "dale",
+          "end_b": "farm"
+        },
+        {
+          "roll": "5",
+          "start_a": "Pine",
+          "start_b": "Copper",
+          "end_a": "grove",
+          "end_b": "bridge"
+        },
+        {
+          "roll": "6",
+          "start_a": "Moon",
+          "start_b": "Robber",
+          "end_a": "town",
+          "end_b": "gate"
+        },
+        {
+          "roll": "7",
+          "start_a": "Green",
+          "start_b": "Colby",
+          "end_a": "vale",
+          "end_b": "creek"
+        },
+        {
+          "roll": "8",
+          "start_a": "Black",
+          "start_b": "Drain",
+          "end_a": "seed",
+          "end_b": "pond"
+        },
+        {
+          "roll": "9",
+          "start_a": "Stone",
+          "start_b": "Rose",
+          "end_a": "ashe",
+          "end_b": "nest"
+        },
+        {
+          "roll": "10",
+          "start_a": "Hill",
+          "start_b": "Copper",
+          "end_a": "bush",
+          "end_b": "ford"
+        },
+        {
+          "roll": "11",
+          "start_a": "Fig",
+          "start_b": "Friend",
+          "end_a": "stitch",
+          "end_b": "grave"
+        },
+        {
+          "roll": "12",
+          "start_a": "Apple",
+          "start_b": "Trunk",
+          "end_a": "shine",
+          "end_b": "burn"
+        }
+      ]
+    },
+    {
+      "id": "taverns-and-inns",
+      "name": "Taverns and inns",
+      "roll": "d12",
+      "page": "hexcrawl-toolbox",
+      "anchor": "taverns-and-inns",
+      "columns": [
+        "name_a",
+        "name_b",
+        "specialty_meal"
+      ],
+      "entries": [
+        {
+          "roll": "1",
+          "name_a": "White",
+          "name_b": "Beetle",
+          "specialty_meal": "Spiced baked carrot"
+        },
+        {
+          "roll": "2",
+          "name_a": "Green",
+          "name_b": "Fox",
+          "specialty_meal": "Boiled worm broth"
+        },
+        {
+          "roll": "3",
+          "name_a": "Black",
+          "name_b": "Wedge",
+          "specialty_meal": "Blackberry pie"
+        },
+        {
+          "roll": "4",
+          "name_a": "Red",
+          "name_b": "Kernel",
+          "specialty_meal": "Pungent aged cheese"
+        },
+        {
+          "roll": "5",
+          "name_a": "Silver",
+          "name_b": "Rat",
+          "specialty_meal": "Barley porridge"
+        },
+        {
+          "roll": "6",
+          "name_a": "Crooked",
+          "name_b": "Cheese",
+          "specialty_meal": "Thick river-fish steak"
+        },
+        {
+          "roll": "7",
+          "name_a": "Friendly",
+          "name_b": "Eagle",
+          "specialty_meal": "Baked apple"
+        },
+        {
+          "roll": "8",
+          "name_a": "Hidden",
+          "name_b": "Worm",
+          "specialty_meal": "Fried, crumbed insect legs"
+        },
+        {
+          "roll": "9",
+          "name_a": "Wiley",
+          "name_b": "Bee",
+          "specialty_meal": "Fresh buttered bread"
+        },
+        {
+          "roll": "10",
+          "name_a": "Glass",
+          "name_b": "Lantern",
+          "specialty_meal": "Scavenged candy"
+        },
+        {
+          "roll": "11",
+          "name_a": "Thorny",
+          "name_b": "Rose",
+          "specialty_meal": "Honey-roasted seeds"
+        },
+        {
+          "roll": "12",
+          "name_a": "Broken",
+          "name_b": "Knight",
+          "specialty_meal": "Mushroom stew"
+        }
+      ]
+    }
+  ]
+}
