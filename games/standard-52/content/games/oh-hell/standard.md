@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: Oh Hell
 slug: oh-hell
 board: none
@@ -7,12 +7,51 @@ players: "3–7"
 parent: standard-52
 win: "Highest cumulative score after the last hand"
 special: "Exact-bid trick-taking: every player bids the number of tricks they will take, and only an exact bid earns the bonus. Hand size falls by one card each deal to a single card, then climbs back. The dealer bids last and may not make the bids add up to the tricks available (the hook)."
+approximations:
+  - feature: "Choosing the first dealer"
+    source: "Players draw cards and the highest card deals first."
+    engine: "The last seat deals the first hand; the deal then passes clockwise as the page says."
+  - feature: "Changing a bid"
+    source: "A bid may be changed only until the next player to the left has bid."
+    engine: "A bid is final once made."
+engine:
+  components:
+    deck:
+      type: standard-52
+      count: 1
+      jokers: 0
+  topology:
+    type: tableau
+    layout: radial
+  deal:
+    minPlayers: 3
+    maxPlayers: 7
+    defaultPlayers: 4
+    perPlayer: 10
+    community: 0
+  plugins:
+    standard-52:
+      game: trick-taking
+      rankOrder: [2, 3, 4, 5, 6, 7, 8, 9, 10, J, Q, K, A]
+      handSizes:
+        start: { 3: 10, 4: 10, 5: 10, 6: 8, 7: 7 }
+        then: down-up
+      trump: next-card
+      bidding:
+        min: 0
+        hook: true
+      scoring:
+        type: exact
+        perTrick: 1
+        bonus: 10
 published: true
 ---
 
 ## Oh Hell
 
 Oh Hell is a trick-taking game for 3 to 7 players in which the aim is not to take as many tricks as possible but to take exactly as many as you bid. The hand size changes every deal, so each hand asks a different question: with ten cards you must judge how many will win, and with one card you must judge whether yours will. It is best with 4 to 6 players.
+
+{{svg:oh-hell-board.svg "Oh Hell — table layout"}}
 
 ### Equipment
 

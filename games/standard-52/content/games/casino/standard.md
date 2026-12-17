@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: Casino
 slug: casino
 board: none
@@ -7,6 +7,39 @@ players: "2–4"
 parent: standard-52
 win: "First player or partnership to 21 or more points"
 special: "Fishing game: play a card from hand to capture table cards of the same rank or adding up to its value, to build combinations to capture later, or to trail. Points for most cards, most spades, each ace, Big Casino (10 of diamonds) and Little Casino (2 of spades): 11 in each deal."
+approximations:
+  - feature: "Partnerships"
+    source: "It is played by 2 to 4 players; four may play in two partnerships, partners sitting opposite."
+    engine: "Four players always play as two partnerships, partners opposite; two or three play each for themselves."
+  - feature: "Choosing the first dealer"
+    source: "The page does not say who deals first."
+    engine: "The last seat deals the first hand; the deal then passes to the left."
+engine:
+  components:
+    deck:
+      type: standard-52
+      count: 1
+      jokers: 0
+  topology:
+    type: tableau
+    layout: radial
+  deal:
+    minPlayers: 2
+    maxPlayers: 4
+    defaultPlayers: 2
+    perPlayer: 4
+    community: 4
+  plugins:
+    standard-52:
+      game: building
+      cardsEach: 4
+      field: 4
+      partnerships: [[0, 2], [1, 3]]
+      scoring:
+        mostCards: 3
+        mostSpades: 1
+        cards: { A-spades: 1, A-hearts: 1, A-diamonds: 1, A-clubs: 1, 10-diamonds: 2, 2-spades: 1 }
+      target: 21
 published: true
 disputed:
   - feature: "Sweeps"
@@ -44,6 +77,8 @@ disputed:
 ## Casino
 
 Casino (later also spelled Cassino) is a fishing game: players capture cards from a layout on the table by matching them with cards from their hand. A card can capture other cards of the same rank, or a group of cards that add up to its value, and players can prepare captures in advance by building combinations on the table. It is played by 2 to 4 players; four may play in two partnerships, partners sitting opposite.
+
+{{svg:casino-board.svg "Casino — table layout"}}
 
 ### Equipment
 

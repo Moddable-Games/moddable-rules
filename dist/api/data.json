@@ -6147,7 +6147,7 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 20,
+        "withDiagram": 23,
         "topologies": []
       },
       "engine": {
@@ -6815,18 +6815,17 @@
     "totalFamilies": 53,
     "totalVariants": 296,
     "totalPlayable": 282,
-    "totalDiagrams": 353,
+    "totalDiagrams": 356,
     "topologies": {
       "hex": 23,
       "graph": 15,
       "track": 14,
       "rpg": 34,
-      "tableau": 40,
+      "tableau": 43,
       "grid": 236,
       "hexagonal-trisection": 2,
       "pit": 8,
-      "triangular": 1,
-      "cards": 3
+      "triangular": 1
     },
     "byType": {
       "standalone": 3,

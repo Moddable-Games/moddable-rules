@@ -44,10 +44,7 @@ related:
   - mahjong
   - standard-dice
 unsupported:
-  _family: "The tableau plugin (moddable-engine#176) plays a game whose frontmatter names its shape under `plugins.standard-52.game`: climbing (Big 2, and President played to a full finishing order), war, trick-taking (Whist, Hearts, Spades, and with an auction Euchre and Bridge), shedding (Crazy Eights) patience (Klondike, FreeCell, Spider), laying (Rummy), knocking (Gin Rummy), partnership melds (Canasta) pegging (Cribbage for two, three and four), and for play chips house (Blackjack) and holdem (Texas Hold'em). A seat holds its hand privately and sees only the backs of the others. The games below need a shape of play that has not been written."
-  oh-hell: "Trick-taking with a bid of exact tricks from every player, a hand size that changes each deal (down to one card and back up), the dealer's hook on the total of bids, and a 10-point bonus for an exact bid. The trick-taking plugin has fixed hands, no per-player bids and no exact-bid scoring."
-  pitch: "Trick-taking with one round of bids for points (two to smudge), trumps set by the pitcher's first lead, trumping allowed when a player can follow suit, and four points per hand (High, Low, Jack and Game by card values) with the bidder set back on failure. None of these is a trick-taking plugin option."
-  casino: "A fishing game: cards from hand capture table cards by rank or by sum, builds are announced and owned until captured, and points are counted from captured cards. No plugin plays a shared layout captured by sums."
+  _family: "The tableau plugin (moddable-engine#176) plays a game whose frontmatter names its shape under `plugins.standard-52.game`: climbing (Big 2, and President played to a full finishing order), war, trick-taking (Whist, Hearts, Spades, Oh Hell with its changing hand sizes and exact bids, and with an auction Euchre, Bridge and Pitch), building (Casino), shedding (Crazy Eights) patience (Klondike, FreeCell, Spider), laying (Rummy), knocking (Gin Rummy), partnership melds (Canasta) pegging (Cribbage for two, three and four), and for play chips house (Blackjack) and holdem (Texas Hold'em). A seat holds its hand privately and sees only the backs of the others. A game listed below needs a shape of play that has not been written."
 ---
 
 <div class="section">

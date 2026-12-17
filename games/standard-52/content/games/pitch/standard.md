@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: Pitch
 slug: pitch
 board: none
@@ -7,6 +7,35 @@ players: "4"
 parent: standard-52
 win: "First partnership to 21 or more points at the end of a hand in which it made its bid"
 special: "All Fours with bidding: six cards each, one round of bids, and the winning bidder's first lead sets trumps. Four points are played for each hand (High, Low, Jack and Game), and a team that fails its bid is set back by the amount bid. Players may trump even when they can follow suit."
+engine:
+  players: [north, east, south, west]
+  components:
+    deck:
+      type: standard-52
+      count: 1
+      jokers: 0
+  topology:
+    type: tableau
+    layout: radial
+  deal:
+    minPlayers: 4
+    maxPlayers: 4
+    defaultPlayers: 4
+    perPlayer: 6
+    community: 0
+  partnerships: [[north, south], [east, west]]
+  plugins:
+    standard-52:
+      game: trick-taking
+      rankOrder: [2, 3, 4, 5, 6, 7, 8, 9, 10, J, Q, K, A]
+      auction: pitch
+      trump: first-lead
+      trumpAnytime: true
+      scoring:
+        type: all-fours
+        smudge: 5
+        gameValues: { 10: 10, A: 4, K: 3, Q: 2, J: 1 }
+      target: 21
 published: true
 disputed:
   - feature: "Minimum bid, and the dealer when everyone passes"
@@ -44,6 +73,8 @@ disputed:
 ## Pitch
 
 Pitch, also known as Setback or High-Low-Jack, is All Fours with bidding added. Four players in two partnerships bid for the right to choose trumps, then play six tricks for four points. It is the partnership form described here; Pitch is also played by two or more players each for themselves (cutthroat).
+
+{{svg:pitch-board.svg "Pitch — table layout"}}
 
 ### Equipment
 

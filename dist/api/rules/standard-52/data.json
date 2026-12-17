@@ -156,7 +156,7 @@
   ],
   "diagrams": {
     "total": 23,
-    "rendered": 20,
+    "rendered": 23,
     "entries": [
       {
         "family": "standard-52",
@@ -213,6 +213,20 @@
         "reason": "component-game",
         "deckType": "standard-52",
         "players": "4"
+      },
+      {
+        "family": "standard-52",
+        "familyTitle": "Standard 52-Card Deck",
+        "variant": "casino",
+        "variantTitle": "Casino",
+        "topology": "tableau",
+        "svg": "games/standard-52/diagrams/svg/casino-board.svg",
+        "rulesUrl": "standard-52/games/casino/index.html",
+        "playable": false,
+        "status": "rendered",
+        "reason": "component-game",
+        "deckType": "standard-52",
+        "players": "2–4"
       },
       {
         "family": "standard-52",
@@ -343,6 +357,34 @@
       {
         "family": "standard-52",
         "familyTitle": "Standard 52-Card Deck",
+        "variant": "oh-hell",
+        "variantTitle": "Oh Hell",
+        "topology": "tableau",
+        "svg": "games/standard-52/diagrams/svg/oh-hell-board.svg",
+        "rulesUrl": "standard-52/games/oh-hell/index.html",
+        "playable": false,
+        "status": "rendered",
+        "reason": "component-game",
+        "deckType": "standard-52",
+        "players": "3–7"
+      },
+      {
+        "family": "standard-52",
+        "familyTitle": "Standard 52-Card Deck",
+        "variant": "pitch",
+        "variantTitle": "Pitch",
+        "topology": "tableau",
+        "svg": "games/standard-52/diagrams/svg/pitch-board.svg",
+        "rulesUrl": "standard-52/games/pitch/index.html",
+        "playable": false,
+        "status": "rendered",
+        "reason": "component-game",
+        "deckType": "standard-52",
+        "players": "4"
+      },
+      {
+        "family": "standard-52",
+        "familyTitle": "Standard 52-Card Deck",
         "variant": "poker",
         "variantTitle": "Texas Hold'em Poker",
         "topology": "tableau",
@@ -437,52 +479,13 @@
         "reason": "component-game",
         "deckType": "standard-52",
         "players": "4"
-      },
-      {
-        "family": "standard-52",
-        "familyTitle": "Standard 52-Card Deck",
-        "variant": "casino",
-        "variantTitle": "Casino",
-        "topology": "cards",
-        "svg": null,
-        "rulesUrl": "standard-52/games/casino/index.html",
-        "status": "missing",
-        "reason": "component-game",
-        "deckType": "standard-52",
-        "players": "2–4"
-      },
-      {
-        "family": "standard-52",
-        "familyTitle": "Standard 52-Card Deck",
-        "variant": "oh-hell",
-        "variantTitle": "Oh Hell",
-        "topology": "cards",
-        "svg": null,
-        "rulesUrl": "standard-52/games/oh-hell/index.html",
-        "status": "missing",
-        "reason": "component-game",
-        "deckType": "standard-52",
-        "players": "3–7"
-      },
-      {
-        "family": "standard-52",
-        "familyTitle": "Standard 52-Card Deck",
-        "variant": "pitch",
-        "variantTitle": "Pitch",
-        "topology": "cards",
-        "svg": null,
-        "rulesUrl": "standard-52/games/pitch/index.html",
-        "status": "missing",
-        "reason": "component-game",
-        "deckType": "standard-52",
-        "players": "4"
       }
     ]
   },
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 20,
+    "withDiagram": 23,
     "topologies": []
   }
 }

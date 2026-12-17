@@ -2,6 +2,8 @@
 
 Casino (later also spelled Cassino) is a fishing game: players capture cards from a layout on the table by matching them with cards from their hand. A card can capture other cards of the same rank, or a group of cards that add up to its value, and players can prepare captures in advance by building combinations on the table. It is played by 2 to 4 players; four may play in two partnerships, partners sitting opposite.
 
+{{svg:casino-board.svg "Casino — table layout"}}
+
 ### Equipment
 
 One standard 52-card deck, no jokers.

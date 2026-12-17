@@ -2,6 +2,8 @@
 
 Oh Hell is a trick-taking game for 3 to 7 players in which the aim is not to take as many tricks as possible but to take exactly as many as you bid. The hand size changes every deal, so each hand asks a different question: with ten cards you must judge how many will win, and with one card you must judge whether yours will. It is best with 4 to 6 players.
 
+{{svg:oh-hell-board.svg "Oh Hell — table layout"}}
+
 ### Equipment
 
 One standard 52-card deck, no jokers. Cards rank A (high), K, Q, J, 10, 9, 8, 7, 6, 5, 4, 3, 2 (low) in every suit.

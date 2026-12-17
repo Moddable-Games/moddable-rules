@@ -2,6 +2,8 @@
 
 Pitch, also known as Setback or High-Low-Jack, is All Fours with bidding added. Four players in two partnerships bid for the right to choose trumps, then play six tricks for four points. It is the partnership form described here; Pitch is also played by two or more players each for themselves (cutthroat).
 
+{{svg:pitch-board.svg "Pitch — table layout"}}
+
 ### Equipment
 
 One standard 52-card deck, no jokers. Cards rank A (high), K, Q, J, 10, 9, 8, 7, 6, 5, 4, 3, 2 (low) in every suit.
