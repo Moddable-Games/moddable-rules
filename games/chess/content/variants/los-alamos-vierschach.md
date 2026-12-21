@@ -7,6 +7,16 @@ players: "4 (2 teams of 2)"
 parent: chess
 win: "Checkmate both opposing Kings"
 special: "4-player chess by Jörg Knappen combining Los Alamos Chess (6×6, no Bishops, no castling) with the Vierschach 4-player format. Non-competing entry to the 84 Squares Contest. Board: a 6×6 grid extended by 2×6 squares on each of the four sides, identical to the Quintessential Chess board (84 squares total). Four Los Alamos armies arranged as in Vierschach with allied teams side by side. Pawns gain initial double-step since the promotion path is longer than in standard Los Alamos; en passant applies. No castling."
+approximations:
+  - feature: "Turn order"
+    source: "4 players take turns in sequence. All Vierschach rules apply."
+    engine: "Vierschach's batting order: South (red), North (yellow), West (blue), East (green), so the two teams alternate."
+  - feature: "The army of a checkmated player"
+    source: "A player whose King is checkmated is eliminated."
+    engine: "The mated player's whole army leaves the board with its King. A mate is settled when that player's turn comes, so a partner may still save them first."
+  - feature: "Promotion"
+    source: "The page asks for a pawn double step because the path to promotion is longer, but does not say where pawns promote. All Vierschach rules apply."
+    engine: "As in Vierschach, a pawn promotes on the far edge of the file it stands on: the end of an arm, or the far side of the central square for the files that run into an arm's side."
 engine:
   topology:
     type: grid
@@ -36,6 +46,36 @@ engine:
     zones:
       voids: [[0,0],[0,1],[0,8],[0,9],[1,0],[1,1],[1,8],[1,9],[8,0],[8,1],[8,8],[8,9],[9,0],[9,1],[9,8],[9,9]]
   notation: algebraic
+  # "All Vierschach rules apply": the batting order South, North, West, East.
+  turnOrder:
+    cycle: [0, 1, 3, 2]
+  plugins:
+    chess:
+      playerCount: 4
+      advancement:
+        0: [-1, 0]
+        1: [1, 0]
+        2: [0, -1]
+        3: [0, 1]
+      # "Adjacent pairs are allied per Vierschach convention": South with
+      # West, North with East, as in Vierschach.
+      teams: [[0, 3], [1, 2]]
+      # "A player whose King is checkmated is eliminated ... both opposing
+      # Kings must be checkmated for a team to win."
+      matedArmy: removed
+      # "Pawns have an initial double-step move"; "En passant is possible",
+      # lasting until the pushing army moves again, as in Vierschach.
+      doubleStep: true
+      enPassantLasts: round
+      # The far edge of each file, as Vierschach places promotion.
+      promotionRegion: farEdge
+      regions:
+        farEdge:
+          cells:
+            - [[2, 0], [2, 1], [2, 8], [2, 9], [0, 2], [0, 3], [0, 4], [0, 5], [0, 6], [0, 7]]
+            - [[7, 0], [7, 1], [7, 8], [7, 9], [9, 2], [9, 3], [9, 4], [9, 5], [9, 6], [9, 7]]
+            - [[0, 2], [1, 2], [8, 2], [9, 2], [2, 0], [3, 0], [4, 0], [5, 0], [6, 0], [7, 0]]
+            - [[0, 7], [1, 7], [8, 7], [9, 7], [2, 9], [3, 9], [4, 9], [5, 9], [6, 9], [7, 9]]
 published: true
 ---
 
