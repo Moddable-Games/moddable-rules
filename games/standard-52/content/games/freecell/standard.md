@@ -28,6 +28,10 @@ engine:
     columns: 8
     cascade: [7, 7, 7, 7, 6, 6, 6, 6]
     foundations: 4
+    stock: false
+    waste: false
+    reserve: 4
+    faceUp: all
   deal:
     minPlayers: 1
     maxPlayers: 1
