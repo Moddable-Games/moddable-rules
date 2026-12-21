@@ -8134,7 +8134,8 @@
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
         "plugins": {
           "chess": {
-            "noCheck": true
+            "noCheck": true,
+            "seesItsMoves": true
           }
         }
       },

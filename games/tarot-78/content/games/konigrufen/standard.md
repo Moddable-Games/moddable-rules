@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: Königrufen
 slug: konigrufen
 board: none
@@ -7,6 +7,31 @@ players: "4"
 parent: tarot-78
 win: "Positive contracts: the declarer's side takes at least 36 of the 70 card points. Negative contracts: the declarer takes exactly the tricks the contract names, or none."
 special: "Austrian Tarock with a 54-card pack. An auction over fourteen contracts; in the commonest, the declarer calls a King and its holder becomes a secret partner. The six-card talon is shown in two halves of three, and the declarer takes one. Bonuses such as Pagat ultimo (winning the last trick with the lowest trump) are scored separately from the game."
+approximations:
+  - feature: "Length of a game"
+    source: "Neither source sets a length for a game."
+    engine: "A game is four deals, one for each dealer; the play page offers 4, 8, 12 or 16."
+  - feature: "Choosing the first dealer"
+    source: "The first dealer is chosen at random."
+    engine: "The last seat deals the first hand; forehand is the seat after the dealer, and play, the deal and the bidding all go round in seat order."
+  - feature: "Knocking"
+    source: "Instead of cutting, the player on the dealer's left may knock, and the hand is dealt out in packets of twelve."
+    engine: "Every hand is dealt in packets of six from a shuffled pack; there is no cut, so there is no knock."
+  - feature: "Who leads in Trischaken"
+    source: "Neither source says who leads to the first trick in Trischaken."
+    engine: "Forehand leads, as in the positive contracts (trischakenLead: forehand)."
+  - feature: "Ties in Trischaken"
+    source: "The two players with the most card points each pay one point to the two with the fewest."
+    engine: "Each of the two pays one to each of the two; players level on points are ranked in seat order from the first seat."
+  - feature: "Giving up a Besserrufer"
+    source: "In a Besserrufer the declarer may instead give up and pay 3."
+    engine: "Giving up is offered when the called King is in the talon, and is settled as a lone game worth 3, paid to each of the three."
+  - feature: "Valat"
+    source: "Bonuses are scored on their own, separately from the game; Valat is worth four times the game, eight times announced."
+    engine: "Valat is scored as a bonus beside the game and the other bonuses, as the page lists it."
+  - feature: "The open contracts"
+    source: "The declarer's cards are face up on the table."
+    engine: "The declarer's hand is shown to every seat from the first lead."
 engine:
   components:
     deck:
@@ -22,6 +47,49 @@ engine:
     defaultPlayers: 4
     perPlayer: 12
     community: 0
+  plugins:
+    tarot-78:
+      game: calling
+      packet: 6
+      talon: 6
+      excuseHigh: true
+      rankOrder:
+        red: [K, Q, C, J, A, 2, 3, 4]
+        black: [K, Q, C, J, 10, 9, 8, 7]
+      cardPoints: { trull: 5, K: 5, Q: 4, C: 3, J: 2, other: 1 }
+      trull: [excuse, trumps_21, trumps_1]
+      target: 36
+      contracts:
+        - { name: Rufer, value: 1, kind: positive, call: true, talon: halves, forehandOnly: true }
+        - { name: Trischaken, value: 1, kind: trischaken, forehandOnly: true }
+        - { name: Sechserdreier, value: 2, lost: 4, kind: positive, talon: all, forehandOnly: true }
+        - { name: Piccolo, value: 2, kind: negative, tricks: 1 }
+        - { name: Zwiccolo, value: 2, kind: negative, tricks: 2 }
+        - { name: Solo, value: 2, kind: positive, call: true, talon: defence, bonusMultiplier: 2 }
+        - { name: Bettel, value: 3, kind: negative, tricks: 0 }
+        - { name: Besserrufer, value: 1, kind: positive, call: true, talon: halves, birdAnnouncement: true, concede: 3 }
+        - { name: Farbendreier, value: 3, kind: positive, talon: halves, colour: true }
+        - { name: Dreier, value: 4, kind: positive, talon: halves }
+        - { name: Piccolo ouvert, value: 5, kind: negative, tricks: 1, open: true }
+        - { name: Bettel ouvert, value: 6, kind: negative, tricks: 0, open: true }
+        - { name: Farbensolo, value: 6, kind: positive, talon: defence, colour: true, bonuses: [Valat] }
+        - { name: Solodreier, value: 8, kind: positive, talon: defence, bonusMultiplier: 2 }
+      bonuses:
+        - { name: Trull, kind: set, cards: [excuse, trumps_21, trumps_1], silent: 1, announced: 2 }
+        - { name: Four Kings, kind: set, cards: [spades_K, hearts_K, diamonds_K, clubs_K], silent: 1, announced: 2 }
+        - { name: King ultimo, kind: called-king-last, silent: 1, announced: 2 }
+        - { name: Pagat ultimo, kind: bird, card: trumps_1, trick: 1, silent: 1, announced: 2 }
+        - { name: Uhu, kind: bird, card: trumps_2, trick: 2, silent: 2, announced: 4 }
+        - { name: Kakadu, kind: bird, card: trumps_3, trick: 3, silent: 3, announced: 6 }
+        - { name: Quapil, kind: bird, card: trumps_4, trick: 4, silent: 4, announced: 8 }
+        - { name: Valat, kind: valat, silent: 4, announced: 8 }
+        - { name: Called King captured, kind: called-king-captured, silent: 1 }
+        - { name: Mondfang, kind: capture, by: excuse, card: trumps_21, silent: 1 }
+      trischaken: { talonTricks: 6, most: 1, noTricks: 2, mayor: 36, mayorPays: 2 }
+      trischakenLead: forehand
+      deals: 4
+      options:
+        deals: { label: Deals, values: [4, 8, 12, 16] }
 published: true
 ---
 

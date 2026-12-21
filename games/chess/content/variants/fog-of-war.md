@@ -18,6 +18,9 @@ engine:
   plugins:
     chess:
       noCheck: true
+      # "You see all squares your pieces can legally move to": a player knows
+      # every move open to them, so none is a try the referee may refuse.
+      seesItsMoves: true
 ---
 
 ## Fog of War Chess

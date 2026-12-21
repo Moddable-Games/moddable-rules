@@ -25,6 +25,7 @@ engine:
     columns: 10
     cascade: [6, 6, 6, 6, 5, 5, 5, 5, 5, 5]
     foundations: 8
+    waste: false
   deal:
     minPlayers: 1
     maxPlayers: 1
