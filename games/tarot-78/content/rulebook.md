@@ -36,8 +36,7 @@ engine:
       type: fan
   players: [south, east, north, west]
 unsupported:
-  _family: "The tableau plugin plays French Tarot from its frontmatter (`game: taker`: the four contracts and the dog, the discard, trumping and overtrumping, the Excuse, oudler targets, petit au bout, handfuls and slams), with the engine's own tarot cards from its piece gallery. Königrufen is not yet played."
-  konigrufen: "Austrian Tarock: an auction over fourteen contracts with priority by seat, a called king whose holder is a secret partner, a talon split into halves, negative contracts with a duty to beat the card on the table, suit-only contracts in which trumps do not win, announced bonuses and the Kontra ladder. No plugin plays any of these."
+  _family: "The tableau plugin plays both games from their frontmatter, with the engine's own tarot cards from its piece gallery: French Tarot (`game: taker`: the four contracts and the dog, the discard, trumping and overtrumping, the Excuse, oudler targets, petit au bout, handfuls and slams) and Königrufen (`game: calling`: fourteen contracts bid with priority by seat, a called King whose holder is a secret partner, the talon in halves, negative and colour contracts, Trischaken, bonuses and the Kontra ladder) on its 54-card pack."
 ---
 
 <div class="section">
