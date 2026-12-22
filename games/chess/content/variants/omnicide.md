@@ -14,6 +14,9 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # A player who has lost every piece wins: a shared rule, switched on here.
+  rules:
+    - win.no-pieces: { outcome: wins }
   plugins:
     chess:
       noCheck: true

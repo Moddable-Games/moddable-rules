@@ -21,6 +21,13 @@
       "black"
     ],
     "setup": "rnbqkbnr/pppppppp/8/1PP2PP1/PPPPPPPP/PPPPPPPP/PPPPPPPP/PPPPPPPP",
+    "rules": [
+      {
+        "win.no-pieces": {
+          "outcome": "loses"
+        }
+      }
+    ],
     "plugins": {
       "chess": {
         "setup": "rnbqkbnr/pppppppp/8/1PP2PP1/PPPPPPPP/PPPPPPPP/PPPPPPPP/PPPPPPPP",

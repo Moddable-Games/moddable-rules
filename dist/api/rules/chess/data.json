@@ -2391,7 +2391,12 @@
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
         "rules": [
-          "forced-capture"
+          "forced-capture",
+          {
+            "win.no-pieces": {
+              "outcome": "wins"
+            }
+          }
         ],
         "plugins": {
           "chess": {
@@ -8390,7 +8395,12 @@
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
         "rules": [
-          "forced-capture"
+          "forced-capture",
+          {
+            "win.no-pieces": {
+              "outcome": "wins"
+            }
+          }
         ],
         "plugins": {
           "chess": {
@@ -9605,6 +9615,13 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/1PP2PP1/PPPPPPPP/PPPPPPPP/PPPPPPPP/PPPPPPPP",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "outcome": "loses"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "setup": "rnbqkbnr/pppppppp/8/1PP2PP1/PPPPPPPP/PPPPPPPP/PPPPPPPP/PPPPPPPP",
@@ -12751,6 +12768,13 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "outcome": "wins"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true,
@@ -16645,7 +16669,12 @@
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
         "rules": [
-          "forced-capture"
+          "forced-capture",
+          {
+            "win.no-pieces": {
+              "outcome": "wins"
+            }
+          }
         ],
         "plugins": {
           "chess": {

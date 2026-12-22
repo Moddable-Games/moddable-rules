@@ -14,6 +14,10 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/1PP2PP1/PPPPPPPP/PPPPPPPP/PPPPPPPP/PPPPPPPP"
+  # White, who has no King, loses on losing every piece: a shared rule,
+  # switched on here.
+  rules:
+    - win.no-pieces: { outcome: loses }
   plugins:
     chess:
       setup: "rnbqkbnr/pppppppp/8/1PP2PP1/PPPPPPPP/PPPPPPPP/PPPPPPPP/PPPPPPPP"
