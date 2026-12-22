@@ -20,6 +20,11 @@ engine:
       setup: "8/8/8/8/8/8/krbnNBRK/qrbnNBRQ"
       castling: false
       noCheck: true
+      # A King on the eighth rank wins. White moves first, so a White arrival
+      # gives Black one reply, and a Black King arriving on it draws.
+      regions:
+        eighthRank: { rows: [0, 0] }
+      goal: { piece: king, in: eighthRank, equalTurns: true }
       openingBook:
         "8/8/8/8/8/8/krbnNBRK/qrbnNBRQ w - -":
           - "h2g3"

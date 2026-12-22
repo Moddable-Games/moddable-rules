@@ -10005,6 +10005,22 @@
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
         "plugins": {
           "chess": {
+            "regions": {
+              "hill": {
+                "rows": [
+                  3,
+                  4
+                ],
+                "cols": [
+                  3,
+                  4
+                ]
+              }
+            },
+            "goal": {
+              "piece": "king",
+              "in": "hill"
+            },
             "openingBook": {
               "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -": [
                 "e2e4",
@@ -13568,6 +13584,19 @@
             "setup": "8/8/8/8/8/8/krbnNBRK/qrbnNBRQ",
             "castling": false,
             "noCheck": true,
+            "regions": {
+              "eighthRank": {
+                "rows": [
+                  0,
+                  0
+                ]
+              }
+            },
+            "goal": {
+              "piece": "king",
+              "in": "eighthRank",
+              "equalTurns": true
+            },
             "openingBook": {
               "8/8/8/8/8/8/krbnNBRK/qrbnNBRQ w - -": [
                 "h2g3",
