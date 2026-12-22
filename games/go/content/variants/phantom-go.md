@@ -21,17 +21,17 @@ engine:
     layout: intersections
   players: [black, white]
   setup: ""
+  # Players sit back to back and see only their own stones. An empty point
+  # and a hidden stone are indistinguishable, which is the game - so there
+  # is nothing to draw where an opponent's stone stands.
+  rules:
+    - visibility: { sees: own }
   plugins:
     go:
-      # Players sit back to back and see only their own stones. An empty point
-      # and a hidden stone are indistinguishable, which is the game - so there
-      # is nothing to draw where an opponent's stone stands.
-      hidden:
-        stones: own
-        # "When a capture occurs, the referee announces that a player has
-        # captured the following stones, and points out exactly which stones
-        # were captured to both players."
-        announce: [capture]
+      # "When a capture occurs, the referee announces that a player has
+      # captured the following stones, and points out exactly which stones
+      # were captured to both players."
+      announce: [capture]
 ---
 
 ## Phantom Go
