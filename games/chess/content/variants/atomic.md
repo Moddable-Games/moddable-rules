@@ -14,6 +14,9 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # A side whose King is blown up has lost; both Kings at once is a draw.
+  rules:
+    - win.no-pieces: { piece: king }
   plugins:
     chess:
       noCheck: true

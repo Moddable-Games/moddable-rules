@@ -1944,6 +1944,13 @@
           ]
         },
         "setup": "yC,yA,yM,3,gM,gA,gC/yR,yD,yM,3,gM,gD,gR/yM,yM,yN,3,gN,gM,gM/9/9/9/bM,bM,bN,3,rN,rM,rM/bR,bD,bM,3,rM,rD,rR/bC,bA,bM,3,rM,rA,rC",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "chief"
+            }
+          }
+        ],
         "pieces": {
           "set": "djambi-4player"
         },
@@ -2661,6 +2668,13 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true
@@ -3205,6 +3219,13 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true
@@ -6024,6 +6045,14 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king",
+              "outcome": "wins"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true,
@@ -7679,6 +7708,21 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": [
+                "pawn",
+                "knight",
+                "bishop",
+                "rook",
+                "queen",
+                "king"
+              ],
+              "missing": "any"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true
@@ -9227,6 +9271,24 @@
           "cellSize": 50
         },
         "setup": "ppp/3/PPP",
+        "regions": {
+          "farRank": {
+            "rows": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "piece": "pawn",
+          "in": "farRank"
+        },
         "castling": false,
         "enPassant": false,
         "noCheck": true,
@@ -9485,6 +9547,13 @@
           }
         },
         "setup": "3k3/2bqr2/1ppppp1/7/7/7/7/1PPPPP1/2RQB2/3K3",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "pieces": {
           "fenMap": {
             "B": "wArcher",
@@ -9511,10 +9580,6 @@
             },
             "castling": false,
             "noCheck": true,
-            "loseWithout": [
-              "king",
-              "king"
-            ],
             "promotionRow": [
               2,
               7
@@ -9843,6 +9908,24 @@
           "gold"
         ],
         "setup": "lhatkahl/ssssssss/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "regions": {
+          "farRank": {
+            "rows": [
+              [
+                0,
+                0
+              ],
+              [
+                7,
+                7
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "piece": "king",
+          "in": "farRank"
+        },
         "castling": {
           "0": true,
           "1": false
@@ -10835,6 +10918,16 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/8/4M3",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "amazon",
+              "seats": [
+                0
+              ]
+            }
+          }
+        ],
         "castling": false,
         "vocabulary": {
           "amazon": {
@@ -18202,6 +18295,13 @@
           "black"
         ],
         "setup": "clhwkhli/pppppppp/8/8/8/8/PPPPPPPP/ILHKWHLC",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "vocabulary": {
           "coordinator": {
             "symbols": {

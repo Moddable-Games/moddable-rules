@@ -24,6 +24,9 @@ engine:
   # c9 for Red." chessvariants.com/44.dir/hole-chess.html, from a capture of
   # the page 2026-12-04; the sample game's 4...Bb8 moves the c9 PS-Bishop.
   setup: "3k3/2bqr2/1ppppp1/7/7/7/7/1PPPPP1/2RQB2/3K3"
+  # A side whose King is captured has lost.
+  rules:
+    - win.no-pieces: { piece: king }
   # The PS-Bishop "moves like a King or a Bishop": drawn as the Bishop marked
   # with the orthogonal steps it adds.
   pieces:
@@ -40,7 +43,6 @@ engine:
       # stalemate ... A King can move next to the enemy King. However, the
       # enemy King would then capture it and end the game."
       noCheck: true
-      loseWithout: [king, king]
       # "If a pawn reaches the opponent's third rank it must promote to a
       # Queen, Rook, or PS-Bishop." Rank 8 for Yellow, rank 3 for Red.
       promotionRow: [2, 7]

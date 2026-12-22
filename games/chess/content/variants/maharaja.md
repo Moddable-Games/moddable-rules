@@ -14,6 +14,10 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/8/4M3"
+  # White, the Maharaja alone, loses when the Amazon is taken. Black is
+  # beaten by checkmate as usual.
+  rules:
+    - win.no-pieces: { piece: amazon, seats: [0] }
   castling: false
   vocabulary:
     amazon:

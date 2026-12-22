@@ -240,6 +240,13 @@
       }
     },
     "setup": "3k3/2bqr2/1ppppp1/7/7/7/7/1PPPPP1/2RQB2/3K3",
+    "rules": [
+      {
+        "win.no-pieces": {
+          "piece": "king"
+        }
+      }
+    ],
     "pieces": {
       "fenMap": {
         "B": "wArcher",
@@ -266,10 +273,6 @@
         },
         "castling": false,
         "noCheck": true,
-        "loseWithout": [
-          "king",
-          "king"
-        ],
         "promotionRow": [
           2,
           7

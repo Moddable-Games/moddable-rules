@@ -34,6 +34,9 @@ engine:
   # its own outer corner. Read from File:Djambi_tablier4.svg, the official
   # starting position on the French Wikipedia article.
   setup: "yC,yA,yM,3,gM,gA,gC/yR,yD,yM,3,gM,gD,gR/yM,yM,yN,3,gN,gM,gM/9/9/9/bM,bM,bN,3,rN,rM,rM/bR,bD,bM,3,rM,rD,rR/bC,bA,bM,3,rM,rA,rC"
+  # The last chief standing wins; no chief left is a draw.
+  rules:
+    - win.no-pieces: { piece: chief }
   pieces:
     set: djambi-4player
   vocabulary:
