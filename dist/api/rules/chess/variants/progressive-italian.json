@@ -20,7 +20,15 @@
       "white",
       "black"
     ],
-    "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+    "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+    "rules": [
+      {
+        "turn.continuation": {
+          "moves": "grows",
+          "early": "forbidden"
+        }
+      }
+    ]
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/progressive-italian-board.svg",

@@ -3496,6 +3496,24 @@
         "plugins": {
           "chess": {
             "noCheck": true,
+            "regions": {
+              "farRank": {
+                "rows": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    6,
+                    6
+                  ]
+                ]
+              }
+            },
+            "goal": {
+              "piece": "pawn",
+              "in": "farRank"
+            },
             "stalemateMeaning": "loss",
             "castling": false,
             "enPassant": false,
@@ -11517,7 +11535,16 @@
           "white",
           "black"
         ],
-        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "turn.continuation": {
+              "moves": 2,
+              "firstTurn": 1,
+              "early": "ends"
+            }
+          }
+        ]
       },
       "diagram": {
         "svg": "games/chess/diagrams/svg/marseillais-board.svg",
@@ -12148,6 +12175,17 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/R3K2R",
+        "rules": [
+          {
+            "turn.continuation": {
+              "moves": [
+                2,
+                1
+              ],
+              "early": "ends"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/R3K2R"
@@ -13269,6 +13307,24 @@
         ],
         "setup": "4k3/pppppppp/8/8/8/8/PPPPPPPP/4K3",
         "promotionChoices": [],
+        "regions": {
+          "farRank": {
+            "rows": [
+              [
+                0,
+                0
+              ],
+              [
+                7,
+                7
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "piece": "pawn",
+          "in": "farRank"
+        },
         "castling": false
       },
       "diagram": {
@@ -13508,7 +13564,15 @@
           "white",
           "black"
         ],
-        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "turn.continuation": {
+              "moves": "grows",
+              "early": "forbidden"
+            }
+          }
+        ]
       },
       "diagram": {
         "svg": "games/chess/diagrams/svg/progressive-italian-board.svg",
@@ -13543,7 +13607,15 @@
           "white",
           "black"
         ],
-        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "turn.continuation": {
+              "moves": "grows",
+              "early": "ends"
+            }
+          }
+        ]
       },
       "diagram": {
         "svg": "games/chess/diagrams/svg/progressive-board.svg",

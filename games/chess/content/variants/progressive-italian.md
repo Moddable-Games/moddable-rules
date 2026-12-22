@@ -15,6 +15,9 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # Turns of 1, 2, 3, ... moves; a check may only be a turn's last move.
+  rules:
+    - turn.continuation: { moves: grows, early: forbidden }
 ---
 
 ## Progressive Italian

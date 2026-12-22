@@ -16,6 +16,9 @@ engine:
   setup: "4k3/pppppppp/8/8/8/8/PPPPPPPP/4K3"
   # The first pawn to reach the far rank wins there; it does not become anything.
   promotionChoices: []
+  regions:
+    farRank: { rows: [[0, 0], [7, 7]] }
+  goal: { piece: pawn, in: farRank }
   castling: false
 ---
 
