@@ -6993,6 +6993,18 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "visibility": {
+              "sees": "own"
+            }
+          },
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true
@@ -7458,6 +7470,13 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "vocabulary": {
@@ -8211,10 +8230,21 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "visibility": {
+              "sees": "own-and-moves"
+            }
+          },
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
-            "noCheck": true,
-            "seesItsMoves": true
+            "noCheck": true
           }
         }
       },
@@ -10266,7 +10296,14 @@
           "white",
           "black"
         ],
-        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "visibility": {
+              "sees": "own"
+            }
+          }
+        ]
       },
       "diagram": {
         "svg": "games/chess/diagrams/svg/kriegspiel-board.svg",

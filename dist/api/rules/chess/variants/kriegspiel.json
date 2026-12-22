@@ -20,7 +20,14 @@
       "white",
       "black"
     ],
-    "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+    "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+    "rules": [
+      {
+        "visibility": {
+          "sees": "own"
+        }
+      }
+    ]
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/kriegspiel-board.svg",

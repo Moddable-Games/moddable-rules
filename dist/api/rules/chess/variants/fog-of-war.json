@@ -21,10 +21,21 @@
       "black"
     ],
     "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+    "rules": [
+      {
+        "visibility": {
+          "sees": "own-and-moves"
+        }
+      },
+      {
+        "win.no-pieces": {
+          "piece": "king"
+        }
+      }
+    ],
     "plugins": {
       "chess": {
-        "noCheck": true,
-        "seesItsMoves": true
+        "noCheck": true
       }
     }
   },

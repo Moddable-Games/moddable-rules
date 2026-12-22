@@ -15,12 +15,15 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # "You see all squares your pieces can legally move to": a player knows
+  # every move open to them, so none is a try the referee may refuse. Taking
+  # the King wins.
+  rules:
+    - visibility: { sees: own-and-moves }
+    - win.no-pieces: { piece: king }
   plugins:
     chess:
       noCheck: true
-      # "You see all squares your pieces can legally move to": a player knows
-      # every move open to them, so none is a try the referee may refuse.
-      seesItsMoves: true
 ---
 
 ## Fog of War Chess

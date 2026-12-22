@@ -19,6 +19,11 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # Each player sees only their own pieces. Legality stays FIDE's: the
+  # referee arbitrates against the master board, so a move leaving one's own
+  # King in check is refused, and the engine refusing it is that ruling.
+  rules:
+    - visibility: { sees: own }
 ---
 
 # Kriegspiel

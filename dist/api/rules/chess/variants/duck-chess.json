@@ -21,6 +21,13 @@
       "black"
     ],
     "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+    "rules": [
+      {
+        "win.no-pieces": {
+          "piece": "king"
+        }
+      }
+    ],
     "plugins": {
       "chess": {
         "vocabulary": {

@@ -15,6 +15,10 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # Each player sees only their own pieces; taking the King wins.
+  rules:
+    - visibility: { sees: own }
+    - win.no-pieces: { piece: king }
   plugins:
     chess:
       noCheck: true
