@@ -6706,7 +6706,7 @@
     "sectionType": "overview",
     "section": "Berserk Chess",
     "heading": "Rules",
-    "content": "- Standard chess movement applies. - When a player delivers check, they immediately get one bonus move. - The bonus move must be made by a DIFFERENT piece than the one that gave check. - The bonus move may NOT give check no cascading bonus moves. - If the bonus move would deliver check, it is illegal — choose a different bonus move. - If no legal non-checking bonus move exists, the bonus is forfeited. - Castling, en passant, and promotion follow standard rules.",
+    "content": "- Standard chess movement applies. - When a player delivers check, they immediately get one bonus move. - The bonus move must be made by a DIFFERENT piece: not the piece that moved, and not any piece giving check after a discovered check, neither the discovering piece nor the piece it uncovered may make the bonus. So the bonus can never capture the King. - The bonus move may NOT give check no cascading bonus moves: it may not put a piece into a checking position that was not already giving check. - If the bonus move would deliver check, it is illegal — choose a different bonus move. - If no legal non-checking bonus move exists, the bonus is forfeited. - Castling, en passant, and promotion follow standard rules.",
     "anchor": "rules",
     "variant": "berserk",
     "variantUrl": "chess/variants/berserk/"
