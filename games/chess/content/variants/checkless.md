@@ -15,6 +15,9 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # A move may not give check, unless it is checkmate.
+  rules:
+    - no-check: { unlessMates: true }
 ---
 
 ## Checkless Chess

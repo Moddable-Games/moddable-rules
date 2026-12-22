@@ -20,7 +20,14 @@
       "white",
       "black"
     ],
-    "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+    "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+    "rules": [
+      {
+        "no-check": {
+          "unlessMates": true
+        }
+      }
+    ]
   },
   "diagram": {
     "svg": "games/chess/diagrams/svg/checkless-board.svg",

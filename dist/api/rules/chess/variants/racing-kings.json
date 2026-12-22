@@ -21,11 +21,13 @@
       "black"
     ],
     "setup": "8/8/8/8/8/8/krbnNBRK/qrbnNBRQ",
+    "rules": [
+      "no-check"
+    ],
     "plugins": {
       "chess": {
         "setup": "8/8/8/8/8/8/krbnNBRK/qrbnNBRQ",
         "castling": false,
-        "noCheck": true,
         "regions": {
           "eighthRank": {
             "rows": [
