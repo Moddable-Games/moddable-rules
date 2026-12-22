@@ -2390,6 +2390,9 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          "forced-capture"
+        ],
         "plugins": {
           "chess": {
             "castling": false,
@@ -8386,6 +8389,9 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          "forced-capture"
+        ],
         "plugins": {
           "chess": {
             "castling": false,
@@ -16638,6 +16644,9 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          "forced-capture"
+        ],
         "plugins": {
           "chess": {
             "castling": false,

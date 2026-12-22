@@ -14,6 +14,8 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # Captures are compulsory: the shared rule, switched on here.
+  rules: [forced-capture]
   plugins:
     chess:
       castling: false
