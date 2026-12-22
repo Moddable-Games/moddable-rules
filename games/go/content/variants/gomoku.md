@@ -16,6 +16,9 @@ engine:
     layout: intersections
   players: [black, white]
   setup: ""
+  # Exactly five in a row wins; an overline does not.
+  rules:
+    - win.line: { length: 5, overline: nothing }
   plugins:
     go:
       komi: 0

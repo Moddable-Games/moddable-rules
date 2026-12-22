@@ -16,11 +16,14 @@ engine:
     layout: intersections
   players: [black, white]
   setup: ""
+  # Five or more in a row wins, and so do ten captured stones.
+  rules:
+    - win.line: { length: 5 }
+    - win.threshold: { counter: captures, threshold: 10 }
   plugins:
     go:
       extends: "gomoku"
       captures: "pairs"
-      captureTarget: 10
 ---
 
 ## Ninuki-Renju

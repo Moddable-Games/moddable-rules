@@ -347,6 +347,14 @@
           "white"
         ],
         "setup": "",
+        "rules": [
+          {
+            "win.line": {
+              "length": 5,
+              "overline": "nothing"
+            }
+          }
+        ],
         "plugins": {
           "go": {
             "komi": 0,
@@ -393,11 +401,23 @@
           "white"
         ],
         "setup": "",
+        "rules": [
+          {
+            "win.line": {
+              "length": 5
+            }
+          },
+          {
+            "win.threshold": {
+              "counter": "captures",
+              "threshold": 10
+            }
+          }
+        ],
         "plugins": {
           "go": {
             "extends": "gomoku",
-            "captures": "pairs",
-            "captureTarget": 10
+            "captures": "pairs"
           }
         }
       },
@@ -530,11 +550,18 @@
           "white"
         ],
         "setup": "",
+        "rules": [
+          {
+            "win.threshold": {
+              "counter": "captures",
+              "threshold": 1
+            }
+          }
+        ],
         "plugins": {
           "go": {
             "komi": 0,
             "scoring": "capture",
-            "captureTarget": 1,
             "allowPass": false,
             "superko": false
           }
@@ -627,6 +654,17 @@
           "white"
         ],
         "setup": "",
+        "rules": [
+          {
+            "win.line": {
+              "length": 5,
+              "overline": [
+                "loses",
+                "wins"
+              ]
+            }
+          }
+        ],
         "plugins": {
           "go": {
             "komi": 0,

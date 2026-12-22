@@ -16,11 +16,13 @@ engine:
     layout: intersections
   players: [black, white]
   setup: ""
+  # The first capture wins.
+  rules:
+    - win.threshold: { counter: captures, threshold: 1 }
   plugins:
     go:
       komi: 0
       scoring: "capture"
-      captureTarget: 1
       allowPass: false
       superko: false
 ---
