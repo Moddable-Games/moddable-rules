@@ -1,0 +1,24 @@
+{
+  "slug": "fox-and-geese",
+  "parent": "asalto",
+  "title": "Fox and Geese",
+  "players": "2",
+  "board": "asalto-standard",
+  "win": "Geese: leave the Fox unable to move. Fox: capture geese until they are too few to trap it.",
+  "special": "The game Asalto grew from. One Fox against fifteen Geese on the 33-point cross. The Fox jumps to capture; the Geese never capture and may not move backwards.",
+  "playable": false,
+  "order": 99,
+  "designer": null,
+  "category": null,
+  "engine": null,
+  "diagram": {
+    "svg": null,
+    "topology": "graph",
+    "status": "missing"
+  },
+  "urls": {
+    "rules": "/api/rules/asalto/variants/fox-and-geese.md",
+    "meta": "/api/rules/asalto/variants/fox-and-geese.json",
+    "page": "/asalto/variants/fox-and-geese/"
+  }
+}

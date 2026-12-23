@@ -30,9 +30,13 @@
     "tagline": "Officers defend a fortress against a siege of soldiers",
     "type": "hub",
     "status": "live",
-    "updated": "2026-07-06",
+    "updated": "2026-12-23",
     "variantHub": false,
     "variants": [
+      {
+        "slug": "fox-and-geese",
+        "title": "Fox and Geese"
+      },
       {
         "slug": "royal-garrison",
         "title": "Royal Garrison"
@@ -217,7 +221,7 @@
     "tagline": "Every chess variant, one engine",
     "type": "platform",
     "status": "alpha",
-    "updated": "2026-09-27",
+    "updated": "2026-12-23",
     "variantHub": true,
     "variants": [
       {
@@ -407,6 +411,10 @@
       {
         "slug": "einstein-chess",
         "title": "Einstein Chess"
+      },
+      {
+        "slug": "embassy",
+        "title": "Embassy Chess"
       },
       {
         "slug": "empire",
@@ -857,18 +865,18 @@
   },
   {
     "slug": "dnd-5e",
-    "title": "Dungeons & Dragons 5th Edition SRD",
+    "title": "System Reference Document 5.1",
     "players": "2–8",
     "duration": "varies",
     "age": "13+",
-    "tagline": "The open core rules for the world's most popular roleplaying game",
+    "tagline": "The open core rules of the fifth edition, under CC BY 4.0",
     "type": "rpg",
     "status": "live",
     "updated": "2026-12-23",
     "variantHub": false,
     "variants": [],
     "sections": [
-      "Dungeons & Dragons 5th Edition SRD"
+      "System Reference Document 5.1"
     ],
     "howToPlay": null
   },

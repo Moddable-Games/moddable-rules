@@ -1,13 +1,13 @@
 ---
-title: "Dungeons & Dragons 5th Edition SRD"
-short_title: "D&D"
-display_title: "Dungeons & Dragons<br>5th Edition SRD"
-version: "0.1.2"
+title: "System Reference Document 5.1"
+short_title: "SRD 5.1"
+display_title: "System Reference<br>Document 5.1"
+version: "0.1.3"
 slug: "dnd-5e"
 players: "2–8"
 duration: "varies"
 age: "13+"
-tagline: "The open core rules for the world's most popular roleplaying game"
+tagline: "The open core rules of the fifth edition, under CC BY 4.0"
 type: "rpg"
 status: "live"
 updated: "2026-12-23"
@@ -36,9 +36,9 @@ engine:
 
 <div class="section">
 
-## Dungeons & Dragons 5th Edition SRD
+## System Reference Document 5.1
 
-The Systems Reference Document 5.1 (SRD 5.1) contains the open core rules for D&D 5th Edition, released by Wizards of the Coast under Creative Commons Attribution 4.0 International (CC BY 4.0).
+The Systems Reference Document 5.1 (SRD 5.1) contains the open core rules of the fifth edition, released by Wizards of the Coast under Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 **Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0).
 **Attribution:** This work includes material taken from the System Reference Document 5.1 ("SRD 5.1") by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.

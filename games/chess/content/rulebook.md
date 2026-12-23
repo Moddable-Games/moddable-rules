@@ -1,7 +1,7 @@
 ---
 title: "Chess — Official Rulebook"
 short_title: "Chess"
-version: "0.6.2"
+version: "0.6.3"
 slug: "chess"
 players: "2-6"
 duration: "10-120 min"
@@ -9,7 +9,7 @@ age: "10+"
 tagline: "Every chess variant, one engine"
 type: "platform"
 status: "alpha"
-updated: "2026-09-27"
+updated: "2026-12-23"
 published: true
 variants: true
 theme:
@@ -223,6 +223,7 @@ Moddable Chess includes {{variant_count}} variants spanning classic rules, asymm
 - [Carrera's Chess](variants/carrera/) -- 10x8 board (1617); adds Champion (R+N) and Centaur (B+N)
 - [Chancellor Chess](variants/chancellor-chess/) -- 9x9 board (1889); adds one Chancellor (R+N) per side
 - [Courier Chess](variants/courier/) -- 12x8, medieval variant from 1202
+- [Embassy Chess](variants/embassy/) -- 10x8 (2005); Marshall (R+N) and Cardinal (B+N), four ways to castle
 - [Grand Chess](variants/grand/) -- 10x10, same new pieces, bigger stage
 - [Gustav III's Chess](variants/gustav-iii-chess/) -- 8x8 + 4 corner squares; adds 2 Amazons (Q+N) per side
 - [Gygax Chess](variants/gygax/) -- Three stacked 12x8 boards; 42 pieces per side across 15 piece types

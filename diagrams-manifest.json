@@ -771,6 +771,18 @@
   {
     "family": "chess",
     "familyTitle": "Chess",
+    "variant": "embassy",
+    "variantTitle": "Embassy Chess",
+    "topology": "grid",
+    "svg": "games/chess/diagrams/svg/embassy-board.svg",
+    "rulesUrl": "chess/variants/embassy/index.html",
+    "playable": true,
+    "status": "rendered",
+    "players": "2"
+  },
+  {
+    "family": "chess",
+    "familyTitle": "Chess",
     "variant": "empire",
     "variantTitle": "Empire Chess",
     "topology": "grid",
@@ -2053,7 +2065,7 @@
   },
   {
     "family": "dnd-5e",
-    "familyTitle": "Dungeons & Dragons 5th Edition SRD",
+    "familyTitle": "System Reference Document 5.1",
     "variant": "character-sheet",
     "variantTitle": "Character Sheet",
     "topology": "rpg",
@@ -4457,6 +4469,17 @@
     "players": 2
   },
   {
+    "family": "asalto",
+    "familyTitle": "Asalto",
+    "variant": "fox-and-geese",
+    "variantTitle": "Fox and Geese",
+    "topology": "graph",
+    "svg": null,
+    "rulesUrl": "asalto/variants/fox-and-geese/index.html",
+    "status": "missing",
+    "reason": "pending"
+  },
+  {
     "family": "basic-fantasy",
     "familyTitle": "Basic Fantasy Role-Playing Game",
     "variant": "reference",
@@ -4502,9 +4525,9 @@
   },
   {
     "family": "dnd-5e",
-    "familyTitle": "Dungeons & Dragons 5th Edition SRD",
+    "familyTitle": "System Reference Document 5.1",
     "variant": "reference",
-    "variantTitle": "Dungeons & Dragons 5th Edition SRD",
+    "variantTitle": "System Reference Document 5.1",
     "topology": "rpg",
     "svg": null,
     "rulesUrl": "dnd-5e/index.html",

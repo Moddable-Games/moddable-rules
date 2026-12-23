@@ -7,8 +7,8 @@
   "tagline": "Officers defend a fortress against a siege of soldiers",
   "type": "hub",
   "status": "live",
-  "updated": "2026-07-06",
-  "version": "0.1.0",
+  "updated": "2026-12-23",
+  "version": "0.1.1",
   "mechanics": [
     "abstract-strategy",
     "asymmetric",
@@ -26,6 +26,14 @@
   ],
   "hub_type": null,
   "variants": [
+    {
+      "slug": "fox-and-geese",
+      "title": "Fox and Geese",
+      "players": "2",
+      "board": "asalto-standard",
+      "win": "Geese: leave the Fox unable to move. Fox: capture geese until they are too few to trap it.",
+      "special": "The game Asalto grew from. One Fox against fifteen Geese on the 33-point cross. The Fox jumps to capture; the Geese never capture and may not move backwards."
+    },
     {
       "slug": "royal-garrison",
       "title": "Royal Garrison",

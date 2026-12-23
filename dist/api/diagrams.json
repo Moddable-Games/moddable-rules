@@ -1,16 +1,16 @@
 {
   "generated": "2026-12-23",
-  "total": 383,
-  "rendered": 362,
-  "missing": 21,
+  "total": 385,
+  "rendered": 363,
+  "missing": 22,
   "families": 59,
   "topologies": {
     "hex": 23,
-    "graph": 15,
+    "graph": 16,
     "track": 14,
     "rpg": 35,
     "tableau": 49,
-    "grid": 236,
+    "grid": 237,
     "hexagonal-trisection": 2,
     "pit": 8,
     "triangular": 1
@@ -781,6 +781,18 @@
       "topology": "grid",
       "svg": "games/chess/diagrams/svg/einstein-chess-board.svg",
       "rulesUrl": "chess/variants/einstein-chess/index.html",
+      "playable": true,
+      "status": "rendered",
+      "players": "2"
+    },
+    {
+      "family": "chess",
+      "familyTitle": "Chess",
+      "variant": "embassy",
+      "variantTitle": "Embassy Chess",
+      "topology": "grid",
+      "svg": "games/chess/diagrams/svg/embassy-board.svg",
+      "rulesUrl": "chess/variants/embassy/index.html",
       "playable": true,
       "status": "rendered",
       "players": "2"
@@ -2070,7 +2082,7 @@
     },
     {
       "family": "dnd-5e",
-      "familyTitle": "Dungeons & Dragons 5th Edition SRD",
+      "familyTitle": "System Reference Document 5.1",
       "variant": "character-sheet",
       "variantTitle": "Character Sheet",
       "topology": "rpg",
@@ -4474,6 +4486,17 @@
       "players": 2
     },
     {
+      "family": "asalto",
+      "familyTitle": "Asalto",
+      "variant": "fox-and-geese",
+      "variantTitle": "Fox and Geese",
+      "topology": "graph",
+      "svg": null,
+      "rulesUrl": "asalto/variants/fox-and-geese/index.html",
+      "status": "missing",
+      "reason": "pending"
+    },
+    {
       "family": "basic-fantasy",
       "familyTitle": "Basic Fantasy Role-Playing Game",
       "variant": "reference",
@@ -4519,9 +4542,9 @@
     },
     {
       "family": "dnd-5e",
-      "familyTitle": "Dungeons & Dragons 5th Edition SRD",
+      "familyTitle": "System Reference Document 5.1",
       "variant": "reference",
-      "variantTitle": "Dungeons & Dragons 5th Edition SRD",
+      "variantTitle": "System Reference Document 5.1",
       "topology": "rpg",
       "svg": null,
       "rulesUrl": "dnd-5e/index.html",

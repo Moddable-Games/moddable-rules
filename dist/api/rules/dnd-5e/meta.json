@@ -1,14 +1,14 @@
 {
   "slug": "dnd-5e",
-  "title": "Dungeons & Dragons 5th Edition SRD",
+  "title": "System Reference Document 5.1",
   "players": "2–8",
   "duration": "varies",
   "age": "13+",
-  "tagline": "The open core rules for the world's most popular roleplaying game",
+  "tagline": "The open core rules of the fifth edition, under CC BY 4.0",
   "type": "rpg",
   "status": "live",
   "updated": "2026-12-23",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "mechanics": [
     "dice",
     "combat",
@@ -292,7 +292,7 @@
   ],
   "oracleCount": 0,
   "sections": [
-    "Dungeons & Dragons 5th Edition SRD"
+    "System Reference Document 5.1"
   ],
   "urls": {
     "rulebook": "/api/rules/dnd-5e/rulebook.md",

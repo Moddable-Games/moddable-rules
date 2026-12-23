@@ -1,6 +1,6 @@
 ---
 title: "Asalto"
-version: "0.1.0"
+version: "0.1.1"
 slug: "asalto"
 players: "2"
 duration: "15–30 min"
@@ -8,7 +8,7 @@ age: "8+"
 tagline: "Officers defend a fortress against a siege of soldiers"
 type: "hub"
 status: "live"
-updated: "2026-07-06"
+updated: "2026-12-23"
 published: true
 variants: true
 how_to_play: "Asymmetric Victorian-era game where a small defending force (the Officers) holds off a larger attacking force (the Soldiers) on a fortress-and-plain board."
@@ -58,6 +58,8 @@ engine:
         - { steps: all, hops: capture, huffable: true }
         - { steps: { rows: [-1, 0] }, hops: none }
       noMovesLoses: true
+unsupported:
+  fox-and-geese: "The hop plugin plays Asalto with a fortress goal and a huffable Officer. Fox and Geese has no fortress, and its Fox may decline a capture without being huffed (huffing is listed only as an old variation), so it needs a seat setup of its own that has not been written or tested. Sources checked: Masters Traditional Games' rules page and Wikipedia's Fox games."
 disputed:
   - feature: "Which way a Soldier may step"
     readings:
@@ -92,6 +94,7 @@ The board consists of a fortress in the upper portion (a 3×3 grid with specific
 |---|---|---|---|
 | [Standard Asalto](variants/standard/) | 2 | 24 | Classic Victorian rules; Officers must eliminate enough Soldiers to prevent being surrounded; Soldiers win by immobilizing Officers. |
 | [Royal Garrison](variants/royal-garrison/) | 3 | 50 | Larger board; three Officers defend against a greater force. |
+| [Fox and Geese](variants/fox-and-geese/) | 1 Fox | 15 Geese | The medieval predecessor: no fortress; the Geese win by trapping the Fox. |
 
 ### Attribution
 

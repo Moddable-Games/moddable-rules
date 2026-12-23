@@ -19,7 +19,7 @@
  * A character generator is held to the same standard. A stats section that
  * rolls (`gen` on a stat) or deals out values (`genValues`) must name the
  * rules heading that states the method in `genSource` ("{page}/#{anchor}"),
- * and that heading must exist on the built page. D&D 5e and Pathfinder rolled
+ * and that heading must exist on the built page. SRD 5.1 and Pathfinder rolled
  * 4d6 keep the highest three with nothing saying where it came from (#318):
  * SRD 5.1 gives no method at all; the one used is SRD 5.2.1's.
  */
