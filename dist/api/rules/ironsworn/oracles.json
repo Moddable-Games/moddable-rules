@@ -509,7 +509,8 @@
           "max": 100,
           "result": "Summon"
         }
-      ]
+      ],
+      "category": "action"
     },
     {
       "id": "challenge-rank",
@@ -542,7 +543,8 @@
           "max": 100,
           "result": "Epic"
         }
-      ]
+      ],
+      "category": "challenge-rank"
     },
     {
       "id": "combat-action",
@@ -640,7 +642,8 @@
           "max": 100,
           "result": "Take a completely unexpected action."
         }
-      ]
+      ],
+      "category": "combat-action"
     },
     {
       "id": "major-plot-twist",
@@ -748,7 +751,8 @@
           "max": 100,
           "result": "Roll twice more on this table. Both results occur. If they are the same result, make it more dramatic."
         }
-      ]
+      ],
+      "category": "major-plot-twist"
     },
     {
       "id": "pay-the-price",
@@ -836,7 +840,8 @@
           "max": 100,
           "result": "Roll twice more on this table. Both results occur. If they are the same result, make it worse."
         }
-      ]
+      ],
+      "category": "pay-the-price"
     },
     {
       "id": "theme",
@@ -1344,7 +1349,8 @@
           "max": 100,
           "result": "Supply"
         }
-      ]
+      ],
+      "category": "theme"
     }
   ]
 }

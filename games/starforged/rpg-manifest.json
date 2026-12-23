@@ -18,7 +18,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -38,7 +38,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -58,7 +58,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -78,7 +78,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -98,7 +98,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -118,7 +118,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -138,7 +138,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -158,7 +158,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -178,7 +178,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -198,7 +198,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -218,7 +218,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -238,7 +238,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {min}\u2013{max}"
+          "{_tableName} · Roll: {min}–{max}"
         ],
         "description": "description"
       },
@@ -425,21 +425,21 @@
         "category": "characters",
         "pickMethod": "rollPerTable",
         "tables": [
-          "Character Name \u2014 Given Name"
+          "Character Name — Given Name"
         ]
       },
       "family-name": {
         "category": "characters",
         "pickMethod": "rollPerTable",
         "tables": [
-          "Character Name \u2014 Family Name"
+          "Character Name — Family Name"
         ]
       },
       "callsign": {
         "category": "characters",
         "pickMethod": "rollPerTable",
         "tables": [
-          "Character Name \u2014 Callsign"
+          "Character Name — Callsign"
         ]
       },
       "assets": {
@@ -451,6 +451,159 @@
           }
         ]
       }
+    }
+  },
+  "generators": {
+    "scene": {
+      "name": "Starforged Scene",
+      "description": "Action + Theme + Descriptor + Focus for a narrative seed",
+      "tables": [
+        "action",
+        "theme",
+        "descriptor",
+        "focus"
+      ]
+    },
+    "npc_encounter": {
+      "name": "NPC Encounter",
+      "description": "Name, callsign, role, appearance, disposition",
+      "kind": "npc",
+      "tables": [
+        "name_given",
+        "name_family",
+        "name_callsign",
+        "role",
+        {
+          "table": "first_look",
+          "category": "characters"
+        },
+        "initial_disposition"
+      ]
+    },
+    "starship_encounter": {
+      "name": "Starship Encounter",
+      "description": "Ship with name, first look, contact, mission",
+      "tables": [
+        "starship_name",
+        {
+          "table": "initial_contact",
+          "category": "starships"
+        }
+      ],
+      "variants": {
+        "by": "region",
+        "default": "terminus",
+        "options": {
+          "terminus": [
+            "mission_terminus"
+          ],
+          "outlands": [
+            "mission_outlands"
+          ],
+          "expanse": [
+            "mission_expanse"
+          ]
+        }
+      }
+    },
+    "settlement_intro": {
+      "name": "Settlement Introduction",
+      "description": "Settlement with location, population, authority, projects",
+      "tables": [
+        "name",
+        "authority",
+        {
+          "table": "projects",
+          "category": "settlements"
+        }
+      ],
+      "variants": {
+        "by": "region",
+        "default": "terminus",
+        "options": {
+          "terminus": [
+            "population_terminus"
+          ],
+          "outlands": [
+            "population_outlands"
+          ],
+          "expanse": [
+            "population_expanse"
+          ]
+        }
+      }
+    },
+    "space_sighting": {
+      "name": "Space Sighting",
+      "description": "What do you spot in the void? Region-aware.",
+      "tables": [
+        "stellar_object"
+      ],
+      "variants": {
+        "by": "region",
+        "default": "terminus",
+        "options": {
+          "terminus": [
+            "sighting_terminus"
+          ],
+          "outlands": [
+            "sighting_outlands"
+          ],
+          "expanse": [
+            "sighting_expanse"
+          ]
+        }
+      }
+    },
+    "creature_encounter": {
+      "name": "Creature Encounter",
+      "description": "Creature with environment, scale, form, appearance, behavior",
+      "tables": [
+        "environment",
+        {
+          "table": "scale",
+          "category": "creatures"
+        },
+        "basic_form_land",
+        {
+          "table": "first_look",
+          "category": "creatures"
+        },
+        "encountered_behavior"
+      ]
+    },
+    "faction_intro": {
+      "name": "Faction Introduction",
+      "description": "Faction with type, influence, name, project",
+      "tables": [
+        {
+          "table": "type",
+          "category": "factions"
+        },
+        "influence",
+        "name_legacy",
+        "name_identity",
+        {
+          "table": "projects",
+          "category": "factions"
+        }
+      ]
+    },
+    "sector_name": {
+      "name": "Sector Name",
+      "description": "Two-part sector name",
+      "tables": [
+        "sector_name_prefix",
+        "sector_name_suffix"
+      ]
+    },
+    "story_hook": {
+      "name": "Story Hook",
+      "description": "Complication + clue",
+      "tables": [
+        "story_complication",
+        "story_clue"
+      ]
     }
   }
 }

@@ -28,7 +28,8 @@
         "Towering",
         "Willowy",
         "Wiry"
-      ]
+      ],
+      "category": "traits"
     },
     {
       "id": "face",
@@ -55,7 +56,8 @@
         "Square",
         "Wide",
         "Wolfish"
-      ]
+      ],
+      "category": "traits"
     },
     {
       "id": "skin",
@@ -82,7 +84,8 @@
         "War Paint",
         "Weathered",
         "Whip Scar"
-      ]
+      ],
+      "category": "traits"
     },
     {
       "id": "hair",
@@ -109,7 +112,8 @@
         "Topknot",
         "Wavy",
         "Wispy"
-      ]
+      ],
+      "category": "traits"
     },
     {
       "id": "clothing",
@@ -136,7 +140,8 @@
         "Rancid",
         "Torn",
         "Undersized"
-      ]
+      ],
+      "category": "traits"
     },
     {
       "id": "virtue",
@@ -163,7 +168,8 @@
         "Serene",
         "Stoic",
         "Tolerant"
-      ]
+      ],
+      "category": "traits"
     },
     {
       "id": "vice",
@@ -190,7 +196,8 @@
         "Vengeful",
         "Wasteful",
         "Whiny"
-      ]
+      ],
+      "category": "traits"
     },
     {
       "id": "speech",
@@ -217,7 +224,8 @@
         "Squeaky",
         "Stuttering",
         "Whispery"
-      ]
+      ],
+      "category": "traits"
     },
     {
       "id": "background",
@@ -244,7 +252,8 @@
         "Smuggler",
         "Student",
         "Tracker"
-      ]
+      ],
+      "category": "traits"
     },
     {
       "id": "misfortune",
@@ -271,7 +280,8 @@
         "Replaced",
         "Robbed",
         "Suspected"
-      ]
+      ],
+      "category": "traits"
     },
     {
       "id": "alignment",
@@ -293,7 +303,8 @@
           "max": 20,
           "result": "Chaos"
         }
-      ]
+      ],
+      "category": "traits"
     },
     {
       "id": "starting-armor",
@@ -320,7 +331,8 @@
           "max": 20,
           "result": "Chain"
         }
-      ]
+      ],
+      "category": "starting-gear"
     },
     {
       "id": "helmets-and-shields",
@@ -347,7 +359,8 @@
           "max": 20,
           "result": "Helmet and Shield"
         }
-      ]
+      ],
+      "category": "starting-gear"
     },
     {
       "id": "dungeoneering-gear",
@@ -374,7 +387,8 @@
         "Tent",
         "Spikes, 5",
         "Torches, 5"
-      ]
+      ],
+      "category": "starting-gear"
     },
     {
       "id": "general-gear-1",
@@ -401,7 +415,8 @@
         "Lockpicks",
         "Metal file",
         "Nails"
-      ]
+      ],
+      "category": "starting-gear"
     },
     {
       "id": "general-gear-2",
@@ -428,7 +443,8 @@
         "Instrument",
         "Quill & Ink",
         "Small bell"
-      ]
+      ],
+      "category": "starting-gear"
     }
   ]
 }

@@ -162,6 +162,45 @@ Any of the three may give its own `arrayKey` to read another part of the same fi
 }
 ```
 
+### Recipes
+
+Any other entry in `generators` that has a `tables` list is a recipe: a set of tables rolled together, such as an NPC or an encounter. moddable-tools rolls them (`oracle_scene`, Discord `/npc`), and they are named by table id within the hub's oracle tables.
+
+```jsonc
+"generators": {
+  "creature_encounter": {
+    "name": "Creature Encounter",
+    "description": "Creature with environment, scale, form, appearance, behavior",
+    "tables": [
+      "environment",
+      { "table": "scale", "category": "creatures" },
+      "basic_form_land",
+      { "table": "first_look", "category": "creatures" },
+      "encountered_behavior"
+    ]
+  },
+  "weather": {
+    "name": "Mausritter Weather",
+    "description": "The day's weather (2d6) and a seasonal event, by season",
+    "tables": [],
+    "variants": {
+      "by": "season",
+      "default": "spring",
+      "options": { "spring": ["spring-weather", "spring-seasonal-events"] }
+    }
+  }
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `name`, `description` | Shown wherever the recipe is listed |
+| `kind` | Optional: what it makes, where a client looks one up by it (`npc`: the Discord `/npc` command uses the hub's recipe of this kind) |
+| `tables` | Rolled in order. Each is a table id, or `{ table, category, page, dice, column, modifierFrom }` |
+| `variants` | Optional: `by` names the choice, `options` gives the extra tables for each option, `default` is the option used when none is given |
+
+A table id is unique only within its category: Starforged has a `first_look` table in characters, creatures, settlements and starships. Give `category` (an oracle file's name, or a table category's `id`) whenever an id is shared, or `page` for two tables in one category. Every table in `/api/oracles.json` carries its `category` for this. `scripts/check-generators.mjs` fails CI on any reference that matches no table, or more than one.
+
 ## Data type contracts
 
 ### `"entity"` — named lookup objects

@@ -18,7 +18,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -37,7 +37,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -209,6 +209,21 @@
         "category": "spells",
         "pickMethod": "random"
       }
+    }
+  },
+  "generators": {
+    "character": {
+      "name": "Knave Character",
+      "description": "Physique, face, speech, virtue, vice, background",
+      "kind": "npc",
+      "tables": [
+        "physique",
+        "face",
+        "speech",
+        "virtue",
+        "vice",
+        "background"
+      ]
     }
   }
 }

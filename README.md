@@ -222,6 +222,10 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 ## Changelog
 
+#### 2026-12-23
+- Oracle recipes (Starforged's encounters, Maze Rats' NPC, Mausritter's weather by season and 23 more) are declared in each hub's rpg-manifest under `generators`, so the tools read them from the rules rather than keeping a copy
+- Every table in `/api/oracles.json` names the category it came from. Starforged has four tables called First Look: a creature encounter had been describing a character, a starship encounter rolling a settlement's first contact, and a settlement rolling a faction's projects. A new check fails any recipe whose table could be more than one
+
 #### 2026-12-17
 - Four new deck hubs, one per pack, each game written from Pagat and Wikipedia with their differences listed under Variants: Tarot 78 (French Tarot, Königrufen), Italian 40 (Scopa, Briscola), Russian 36 (Durak) and French 32 (Belote). None is playable yet; each is in its hub's unsupported list with what the engine lacks. Königrufen leaves two points open where neither source is explicit (who leads in Trischaken, and Wikipedia's tournament values against Pagat's)
 - GUMSHOE SRD hub: the Creative Commons GUMSHOE SRD (version 3, CC BY 3.0) transcribed in full by `build/gumshoe/transcribe.py` from the publisher's Word file, which it refuses unless its hash matches. Standard GUMSHOE, QuickShock and One-2-One on 21 pages, with data files for 138 abilities, 43 foes, 596 Injury and Shock cards and 110 Problem and Edge cards. The licence forbids nine of the publisher's game titles in derived works: every sentence that named one is reworded in `build/gumshoe/wording.py`, and the run fails if a title survives or a listed sentence no longer matches the source

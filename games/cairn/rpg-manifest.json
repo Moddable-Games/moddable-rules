@@ -45,7 +45,7 @@
         "title": "name",
         "meta": [
           "{stat_line}",
-          "HP {hp} \u00b7 Armor {armor}"
+          "HP {hp} · Armor {armor}"
         ],
         "stats": "STR {str} DEX {dex} WIL {wil}",
         "description": "traits"
@@ -114,7 +114,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -133,7 +133,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -215,7 +215,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -366,6 +366,30 @@
         "category": "spellbooks",
         "pickMethod": "random"
       }
+    }
+  },
+  "generators": {
+    "npc": {
+      "name": "Cairn NPC",
+      "description": "NPC with quirk, background, goals",
+      "kind": "npc",
+      "tables": [
+        "npc-names-1",
+        "npc-names-2",
+        "npc-quirks",
+        "npc-background",
+        "npc-goals"
+      ]
+    },
+    "dungeon": {
+      "name": "Cairn Dungeon Seed",
+      "description": "Purpose, construction, ruination, room contents",
+      "tables": [
+        "dungeon-purpose",
+        "dungeon-construction",
+        "dungeon-ruination",
+        "dungeon-room-special"
+      ]
     }
   }
 }

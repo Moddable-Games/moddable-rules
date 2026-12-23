@@ -14,7 +14,8 @@
         "[Adjective] [POI] of (the) [Noun]",
         "(The) [Noun] [Adjective] [POI]",
         "[POI] of (the) [Adjective] [Noun]"
-      ]
+      ],
+      "category": "naming"
     },
     {
       "id": "adjectives",
@@ -121,7 +122,8 @@
         "Sunken",
         "Thin",
         "Withered"
-      ]
+      ],
+      "category": "naming"
     },
     {
       "id": "nouns",
@@ -228,7 +230,8 @@
         "War",
         "Whisper",
         "Zephyr"
-      ]
+      ],
+      "category": "naming"
     },
     {
       "id": "terrain-synonyms",
@@ -468,7 +471,8 @@
           "synonyms": [],
           "see": "Desert"
         }
-      ]
+      ],
+      "category": "naming"
     },
     {
       "id": "group-types",
@@ -495,7 +499,8 @@
         "Order",
         "Pact",
         "Syndicate"
-      ]
+      ],
+      "category": "naming"
     },
     {
       "id": "faction-names-formula",
@@ -508,7 +513,8 @@
         "[Adjective] [Group] of (the) [Noun]",
         "(The) [Noun] [Adjective] [Group]",
         "[Group] of (the) [Adjective] [Noun]"
-      ]
+      ],
+      "category": "naming"
     },
     {
       "id": "ruler-types",
@@ -535,7 +541,8 @@
         "Republic",
         "State",
         "Union"
-      ]
+      ],
+      "category": "naming"
     },
     {
       "id": "ruler-names-formula",
@@ -548,7 +555,8 @@
         "[Adjective] [Rulers] of (the) [Noun]",
         "(The) [Noun] [Adjective] [Rulers]",
         "[Rulers] of (the) [Adjective] [Noun]"
-      ]
+      ],
+      "category": "naming"
     },
     {
       "id": "forest-name-adjectives",
@@ -655,7 +663,8 @@
         "Whispering",
         "Wild",
         "Winding"
-      ]
+      ],
+      "category": "naming"
     },
     {
       "id": "forest-name-nouns",
@@ -762,7 +771,8 @@
         "Woods",
         "Yonder",
         "Zephyr"
-      ]
+      ],
+      "category": "naming"
     },
     {
       "id": "npc-names-1",
@@ -789,7 +799,8 @@
         "Pan",
         "Quill",
         "Seraphine"
-      ]
+      ],
+      "category": "npcs"
     },
     {
       "id": "npc-names-2",
@@ -816,7 +827,8 @@
         "Spike",
         "Tanner",
         "Thyme"
-      ]
+      ],
+      "category": "npcs"
     },
     {
       "id": "npc-names-3",
@@ -843,7 +855,8 @@
         "Storm",
         "Taros",
         "Thaddeus"
-      ]
+      ],
+      "category": "npcs"
     },
     {
       "id": "npc-quirks",
@@ -870,7 +883,8 @@
         "Thick Eyebrows",
         "Tired",
         "Young"
-      ]
+      ],
+      "category": "npcs"
     },
     {
       "id": "npc-background",
@@ -897,7 +911,8 @@
         "Spy",
         "Thief",
         "Thug"
-      ]
+      ],
+      "category": "npcs"
     },
     {
       "id": "npc-goals",
@@ -924,7 +939,8 @@
         "Survival",
         "Unity",
         "Wealth"
-      ]
+      ],
+      "category": "npcs"
     },
     {
       "id": "npc-virtues",
@@ -951,7 +967,8 @@
         "Shrewd",
         "Tenacious",
         "Witty"
-      ]
+      ],
+      "category": "npcs"
     },
     {
       "id": "npc-vices",
@@ -978,7 +995,8 @@
         "Stubborn",
         "Vain",
         "Xenophobic"
-      ]
+      ],
+      "category": "npcs"
     },
     {
       "id": "dungeon-purpose",
@@ -1065,7 +1083,8 @@
           "col1": "Treasure Horde",
           "col2": "Rogue Scholars"
         }
-      ]
+      ],
+      "category": "dungeon-seeds"
     },
     {
       "id": "dungeon-construction",
@@ -1152,7 +1171,8 @@
           "col1": "Veil of Mist",
           "col2": "Wood"
         }
-      ]
+      ],
+      "category": "dungeon-seeds"
     },
     {
       "id": "dungeon-ruination",
@@ -1239,7 +1259,8 @@
           "col1": "Warped",
           "col2": "Unresolved Spirits"
         }
-      ]
+      ],
+      "category": "dungeon-seeds"
     },
     {
       "id": "dungeon-denizen-traits",
@@ -1326,7 +1347,8 @@
           "col1": "Witty",
           "col2": "Vain"
         }
-      ]
+      ],
+      "category": "dungeon-seeds"
     },
     {
       "id": "dungeon-faction-agendas",
@@ -1413,7 +1435,8 @@
           "col1": "Wealth",
           "col2": "Weakness"
         }
-      ]
+      ],
+      "category": "dungeon-seeds"
     },
     {
       "id": "dungeon-die-drop",
@@ -1436,7 +1459,8 @@
           "roll": "5-6",
           "room": "Trap"
         }
-      ]
+      ],
+      "category": "dungeon-seeds"
     },
     {
       "id": "dungeon-room-monster",
@@ -1523,7 +1547,8 @@
           "col1": "Unusual",
           "col2": "Trapped"
         }
-      ]
+      ],
+      "category": "dungeon-seeds"
     },
     {
       "id": "dungeon-room-lore",
@@ -1610,7 +1635,8 @@
           "col1": "Workshop",
           "col2": "Writing"
         }
-      ]
+      ],
+      "category": "dungeon-seeds"
     },
     {
       "id": "dungeon-room-special",
@@ -1697,7 +1723,8 @@
           "col1": "Writing",
           "col2": "Transforms"
         }
-      ]
+      ],
+      "category": "dungeon-seeds"
     },
     {
       "id": "dungeon-room-trap",
@@ -1784,7 +1811,8 @@
           "col1": "Shoots",
           "col2": "Tripping"
         }
-      ]
+      ],
+      "category": "dungeon-seeds"
     },
     {
       "id": "forest-description",
@@ -1871,7 +1899,8 @@
           "col1": "Winding",
           "col2": "Wild"
         }
-      ]
+      ],
+      "category": "forest-seeds"
     },
     {
       "id": "forest-traits",
@@ -1958,7 +1987,8 @@
           "col1": "Trusting",
           "col2": "Territorial"
         }
-      ]
+      ],
+      "category": "forest-seeds"
     },
     {
       "id": "forest-agenda",
@@ -2045,7 +2075,8 @@
           "col1": "Unity",
           "col2": "Vulnerability"
         }
-      ]
+      ],
+      "category": "forest-seeds"
     },
     {
       "id": "forest-die-drop",
@@ -2068,7 +2099,8 @@
           "roll": "5-6",
           "poi": "Hazard"
         }
-      ]
+      ],
+      "category": "forest-seeds"
     },
     {
       "id": "forest-trail-types",
@@ -2155,7 +2187,8 @@
           "col1": "War Route",
           "col2": "Tree Carvings"
         }
-      ]
+      ],
+      "category": "forest-seeds"
     },
     {
       "id": "forest-poi-monster",
@@ -2242,7 +2275,8 @@
           "col1": "Wood Troll",
           "col2": "Trapped"
         }
-      ]
+      ],
+      "category": "forest-seeds"
     },
     {
       "id": "forest-poi-ruins",
@@ -2329,7 +2363,8 @@
           "col1": "Toppled Statue",
           "col2": "Warded Grounds"
         }
-      ]
+      ],
+      "category": "forest-seeds"
     },
     {
       "id": "forest-poi-shelter",
@@ -2416,7 +2451,8 @@
           "col1": "Tattered Windmill",
           "col2": "Thieves' Camp"
         }
-      ]
+      ],
+      "category": "forest-seeds"
     },
     {
       "id": "forest-poi-hazard",
@@ -2503,7 +2539,8 @@
           "col1": "Unstable Ground",
           "col2": "Will-o-Wisps Congregate"
         }
-      ]
+      ],
+      "category": "forest-seeds"
     },
     {
       "id": "forest-encounters",
@@ -2516,7 +2553,8 @@
         "A snarling pack of wolves surround a fresh kill. They are not keen to share.",
         "Wild berries grow here in abundance. None have been eaten, not even by birds.",
         "A trap, hastily set and poorly concealed. It smells strongly of urine."
-      ]
+      ],
+      "category": "forest-seeds"
     },
     {
       "id": "culture",
@@ -2603,7 +2641,8 @@
           "col1": "Xenophobic",
           "col2": "Wealth"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "resources",
@@ -2690,7 +2729,8 @@
           "col1": "Wood",
           "col2": "Wood"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "faction-types",
@@ -2777,7 +2817,8 @@
           "col1": "Tribe",
           "col2": "Thug"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "faction-traits",
@@ -2864,7 +2905,8 @@
           "col1": "Tenacious",
           "col2": "Xenophobic"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "faction-advantages",
@@ -2971,7 +3013,8 @@
           "num_advantages": 4,
           "advantage": "Wealth"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "faction-agendas",
@@ -3058,7 +3101,8 @@
           "col1": "Spread a Belief",
           "col2": "The outcome would lead to unavoidable war."
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "faction-actions",
@@ -3095,7 +3139,8 @@
           "consequence": "Major Success",
           "impact": "A goal is achieved, and a new Advantage is found."
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "terrain-die-drop",
@@ -3114,7 +3159,8 @@
           "roll": "6",
           "difficulty": "Perilous"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "terrain-easy",
@@ -3201,7 +3247,8 @@
           "col1": "Valleys",
           "col2": "Titanic Gate"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "terrain-tough",
@@ -3288,7 +3335,8 @@
           "col1": "Woodlands",
           "col2": "Titan's Table"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "terrain-perilous",
@@ -3375,7 +3423,8 @@
           "col1": "Wastelands",
           "col2": "Weeping Bubble"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "seasonal-weather",
@@ -3435,7 +3484,8 @@
             }
           ]
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "unusual-weather",
@@ -3462,7 +3512,8 @@
         "The stars rearrange themselves in intricate patterns, making navigation difficult.",
         "The winds carry whispers. Some say they tell hints of the future.",
         "When it snows, the flakes are warm and dry."
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "poi-die-drop",
@@ -3485,7 +3536,8 @@
           "roll": "5-6",
           "poi": "Dungeon"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "poi-settlements",
@@ -3572,7 +3624,8 @@
           "col1": "Village",
           "col2": "Trading Hub"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "poi-waypoints",
@@ -3659,7 +3712,8 @@
           "col1": "Work Camp",
           "col2": "Technologically Advanced"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "poi-curiosities",
@@ -3746,7 +3800,8 @@
           "col1": "Sunken City",
           "col2": "Unstable Ground"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "poi-lairs",
@@ -3833,7 +3888,8 @@
           "col1": "Unruly Copse",
           "col2": "Waste Pit"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "poi-dungeons",
@@ -3920,7 +3976,8 @@
           "col1": "Workshop",
           "col2": "Warped"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "path-features",
@@ -4007,7 +4064,8 @@
           "col1": "Ubiquitous Footprints",
           "col2": "Uneven, Soggy Ground"
         }
-      ]
+      ],
+      "category": "setting-seeds"
     },
     {
       "id": "monster-appearance-physique",
@@ -4034,7 +4092,8 @@
         "Slimy",
         "Translucent",
         "Twisted"
-      ]
+      ],
+      "category": "monster-creation"
     },
     {
       "id": "monster-appearance-feature",
@@ -4061,7 +4120,8 @@
         "Tusks",
         "Voice",
         "Wings"
-      ]
+      ],
+      "category": "monster-creation"
     },
     {
       "id": "monster-traits-quirks",
@@ -4088,7 +4148,8 @@
         "Speaks in Rhymes",
         "Sweats Rare Minerals",
         "Reproduces Asexually"
-      ]
+      ],
+      "category": "monster-creation"
     },
     {
       "id": "monster-traits-weakness",
@@ -4115,7 +4176,8 @@
         "Sunlight",
         "True Name",
         "Weak Spot"
-      ]
+      ],
+      "category": "monster-creation"
     },
     {
       "id": "monster-attacks-type",
@@ -4142,7 +4204,8 @@
         "Touches",
         "Whips",
         "Zaps"
-      ]
+      ],
+      "category": "monster-creation"
     },
     {
       "id": "monster-attacks-critical-damage",
@@ -4169,7 +4232,8 @@
         "Severs",
         "Tramples",
         "Weakens"
-      ]
+      ],
+      "category": "monster-creation"
     },
     {
       "id": "monster-abilities-ability",
@@ -4196,7 +4260,8 @@
         "Transforms",
         "Traps",
         "Zaps"
-      ]
+      ],
+      "category": "monster-creation"
     },
     {
       "id": "monster-abilities-target",
@@ -4223,7 +4288,8 @@
         "Water",
         "Weather",
         "Weakens"
-      ]
+      ],
+      "category": "monster-creation"
     }
   ]
 }

@@ -221,7 +221,7 @@ for (const slug of allSlugs) {
     const oracleFiles = readdirSync(oraclesDir).filter(f => f.endsWith('.json') && f !== 'schema.json');
     for (const of_ of oracleFiles) {
       const oraw = JSON.parse(readFileSync(resolve(oraclesDir, of_), 'utf8'));
-      const tables = oraw.tables || [];
+      const tables = (oraw.tables || []).map(t => withCategory(t, of_.replace('.json', '')));
       oracleTables.push(...tables);
     }
   }
@@ -235,7 +235,7 @@ for (const slug of allSlugs) {
       const filePath = resolve(dataBasePath, cat.file);
       if (!existsSync(filePath)) continue;
       const traw = JSON.parse(readFileSync(filePath, 'utf8'));
-      const tables = traw.tables || [];
+      const tables = (traw.tables || []).map(t => withCategory(t, cat.id));
       oracleTables.push(...tables);
     }
   }
@@ -376,7 +376,7 @@ for (const slug of allSlugs) {
     for (const of_ of oracleFiles) {
       const oraw = JSON.parse(readFileSync(resolve(oraclesDir, of_), 'utf8'));
       const catName = of_.replace('.json', '');
-      const fileTables = oraw.tables || [];
+      const fileTables = (oraw.tables || []).map(t => withCategory(t, catName));
       tables.push(...fileTables);
       if (fileTables.length > 0) {
         categories[catName] = fileTables.map(t => t.id || t.name);
@@ -393,7 +393,7 @@ for (const slug of allSlugs) {
       const filePath = resolve(dataBasePath, cat.file);
       if (!existsSync(filePath)) continue;
       const traw = JSON.parse(readFileSync(filePath, 'utf8'));
-      const fileTables = traw.tables || [];
+      const fileTables = (traw.tables || []).map(t => withCategory(t, cat.id));
       tables.push(...fileTables);
       if (fileTables.length > 0) {
         categories[cat.id] = fileTables.map(t => t.id || t.name);
@@ -804,3 +804,11 @@ console.log(`  ${catalogueStats.totalGames} games, ${catalogueStats.totalVariant
 console.log(`  ${catalogueStats.totalPages} sub-pages, ${catalogueStats.totalOracleTables} oracle tables, ${catalogueStats.totalDataFiles} data files`);
 console.log(`  Types: ${Object.entries(endpointsByType).map(([k,v]) => `${k}(${v})`).join(', ')}`);
 console.log(`  Discovery: /api/index.json (${index.deprecations.length} tracked deprecations)`);
+
+// Each table carries the category (oracle file or manifest category) it came
+// from. Table ids are unique only within a category: Starforged has a
+// first_look table for characters, creatures, settlements and starships, and a
+// generator recipe names the one it means by { table, category }.
+function withCategory(table, category) {
+  return { ...table, category };
+}
