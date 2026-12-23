@@ -702,7 +702,7 @@ Interactive tools (search, oracle rolls, entity lookup, random game) are availab
 
 - **Variant hubs** — families of related games (Draughts, Backgammon, Chess, Go, Shogi, Xiangqi)
 - **Component hubs** — different games using shared equipment (Standard 52-Card Deck, Mahjong, Dominoes)
-- **RPG systems** — D&D 5e, Pathfinder 1e, Ironsworn, Starforged, Maze Rats, Cairn, Knave, BRP, Dungeon World, Fate Core
+- **RPG systems** — SRD 5.1, Pathfinder 1e, Ironsworn, Starforged, Maze Rats, Cairn, Knave, BRP, Dungeon World, Fate Core
 - **Original games** — Nukes, Dungeon Chess, Hyper Imperium, Econopoly
 
 ## Licence

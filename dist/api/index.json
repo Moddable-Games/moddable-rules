@@ -280,34 +280,34 @@
     },
     {
       "path": "/api/rules/dnd-5e/data.json",
-      "description": "Dungeons & Dragons 5th Edition SRD enriched data (variants + diagrams + engine)",
+      "description": "System Reference Document 5.1 enriched data (variants + diagrams + engine)",
       "type": "json"
     },
     {
       "path": "/api/rules/dnd-5e/data/",
-      "description": "Dungeons & Dragons 5th Edition SRD data files (9)",
+      "description": "System Reference Document 5.1 data files (9)",
       "type": "directory",
       "listing": "/api/rules/dnd-5e/data/index.json"
     },
     {
       "path": "/api/rules/dnd-5e/meta.json",
-      "description": "Dungeons & Dragons 5th Edition SRD metadata",
+      "description": "System Reference Document 5.1 metadata",
       "type": "json"
     },
     {
       "path": "/api/rules/dnd-5e/pages/",
-      "description": "Dungeons & Dragons 5th Edition SRD sub-pages (50)",
+      "description": "System Reference Document 5.1 sub-pages (50)",
       "type": "directory",
       "listing": "/api/rules/dnd-5e/pages/index.json"
     },
     {
       "path": "/api/rules/dnd-5e/rulebook.md",
-      "description": "Dungeons & Dragons 5th Edition SRD hub rulebook",
+      "description": "System Reference Document 5.1 hub rulebook",
       "type": "markdown"
     },
     {
       "path": "/api/rules/dnd-5e/search.json",
-      "description": "Dungeons & Dragons 5th Edition SRD sub-page search (1989 sections)",
+      "description": "System Reference Document 5.1 sub-page search (1989 sections)",
       "type": "json"
     },
     {
