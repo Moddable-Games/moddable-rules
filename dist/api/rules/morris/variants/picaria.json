@@ -1,0 +1,24 @@
+{
+  "slug": "picaria",
+  "parent": "morris",
+  "title": "Picaria",
+  "players": "2",
+  "board": "3×3 points with diagonals (9 points)",
+  "win": "Form a three-in-a-row in any direction",
+  "special": "Pueblo three-in-a-row game. Place three pieces each, then move them one step along the lines; no jumping. The diagonals that join the midpoints of the sides set its board apart from Three Men's Morris.",
+  "playable": false,
+  "order": 8,
+  "designer": null,
+  "category": null,
+  "engine": null,
+  "diagram": {
+    "svg": null,
+    "topology": "graph",
+    "status": "missing"
+  },
+  "urls": {
+    "rules": "/api/rules/morris/variants/picaria.md",
+    "meta": "/api/rules/morris/variants/picaria.json",
+    "page": "/morris/variants/picaria/"
+  }
+}

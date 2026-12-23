@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-23",
-  "total": 387,
+  "total": 388,
   "rendered": 363,
-  "missing": 24,
+  "missing": 25,
   "families": 60,
   "topologies": {
     "hex": 23,
-    "graph": 16,
+    "graph": 17,
     "track": 14,
     "rpg": 35,
     "tableau": 49,
@@ -4685,6 +4685,17 @@
       "status": "generator",
       "reason": "hex-generator",
       "generator": "mongo"
+    },
+    {
+      "family": "morris",
+      "familyTitle": "Nine Men's Morris",
+      "variant": "picaria",
+      "variantTitle": "Picaria",
+      "topology": "graph",
+      "svg": null,
+      "rulesUrl": "morris/variants/picaria/index.html",
+      "status": "missing",
+      "reason": "pending"
     },
     {
       "family": "nukes",

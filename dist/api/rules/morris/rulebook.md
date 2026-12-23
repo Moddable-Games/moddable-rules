@@ -4,7 +4,7 @@
 
 Nine Men's Morris — also called Mills or Mühle — is one of the oldest known strategy games, with boards scratched into Roman stone floors, Egyptian temple rooftops, and medieval wooden cathedral furniture. The game belongs to a family called Mill games: placement and movement games in which the goal is to form three-in-a-row lines (mills) and remove opponent pieces. Variants range from the tiny Three Men's Morris (a 3×3 grid) to the elaborate Twelve Men's Morris with diagonal connections.
 
-This library includes {{variant_count}} playable variants from the Mill game family.
+This library includes {{variant_count}} variants from the Mill game family.
 
 ### Classic Sizes
 
@@ -31,6 +31,14 @@ This library includes {{variant_count}} playable variants from the Mill game fam
 
 - [Morabaraba](variants/morabaraba/) — South African national game: cows instead of men, additional three-piece ending rules
 - [Shax](variants/shax/) — Somali: capture instead of forming a mill during the placement phase
+
+</div>
+
+### North American Forms
+
+<div class="variant-grid">
+
+- [Picaria](variants/picaria/) — Zuni and Pueblo: three pieces each on a 3×3 board with extra diagonals; place, then step along the lines
 
 </div>
 

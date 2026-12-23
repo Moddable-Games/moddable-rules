@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-23",
-  "total": 1429,
-  "totalPages": 48355,
+  "total": 1430,
+  "totalPages": 48367,
   "families": 63,
   "byType": {
     "rulebook": 126,
     "library": 34,
-    "variant": 286,
+    "variant": 287,
     "complete": 58,
     "subPage": 874,
     "componentGame": 51
@@ -4849,7 +4849,7 @@
       "pages": 30
     },
     {
-      "path": "morris/pdf/morris-rulebook-v0.1.1.pdf",
+      "path": "morris/pdf/morris-rulebook-v0.1.2.pdf",
       "family": "morris",
       "type": "rulebook",
       "pages": 3
@@ -4861,16 +4861,16 @@
       "pages": 3
     },
     {
-      "path": "morris/pdf/morris-variant-library-v0.1.1.pdf",
+      "path": "morris/pdf/morris-variant-library-v0.1.2.pdf",
       "family": "morris",
       "type": "library",
-      "pages": 27
+      "pages": 31
     },
     {
       "path": "morris/pdf/morris-variant-library.pdf",
       "family": "morris",
       "type": "library",
-      "pages": 27
+      "pages": 31
     },
     {
       "path": "morris/pdf/variants/lasker-morris.pdf",
@@ -4882,13 +4882,19 @@
       "path": "morris/pdf/variants/morabaraba.pdf",
       "family": "morris",
       "type": "variant",
-      "pages": 3
+      "pages": 4
     },
     {
       "path": "morris/pdf/variants/nine-mens-morris.pdf",
       "family": "morris",
       "type": "variant",
       "pages": 4
+    },
+    {
+      "path": "morris/pdf/variants/picaria.pdf",
+      "family": "morris",
+      "type": "variant",
+      "pages": 3
     },
     {
       "path": "morris/pdf/variants/shax.pdf",

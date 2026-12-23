@@ -7,7 +7,7 @@
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (59 families, 298 variants)",
+      "description": "Global enriched data (59 families, 299 variants)",
       "type": "json"
     },
     {
@@ -1028,7 +1028,7 @@
     },
     {
       "path": "/api/rules/morris/variants/",
-      "description": "Nine Men's Morris variant files (7 md + json)",
+      "description": "Nine Men's Morris variant files (8 md + json)",
       "type": "directory",
       "listing": "/api/rules/morris/variants/index.json"
     },
@@ -1497,7 +1497,7 @@
   "generated": "2026-12-23",
   "stats": {
     "totalGames": 59,
-    "totalVariants": 298,
+    "totalVariants": 299,
     "totalComponentGames": 51,
     "totalPages": 811,
     "totalOracleTables": 745,
