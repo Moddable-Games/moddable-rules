@@ -15,6 +15,13 @@
  * more than one. The tables are gathered the way js/build-api.mjs gathers them
  * for oracles.json: the hub's oracles/ files, then its manifest's table
  * categories, each table tagged with the category it came from.
+ *
+ * A character generator is held to the same standard. A stats section that
+ * rolls (`gen` on a stat) or deals out values (`genValues`) must name the
+ * rules heading that states the method in `genSource` ("{page}/#{anchor}"),
+ * and that heading must exist on the built page. D&D 5e and Pathfinder rolled
+ * 4d6 keep the highest three with nothing saying where it came from (#318):
+ * SRD 5.1 gives no method at all; the one used is SRD 5.2.1's.
  */
 
 import { readFileSync, readdirSync, existsSync } from 'fs';
@@ -97,9 +104,32 @@ for (const slug of readdirSync(GAMES)) {
   }
 }
 
+for (const slug of readdirSync(GAMES)) {
+  const manifestPath = resolve(GAMES, slug, 'rpg-manifest.json');
+  if (!existsSync(manifestPath)) continue;
+  const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+  for (const section of manifest.chargen?.sections || []) {
+    if (section.type !== 'stats') continue;
+    const rolls = (section.stats || []).some(stat => stat.gen) || section.genValues;
+    if (!rolls) continue;
+    checked++;
+    const [page, anchor] = String(section.genSource || '').split('/#');
+    if (!section.genSource || !page || !anchor) {
+      errors.push(`${slug}: chargen stats roll or assign values, but genSource does not name the rules heading that says how ("{page}/#{anchor}")`);
+      continue;
+    }
+    const built = resolve(ROOT, 'dist', slug, page, 'index.html');
+    if (!existsSync(built)) {
+      errors.push(`${slug}: chargen genSource names page ${page}, which was not built`);
+    } else if (!readFileSync(built, 'utf8').includes(`id="${anchor}"`)) {
+      errors.push(`${slug}: chargen genSource names #${anchor}, which is not a heading on ${page}`);
+    }
+  }
+}
+
 if (errors.length) {
-  console.error(`Generator recipes: ${errors.length} problem(s)\n`);
+  console.error(`Generators: ${errors.length} problem(s)\n`);
   for (const e of errors) console.error(`  ${e}`);
   process.exit(1);
 }
-console.log(`Generator recipes: all ${checked} table references name exactly one table`);
+console.log(`Generators: all ${checked} recipe tables and character generators resolve to exactly one source`);

@@ -24,7 +24,7 @@
         "title": "name",
         "meta": [
           "Level {level} {school.name}",
-          "{casting_time} \u00b7 {range} \u00b7 {duration}"
+          "{casting_time} · {range} · {duration}"
         ],
         "tags": "components",
         "description": "desc[0]"
@@ -51,7 +51,7 @@
         "title": "name",
         "meta": [
           "{size} {type}, {alignment}",
-          "AC {armor_class[0].value} \u00b7 HP {hit_points} \u00b7 CR {challenge_rating}"
+          "AC {armor_class[0].value} · HP {hit_points} · CR {challenge_rating}"
         ],
         "stats": "STR {strength} DEX {dexterity} CON {constitution} INT {intelligence} WIS {wisdom} CHA {charisma}",
         "description": null
@@ -216,6 +216,7 @@
       {
         "type": "stats",
         "layout": "row",
+        "genSource": "rules/ability-scores/#generating-ability-scores",
         "stats": [
           {
             "label": "STR",

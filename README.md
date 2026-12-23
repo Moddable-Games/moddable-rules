@@ -223,6 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-23
+- Every character generator names the rules heading its dice come from, and a check fails one that doesn't. D&D 5e's 4d6-keep-three had no source: SRD 5.1 gives no method, so Using Ability Scores now carries SRD 5.2.1's three methods, credited as that SRD asks. Pathfinder's method was already on its Getting Started page. The D&D hub's credit line is now the exact SRD 5.1 statement
 - Oracle recipes (Starforged's encounters, Maze Rats' NPC, Mausritter's weather by season and 23 more) are declared in each hub's rpg-manifest under `generators`, so the tools read them from the rules rather than keeping a copy
 - Every table in `/api/oracles.json` names the category it came from. Starforged has four tables called First Look: a creature encounter had been describing a character, a starship encounter rolling a settlement's first contact, and a settlement rolling a faction's projects. A new check fails any recipe whose table could be more than one
 

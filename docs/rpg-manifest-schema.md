@@ -136,6 +136,17 @@ Any of the three may give its own `arrayKey` to read another part of the same fi
 }
 ```
 
+### Where a character generator's method comes from
+
+A `chargen` stats section that rolls (a `gen` on any stat, such as `"4d6kh3"`) or deals out values (`genValues`, with `gen: "assign"` or `"statArray"`) must say where the rules state that method, as `"genSource": "{page}/#{anchor}"`, a heading on one of the hub's built pages:
+
+```jsonc
+{ "type": "stats", "layout": "row", "genSource": "rules/character-creation/#attributes",
+  "stats": [{ "label": "STR", "gen": "3d6" }] }
+```
+
+A source that gives no method gets no `gen` values: the sheet leaves the scores to fill in (srd-35). `scripts/check-generators.mjs` fails CI when a rolling section has no `genSource`, or names a heading that does not exist.
+
 ## Generators
 
 `generators.hexcrawl` declares a hexcrawl map: the category holding its tables, the procedure the engine follows, and each terrain's name and colour. The credit the tables' licence asks for is the tables file's own `attribution`, shown on every map.
