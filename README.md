@@ -223,6 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-23
+- New hub, Square Grid & Counters: games for a board of squares of any size and plain counters. Clobber (Albert, Grossman and Nowakowski, 2001), from the inventors' paper and Science News, and Three Musketeers (Sackson's *A Gamut of Games*, 1969). Rules only until the engine plays them
 - Embassy Chess (Kevin Hill, 2005): a 10×8 board with Marshall and Cardinal, and four ways to castle. The engine offers two of them, and its board stays off the page until the Cardinal is drawn with the right art
 - Fox and Geese joins the Asalto family: fifteen geese and the rules from Masters Traditional Games, with Wikipedia's thirteen-geese version recorded where the two disagree. Rules only until the engine plays it
 - Suicide Chess follows the AISE rules from the Chess Variant Pages: stalemate draws, and pawns may promote to King (previously barred)

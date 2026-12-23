@@ -4695,6 +4695,30 @@
     "reason": "rpg-provider"
   },
   {
+    "family": "square-grid",
+    "familyTitle": "Square Grid & Counters",
+    "variant": "clobber",
+    "variantTitle": "Clobber",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "square-grid/games/clobber/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "2"
+  },
+  {
+    "family": "square-grid",
+    "familyTitle": "Square Grid & Counters",
+    "variant": "three-musketeers",
+    "variantTitle": "Three Musketeers",
+    "topology": "cards",
+    "svg": null,
+    "rulesUrl": "square-grid/games/three-musketeers/index.html",
+    "status": "missing",
+    "reason": "component-game",
+    "players": "2"
+  },
+  {
     "family": "srd-35",
     "familyTitle": "3.5 System Reference Document",
     "variant": "reference",

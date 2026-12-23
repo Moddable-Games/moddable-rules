@@ -1,0 +1,68 @@
+{
+  "slug": "square-grid",
+  "title": "Square Grid & Counters",
+  "type": "component",
+  "hub_type": "component",
+  "players": "2",
+  "status": "live",
+  "mechanics": [
+    "abstract-strategy",
+    "capture",
+    "grid"
+  ],
+  "complexity": "simple",
+  "engine": {
+    "topology": {
+      "type": "none"
+    }
+  },
+  "variants": [],
+  "games": [
+    {
+      "slug": "clobber",
+      "title": "Clobber",
+      "players": "2"
+    },
+    {
+      "slug": "three-musketeers",
+      "title": "Three Musketeers",
+      "players": "2"
+    }
+  ],
+  "diagrams": {
+    "total": 2,
+    "rendered": 0,
+    "entries": [
+      {
+        "family": "square-grid",
+        "familyTitle": "Square Grid & Counters",
+        "variant": "clobber",
+        "variantTitle": "Clobber",
+        "topology": "cards",
+        "svg": null,
+        "rulesUrl": "square-grid/games/clobber/index.html",
+        "status": "missing",
+        "reason": "component-game",
+        "players": "2"
+      },
+      {
+        "family": "square-grid",
+        "familyTitle": "Square Grid & Counters",
+        "variant": "three-musketeers",
+        "variantTitle": "Three Musketeers",
+        "topology": "cards",
+        "svg": null,
+        "rulesUrl": "square-grid/games/three-musketeers/index.html",
+        "status": "missing",
+        "reason": "component-game",
+        "players": "2"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 0,
+    "topologies": []
+  }
+}

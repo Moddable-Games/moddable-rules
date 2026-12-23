@@ -2,12 +2,12 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (58 games)",
+      "description": "Game catalogue (59 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (58 families, 298 variants)",
+      "description": "Global enriched data (59 families, 298 variants)",
       "type": "json"
     },
     {
@@ -1238,6 +1238,27 @@
       "listing": "/api/rules/shogi/variants/index.json"
     },
     {
+      "path": "/api/rules/square-grid/data.json",
+      "description": "Square Grid & Counters enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/square-grid/games/",
+      "description": "Square Grid & Counters component games (2)",
+      "type": "directory",
+      "listing": "/api/rules/square-grid/games/index.json"
+    },
+    {
+      "path": "/api/rules/square-grid/meta.json",
+      "description": "Square Grid & Counters metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/square-grid/rulebook.md",
+      "description": "Square Grid & Counters hub rulebook",
+      "type": "markdown"
+    },
+    {
       "path": "/api/rules/srd-35/data.json",
       "description": "3.5 System Reference Document enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1475,9 +1496,9 @@
   ],
   "generated": "2026-12-23",
   "stats": {
-    "totalGames": 58,
+    "totalGames": 59,
     "totalVariants": 298,
-    "totalComponentGames": 49,
+    "totalComponentGames": 51,
     "totalPages": 811,
     "totalOracleTables": 745,
     "totalDataFiles": 111,
@@ -1486,13 +1507,13 @@
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "component": 10,
+      "component": 11,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 53,
+      "live": 54,
       "alpha": 2,
       "playtest": 3
     },

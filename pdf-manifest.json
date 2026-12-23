@@ -1,15 +1,15 @@
 {
   "generated": "2026-12-23",
-  "total": 1423,
-  "totalPages": 48328,
-  "families": 62,
+  "total": 1429,
+  "totalPages": 48355,
+  "families": 63,
   "byType": {
-    "rulebook": 124,
+    "rulebook": 126,
     "library": 34,
     "variant": 286,
-    "complete": 56,
+    "complete": 58,
     "subPage": 874,
-    "componentGame": 49
+    "componentGame": 51
   },
   "files": [
     {
@@ -7373,6 +7373,42 @@
       "family": "shogi",
       "type": "variant",
       "pages": 5
+    },
+    {
+      "path": "square-grid/pdf/games/clobber.pdf",
+      "family": "square-grid",
+      "type": "componentGame",
+      "pages": 3
+    },
+    {
+      "path": "square-grid/pdf/games/three-musketeers.pdf",
+      "family": "square-grid",
+      "type": "componentGame",
+      "pages": 2
+    },
+    {
+      "path": "square-grid/pdf/square-grid-complete-v0.1.0.pdf",
+      "family": "square-grid",
+      "type": "complete",
+      "pages": 8
+    },
+    {
+      "path": "square-grid/pdf/square-grid-complete.pdf",
+      "family": "square-grid",
+      "type": "complete",
+      "pages": 8
+    },
+    {
+      "path": "square-grid/pdf/square-grid-rulebook-v0.1.0.pdf",
+      "family": "square-grid",
+      "type": "rulebook",
+      "pages": 3
+    },
+    {
+      "path": "square-grid/pdf/square-grid-rulebook.pdf",
+      "family": "square-grid",
+      "type": "rulebook",
+      "pages": 3
     },
     {
       "path": "srd-35/pdf/rules/abilities-and-conditions.pdf",

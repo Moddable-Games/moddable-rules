@@ -1,0 +1,50 @@
+{
+  "slug": "square-grid",
+  "title": "Square Grid & Counters",
+  "players": "2",
+  "duration": "10–30 min",
+  "age": "8+",
+  "tagline": "Games for a board of squares, any size, and a handful of counters",
+  "type": "component",
+  "status": "live",
+  "updated": "2026-12-23",
+  "version": "0.1.0",
+  "mechanics": [
+    "abstract-strategy",
+    "capture",
+    "grid"
+  ],
+  "complexity": "simple",
+  "how_to_play": "A board ruled into squares and two colours of counters (draughts men, Go stones or coins all serve) play a family of modern abstract games: Clobber, where every move captures and the last player able to move wins, and Three Musketeers, where three pieces face twenty-two.",
+  "related": [
+    "draughts",
+    "go",
+    "chess"
+  ],
+  "hub_type": "component",
+  "variants": [],
+  "games": [
+    {
+      "slug": "clobber",
+      "title": "Clobber",
+      "players": "2"
+    },
+    {
+      "slug": "three-musketeers",
+      "title": "Three Musketeers",
+      "players": "2"
+    }
+  ],
+  "pages": [],
+  "data": [],
+  "oracleCount": 0,
+  "sections": [
+    "Square Grid & Counters",
+    "Games"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/square-grid/rulebook.md",
+    "meta": "/api/rules/square-grid/meta.json",
+    "games": "/api/rules/square-grid/games/"
+  }
+}

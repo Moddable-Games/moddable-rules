@@ -1,29 +1,29 @@
 {
   "generated": "2026-12-23",
   "games": {
-    "total": 58,
+    "total": 59,
     "byType": {
       "rpg": 18,
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "component": 10,
+      "component": 11,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 53,
+      "live": 54,
       "alpha": 2,
       "playtest": 3
     }
   },
   "content": {
     "variants": 298,
-    "componentGames": 49,
-    "variantsAndGames": 347,
+    "componentGames": 51,
+    "variantsAndGames": 349,
     "subPages": 811,
-    "totalRulePages": 1158
+    "totalRulePages": 1160
   },
   "data": {
     "oracleTables": 745,
@@ -32,27 +32,27 @@
     "rpgSystems": 18
   },
   "diagrams": {
-    "total": 385,
+    "total": 387,
     "rendered": 363,
-    "missing": 22,
-    "families": 59
+    "missing": 24,
+    "families": 60
   },
   "pdfs": {
-    "total": 1423,
-    "totalPages": 48328,
-    "families": 62,
+    "total": 1429,
+    "totalPages": 48355,
+    "families": 63,
     "byType": {
-      "rulebook": 124,
+      "rulebook": 126,
       "library": 34,
       "variant": 286,
-      "complete": 56,
+      "complete": 58,
       "subPage": 874,
-      "componentGame": 49
+      "componentGame": 51
     }
   },
   "site": {
-    "htmlPages": 1273,
-    "apiEndpoints": 280,
-    "sitemapUrls": 1224
+    "htmlPages": 1276,
+    "apiEndpoints": 284,
+    "sitemapUrls": 1227
   }
 }

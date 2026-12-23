@@ -1,9 +1,9 @@
 {
   "generated": "2026-12-23",
-  "total": 385,
+  "total": 387,
   "rendered": 363,
-  "missing": 22,
-  "families": 59,
+  "missing": 24,
+  "families": 60,
   "topologies": {
     "hex": 23,
     "graph": 16,
@@ -13,7 +13,8 @@
     "grid": 237,
     "hexagonal-trisection": 2,
     "pit": 8,
-    "triangular": 1
+    "triangular": 1,
+    "cards": 2
   },
   "entries": [
     {
@@ -4710,6 +4711,30 @@
       "rulesUrl": "pathfinder-1e/index.html",
       "status": "generator",
       "reason": "rpg-provider"
+    },
+    {
+      "family": "square-grid",
+      "familyTitle": "Square Grid & Counters",
+      "variant": "clobber",
+      "variantTitle": "Clobber",
+      "topology": "cards",
+      "svg": null,
+      "rulesUrl": "square-grid/games/clobber/index.html",
+      "status": "missing",
+      "reason": "component-game",
+      "players": "2"
+    },
+    {
+      "family": "square-grid",
+      "familyTitle": "Square Grid & Counters",
+      "variant": "three-musketeers",
+      "variantTitle": "Three Musketeers",
+      "topology": "cards",
+      "svg": null,
+      "rulesUrl": "square-grid/games/three-musketeers/index.html",
+      "status": "missing",
+      "reason": "component-game",
+      "players": "2"
     },
     {
       "family": "srd-35",
