@@ -18,7 +18,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -37,7 +37,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -56,7 +56,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -75,7 +75,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -94,7 +94,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -113,7 +113,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -132,7 +132,7 @@
       "cardFields": {
         "title": "result",
         "meta": [
-          "{_tableName} \u00b7 Roll: {_roll}"
+          "{_tableName} · Roll: {_roll}"
         ]
       },
       "linkPath": null
@@ -166,6 +166,7 @@
       {
         "type": "stats",
         "layout": "row",
+        "genSource": "rules/character-creation/#1-roll-or-choose-abilities",
         "stats": [
           {
             "label": "Strength",
@@ -371,6 +372,80 @@
           "Physical Elements"
         ]
       }
+    }
+  },
+  "generators": {
+    "npc": {
+      "name": "Random NPC",
+      "description": "NPC with name, appearance, personality, secret",
+      "kind": "npc",
+      "tables": [
+        "male-names",
+        "lowerclass-surnames",
+        "appearances",
+        "personalities",
+        "secrets"
+      ]
+    },
+    "spell": {
+      "name": "Magic Spell",
+      "description": "Random spell from physical components",
+      "tables": [
+        "physical-effects",
+        "physical-elements",
+        "physical-forms"
+      ]
+    },
+    "monster": {
+      "name": "Monster",
+      "description": "Creature with features, traits, abilities, tactics",
+      "tables": [
+        "terrestrial-animals",
+        "monster-features",
+        "monster-traits",
+        "monster-abilities",
+        "monster-tactics"
+      ]
+    },
+    "dungeon": {
+      "name": "Dungeon Room",
+      "description": "Room with form, details, activities, hazards",
+      "tables": [
+        "dungeon-forms",
+        "dungeon-rooms",
+        "dungeon-room-details",
+        "dungeon-activities"
+      ]
+    },
+    "wilderness": {
+      "name": "Wilderness Encounter",
+      "description": "Region, landmark, discovery, hazard",
+      "tables": [
+        "wilderness-regions",
+        "wilderness-landmarks",
+        "wilderness-discoveries",
+        "wilderness-hazards"
+      ]
+    },
+    "city": {
+      "name": "City Encounter",
+      "description": "District, building, activity, event",
+      "tables": [
+        "district-themes",
+        "lower-class-buildings",
+        "city-activities",
+        "city-events"
+      ]
+    },
+    "treasure": {
+      "name": "Treasure Hoard",
+      "description": "Items, traits, materials, potions",
+      "tables": [
+        "treasure-items",
+        "treasure-traits",
+        "valuable-materials",
+        "potions"
+      ]
     }
   }
 }

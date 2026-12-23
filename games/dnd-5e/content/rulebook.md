@@ -2,7 +2,7 @@
 title: "Dungeons & Dragons 5th Edition SRD"
 short_title: "D&D"
 display_title: "Dungeons & Dragons<br>5th Edition SRD"
-version: "0.1.1"
+version: "0.1.2"
 slug: "dnd-5e"
 players: "2–8"
 duration: "varies"
@@ -10,7 +10,7 @@ age: "13+"
 tagline: "The open core rules for the world's most popular roleplaying game"
 type: "rpg"
 status: "live"
-updated: "2026-12-16"
+updated: "2026-12-23"
 published: true
 variants: false
 how_to_play: "Choose a race and class, roll d20 + modifiers against difficulty targets, and adventure through dungeons and quests. One player is DM, others are player characters with levels 1-20."
@@ -41,7 +41,9 @@ engine:
 The Systems Reference Document 5.1 (SRD 5.1) contains the open core rules for D&D 5th Edition, released by Wizards of the Coast under Creative Commons Attribution 4.0 International (CC BY 4.0).
 
 **Licence:** Creative Commons Attribution 4.0 International (CC BY 4.0).
-**Attribution:** Dungeons & Dragons 5th Edition System Reference Document 5.1, copyright 2016 Wizards of the Coast LLC.
+**Attribution:** This work includes material taken from the System Reference Document 5.1 ("SRD 5.1") by Wizards of the Coast LLC and available at https://dnd.wizards.com/resources/systems-reference-document. The SRD 5.1 is licensed under the Creative Commons Attribution 4.0 International License available at https://creativecommons.org/licenses/by/4.0/legalcode.
+
+The methods for generating ability scores on [Using Ability Scores](rules/ability-scores/#generating-ability-scores) are from SRD 5.2.1, which SRD 5.1 lacks: This work includes material from the System Reference Document 5.2.1 ("SRD 5.2.1") by Wizards of the Coast LLC, available at https://www.dndbeyond.com/srd. The SRD 5.2.1 is licensed under the Creative Commons Attribution 4.0 International License, available at https://creativecommons.org/licenses/by/4.0/legalcode.
 
 </div>
 

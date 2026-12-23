@@ -196,6 +196,64 @@
           "colour": "#F9A825"
         }
       }
+    },
+    "npc": {
+      "name": "Mausritter NPC",
+      "description": "Social position, birthsign and disposition, appearance, quirk, want and relationship",
+      "kind": "npc",
+      "tables": [
+        "social-position",
+        {
+          "table": "birthsign",
+          "page": "useful-tables"
+        },
+        "details"
+      ]
+    },
+    "adventure_seed": {
+      "name": "Mausritter Adventure Seed",
+      "description": "A creature, its problem and a complication",
+      "tables": [
+        "adventure-seeds"
+      ]
+    },
+    "site": {
+      "name": "Mausritter Adventure Site",
+      "description": "What it was built as, what ruined it, who lives there now, what they seek or guard, and its secret",
+      "tables": [
+        "construction",
+        "ruination",
+        "inhabitants",
+        "searching-for-or-protecting",
+        "secret"
+      ]
+    },
+    "weather": {
+      "name": "Mausritter Weather",
+      "description": "The day's weather (2d6) and a seasonal event, by season",
+      "tables": [],
+      "variants": {
+        "by": "season",
+        "default": "spring",
+        "options": {
+          "spring": [
+            "spring-weather",
+            "spring-seasonal-events"
+          ],
+          "summer": [
+            "summer-weather",
+            "summer-seasonal-events"
+          ],
+          "autumn": [
+            "autumn-weather",
+            "autumn-seasonal-events"
+          ],
+          "winter": [
+            "winter-weather",
+            "winter-seasonal-events"
+          ]
+        }
+      }
     }
   },
   "chargen": {
@@ -231,6 +289,7 @@
       {
         "type": "stats",
         "layout": "row",
+        "genSource": "rules/make-a-mouse/#1-attributes",
         "stats": [
           {
             "label": "STR",

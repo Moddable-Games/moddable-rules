@@ -25,7 +25,8 @@
           "max": 6,
           "result": "Cooperation"
         }
-      ]
+      ],
+      "category": "entanglements"
     },
     {
       "id": "heat-4-5",
@@ -49,7 +50,8 @@
           "max": 6,
           "result": "Show of Force"
         }
-      ]
+      ],
+      "category": "entanglements"
     },
     {
       "id": "heat-6",
@@ -73,7 +75,8 @@
           "max": 6,
           "result": "Arrest"
         }
-      ]
+      ],
+      "category": "entanglements"
     },
     {
       "id": "action-controlled",
@@ -106,7 +109,8 @@
           "critical": false,
           "result": "You falter. Press on by seizing a **risky** opportunity, or withdraw and try a different approach."
         }
-      ]
+      ],
+      "category": "roll-results"
     },
     {
       "id": "action-risky",
@@ -139,7 +143,8 @@
           "critical": false,
           "result": "Things go badly. You suffer **harm**, a **complication** occurs, you end up in a **desperate** position, you **lose this opportunity**."
         }
-      ]
+      ],
+      "category": "roll-results"
     },
     {
       "id": "action-desperate",
@@ -172,7 +177,8 @@
           "critical": false,
           "result": "It’s the worst outcome. You suffer **severe harm**, a **serious complication** occurs, you **lose this opportunity** for action."
         }
-      ]
+      ],
+      "category": "roll-results"
     },
     {
       "id": "fortune",
@@ -205,7 +211,8 @@
           "critical": false,
           "result": "Bad result / Poor, little effect."
         }
-      ]
+      ],
+      "category": "roll-results"
     },
     {
       "id": "engagement",
@@ -238,7 +245,8 @@
           "critical": false,
           "result": "Bad result. *You’re in a desperate position when the action starts.*"
         }
-      ]
+      ],
+      "category": "roll-results"
     },
     {
       "id": "incarceration",
@@ -271,7 +279,8 @@
           "critical": false,
           "result": "It’s horrific. You suffer a level of **trauma** from the experience."
         }
-      ]
+      ],
+      "category": "roll-results"
     },
     {
       "id": "acquire-asset",
@@ -304,7 +313,8 @@
           "critical": false,
           "result": "Tier -1."
         }
-      ]
+      ],
+      "category": "roll-results"
     },
     {
       "id": "long-term-project",
@@ -337,7 +347,8 @@
           "critical": false,
           "result": "One tick."
         }
-      ]
+      ],
+      "category": "roll-results"
     },
     {
       "id": "reduce-heat",
@@ -370,7 +381,8 @@
           "critical": false,
           "result": "Clear one **heat**."
         }
-      ]
+      ],
+      "category": "roll-results"
     },
     {
       "id": "crafting",
@@ -403,7 +415,8 @@
           "critical": false,
           "result": "Quality level is Tier -1."
         }
-      ]
+      ],
+      "category": "roll-results"
     }
   ]
 }

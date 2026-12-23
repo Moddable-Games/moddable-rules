@@ -93,7 +93,8 @@
           "[Adjective] [POI] of (the) [Noun]",
           "(The) [Noun] [Adjective] [POI]",
           "[POI] of (the) [Adjective] [Noun]"
-        ]
+        ],
+        "category": "naming"
       },
       {
         "id": "adjectives",
@@ -200,7 +201,8 @@
           "Sunken",
           "Thin",
           "Withered"
-        ]
+        ],
+        "category": "naming"
       },
       {
         "id": "nouns",
@@ -307,7 +309,8 @@
           "War",
           "Whisper",
           "Zephyr"
-        ]
+        ],
+        "category": "naming"
       },
       {
         "id": "terrain-synonyms",
@@ -547,7 +550,8 @@
             "synonyms": [],
             "see": "Desert"
           }
-        ]
+        ],
+        "category": "naming"
       },
       {
         "id": "group-types",
@@ -574,7 +578,8 @@
           "Order",
           "Pact",
           "Syndicate"
-        ]
+        ],
+        "category": "naming"
       },
       {
         "id": "faction-names-formula",
@@ -587,7 +592,8 @@
           "[Adjective] [Group] of (the) [Noun]",
           "(The) [Noun] [Adjective] [Group]",
           "[Group] of (the) [Adjective] [Noun]"
-        ]
+        ],
+        "category": "naming"
       },
       {
         "id": "ruler-types",
@@ -614,7 +620,8 @@
           "Republic",
           "State",
           "Union"
-        ]
+        ],
+        "category": "naming"
       },
       {
         "id": "ruler-names-formula",
@@ -627,7 +634,8 @@
           "[Adjective] [Rulers] of (the) [Noun]",
           "(The) [Noun] [Adjective] [Rulers]",
           "[Rulers] of (the) [Adjective] [Noun]"
-        ]
+        ],
+        "category": "naming"
       },
       {
         "id": "forest-name-adjectives",
@@ -734,7 +742,8 @@
           "Whispering",
           "Wild",
           "Winding"
-        ]
+        ],
+        "category": "naming"
       },
       {
         "id": "forest-name-nouns",
@@ -841,7 +850,8 @@
           "Woods",
           "Yonder",
           "Zephyr"
-        ]
+        ],
+        "category": "naming"
       },
       {
         "id": "npc-names-1",
@@ -868,7 +878,8 @@
           "Pan",
           "Quill",
           "Seraphine"
-        ]
+        ],
+        "category": "npcs"
       },
       {
         "id": "npc-names-2",
@@ -895,7 +906,8 @@
           "Spike",
           "Tanner",
           "Thyme"
-        ]
+        ],
+        "category": "npcs"
       },
       {
         "id": "npc-names-3",
@@ -922,7 +934,8 @@
           "Storm",
           "Taros",
           "Thaddeus"
-        ]
+        ],
+        "category": "npcs"
       },
       {
         "id": "npc-quirks",
@@ -949,7 +962,8 @@
           "Thick Eyebrows",
           "Tired",
           "Young"
-        ]
+        ],
+        "category": "npcs"
       },
       {
         "id": "npc-background",
@@ -976,7 +990,8 @@
           "Spy",
           "Thief",
           "Thug"
-        ]
+        ],
+        "category": "npcs"
       },
       {
         "id": "npc-goals",
@@ -1003,7 +1018,8 @@
           "Survival",
           "Unity",
           "Wealth"
-        ]
+        ],
+        "category": "npcs"
       },
       {
         "id": "npc-virtues",
@@ -1030,7 +1046,8 @@
           "Shrewd",
           "Tenacious",
           "Witty"
-        ]
+        ],
+        "category": "npcs"
       },
       {
         "id": "npc-vices",
@@ -1057,7 +1074,8 @@
           "Stubborn",
           "Vain",
           "Xenophobic"
-        ]
+        ],
+        "category": "npcs"
       },
       {
         "id": "dungeon-purpose",
@@ -1144,7 +1162,8 @@
             "col1": "Treasure Horde",
             "col2": "Rogue Scholars"
           }
-        ]
+        ],
+        "category": "dungeon-seeds"
       },
       {
         "id": "dungeon-construction",
@@ -1231,7 +1250,8 @@
             "col1": "Veil of Mist",
             "col2": "Wood"
           }
-        ]
+        ],
+        "category": "dungeon-seeds"
       },
       {
         "id": "dungeon-ruination",
@@ -1318,7 +1338,8 @@
             "col1": "Warped",
             "col2": "Unresolved Spirits"
           }
-        ]
+        ],
+        "category": "dungeon-seeds"
       },
       {
         "id": "dungeon-denizen-traits",
@@ -1405,7 +1426,8 @@
             "col1": "Witty",
             "col2": "Vain"
           }
-        ]
+        ],
+        "category": "dungeon-seeds"
       },
       {
         "id": "dungeon-faction-agendas",
@@ -1492,7 +1514,8 @@
             "col1": "Wealth",
             "col2": "Weakness"
           }
-        ]
+        ],
+        "category": "dungeon-seeds"
       },
       {
         "id": "dungeon-die-drop",
@@ -1515,7 +1538,8 @@
             "roll": "5-6",
             "room": "Trap"
           }
-        ]
+        ],
+        "category": "dungeon-seeds"
       },
       {
         "id": "dungeon-room-monster",
@@ -1602,7 +1626,8 @@
             "col1": "Unusual",
             "col2": "Trapped"
           }
-        ]
+        ],
+        "category": "dungeon-seeds"
       },
       {
         "id": "dungeon-room-lore",
@@ -1689,7 +1714,8 @@
             "col1": "Workshop",
             "col2": "Writing"
           }
-        ]
+        ],
+        "category": "dungeon-seeds"
       },
       {
         "id": "dungeon-room-special",
@@ -1776,7 +1802,8 @@
             "col1": "Writing",
             "col2": "Transforms"
           }
-        ]
+        ],
+        "category": "dungeon-seeds"
       },
       {
         "id": "dungeon-room-trap",
@@ -1863,7 +1890,8 @@
             "col1": "Shoots",
             "col2": "Tripping"
           }
-        ]
+        ],
+        "category": "dungeon-seeds"
       },
       {
         "id": "forest-description",
@@ -1950,7 +1978,8 @@
             "col1": "Winding",
             "col2": "Wild"
           }
-        ]
+        ],
+        "category": "forest-seeds"
       },
       {
         "id": "forest-traits",
@@ -2037,7 +2066,8 @@
             "col1": "Trusting",
             "col2": "Territorial"
           }
-        ]
+        ],
+        "category": "forest-seeds"
       },
       {
         "id": "forest-agenda",
@@ -2124,7 +2154,8 @@
             "col1": "Unity",
             "col2": "Vulnerability"
           }
-        ]
+        ],
+        "category": "forest-seeds"
       },
       {
         "id": "forest-die-drop",
@@ -2147,7 +2178,8 @@
             "roll": "5-6",
             "poi": "Hazard"
           }
-        ]
+        ],
+        "category": "forest-seeds"
       },
       {
         "id": "forest-trail-types",
@@ -2234,7 +2266,8 @@
             "col1": "War Route",
             "col2": "Tree Carvings"
           }
-        ]
+        ],
+        "category": "forest-seeds"
       },
       {
         "id": "forest-poi-monster",
@@ -2321,7 +2354,8 @@
             "col1": "Wood Troll",
             "col2": "Trapped"
           }
-        ]
+        ],
+        "category": "forest-seeds"
       },
       {
         "id": "forest-poi-ruins",
@@ -2408,7 +2442,8 @@
             "col1": "Toppled Statue",
             "col2": "Warded Grounds"
           }
-        ]
+        ],
+        "category": "forest-seeds"
       },
       {
         "id": "forest-poi-shelter",
@@ -2495,7 +2530,8 @@
             "col1": "Tattered Windmill",
             "col2": "Thieves' Camp"
           }
-        ]
+        ],
+        "category": "forest-seeds"
       },
       {
         "id": "forest-poi-hazard",
@@ -2582,7 +2618,8 @@
             "col1": "Unstable Ground",
             "col2": "Will-o-Wisps Congregate"
           }
-        ]
+        ],
+        "category": "forest-seeds"
       },
       {
         "id": "forest-encounters",
@@ -2595,7 +2632,8 @@
           "A snarling pack of wolves surround a fresh kill. They are not keen to share.",
           "Wild berries grow here in abundance. None have been eaten, not even by birds.",
           "A trap, hastily set and poorly concealed. It smells strongly of urine."
-        ]
+        ],
+        "category": "forest-seeds"
       },
       {
         "id": "culture",
@@ -2682,7 +2720,8 @@
             "col1": "Xenophobic",
             "col2": "Wealth"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "resources",
@@ -2769,7 +2808,8 @@
             "col1": "Wood",
             "col2": "Wood"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "faction-types",
@@ -2856,7 +2896,8 @@
             "col1": "Tribe",
             "col2": "Thug"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "faction-traits",
@@ -2943,7 +2984,8 @@
             "col1": "Tenacious",
             "col2": "Xenophobic"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "faction-advantages",
@@ -3050,7 +3092,8 @@
             "num_advantages": 4,
             "advantage": "Wealth"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "faction-agendas",
@@ -3137,7 +3180,8 @@
             "col1": "Spread a Belief",
             "col2": "The outcome would lead to unavoidable war."
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "faction-actions",
@@ -3174,7 +3218,8 @@
             "consequence": "Major Success",
             "impact": "A goal is achieved, and a new Advantage is found."
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "terrain-die-drop",
@@ -3193,7 +3238,8 @@
             "roll": "6",
             "difficulty": "Perilous"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "terrain-easy",
@@ -3280,7 +3326,8 @@
             "col1": "Valleys",
             "col2": "Titanic Gate"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "terrain-tough",
@@ -3367,7 +3414,8 @@
             "col1": "Woodlands",
             "col2": "Titan's Table"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "terrain-perilous",
@@ -3454,7 +3502,8 @@
             "col1": "Wastelands",
             "col2": "Weeping Bubble"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "seasonal-weather",
@@ -3514,7 +3563,8 @@
               }
             ]
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "unusual-weather",
@@ -3541,7 +3591,8 @@
           "The stars rearrange themselves in intricate patterns, making navigation difficult.",
           "The winds carry whispers. Some say they tell hints of the future.",
           "When it snows, the flakes are warm and dry."
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "poi-die-drop",
@@ -3564,7 +3615,8 @@
             "roll": "5-6",
             "poi": "Dungeon"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "poi-settlements",
@@ -3651,7 +3703,8 @@
             "col1": "Village",
             "col2": "Trading Hub"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "poi-waypoints",
@@ -3738,7 +3791,8 @@
             "col1": "Work Camp",
             "col2": "Technologically Advanced"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "poi-curiosities",
@@ -3825,7 +3879,8 @@
             "col1": "Sunken City",
             "col2": "Unstable Ground"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "poi-lairs",
@@ -3912,7 +3967,8 @@
             "col1": "Unruly Copse",
             "col2": "Waste Pit"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "poi-dungeons",
@@ -3999,7 +4055,8 @@
             "col1": "Workshop",
             "col2": "Warped"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "path-features",
@@ -4086,7 +4143,8 @@
             "col1": "Ubiquitous Footprints",
             "col2": "Uneven, Soggy Ground"
           }
-        ]
+        ],
+        "category": "setting-seeds"
       },
       {
         "id": "monster-appearance-physique",
@@ -4113,7 +4171,8 @@
           "Slimy",
           "Translucent",
           "Twisted"
-        ]
+        ],
+        "category": "monster-creation"
       },
       {
         "id": "monster-appearance-feature",
@@ -4140,7 +4199,8 @@
           "Tusks",
           "Voice",
           "Wings"
-        ]
+        ],
+        "category": "monster-creation"
       },
       {
         "id": "monster-traits-quirks",
@@ -4167,7 +4227,8 @@
           "Speaks in Rhymes",
           "Sweats Rare Minerals",
           "Reproduces Asexually"
-        ]
+        ],
+        "category": "monster-creation"
       },
       {
         "id": "monster-traits-weakness",
@@ -4194,7 +4255,8 @@
           "Sunlight",
           "True Name",
           "Weak Spot"
-        ]
+        ],
+        "category": "monster-creation"
       },
       {
         "id": "monster-attacks-type",
@@ -4221,7 +4283,8 @@
           "Touches",
           "Whips",
           "Zaps"
-        ]
+        ],
+        "category": "monster-creation"
       },
       {
         "id": "monster-attacks-critical-damage",
@@ -4248,7 +4311,8 @@
           "Severs",
           "Tramples",
           "Weakens"
-        ]
+        ],
+        "category": "monster-creation"
       },
       {
         "id": "monster-abilities-ability",
@@ -4275,7 +4339,8 @@
           "Transforms",
           "Traps",
           "Zaps"
-        ]
+        ],
+        "category": "monster-creation"
       },
       {
         "id": "monster-abilities-target",
@@ -4302,7 +4367,8 @@
           "Water",
           "Weather",
           "Weakens"
-        ]
+        ],
+        "category": "monster-creation"
       }
     ]
   },
@@ -4436,7 +4502,8 @@
           "To hunt the most dangerous game",
           "To hate",
           "To run away"
-        ]
+        ],
+        "category": "instant-npcs"
       },
       {
         "id": "knacks",
@@ -4543,7 +4610,8 @@
           "Power overwhelming",
           "Delusions of grandeur",
           "The wind at his back and a spring in his step"
-        ]
+        ],
+        "category": "instant-npcs"
       },
       {
         "id": "names",
@@ -4663,7 +4731,8 @@
           "Gregor",
           "Brianne",
           "Walton"
-        ]
+        ],
+        "category": "instant-npcs"
       },
       {
         "id": "services",
@@ -4729,7 +4798,8 @@
             "name": "Repairs to a mundane item",
             "cost": "25% of the item's cost"
           }
-        ]
+        ],
+        "category": "equipment-tables"
       },
       {
         "id": "meals",
@@ -4747,7 +4817,8 @@
             "name": "A feast",
             "cost": "15 coins per person"
           }
-        ]
+        ],
+        "category": "equipment-tables"
       },
       {
         "id": "transport",
@@ -4797,7 +4868,8 @@
             "name": "Passage on a dangerous route",
             "cost": "100 coins"
           }
-        ]
+        ],
+        "category": "equipment-tables"
       },
       {
         "id": "land-and-buildings",
@@ -4835,7 +4907,8 @@
             "name": "A month's upkeep",
             "cost": "1% of the cost"
           }
-        ]
+        ],
+        "category": "equipment-tables"
       },
       {
         "id": "bribes",
@@ -4861,7 +4934,8 @@
             "name": "An offer you can't refuse",
             "cost": "500-Charisma coins"
           }
-        ]
+        ],
+        "category": "equipment-tables"
       },
       {
         "id": "gifts-and-finery",
@@ -4895,7 +4969,8 @@
             "name": "A crown fit for a king",
             "cost": "5,000 coins"
           }
-        ]
+        ],
+        "category": "equipment-tables"
       },
       {
         "id": "hoards",
@@ -4921,7 +4996,8 @@
             "name": "A dragon's mound of coins and gems",
             "cost": "130,000 coins"
           }
-        ]
+        ],
+        "category": "equipment-tables"
       },
       {
         "id": "prosperity",
@@ -4947,7 +5023,8 @@
             "name": "Rich",
             "description": "(mundane items and more, if you know where to look; specialist labor at high prices)."
           }
-        ]
+        ],
+        "category": "steading-tags"
       },
       {
         "id": "population",
@@ -4973,7 +5050,8 @@
             "name": "Booming",
             "description": "(resources stretched thin keeping up)."
           }
-        ]
+        ],
+        "category": "steading-tags"
       },
       {
         "id": "defenses",
@@ -5007,7 +5085,8 @@
             "name": "Legion",
             "description": "(thousands of armed soldiers, intimidating defenses)."
           }
-        ]
+        ],
+        "category": "steading-tags"
       },
       {
         "id": "other-tags",
@@ -5089,7 +5168,8 @@
             "name": "Power",
             "description": "(holds sway of some type — political, divine, or arcane)."
           }
-        ]
+        ],
+        "category": "steading-tags"
       }
     ]
   },
@@ -5137,7 +5217,8 @@
             "max": 6,
             "result": "Cooperation"
           }
-        ]
+        ],
+        "category": "entanglements"
       },
       {
         "id": "heat-4-5",
@@ -5161,7 +5242,8 @@
             "max": 6,
             "result": "Show of Force"
           }
-        ]
+        ],
+        "category": "entanglements"
       },
       {
         "id": "heat-6",
@@ -5185,7 +5267,8 @@
             "max": 6,
             "result": "Arrest"
           }
-        ]
+        ],
+        "category": "entanglements"
       },
       {
         "id": "action-controlled",
@@ -5218,7 +5301,8 @@
             "critical": false,
             "result": "You falter. Press on by seizing a **risky** opportunity, or withdraw and try a different approach."
           }
-        ]
+        ],
+        "category": "roll-results"
       },
       {
         "id": "action-risky",
@@ -5251,7 +5335,8 @@
             "critical": false,
             "result": "Things go badly. You suffer **harm**, a **complication** occurs, you end up in a **desperate** position, you **lose this opportunity**."
           }
-        ]
+        ],
+        "category": "roll-results"
       },
       {
         "id": "action-desperate",
@@ -5284,7 +5369,8 @@
             "critical": false,
             "result": "It’s the worst outcome. You suffer **severe harm**, a **serious complication** occurs, you **lose this opportunity** for action."
           }
-        ]
+        ],
+        "category": "roll-results"
       },
       {
         "id": "fortune",
@@ -5317,7 +5403,8 @@
             "critical": false,
             "result": "Bad result / Poor, little effect."
           }
-        ]
+        ],
+        "category": "roll-results"
       },
       {
         "id": "engagement",
@@ -5350,7 +5437,8 @@
             "critical": false,
             "result": "Bad result. *You’re in a desperate position when the action starts.*"
           }
-        ]
+        ],
+        "category": "roll-results"
       },
       {
         "id": "incarceration",
@@ -5383,7 +5471,8 @@
             "critical": false,
             "result": "It’s horrific. You suffer a level of **trauma** from the experience."
           }
-        ]
+        ],
+        "category": "roll-results"
       },
       {
         "id": "acquire-asset",
@@ -5416,7 +5505,8 @@
             "critical": false,
             "result": "Tier -1."
           }
-        ]
+        ],
+        "category": "roll-results"
       },
       {
         "id": "long-term-project",
@@ -5449,7 +5539,8 @@
             "critical": false,
             "result": "One tick."
           }
-        ]
+        ],
+        "category": "roll-results"
       },
       {
         "id": "reduce-heat",
@@ -5482,7 +5573,8 @@
             "critical": false,
             "result": "Clear one **heat**."
           }
-        ]
+        ],
+        "category": "roll-results"
       },
       {
         "id": "crafting",
@@ -5515,7 +5607,8 @@
             "critical": false,
             "result": "Quality level is Tier -1."
           }
-        ]
+        ],
+        "category": "roll-results"
       }
     ]
   },
@@ -6048,7 +6141,8 @@
             "max": 100,
             "result": "Summon"
           }
-        ]
+        ],
+        "category": "action"
       },
       {
         "id": "challenge-rank",
@@ -6081,7 +6175,8 @@
             "max": 100,
             "result": "Epic"
           }
-        ]
+        ],
+        "category": "challenge-rank"
       },
       {
         "id": "combat-action",
@@ -6179,7 +6274,8 @@
             "max": 100,
             "result": "Take a completely unexpected action."
           }
-        ]
+        ],
+        "category": "combat-action"
       },
       {
         "id": "major-plot-twist",
@@ -6287,7 +6383,8 @@
             "max": 100,
             "result": "Roll twice more on this table. Both results occur. If they are the same result, make it more dramatic."
           }
-        ]
+        ],
+        "category": "major-plot-twist"
       },
       {
         "id": "pay-the-price",
@@ -6375,7 +6472,8 @@
             "max": 100,
             "result": "Roll twice more on this table. Both results occur. If they are the same result, make it worse."
           }
-        ]
+        ],
+        "category": "pay-the-price"
       },
       {
         "id": "theme",
@@ -6883,7 +6981,8 @@
             "max": 100,
             "result": "Supply"
           }
-        ]
+        ],
+        "category": "theme"
       }
     ]
   },
@@ -6937,7 +7036,8 @@
           "Towering",
           "Willowy",
           "Wiry"
-        ]
+        ],
+        "category": "traits"
       },
       {
         "id": "face",
@@ -6964,7 +7064,8 @@
           "Square",
           "Wide",
           "Wolfish"
-        ]
+        ],
+        "category": "traits"
       },
       {
         "id": "skin",
@@ -6991,7 +7092,8 @@
           "War Paint",
           "Weathered",
           "Whip Scar"
-        ]
+        ],
+        "category": "traits"
       },
       {
         "id": "hair",
@@ -7018,7 +7120,8 @@
           "Topknot",
           "Wavy",
           "Wispy"
-        ]
+        ],
+        "category": "traits"
       },
       {
         "id": "clothing",
@@ -7045,7 +7148,8 @@
           "Rancid",
           "Torn",
           "Undersized"
-        ]
+        ],
+        "category": "traits"
       },
       {
         "id": "virtue",
@@ -7072,7 +7176,8 @@
           "Serene",
           "Stoic",
           "Tolerant"
-        ]
+        ],
+        "category": "traits"
       },
       {
         "id": "vice",
@@ -7099,7 +7204,8 @@
           "Vengeful",
           "Wasteful",
           "Whiny"
-        ]
+        ],
+        "category": "traits"
       },
       {
         "id": "speech",
@@ -7126,7 +7232,8 @@
           "Squeaky",
           "Stuttering",
           "Whispery"
-        ]
+        ],
+        "category": "traits"
       },
       {
         "id": "background",
@@ -7153,7 +7260,8 @@
           "Smuggler",
           "Student",
           "Tracker"
-        ]
+        ],
+        "category": "traits"
       },
       {
         "id": "misfortune",
@@ -7180,7 +7288,8 @@
           "Replaced",
           "Robbed",
           "Suspected"
-        ]
+        ],
+        "category": "traits"
       },
       {
         "id": "alignment",
@@ -7202,7 +7311,8 @@
             "max": 20,
             "result": "Chaos"
           }
-        ]
+        ],
+        "category": "traits"
       },
       {
         "id": "starting-armor",
@@ -7229,7 +7339,8 @@
             "max": 20,
             "result": "Chain"
           }
-        ]
+        ],
+        "category": "starting-gear"
       },
       {
         "id": "helmets-and-shields",
@@ -7256,7 +7367,8 @@
             "max": 20,
             "result": "Helmet and Shield"
           }
-        ]
+        ],
+        "category": "starting-gear"
       },
       {
         "id": "dungeoneering-gear",
@@ -7283,7 +7395,8 @@
           "Tent",
           "Spikes, 5",
           "Torches, 5"
-        ]
+        ],
+        "category": "starting-gear"
       },
       {
         "id": "general-gear-1",
@@ -7310,7 +7423,8 @@
           "Lockpicks",
           "Metal file",
           "Nails"
-        ]
+        ],
+        "category": "starting-gear"
       },
       {
         "id": "general-gear-2",
@@ -7337,7 +7451,8 @@
           "Instrument",
           "Quill & Ink",
           "Small bell"
-        ]
+        ],
+        "category": "starting-gear"
       }
     ]
   },
@@ -7449,7 +7564,8 @@
             "sign": "Mother",
             "disposition": "Nurturing / Worrying"
           }
-        ]
+        ],
+        "category": "character-tables"
       },
       {
         "id": "color",
@@ -7485,7 +7601,8 @@
             "roll": "6",
             "result": "Blue"
           }
-        ]
+        ],
+        "category": "character-tables"
       },
       {
         "id": "pattern",
@@ -7521,7 +7638,8 @@
             "roll": "6",
             "result": "Flecked"
           }
-        ]
+        ],
+        "category": "character-tables"
       },
       {
         "id": "detail",
@@ -7677,7 +7795,8 @@
             "roll": "66",
             "result": "Curly tail"
           }
-        ]
+        ],
+        "category": "character-tables"
       },
       {
         "id": "weather",
@@ -7727,7 +7846,8 @@
             "autumn": "Clear and crisp",
             "winter": "Clear and crisp"
           }
-        ]
+        ],
+        "category": "running-tables"
       },
       {
         "id": "reactions",
@@ -7759,7 +7879,8 @@
             "roll": "12",
             "result": "Helpful. How can they help the mice?"
           }
-        ]
+        ],
+        "category": "running-tables"
       },
       {
         "id": "first-session",
@@ -7795,7 +7916,8 @@
             "roll": "6",
             "result": "Seeking shelter from a terrible storm"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "hex-type",
@@ -7823,7 +7945,8 @@
             "roll": "6",
             "result": "Human town"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "landmarks",
@@ -7978,7 +8101,8 @@
             "river": "Wooden bridge",
             "human_town": "Woodshed"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "landmark-details",
@@ -8195,7 +8319,8 @@
             "roll_d8": "8",
             "result": "Repurposed human construction (How is it used?)"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "settlement-size",
@@ -8231,7 +8356,8 @@
             "roll": "6",
             "result": "City (1000+ mice)"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "governance",
@@ -8267,7 +8393,8 @@
             "roll": "12",
             "result": "Seat of baronial power"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "settlement-details-inhabitants",
@@ -8359,7 +8486,8 @@
             "roll": "20",
             "result": "On friendly terms with a predator"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "settlement-details-notable-feature",
@@ -8451,7 +8579,8 @@
             "roll": "20",
             "result": "Spiral stairwell, leading deep underground"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "settlement-details-industry",
@@ -8543,7 +8672,8 @@
             "roll": "20",
             "result": "Beautiful furniture of carved and polished wood"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "settlement-details-event",
@@ -8635,7 +8765,8 @@
             "roll": "20",
             "result": "Wizard tower arrives on tortoise-back"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "settlement-name-seeds",
@@ -8734,7 +8865,8 @@
             "end_a": "shine",
             "end_b": "burn"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "taverns-and-inns",
@@ -8820,7 +8952,8 @@
             "name_b": "Knight",
             "specialty_meal": "Mushroom stew"
           }
-        ]
+        ],
+        "category": "hexcrawl-tables"
       },
       {
         "id": "construction",
@@ -8912,7 +9045,8 @@
             "roll": "20",
             "result": "Mouse settlement"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "ruination",
@@ -8972,7 +9106,8 @@
             "roll": "12",
             "result": "Disease"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "inhabitants",
@@ -9024,7 +9159,8 @@
             "roll": "10",
             "result": "Cat lord and their servants"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "searching-for-or-protecting",
@@ -9068,7 +9204,8 @@
             "roll": "8",
             "result": "Vast horde of pips"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "secret",
@@ -9104,7 +9241,8 @@
             "roll": "6",
             "result": "Portal to faerie realm"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "room-type",
@@ -9136,7 +9274,8 @@
             "roll": "6",
             "result": "Lair"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "room-has-a-creature",
@@ -9200,7 +9339,8 @@
             "puzzle": "",
             "lair": ""
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "room-has-treasure",
@@ -9264,7 +9404,8 @@
             "puzzle": "",
             "lair": ""
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "creatures-and-lairs",
@@ -9300,7 +9441,8 @@
             "roll": "6",
             "result": "Permanent home, comfortably appointed"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "empty-rooms",
@@ -9392,7 +9534,8 @@
             "roll": "20",
             "result": "White quartz altar"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "obstacles",
@@ -9436,7 +9579,8 @@
             "roll": "8",
             "result": "Long, smooth, upwards sloping metal or plastic tube."
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "traps",
@@ -9480,7 +9624,8 @@
             "roll": "8",
             "result": "Floor is covered in sticky glue. Requires a STR save to break a foot loose."
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "puzzles",
@@ -9516,7 +9661,8 @@
             "roll": "6",
             "result": "Baited mousetrap. The lever is wired to a stone in the wall and will collapse the corridor if triggered"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "treasure-tables-treasure",
@@ -9572,7 +9718,8 @@
             "roll": "18-20",
             "result": "Loose scattering of d6 x 5 pips"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "treasure-tables-trinkets",
@@ -9608,7 +9755,8 @@
             "roll": "6",
             "result": "Working human device (make up something fun)"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "treasure-tables-valuable-treasure",
@@ -9644,7 +9792,8 @@
             "roll": "6",
             "result": "String of pearls (2 slots, 1500p)"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "treasure-tables-large-treasure",
@@ -9680,7 +9829,8 @@
             "roll": "6",
             "result": "Giant golden wristwatch (4 slots, 1000p)"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "treasure-tables-unusual-treasure",
@@ -9716,7 +9866,8 @@
             "roll": "6",
             "result": "Treasure map"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "treasure-tables-useful-treasure",
@@ -9752,7 +9903,8 @@
             "roll": "6",
             "result": "Lost mouse, willing to help"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "magic-swords-weapon-class",
@@ -9776,7 +9928,8 @@
             "roll": "6",
             "result": "Heavy (d10 both paws)"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "magic-swords-sword",
@@ -9839,7 +9992,8 @@
             "sword": "Congealed shadow",
             "power": "While wielded: You are invisible when standing perfectly still"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "cursed-swords",
@@ -9882,7 +10036,8 @@
             "curse": "Spells cast in your presence always mark usage",
             "lifted_by": "Destroying an owl sorcerer’s source of power"
           }
-        ]
+        ],
+        "category": "adventure-site-tables"
       },
       {
         "id": "social-position",
@@ -9925,7 +10080,8 @@
             "social_position": "Noblemouse",
             "payment_for_service": "d4 x 1000p"
           }
-        ]
+        ],
+        "category": "useful-tables"
       },
       {
         "id": "birthsign",
@@ -9968,7 +10124,8 @@
             "birthsign": "Mother",
             "disposition": "Nurturing / Worrying"
           }
-        ]
+        ],
+        "category": "useful-tables"
       },
       {
         "id": "details",
@@ -10123,7 +10280,8 @@
             "wants": "Fun",
             "relationship": "Never met before"
           }
-        ]
+        ],
+        "category": "useful-tables"
       },
       {
         "id": "adventure-seeds",
@@ -10353,7 +10511,8 @@
             "problem": "Cannot get home",
             "complication": "Need to climb a tree"
           }
-        ]
+        ],
+        "category": "useful-tables"
       },
       {
         "id": "spring-weather",
@@ -10385,7 +10544,8 @@
             "roll": "12",
             "result": "Clear and warm"
           }
-        ]
+        ],
+        "category": "useful-tables"
       },
       {
         "id": "spring-seasonal-events",
@@ -10421,7 +10581,8 @@
             "roll": "6",
             "result": "Wedding festival, a joyous procession"
           }
-        ]
+        ],
+        "category": "useful-tables"
       },
       {
         "id": "summer-weather",
@@ -10453,7 +10614,8 @@
             "roll": "12",
             "result": "Beautifully warm"
           }
-        ]
+        ],
+        "category": "useful-tables"
       },
       {
         "id": "summer-seasonal-events",
@@ -10489,7 +10651,8 @@
             "roll": "6",
             "result": "Midsummer festival, a wild dance"
           }
-        ]
+        ],
+        "category": "useful-tables"
       },
       {
         "id": "autumn-weather",
@@ -10521,7 +10684,8 @@
             "roll": "12",
             "result": "Clear and crisp"
           }
-        ]
+        ],
+        "category": "useful-tables"
       },
       {
         "id": "autumn-seasonal-events",
@@ -10557,7 +10721,8 @@
             "roll": "6",
             "result": "Harvest festival, a grand feast"
           }
-        ]
+        ],
+        "category": "useful-tables"
       },
       {
         "id": "winter-weather",
@@ -10589,7 +10754,8 @@
             "roll": "12",
             "result": "Clear and crisp"
           }
-        ]
+        ],
+        "category": "useful-tables"
       },
       {
         "id": "winter-seasonal-events",
@@ -10625,7 +10791,8 @@
             "roll": "6",
             "result": "Midwinter festival, a magnificent bonfire"
           }
-        ]
+        ],
+        "category": "useful-tables"
       }
     ]
   },
@@ -10783,7 +10950,8 @@
           "Warding",
           "Wearying",
           "Withering"
-        ]
+        ],
+        "category": "magic"
       },
       {
         "id": "ethereal-elements",
@@ -10826,7 +10994,8 @@
           "Warp",
           "Whisper",
           "Wind"
-        ]
+        ],
+        "category": "magic"
       },
       {
         "id": "ethereal-forms",
@@ -10869,7 +11038,8 @@
           "Vortex",
           "Wave",
           "Word"
-        ]
+        ],
+        "category": "magic"
       },
       {
         "id": "physical-effects",
@@ -10912,7 +11082,8 @@
           "Spawning",
           "Transmuting",
           "Transporting"
-        ]
+        ],
+        "category": "magic"
       },
       {
         "id": "physical-elements",
@@ -10955,7 +11126,8 @@
           "Wine",
           "Wood",
           "Worm"
-        ]
+        ],
+        "category": "magic"
       },
       {
         "id": "physical-forms",
@@ -10998,7 +11170,8 @@
           "Wall",
           "Web"
         ],
-        "count_note": "Source lists 35 entries for this table (one short of the 36 expected for a 6x6 grid). Preserved as-is rather than inventing a 36th entry; flagged here for transparency."
+        "count_note": "Source lists 35 entries for this table (one short of the 36 expected for a 6x6 grid). Preserved as-is rather than inventing a 36th entry; flagged here for transparency.",
+        "category": "magic"
       },
       {
         "id": "spells",
@@ -11090,7 +11263,8 @@
               "ethereal-elements"
             ]
           }
-        ]
+        ],
+        "category": "magic"
       },
       {
         "id": "mutations",
@@ -11134,7 +11308,8 @@
           "Slime trails",
           "Translucent skin",
           "Weeps blood"
-        ]
+        ],
+        "category": "magic"
       },
       {
         "id": "insanities",
@@ -11178,7 +11353,8 @@
           "New personality {personalities}",
           "Says thoughts",
           "Sees dead people"
-        ]
+        ],
+        "category": "magic"
       },
       {
         "id": "omens",
@@ -11221,7 +11397,8 @@
           "Total silence",
           "Tower appears",
           "Water to blood"
-        ]
+        ],
+        "category": "magic"
       },
       {
         "id": "aerial-animals",
@@ -11264,7 +11441,8 @@
           "Vulture",
           "Wasp",
           "Woodpecker"
-        ]
+        ],
+        "category": "monsters-animals"
       },
       {
         "id": "terrestrial-animals",
@@ -11307,7 +11485,8 @@
           "Tiger",
           "Wolf",
           "Wolverine"
-        ]
+        ],
+        "category": "monsters-animals"
       },
       {
         "id": "aquatic-animals",
@@ -11350,7 +11529,8 @@
           "Turtle",
           "Walrus",
           "Whale"
-        ]
+        ],
+        "category": "monsters-animals"
       },
       {
         "id": "animal",
@@ -11373,7 +11553,8 @@
             "max": 6,
             "result": "aquatic-animals"
           }
-        ]
+        ],
+        "category": "monsters-animals"
       },
       {
         "id": "monster-features",
@@ -11416,7 +11597,8 @@
           "Trunk",
           "Tusks",
           "Wings"
-        ]
+        ],
+        "category": "monsters-animals"
       },
       {
         "id": "monster-traits",
@@ -11459,7 +11641,8 @@
           "Translucent",
           "{ethereal-elements}",
           "{physical-elements}"
-        ]
+        ],
+        "category": "monsters-animals"
       },
       {
         "id": "monster-abilities",
@@ -11502,7 +11685,8 @@
           "Wall-crawling",
           "{ethereal-effects}",
           "{physical-effects}"
-        ]
+        ],
+        "category": "monsters-animals"
       },
       {
         "id": "monster-tactics",
@@ -11545,7 +11729,8 @@
           "Target weakest",
           "Toy with",
           "Use terrain"
-        ]
+        ],
+        "category": "monsters-animals"
       },
       {
         "id": "monster-personalities",
@@ -11589,7 +11774,8 @@
           "Unimpressed",
           "Vain",
           "Xenophobic"
-        ]
+        ],
+        "category": "monsters-animals"
       },
       {
         "id": "monster-weaknesses",
@@ -11632,7 +11818,8 @@
           "{weapon-items}",
           "Wine",
           "Wormwood"
-        ]
+        ],
+        "category": "monsters-animals"
       },
       {
         "id": "civilized-npcs",
@@ -11675,7 +11862,8 @@
           "Tailor",
           "Taxidermist",
           "Wigmaker"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "underworld-npcs",
@@ -11718,7 +11906,8 @@
           "Tattooist",
           "Urchin",
           "Usurer"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "wilderness-npcs",
@@ -11762,7 +11951,8 @@
           "Witch",
           "Woodcutter"
         ],
-        "count_note": "Source lists 36 entries with 'Tinker' appearing twice (35 unique roles); preserved verbatim rather than silently deduplicating."
+        "count_note": "Source lists 36 entries with 'Tinker' appearing twice (35 unique roles); preserved verbatim rather than silently deduplicating.",
+        "category": "characters"
       },
       {
         "id": "female-names",
@@ -11805,7 +11995,8 @@
           "Vivian",
           "Wendy",
           "Zora"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "male-names",
@@ -11848,7 +12039,8 @@
           "Tenpiece",
           "Waverly",
           "Webster"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "upperclass-surnames",
@@ -11891,7 +12083,8 @@
           "Westergren",
           "Wexley",
           "Wilberforce"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "lowerclass-surnames",
@@ -11934,7 +12127,8 @@
           "Tarwater",
           "Tumbler",
           "Villin"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "npc-names",
@@ -11960,7 +12154,8 @@
           {
             "result": "{upperclass-surnames} {lowerclass-surnames}"
           }
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "npc-professions",
@@ -11977,7 +12172,8 @@
           {
             "result": "wilderness-npcs"
           }
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "assets",
@@ -12020,7 +12216,8 @@
           "Smuggles goods",
           "Spy network",
           "War hero"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "liabilities",
@@ -12063,7 +12260,8 @@
           "Wanted",
           "Weak-willed",
           "Widely despised"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "npc-goals",
@@ -12106,7 +12304,8 @@
           "Serve leader",
           "Serve the needy",
           "Wealth"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "misfortunes",
@@ -12149,7 +12348,8 @@
           "Sued",
           "Suspected",
           "Transformed"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "missions",
@@ -12192,7 +12392,8 @@
           "Take over",
           "Terrorize",
           "Threaten"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "methods",
@@ -12235,7 +12436,8 @@
           "Theft",
           "Threats",
           "Violence"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "appearances",
@@ -12278,7 +12480,8 @@
           "Willowy",
           "Wiry",
           "Wrinkled"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "physical-details",
@@ -12321,7 +12524,8 @@
           "Tangled hair",
           "Tattoos",
           "Topknot"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "clothing",
@@ -12364,7 +12568,8 @@
           "Undersized",
           "Wine-stained",
           "Worn out"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "personalities",
@@ -12407,7 +12612,8 @@
           "Stuck-up",
           "Suspicious",
           "Wisecracking"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "mannerisms",
@@ -12450,7 +12656,8 @@
           "Trails off",
           "Very loud",
           "Whispers"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "secrets",
@@ -12493,7 +12700,8 @@
           "Time traveler",
           "Transformed",
           "War criminal"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "reputations",
@@ -12536,7 +12744,8 @@
           "Terrifying",
           "Weirdo",
           "Wise"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "hobbies",
@@ -12579,7 +12788,8 @@
           "Theater",
           "Weaving",
           "Whiskey"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "relationships",
@@ -12622,7 +12832,8 @@
           "Supplier",
           "Sweetheart",
           "Unrequited love"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "divine-domains",
@@ -12665,7 +12876,8 @@
           "Underworld",
           "Wealth",
           "Winter"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "after-the-party",
@@ -12708,7 +12920,8 @@
           "Thrown in jail",
           "Unruly mob",
           "Wrong clothes"
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "misc-items",
@@ -12751,7 +12964,8 @@
           "Skull",
           "Tobacco pipe",
           "Wine bottle"
-        ]
+        ],
+        "category": "treasure-equipment"
       },
       {
         "id": "worn-items",
@@ -12794,7 +13008,8 @@
           "Socks",
           "Trousers",
           "Veil"
-        ]
+        ],
+        "category": "treasure-equipment"
       },
       {
         "id": "weapon-items",
@@ -12837,7 +13052,8 @@
           "Warhammer",
           "Warpick",
           "Whip"
-        ]
+        ],
+        "category": "treasure-equipment"
       },
       {
         "id": "book-subjects",
@@ -12881,7 +13097,8 @@
           "War chronicle",
           "Who's who",
           "Witch-hunting"
-        ]
+        ],
+        "category": "treasure-equipment"
       },
       {
         "id": "tool-items",
@@ -12924,7 +13141,8 @@
           "Spikes",
           "Steel wire",
           "Tongs"
-        ]
+        ],
+        "category": "treasure-equipment"
       },
       {
         "id": "potions",
@@ -12967,7 +13185,8 @@
           "Tongues",
           "Water-breathing",
           "Water-walking"
-        ]
+        ],
+        "category": "treasure-equipment"
       },
       {
         "id": "magic-ingredients",
@@ -13010,7 +13229,8 @@
           "Wedding ring",
           "Widow's tears",
           "Wizard skull"
-        ]
+        ],
+        "category": "treasure-equipment"
       },
       {
         "id": "treasure-items",
@@ -13053,7 +13273,8 @@
           "Tapestry",
           "Telescope",
           "Treasure map"
-        ]
+        ],
+        "category": "treasure-equipment"
       },
       {
         "id": "treasure-traits",
@@ -13096,7 +13317,8 @@
           "Royal",
           "Toxic",
           "Vile"
-        ]
+        ],
+        "category": "treasure-equipment"
       },
       {
         "id": "valuable-materials",
@@ -13140,7 +13362,8 @@
           "Topaz",
           "Turquoise"
         ],
-        "count_note": "Source lists the last entry as the combined phrase 'Topaz turquoise'; split here into two separate entries (Topaz, Turquoise) to reach the expected 36, matching the alphabetized pattern of the rest of the table. Flagged as an editorial split, not an invented item."
+        "count_note": "Source lists the last entry as the combined phrase 'Topaz turquoise'; split here into two separate entries (Topaz, Turquoise) to reach the expected 36, matching the alphabetized pattern of the rest of the table. Flagged as an editorial split, not an invented item.",
+        "category": "treasure-equipment"
       },
       {
         "id": "items",
@@ -13166,7 +13389,8 @@
           {
             "result": "Book"
           }
-        ]
+        ],
+        "category": "treasure-equipment"
       },
       {
         "id": "city-themes",
@@ -13209,7 +13433,8 @@
           "{upper-class-buildings}",
           "Wizardry",
           "Xenophobia"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "city-events",
@@ -13252,7 +13477,8 @@
           "Shortage",
           "Tournament",
           "Trial"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "district-themes",
@@ -13295,7 +13521,8 @@
           "{wilderness-npcs}",
           "Wizardry",
           "Wonders"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "upper-class-buildings",
@@ -13338,7 +13565,8 @@
           "Townhouse",
           "Winery",
           "Zoo"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "lower-class-buildings",
@@ -13381,7 +13609,8 @@
           "Watchtower",
           "Weaver",
           "Workshop"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "city-activities",
@@ -13424,7 +13653,8 @@
           "Search",
           "Sell",
           "{wilderness-activities}"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "building-rooms",
@@ -13467,7 +13697,8 @@
           "Study",
           "Trophy room",
           "Wardrobe"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "tactical-street-features",
@@ -13510,7 +13741,8 @@
           "Vermin swarms",
           "Well",
           "{wilderness-activities}"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "tactical-building-features",
@@ -13553,7 +13785,8 @@
           "Unlit",
           "Watchdogs",
           "Window drapes"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "factions",
@@ -13596,7 +13829,8 @@
           "Street musicians",
           "Theater troupe",
           "Trade company"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "faction-traits",
@@ -13639,7 +13873,8 @@
           "Wealthy",
           "Well-prepared",
           "Xenophobic"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "faction-goals",
@@ -13682,7 +13917,8 @@
           "Summon evil",
           "Survive",
           "Transport goods"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "inn-names",
@@ -13695,7 +13931,8 @@
           {
             "result": "{inn-nouns} {inn-adjectives}"
           }
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "inn-adjectives",
@@ -13738,7 +13975,8 @@
           "Tipsy",
           "Whistling",
           "Wanton"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "inn-nouns",
@@ -13781,7 +14019,8 @@
           "Sword",
           "Whale",
           "Wife"
-        ]
+        ],
+        "category": "city"
       },
       {
         "id": "inn-quirks",
@@ -13826,7 +14065,8 @@
           "Voice in well",
           "Women only"
         ],
-        "count_note": "Source lists 37 entries (one over the 36 expected for a 6x6 grid); preserved verbatim."
+        "count_note": "Source lists 37 entries (one over the 36 expected for a 6x6 grid); preserved verbatim.",
+        "category": "city"
       },
       {
         "id": "wilderness-regions",
@@ -13869,7 +14109,8 @@
           "Volcanic plain",
           "Wetlands",
           "Woodlands"
-        ]
+        ],
+        "category": "wild"
       },
       {
         "id": "wilderness-landmarks",
@@ -13912,7 +14153,8 @@
           "Thickets",
           "Valley",
           "Waterfall"
-        ]
+        ],
+        "category": "wild"
       },
       {
         "id": "wilderness-structures",
@@ -13955,7 +14197,8 @@
           "Wall",
           "Watchtower",
           "Waystone"
-        ]
+        ],
+        "category": "wild"
       },
       {
         "id": "wilderness-region-traits",
@@ -13998,7 +14241,8 @@
           "{physical-effects}",
           "Wandering",
           "Withered"
-        ]
+        ],
+        "category": "wild"
       },
       {
         "id": "wilderness-discoveries",
@@ -14041,7 +14285,8 @@
           "{wilderness-structures}",
           "{wilderness-npcs}",
           "Wizard fight"
-        ]
+        ],
+        "category": "wild"
       },
       {
         "id": "wilderness-activities",
@@ -14084,7 +14329,8 @@
           "Trap",
           "Wander",
           "Worship"
-        ]
+        ],
+        "category": "wild"
       },
       {
         "id": "wilderness-hazards",
@@ -14127,7 +14373,8 @@
           "Whirlpool",
           "Windstorm"
         ],
-        "count_note": "Source lists 35 entries."
+        "count_note": "Source lists 35 entries.",
+        "category": "wild"
       },
       {
         "id": "edible-plants",
@@ -14170,7 +14417,8 @@
           "Wild grapes",
           "Wood sorrel"
         ],
-        "count_note": "Source lists 35 entries."
+        "count_note": "Source lists 35 entries.",
+        "category": "wild"
       },
       {
         "id": "poisonous-plants",
@@ -14213,7 +14461,8 @@
           "Wolfsbane",
           "Wormwood"
         ],
-        "count_note": "Source lists 35 entries."
+        "count_note": "Source lists 35 entries.",
+        "category": "wild"
       },
       {
         "id": "dungeon-entrances",
@@ -14256,7 +14505,8 @@
           "Up a tree",
           "Whirlpool",
           "Wine barrel"
-        ]
+        ],
+        "category": "maze"
       },
       {
         "id": "dungeon-forms",
@@ -14298,7 +14548,8 @@
           "Vault",
           "Zoo"
         ],
-        "count_note": "Source lists 34 entries."
+        "count_note": "Source lists 34 entries.",
+        "category": "maze"
       },
       {
         "id": "dungeon-layouts",
@@ -14341,7 +14592,8 @@
           "Vertical",
           "Winding",
           "Ziggurat"
-        ]
+        ],
+        "category": "maze"
       },
       {
         "id": "dungeon-ruinations",
@@ -14384,7 +14636,8 @@
           "Risen dead",
           "Too many traps",
           "War"
-        ]
+        ],
+        "category": "maze"
       },
       {
         "id": "dungeon-rewards",
@@ -14427,7 +14680,8 @@
           "Vision",
           "Weapon"
         ],
-        "count_note": "Source lists 35 entries."
+        "count_note": "Source lists 35 entries.",
+        "category": "maze"
       },
       {
         "id": "dungeon-activities",
@@ -14470,7 +14724,8 @@
           "Vandalize",
           "{wilderness-activities}",
           "Worship"
-        ]
+        ],
+        "category": "maze"
       },
       {
         "id": "dungeon-rooms",
@@ -14513,7 +14768,8 @@
           "Vault",
           "Well",
           "Workshop"
-        ]
+        ],
+        "category": "maze"
       },
       {
         "id": "dungeon-room-details",
@@ -14556,7 +14812,8 @@
           "Vibrations",
           "Vines",
           "Whispers"
-        ]
+        ],
+        "category": "maze"
       },
       {
         "id": "dungeon-tricks",
@@ -14599,7 +14856,8 @@
           "Transportation",
           "Wonder"
         ],
-        "count_note": "Source lists 35 entries."
+        "count_note": "Source lists 35 entries.",
+        "category": "maze"
       },
       {
         "id": "dungeon-hazards",
@@ -14642,7 +14900,8 @@
           "Toppling objects",
           "Toxic fumes"
         ],
-        "count_note": "Source lists 35 entries."
+        "count_note": "Source lists 35 entries.",
+        "category": "maze"
       },
       {
         "id": "trap-effects",
@@ -14685,7 +14944,8 @@
           "Spiked pit",
           "Tombs open",
           "Wall spikes"
-        ]
+        ],
+        "category": "maze"
       },
       {
         "id": "trap-triggers",
@@ -14728,7 +14988,8 @@
           "Unbalance",
           "Unearth",
           "Write"
-        ]
+        ],
+        "category": "maze"
       }
     ]
   },
@@ -15003,7 +15264,8 @@
             "max": 100,
             "result": "**Unusual Homeland**: Roll on the Unusual Homeland table."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "dwarf-parents",
@@ -15032,7 +15294,8 @@
             "max": 100,
             "result": "Both of your parents are dead. You gain access to the Orphaned social trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "dwarf-siblings",
@@ -15061,7 +15324,8 @@
             "max": 100,
             "result": "No siblings."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "elf-homeland",
@@ -15090,7 +15354,8 @@
             "max": 100,
             "result": "**Unusual Homeland**: Roll on the Unusual Homeland table. If you're an elf, you gain access to the Forlorn trait. If you're a half-elf, you gain access to the Elven Reflexes race trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "elf-parents",
@@ -15119,7 +15384,8 @@
             "max": 100,
             "result": "Both of your parents are dead. You gain access to the Orphaned social trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "elf-siblings",
@@ -15148,7 +15414,8 @@
             "max": 100,
             "result": "No siblings."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "gnome-homeland",
@@ -15177,7 +15444,8 @@
             "max": 100,
             "result": "**Unusual Homeland**: Roll on the Unusual Homeland table."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "gnome-parents",
@@ -15206,7 +15474,8 @@
             "max": 100,
             "result": "Both of your parents are dead. You gain access to the Orphaned social trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "gnome-siblings",
@@ -15230,7 +15499,8 @@
             "max": 100,
             "result": "No siblings."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "half-elf-homeland",
@@ -15259,7 +15529,8 @@
             "max": 100,
             "result": "**Unusual Homeland**: Roll on the Unusual Homeland table."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "half-elf-parents",
@@ -15288,7 +15559,8 @@
             "max": 100,
             "result": "Both of your parents are dead. You gain access to the Orphaned social trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "half-elf-siblings",
@@ -15312,7 +15584,8 @@
             "max": 100,
             "result": "No siblings."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "half-orc-homeland",
@@ -15346,7 +15619,8 @@
             "max": 100,
             "result": "**Unusual Homeland**: Roll on the Unusual Homeland table."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "half-orc-parents",
@@ -15375,7 +15649,8 @@
             "max": 100,
             "result": "Both of your parents are dead. You gain access tothe Orphaned social trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "half-orc-siblings",
@@ -15404,7 +15679,8 @@
             "max": 100,
             "result": "No siblings."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "halfling-homeland",
@@ -15433,7 +15709,8 @@
             "max": 100,
             "result": "**Unusual Homeland**: Roll on the Unusual Homeland table."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "halfling-parents",
@@ -15462,7 +15739,8 @@
             "max": 100,
             "result": "Both of your parents are dead. You gain access to the Orphaned social trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "halfling-siblings",
@@ -15486,7 +15764,8 @@
             "max": 100,
             "result": "No siblings."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "human-homeland",
@@ -15515,7 +15794,8 @@
             "max": 100,
             "result": "**Unusual Homeland**: Roll on the Unusual Homeland table."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "human-parents",
@@ -15544,7 +15824,8 @@
             "max": 100,
             "result": "Both of your parents are dead. You gain access to the Orphaned social trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "human-siblings",
@@ -15573,7 +15854,8 @@
             "max": 100,
             "result": "No siblings."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "relative-age-of-sibling",
@@ -15597,7 +15879,8 @@
             "max": 100,
             "result": "You and a sibling are twins (identical or fraternal, your choice). Roll on this table again. If you roll this result again, you are one of triplets; otherwise, your sibling's relative age determines which of you emerged first."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "race-of-adopted-sibling",
@@ -15786,7 +16069,8 @@
             "max": 100,
             "result": "Wayang"
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "unusual-homeland",
@@ -15850,7 +16134,8 @@
             "max": 100,
             "result": "**Another Plane**: Your GM chooses the plane. You gain access to the Scholar of the Great Beyond faith trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "circumstance-of-birth",
@@ -15959,7 +16244,8 @@
             "max": 100,
             "result": "The Omen: The sages, priests, or wizards of your society decreed your birth an omen of a coming age or event—perhaps you are an omen of promise, perhaps one of dark times ahead. You gain access to the Omen faith trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "parents-profession",
@@ -16023,7 +16309,8 @@
             "max": 100,
             "result": "**Clergy or Cultists**: You gain access to the Child of the Temple faith trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "adopted-outside-your-race",
@@ -16072,7 +16359,8 @@
             "max": 100,
             "result": "**Fiend Raised**: You were separated from your natural parents and raised by a fiend who taught you the cruelty and malice of the gods and worked to fashion you into its own mortal instrument to corrupt innocent souls. You gain access to the Fiend Blood bloodline race trait and the Damned story feat."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "nobility",
@@ -16116,7 +16404,8 @@
             "max": 100,
             "result": "**Regent**: You are a prince or princess, the son or daughter of the monarch. You owe fealty directly to your parents, and to no one else. Few command the power and wealth you do, and your presence inspires great respect, if not total awe, among those who kneel before the crown."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "major-childhood-event",
@@ -16225,7 +16514,8 @@
             "max": 100,
             "result": "**The War**: You grew up against the backdrop of a major military conflict that affected much of your childhood world. You became accustomed to a short food supply, living in occupied territory, and moving from place to place. Several of the people you knew in your childhood were lost in the war, including members of your family. You gain access to the Vagabond Child regional trait and the Deny the Reaper story feat."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "alchemist-backgrounds",
@@ -16284,7 +16574,8 @@
             "max": 100,
             "result": "**Mad Alchemist**: Rampant curiosity and a near fearlessness of the unknown drove you to experiment with the rudiments of alchemy. That curiosity has uncovered interesting alchemical secrets, at the cost of alchemical instability. Some consider your experiments mad. You gain access to the Unstable Mutagen magic trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "barbarian-backgrounds",
@@ -16343,7 +16634,8 @@
             "max": 100,
             "result": "**Bloodthirsty**: The first time you spilled a deserving foe's blood and watched the thing's life ebb out onto the hard ground, you found yourself filled with a mad, euphoric ecstasy like none other. The memory of this visceral experience returns to you in every battle, like an insatiable addiction that can only be abated with further bloodshed. You gain access to the Bloodthirsty combat trait and the Innocent Blood story feat."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "bard-backgrounds",
@@ -16402,7 +16694,8 @@
             "max": 100,
             "result": "**Worldshaker**: Since childhood, you've observed the world around you and translated those observations into story and song. Your unique, unabashed vision resonated with the audience, revealing new perspectives as well as simple truths. You're used to people quoting your words and looking up to you, though some authority figures deem you a rabble-rouser and troublemaker. You gain access to the Natural-Born Leader social trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "cavalier-backgrounds",
@@ -16461,7 +16754,8 @@
             "max": 100,
             "result": "**Old Soldier**: When you were young, you discovered an ancient chivalric oath sworn by knights of yore. Though the beautiful edicts of this oath seem to have been forgotten by the world, this old way fulfills you and gives you purpose. You gain access to the Inspired faith trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "cleric-backgrounds",
@@ -16520,7 +16814,8 @@
             "max": 100,
             "result": "**Taken in by the Church**: You spent your youth in a church or monastery serving as an acolyte or doing menial work on the grounds, either taken in as an orphan, sent there by your equally devout parents, or by taking on the faith of your own volition. The traditions and rituals of the religion served as your way of life throughout your adolescence, and you left that pious community with the skills to champion your faith in the world. You gain access to the Child of the Temple faith trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "druid-backgrounds",
@@ -16579,7 +16874,8 @@
             "max": 100,
             "result": "**Beastlord**: Natural birds and beasts have always obeyed you. From your earliest years, you've possessed a gentleness or a power that allows you to communicate with animals as though you shared a common language. Perhaps you have fey blood or traces of lycanthrope ancestry. You gain access to the Beast Bond social trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "fighter-backgrounds",
@@ -16638,7 +16934,8 @@
             "max": 100,
             "result": "**Survival**: You spent some part of your life in the wild—in places that abide by the laws of nature rather than those of civilization. You survived by being stronger, faster, and more cunning than the predators. That meant you fought not for coin, honor, or principle, but for your very life. You gain access to the Resilient combat trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "gunslinger-backgrounds",
@@ -16697,7 +16994,8 @@
             "max": 100,
             "result": "**Some Things Are Stronger Than Magic**: You grew up either oppressed by magic cruelly wielded or loathing the elitism of those who possessed such arcane or divine power. Searching for something nonmagical that relies on skill and practice led you to the study and wielding of firearms. You relish trumping pompous spellcasters with a quick draw and a keen eye. You gain access to the Black Powder Interjection combat trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "inquisitor-backgrounds",
@@ -16756,7 +17054,8 @@
             "max": 100,
             "result": "**Zealot**: Your devotion is fanatical and your powers are clearly proof of your connection with the divine. Although you know that other gods bestow similar powers upon their own disciples, you either revile or pity those of \"lesser\" faiths. You gain access to the Zealous Striker faith trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "magus-backgrounds",
@@ -16815,7 +17114,8 @@
             "max": 100,
             "result": "**What If**: You don't know the meaning of impossible. Everyone around you thinks you have your head stuck in the clouds, but you continually strive to achieve things that have never been accomplished before—perhaps things that have never even been dreamed of. Bucking convention has brought numerous failures, but you've learned from your mistakes and are able to snatch victory over seemingly impossible odds. You gain access to the Inspired faith trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "monk-backgrounds",
@@ -16874,7 +17174,8 @@
             "max": 100,
             "result": "**Wandering Savant**: Although you've received some formal training in exotic combat, you decided to put your skills to the test and further your learning by wandering the wide world. You gain access to the Wanderer's Shroud faith trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "oracle-backgrounds",
@@ -16933,7 +17234,8 @@
             "max": 100,
             "result": "**Wind**: In your early years, you were caught in a powerful storm that ravaged the countryside, destroying everything in its path. Bolts of lightning struck your body and thunder deafened your ears, but when you came to the storm's tranquil center, the tempest ceased. Since then you've had power over storms, though you still bear the mark of the great storm you endured. You gain access to the Storm-Touched magic trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "paladin-backgrounds",
@@ -16992,7 +17294,8 @@
             "max": 100,
             "result": "**Terrible Secret**: You know a terrible secret about an ancient evil that threatens your homeland or perhaps even the entire world. You have sworn to keep this secret quiet lest it gain power in the retelling, but you also must work to thwart the evil whenever possible. This at times contradictory path has led you many places in your travels, and the knowledge you have gleaned from your adventures continues to serve you well in your fight against the wicked. You gain access to the Scholar of the Great Beyond faith trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "ranger-backgrounds",
@@ -17051,7 +17354,8 @@
             "max": 100,
             "result": "**Survivalist**: You were orphaned at a young age and left to fend for yourself in the wilds, or simply lived a life at the edge of society that required a constant scrabble for basic existence. You probably have animals or magical beasts (the edible ones) as your dominant favored enemy, and are adept at lying in wait and springing into action. You gain access to the Hunter's Knack combat trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "rogue-backgrounds",
@@ -17110,7 +17414,8 @@
             "max": 100,
             "result": "**Scout**: Your natural ability turned into employment in an elite squad of stealthy infiltrators. You penetrate enemy lines, gather information, deliver coded messages, and sabotage enemy supplies. You likely work for a private individual or military order. You gain access to the Canter social trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "sorcerer-backgrounds",
@@ -17169,7 +17474,8 @@
             "max": 100,
             "result": "**Wild Talent**: The magic in your blood was always as uncontrollable as it has powerful. You were forced to learn control at an early age, either out of fear that your powers might hurt someone or out of remorse once they had. This relentless vigilance and self-control gave you tremendous focus and arm you with strategic methods to redirect those wild energies coursing through you. You gain access to the Volatile Conduit magic trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "summoner-backgrounds",
@@ -17228,7 +17534,8 @@
             "max": 100,
             "result": "**Stranger in Your Own Skin**: You have felt awkward and uncomfortable your entire life, as if you were born into a body that wasn't truly yours. Your quest to become what you've always felt you should be led you to your eidolon, in which you found what you see as your own idealized form. The link that you and your eidolon share allows you to escape some of the inherent limits of your form from time to time. You gain access to the Linked Surge magic trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "witch-backgrounds",
@@ -17287,7 +17594,8 @@
             "max": 100,
             "result": "**Unknown**: The circumstances by which you gained your powers are confusing, even to you. You may have received them when you stepped into a enchanted land or touched a strange artifact, or perhaps you simply awoke one day with them. You strive to find the meaning of your powers, as they drive your life in unforeseen directions. You gain access to the Seeker social trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "wizard-backgrounds",
@@ -17346,7 +17654,8 @@
             "max": 100,
             "result": "**Unquenchable Hunger for Knowledge**: For most wizards, magic is an end to which all studies strive, but not for you. For you, magic is a means to an end—and that end is knowledge. Your desire to know all of the secrets of the world requires the ability to cross continents in a blink, ride the winds, breathe water like a fish, and survive any kind of trap. Your unquenching quest for knowledge has made you ever ready for danger. You gain access to the Eldritch Delver magic trait."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "influential-associates",
@@ -17455,7 +17764,8 @@
             "max": 100,
             "result": "**Well-Connected Friend**: In your circle of disparate associates, there was someone everyone knew. This person collected friends like trophies, and she had contacts in every social or professional circle. Through this connection, you continue to meet and associate with a wide variety of people in every walk of life. You gain access to the Well-Informed halfling race trait (which you may take regardless of your race)."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "conflicts",
@@ -17584,7 +17894,8 @@
             "result": "**Mass Murder**: You killed several 12 sentient beings.",
             "cp": "12"
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "conflict-subject",
@@ -17693,7 +18004,8 @@
             "max": 20,
             "result": "Non-humanoid monster"
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "motivation",
@@ -17762,7 +18074,8 @@
             "result": "Amusement or Entertainment",
             "cp": "5"
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "crime",
@@ -17821,7 +18134,8 @@
             "max": 100,
             "result": "Unlawful use of magic"
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "punishment",
@@ -17880,7 +18194,8 @@
             "max": 100,
             "result": "Trial by water"
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "romantic-relationships",
@@ -17924,7 +18239,8 @@
             "max": 20,
             "result": "**No Experience**: You have never experienced any kind of romantic connection whatsoever."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "relationship-with-fellow-adventurers",
@@ -18033,7 +18349,8 @@
             "max": 100,
             "result": "From the same hometown or region"
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "character-drawback",
@@ -18142,7 +18459,8 @@
             "max": 100,
             "result": "**Youth**: You reflect upon your youth as a golden time, one ever present in your mind and that refuses to fade into the background. Every day, you feel yourself growing older and closer to your inevitable end. You seek ways to make yourself look and feel young in attempt to rekindle that fire of your adolescence, but despite your attempts, you realize that your time still draws ever nearer. You gain access to the Vain drawback."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "unstable-mutagen",
@@ -18181,7 +18499,8 @@
             "max": 6,
             "result": "The unstable mutagen does not apply a penalty to the corresponding mental ability score."
           }
-        ]
+        ],
+        "category": "background-generator"
       },
       {
         "id": "random-encounters",
@@ -18205,7 +18524,8 @@
             "max": 100,
             "result": "Monster"
           }
-        ]
+        ],
+        "category": "campaign-systems"
       },
       {
         "id": "random-map-generation",
@@ -18254,7 +18574,8 @@
             "max": 20,
             "result": "As previous terrain type"
           }
-        ]
+        ],
+        "category": "campaign-systems"
       },
       {
         "id": "random-map-generation-2",
@@ -18293,7 +18614,8 @@
             "max": 20,
             "result": "Standard"
           }
-        ]
+        ],
+        "category": "campaign-systems"
       },
       {
         "id": "generic-building-events",
@@ -18377,7 +18699,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "alchemist-events",
@@ -18436,7 +18759,8 @@
             "max": 100,
             "result": "Outbreak"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "bardic-college-events",
@@ -18495,7 +18819,8 @@
             "max": 100,
             "result": "Hazing gone wrong"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "caster-s-tower-events",
@@ -18534,7 +18859,8 @@
             "max": 100,
             "result": "Dangerous surge"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "castle-events",
@@ -18573,7 +18899,8 @@
             "max": 100,
             "result": "Uprising"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "dance-hall-events",
@@ -18617,7 +18944,8 @@
             "max": 100,
             "result": "Wild night"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "guildhall-events",
@@ -18656,7 +18984,8 @@
             "max": 100,
             "result": "Unfair practices"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "herbalist-events",
@@ -18695,7 +19024,8 @@
             "max": 100,
             "result": "Noxious fumes"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "house-events",
@@ -18739,7 +19069,8 @@
             "max": 100,
             "result": "Arson"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "inn-events",
@@ -18778,7 +19109,8 @@
             "max": 100,
             "result": "Violence"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "library-events",
@@ -18822,7 +19154,8 @@
             "max": 100,
             "result": "Stolen books"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "magic-shop-events",
@@ -18861,7 +19194,8 @@
             "max": 100,
             "result": "Concerned citizens"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "magical-academy-events",
@@ -18910,7 +19244,8 @@
             "max": 100,
             "result": "Hazing gone wrong"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "menagerie-events",
@@ -18949,7 +19284,8 @@
             "max": 100,
             "result": "Unruly druid"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "military-academy-events",
@@ -18993,7 +19329,8 @@
             "max": 100,
             "result": "Duel"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "monastery-events",
@@ -19042,7 +19379,8 @@
             "max": 100,
             "result": "Roll on the Temple Events table"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "shop-events",
@@ -19086,7 +19424,8 @@
             "max": 100,
             "result": "Robbery"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "smithy-events",
@@ -19140,7 +19479,8 @@
             "max": 100,
             "result": "Deadly accident"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "stable-events",
@@ -19184,7 +19524,8 @@
             "max": 100,
             "result": "Stable fire"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "tavern-events",
@@ -19228,7 +19569,8 @@
             "max": 100,
             "result": "Taproom trouble"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "temple-events",
@@ -19277,7 +19619,8 @@
             "max": 100,
             "result": "Roll on the Monastery Events table"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "theater-events",
@@ -19326,7 +19669,8 @@
             "max": 100,
             "result": "House fire"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "cabal-events",
@@ -19375,7 +19719,8 @@
             "max": 100,
             "result": "Image problem"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "cult-events",
@@ -19424,7 +19769,8 @@
             "max": 100,
             "result": "Schism"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "mercenary-company-events",
@@ -19473,7 +19819,8 @@
             "max": 100,
             "result": "Mutiny"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "thieves-guild-events",
@@ -19517,7 +19864,8 @@
             "max": 100,
             "result": "Mutiny"
           }
-        ]
+        ],
+        "category": "downtime-events"
       },
       {
         "id": "event-type-and-danger-level",
@@ -19579,7 +19927,8 @@
         ],
         "notes": [
           "<sup>1</sup> If the reroll indicates the same event, ignore the duplicate event and do not reroll again.<sup>2</sup> If the reroll indicates the same event, the second event occurs elsewhere in the kingdom."
-        ]
+        ],
+        "category": "kingdoms-and-war"
       },
       {
         "id": "beneficial-kingdom-events",
@@ -19643,7 +19992,8 @@
             "max": 100,
             "result": "Political calm"
           }
-        ]
+        ],
+        "category": "kingdoms-and-war"
       },
       {
         "id": "dangerous-kingdom-events",
@@ -19707,7 +20057,8 @@
             "max": 100,
             "result": "Smugglers"
           }
-        ]
+        ],
+        "category": "kingdoms-and-war"
       },
       {
         "id": "beneficial-settlement-events",
@@ -19766,7 +20117,8 @@
             "max": 100,
             "result": "Wealthy immigrant"
           }
-        ]
+        ],
+        "category": "kingdoms-and-war"
       },
       {
         "id": "dangerous-settlement-events",
@@ -19840,7 +20192,8 @@
             "max": 100,
             "result": "Vandals"
           }
-        ]
+        ],
+        "category": "kingdoms-and-war"
       },
       {
         "id": "random-magic-item-generation-minor",
@@ -19884,7 +20237,8 @@
             "max": 100,
             "result": "Wondrous items"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "random-magic-item-generation-medium",
@@ -19938,7 +20292,8 @@
             "max": 100,
             "result": "Wondrous items"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "random-magic-item-generation-major",
@@ -19992,7 +20347,8 @@
             "max": 100,
             "result": "Wondrous items"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "armor-and-shields-minor",
@@ -20045,7 +20401,8 @@
           "1 Armor and shields can't have enhancement bonuses higher than +5. Use these lines to determine price when special abilities are added in.",
           "2 Roll on Table: Specific Armors.",
           "3 Roll on Table: Specific Shields."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "armor-and-shields-medium",
@@ -20122,7 +20479,8 @@
           "1 Armor and shields can't have enhancement bonuses higher than +5. Use these lines to determine price when special abilities are added in.",
           "2 Roll on Table: Specific Armors.",
           "3 Roll on Table: Specific Shields."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "armor-and-shields-major",
@@ -20187,7 +20545,8 @@
           "1 Armor and shields can't have enhancement bonuses higher than +5. Use these lines to determine price when special abilities are added in.",
           "2 Roll on Table: Specific Armors.",
           "3 Roll on Table: Specific Shields."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "armor-special-abilities-minor",
@@ -20247,7 +20606,8 @@
         "notes": [
           "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
           "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "armor-special-abilities-medium",
@@ -20343,7 +20703,8 @@
         "notes": [
           "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
           "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "armor-special-abilities-major",
@@ -20475,7 +20836,8 @@
         "notes": [
           "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
           "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "shield-special-abilities-minor",
@@ -20535,7 +20897,8 @@
         "notes": [
           "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
           "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "shield-special-abilities-medium",
@@ -20625,7 +20988,8 @@
         "notes": [
           "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
           "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "shield-special-abilities-major",
@@ -20751,7 +21115,8 @@
         "notes": [
           "1 Add to enhancement bonus on Table: Armor and Shields to determine total market price",
           "2 If you roll a special ability twice, only one counts. If you roll two versions of the same special ability, use the better."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "specific-armors-minor",
@@ -20778,7 +21143,8 @@
             "result": "Elven chain",
             "market_price": "5,150 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "specific-armors-medium",
@@ -20829,7 +21195,8 @@
             "result": "*Banded mail of luck*",
             "market_price": "18,900 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "specific-armors-major",
@@ -20886,7 +21253,8 @@
             "result": "*Demon armor*",
             "market_price": "52,260 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "specific-shields-minor",
@@ -20919,7 +21287,8 @@
             "result": "*Caster's shield*",
             "market_price": "3,153 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "specific-shields-medium",
@@ -20970,7 +21339,8 @@
             "result": "*Winged shield*",
             "market_price": "17,257 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "specific-shields-major",
@@ -21009,7 +21379,8 @@
             "result": "*Absorbing shield*",
             "market_price": "50,170 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "weapons-minor",
@@ -21046,7 +21417,8 @@
           "2 A weapon can't have an enhancement bonus higher than +5. Use these lines to determine price when special abilities are added in.",
           "3 See Table: Specific Weapons.",
           "4 See Table: Melee Weapon Special Abilities for melee weapons and Table: Ranged Weapon Special Abilities for ranged weapons."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "weapons-medium",
@@ -21095,7 +21467,8 @@
           "2 A weapon can't have an enhancement bonus higher than +5. Use these lines to determine price when special abilities are added in.",
           "3 See Table: Specific Weapons.",
           "4 See Table: Melee Weapon Special Abilities for melee weapons and Table: Ranged Weapon Special Abilities for ranged weapons."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "weapons-major",
@@ -21138,7 +21511,8 @@
           "2 A weapon can't have an enhancement bonus higher than +5. Use these lines to determine price when special abilities are added in.",
           "3 See Table: Specific Weapons.",
           "4 See Table: Melee Weapon Special Abilities for melee weapons and Table: Ranged Weapon Special Abilities for ranged weapons."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "melee-weapon-special-abilities-minor",
@@ -21242,7 +21616,8 @@
           "2 Piercing or slashing weapons only (slashing only for vorpal). Reroll if randomly generated for a bludgeoning weapon.",
           "3 Bludgeoning weapons only. Reroll if randomly generated for a piercing or slashing weapon.",
           "4 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "melee-weapon-special-abilities-medium",
@@ -21400,7 +21775,8 @@
           "2 Piercing or slashing weapons only (slashing only for vorpal). Reroll if randomly generated for a bludgeoning weapon.",
           "3 Bludgeoning weapons only. Reroll if randomly generated for a piercing or slashing weapon.",
           "4 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "melee-weapon-special-abilities-major",
@@ -21564,7 +21940,8 @@
           "2 Piercing or slashing weapons only (slashing only for vorpal). Reroll if randomly generated for a bludgeoning weapon.",
           "3 Bludgeoning weapons only. Reroll if randomly generated for a piercing or slashing weapon.",
           "4 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "ranged-weapon-special-abilities-minor",
@@ -21637,7 +22014,8 @@
           "1 Add to enhancement bonus on Table: Weapons to determine total market price.",
           "2 Bows, crossbows, and slings crafted with this ability bestow this power upon their ammunition.",
           "3 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "ranged-weapon-special-abilities-medium",
@@ -21752,7 +22130,8 @@
           "1 Add to enhancement bonus on Table: Weapons to determine total market price.",
           "2 Bows, crossbows, and slings crafted with this ability bestow this power upon their ammunition.",
           "3 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "ranged-weapon-special-abilities-major",
@@ -21873,7 +22252,8 @@
           "1 Add to enhancement bonus on Table: Weapons to determine total market price.",
           "2 Bows, crossbows, and slings crafted with this ability bestow this power upon their ammunition.",
           "3 Reroll if you get a duplicate special ability, an ability incompatible with an ability that you've already rolled, or if the extra ability puts you over the +10 limit. A weapon's enhancement bonus and special ability bonus equivalents can't total more than +10."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "specific-weapons-minor",
@@ -21930,7 +22310,8 @@
             "result": "Adamantine battleaxe",
             "market_price": "3,010 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "specific-weapons-medium",
@@ -22047,7 +22428,8 @@
             "result": "*Sword of life stealing*",
             "market_price": "25,715 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "specific-weapons-major",
@@ -22188,7 +22570,8 @@
             "result": "*Luck blade (3 wishes)*",
             "market_price": "142,960 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "bane",
@@ -22262,7 +22645,8 @@
             "max": 100,
             "result": "Vermin"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "potions-minor",
@@ -22289,7 +22673,8 @@
             "result": "2nd",
             "caster_level": "3rd"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "potions-medium",
@@ -22316,7 +22701,8 @@
             "result": "3rd",
             "caster_level": "5th"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "potions-major",
@@ -22337,7 +22723,8 @@
             "result": "3rd",
             "caster_level": "5th"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "rings-minor",
@@ -22436,7 +22823,8 @@
             "result": "*Water walking*",
             "market_price": "15,000 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "rings-medium",
@@ -22565,7 +22953,8 @@
             "result": "*Energy resistance, major*",
             "market_price": "28,000 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "rings-major",
@@ -22748,7 +23137,8 @@
             "result": "*Spell storing, major*",
             "market_price": "200,000 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "rods-medium",
@@ -22859,7 +23249,8 @@
             "result": "Metamagic, *Quicken, lesser*",
             "market_price": "35,000 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "rods-major",
@@ -23042,7 +23433,8 @@
             "result": "Metamagic, *Quicken, greater*",
             "market_price": "170,000 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "rod-of-wonder",
@@ -23161,7 +23553,8 @@
             "max": 100,
             "result": "*Flesh to stone* (or *stone to flesh* if target is stone already) if target is within 60 ft. (Fortitude DC 18 negates)."
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "scrolls-minor",
@@ -23194,7 +23587,8 @@
             "result": "3rd",
             "caster_level": "5th"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "scrolls-medium",
@@ -23227,7 +23621,8 @@
             "result": "5th",
             "caster_level": "9th"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "scrolls-major",
@@ -23272,7 +23667,8 @@
             "result": "9th",
             "caster_level": "17th"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "staves-medium",
@@ -23329,7 +23725,8 @@
             "result": "*Defense*",
             "market_price": "62,000 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "staves-major",
@@ -23464,7 +23861,8 @@
             "result": "*Power*",
             "market_price": "235,000 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "wands-minor",
@@ -23491,7 +23889,8 @@
             "result": "2nd",
             "caster_level": "3rd"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "wands-medium",
@@ -23512,7 +23911,8 @@
             "result": "3rd",
             "caster_level": "5th"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "wands-major",
@@ -23533,7 +23933,8 @@
             "result": "4th",
             "caster_level": "7th"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "minor-wondrous-items",
@@ -24142,7 +24543,8 @@
             "result": "*Harp of charming*",
             "market_price": "7,500 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "medium-wondrous-items",
@@ -24751,7 +25153,8 @@
             "result": "*Tome of understanding +1*",
             "market_price": "27,500 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "major-wondrous-items",
@@ -25360,7 +25763,8 @@
             "result": "*Mirror of life trapping*",
             "market_price": "200,000 gp"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "horn-of-valhalla",
@@ -25397,7 +25801,8 @@
             "barbarians_summoned": "1d4+1, 5th-level",
             "prerequisite": "Proficiency with all martial weapons or bardic performance ability"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "iron-flask",
@@ -25531,7 +25936,8 @@
             "max": 100,
             "result": "Devil (pit fiend)"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "robe-of-useful-items",
@@ -25605,7 +26011,8 @@
             "max": 100,
             "result": "Portable ram"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "intelligent-item-alignment",
@@ -25662,7 +26069,8 @@
         ],
         "notes": [
           "\\* The item can also be used by any character whose alignment corresponds to the non-neutral portion of the item's alignment."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "intelligent-item-powers",
@@ -25779,7 +26187,8 @@
         ],
         "notes": [
           "\\* Intelligent items can only possess Intelligence-, Wisdom-, or Charisma-based skills, unless they also possess some form of ability to move."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "intelligent-item-purpose",
@@ -25857,7 +26266,8 @@
         ],
         "notes": [
           "\\* The purpose of the neutral (N) version of this item is to preserve the balance by defeating/slaying powerful beings of the extreme alignments (LG, LE, CG, CE)."
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "special-purpose-item-dedicated-powers",
@@ -25915,7 +26325,8 @@
             "base_price_modifier": "+200,000 gp",
             "ego_modifier": "+2"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "common-item-curses",
@@ -25959,7 +26370,8 @@
             "max": 100,
             "result": "Substitute specific cursed item on Table: Specific Cursed Items"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "dependent",
@@ -26068,7 +26480,8 @@
             "max": 100,
             "result": "More than 100 miles from a particular site"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "drawback",
@@ -26232,7 +26645,8 @@
             "max": 100,
             "result": "Either pick one of the above that's appropriate or create a drawback specifically for that item."
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "specific-cursed-items",
@@ -26386,7 +26800,8 @@
             "max": 100,
             "result": "*Scarab of death*"
           }
-        ]
+        ],
+        "category": "magic-item-generation"
       },
       {
         "id": "random-armor-or-shield",
@@ -26508,7 +26923,8 @@
         ],
         "notes": [
           "\\*GM's choice of armor or shield."
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-weapon",
@@ -26726,7 +27142,8 @@
         "notes": [
           "\\*GM's choice of weapon.",
           "As printed in the source, no result covers 66–84."
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "type-of-potion-or-oil",
@@ -26748,7 +27165,8 @@
         ],
         "notes": [
           "\\* Except 0-level potions and oils, all of which are common."
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "0-level-potions-and-oils",
@@ -26799,7 +27217,8 @@
             "result": "*Virtue*",
             "price": "25 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "1st-level-potions-and-oils-common-potion-or-oil",
@@ -26910,7 +27329,8 @@
             "result": "*Shield of faith*",
             "price": "50 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "1st-level-potions-and-oils-uncommon-potion-or-oil",
@@ -27027,7 +27447,8 @@
             "result": "*Vanish*",
             "price": "50 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "2nd-level-potions-and-oils-common-potion-or-oil",
@@ -27180,7 +27601,8 @@
             "result": "*Undetectable alignment*",
             "price": "300 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "2nd-level-potions-and-oils-uncommon-potion-or-oil",
@@ -27291,7 +27713,8 @@
             "result": "*Wood shape*",
             "price": "300 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "3rd-level-potions-and-oils-common-potion-or-oil",
@@ -27444,7 +27867,8 @@
             "result": "*Water walk*",
             "price": "750 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "3rd-level-potions-and-oils-uncommon-potion-or-oil",
@@ -27510,7 +27934,8 @@
         ],
         "notes": [
           "As printed in the source, ranges overlap at 11–12."
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "type-of-scroll",
@@ -27539,7 +27964,8 @@
             "max": 100,
             "result": "Uncommon divine scroll"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "0-level-arcane-scrolls-common-scroll",
@@ -27614,7 +28040,8 @@
             "result": "*Touch of fatigue*",
             "price": "12 gp, 5 sp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "0-level-arcane-scrolls-uncommon-scroll",
@@ -27695,7 +28122,8 @@
             "result": "*Unwitting ally*",
             "price": "12 gp, 5 sp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "1st-level-arcane-scrolls-common-scroll",
@@ -27860,7 +28288,8 @@
             "result": "*True strike*",
             "price": "25 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "1st-level-arcane-scrolls-uncommon-scroll",
@@ -28067,7 +28496,8 @@
             "result": "*Voice alteration*",
             "price": "25 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "2nd-level-arcane-scrolls-common-scroll",
@@ -28250,7 +28680,8 @@
             "result": "*Whispering wind*",
             "price": "150 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "2nd-level-arcane-scrolls-uncommon-scroll",
@@ -28487,7 +28918,8 @@
             "result": "*Phantom trap*",
             "price": "200 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "3rd-level-arcane-scrolls-common-scroll",
@@ -28664,7 +29096,8 @@
             "result": "*Water breathing*",
             "price": "375 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "3rd-level-arcane-scrolls-uncommon-scroll",
@@ -28877,7 +29310,8 @@
             "result": "*Sepia snake sigil*",
             "price": "875 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "4th-level-arcane-scrolls-common-scroll",
@@ -29054,7 +29488,8 @@
             "result": "*Animate dead*",
             "price": "1,050 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "4th-level-arcane-scrolls-uncommon-scroll",
@@ -29249,7 +29684,8 @@
             "result": "*Mnemonic enhancer*",
             "price": "750 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "5th-level-arcane-scrolls-common-scroll",
@@ -29420,7 +29856,8 @@
             "result": "*Symbol of sleep*",
             "price": "2,125 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "5th-level-arcane-scrolls-uncommon-scroll",
@@ -29627,7 +30064,8 @@
             "result": "*False vision*",
             "price": "1,375 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "6th-level-arcane-scrolls-common-scroll",
@@ -29822,7 +30260,8 @@
             "result": "*Symbol of fear*",
             "price": "2,650 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "6th-level-arcane-scrolls-uncommon-scroll",
@@ -29987,7 +30426,8 @@
             "result": "*Symbol of persuasion*",
             "price": "6,650 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "7th-level-arcane-scrolls-common-scroll",
@@ -30140,7 +30580,8 @@
             "result": "*Limited wish*",
             "price": "3,775 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "7th-level-arcane-scrolls-uncommon-scroll",
@@ -30305,7 +30746,8 @@
             "result": "*Simulacrum*",
             "price": "8,775 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "8th-level-arcane-scrolls-common-scroll",
@@ -30440,7 +30882,8 @@
             "result": "*Trap the soul*",
             "price": "23,000 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "8th-level-arcane-scrolls-uncommon-scroll",
@@ -30587,7 +31030,8 @@
             "result": "*Binding (chaining)*",
             "price": "13,000 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "9th-level-arcane-scrolls-common-scroll",
@@ -30698,7 +31142,8 @@
             "result": "*Wish*",
             "price": "28,825 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "9th-level-arcane-scrolls-uncommon-scroll",
@@ -30791,7 +31236,8 @@
             "result": "*Refuge*",
             "price": "4,325 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "1st-level-divine-scrolls-common-scroll",
@@ -30962,7 +31408,8 @@
             "result": "*Summon nature's ally I*",
             "price": "25 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "1st-level-divine-scrolls-uncommon-scroll",
@@ -31181,7 +31628,8 @@
             "result": "*Curse water*",
             "price": "50 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "3rd-level-divine-scrolls-common-scroll",
@@ -31370,7 +31818,8 @@
             "result": "*Animate dead*",
             "price": "625 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "3rd-level-divine-scrolls-uncommon-scroll",
@@ -31553,7 +32002,8 @@
             "result": "*Symbol of healing*",
             "price": "875 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "4th-level-divine-scrolls-common-scroll",
@@ -31712,7 +32162,8 @@
             "result": "*Restoration*",
             "price": "1,700 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "4th-level-divine-scrolls-uncommon-scroll",
@@ -31871,7 +32322,8 @@
             "result": "*Symbol of slowing*",
             "price": "1,700 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "5th-level-divine-scrolls-common-scroll",
@@ -32036,7 +32488,8 @@
             "result": "*Raise dead*",
             "price": "6,125 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "5th-level-divine-scrolls-uncommon-scroll",
@@ -32228,7 +32681,8 @@
         ],
         "notes": [
           "<sup>1</sup>No additional spell included.<sup>2</sup>4th-level spell included."
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "6th-level-divine-scrolls-common-scroll",
@@ -32351,7 +32805,8 @@
             "result": "*Planar ally*",
             "price": "2,900 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "6th-level-divine-scrolls-uncommon-scroll",
@@ -32510,7 +32965,8 @@
             "result": "*Symbol of persuasion*",
             "price": "6,650 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "7th-level-divine-scrolls-common-scroll",
@@ -32633,7 +33089,8 @@
             "result": "*Resurrection*",
             "price": "12,275 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "7th-level-divine-scrolls-uncommon-scroll",
@@ -32726,7 +33183,8 @@
             "result": "*Symbol of weakness*",
             "price": "7,275 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "8th-level-divine-scrolls-common-scroll",
@@ -32825,7 +33283,8 @@
             "result": "*Planar ally, greater*",
             "price": "5,500 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "8th-level-divine-scrolls-uncommon-scroll",
@@ -32930,7 +33389,8 @@
             "result": "*Symbol of insanity*",
             "price": "8,000 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "type-of-wand",
@@ -32949,7 +33409,8 @@
             "max": 100,
             "result": "Uncommon"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "0-level-wands-common-wand",
@@ -33048,7 +33509,8 @@
             "result": "*Touch of fatigue*",
             "price": "375 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "0-level-wands-uncommon-wand",
@@ -33135,7 +33597,8 @@
             "result": "*Virtue*",
             "price": "375 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "1st-level-wands-common-wand",
@@ -33408,7 +33871,8 @@
             "result": "*Unseen servant*",
             "price": "750 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "1st-level-wands-uncommon-wand",
@@ -33735,7 +34199,8 @@
             "result": "*Curse water*",
             "price": "2,000 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "2nd-level-wands-common-wand",
@@ -34032,7 +34497,8 @@
             "result": "*Fire trap*",
             "price": "5,750 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "2nd-level-wands-uncommon-wand",
@@ -34347,7 +34813,8 @@
             "result": "*Phantom trap*",
             "price": "7,000 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "3rd-level-wands-common-wand",
@@ -34632,7 +35099,8 @@
             "result": "*Animate dead*",
             "price": "23,750 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "3rd-level-wands-uncommon-wand",
@@ -34917,7 +35385,8 @@
             "result": "*Sepia snake sigil*",
             "price": "36,250 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "4th-level-wands-common-wand",
@@ -35196,7 +35665,8 @@
             "result": "*Restoration*\\*",
             "price": "71,000 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "4th-level-wands-uncommon-wand",
@@ -35484,7 +35954,8 @@
         ],
         "notes": [
           "\\*Can dispel permanent negative levels."
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-gems-least-semi-precious-gem-craft-dc-10",
@@ -35594,7 +36065,8 @@
         ],
         "notes": [
           "As printed in the source, ranges overlap at 14."
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-gems-lesser-semi-precious-gem-craft-dc-12",
@@ -35704,7 +36176,8 @@
         ],
         "notes": [
           "As printed in the source, no result covers 93."
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-gems-semi-precious-gem-craft-dc-15",
@@ -35783,7 +36256,8 @@
             "base_value": "50 gp",
             "added_value": "+2d4 × 10 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-gems-greater-semi-precious-gem-craft-dc-20",
@@ -35820,7 +36294,8 @@
             "base_value": "250 gp",
             "added_value": "+2d4 × 50 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-gems-lesser-precious-gem-craft-dc-25",
@@ -35857,7 +36332,8 @@
             "base_value": "500 gp",
             "added_value": "+2d4 × 100 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-gems-greater-precious-gem-5-000-gp-craft-dc-25",
@@ -35894,7 +36370,8 @@
             "base_value": "2,500 gp",
             "added_value": "+2d4 × 500 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-art-objects-grade-1-art-object-avg-value-50-gp",
@@ -36083,7 +36560,8 @@
             "result": "Engraved jade scarab",
             "price": "85 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-art-objects-grade-2-art-object-avg-value-100-gp",
@@ -36272,7 +36750,8 @@
             "result": "Gold candelabra with holy symbol",
             "price": "200 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-art-objects-grade-3-art-object-avg-value-500-gp",
@@ -36401,7 +36880,8 @@
             "result": "Painting of a queen",
             "price": "750 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-art-objects-grade-4-art-object-avg-value-1-000-gp",
@@ -36530,7 +37010,8 @@
             "result": "Painting of a queen by a master",
             "price": "1,500 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-art-objects-grade-5-art-object-avg-value-5-000-gp",
@@ -36629,7 +37110,8 @@
             "result": "Crystallized dragon heart",
             "price": "7,500 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       },
       {
         "id": "random-art-objects-grade-6-art-object-avg-value-10-000-gp",
@@ -36728,7 +37210,8 @@
             "result": "Ethereal tapestry",
             "price": "13,000 gp"
           }
-        ]
+        ],
+        "category": "treasure-generator"
       }
     ]
   },
@@ -37137,7 +37620,8 @@
             "max": 100,
             "result": "Tomb Raider — Scavenger, Scoundrel"
           }
-        ]
+        ],
+        "category": "campaign-launch"
       },
       {
         "id": "backstory_prompts",
@@ -37220,7 +37704,8 @@
             "max": 100,
             "result": "Your wanderlust carried you far away"
           }
-        ]
+        ],
+        "category": "campaign-launch"
       },
       {
         "id": "starship_history",
@@ -37288,7 +37773,8 @@
             "max": 100,
             "result": "Won in a bet"
           }
-        ]
+        ],
+        "category": "campaign-launch"
       },
       {
         "id": "starship_quirks",
@@ -37396,7 +37882,8 @@
             "max": 100,
             "result": "Timers and clocks are always just a bit off"
           }
-        ]
+        ],
+        "category": "campaign-launch"
       },
       {
         "id": "sector_trouble",
@@ -37503,7 +37990,8 @@
             "max": 100,
             "result": "Titanic spaceborne lifeform stalks the spaceways"
           }
-        ]
+        ],
+        "category": "campaign-launch"
       },
       {
         "id": "inciting_incident",
@@ -37610,7 +38098,8 @@
             "max": 100,
             "result": "Transport a displaced people to their new home"
           }
-        ]
+        ],
+        "category": "campaign-launch"
       },
       {
         "id": "name_given",
@@ -38118,7 +38607,8 @@
             "max": 100,
             "result": "Zoya"
           }
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "name_family",
@@ -38625,7 +39115,8 @@
             "max": 100,
             "result": "Volkov"
           }
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "name_callsign",
@@ -39133,7 +39624,8 @@
             "max": 100,
             "result": "Zephyr"
           }
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "first_look",
@@ -39336,7 +39828,8 @@
             "max": 100,
             "result": "Youthful"
           }
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "initial_disposition",
@@ -39403,7 +39896,8 @@
             "max": 100,
             "result": "Hostile"
           }
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "role",
@@ -39650,7 +40144,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "goal",
@@ -39857,7 +40352,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "revealed_aspect",
@@ -40365,7 +40861,8 @@
             "max": 100,
             "result": "Wise"
           }
-        ]
+        ],
+        "category": "characters"
       },
       {
         "id": "action",
@@ -40873,7 +41370,8 @@
             "max": 100,
             "result": "Withdraw"
           }
-        ]
+        ],
+        "category": "core"
       },
       {
         "id": "theme",
@@ -41381,7 +41879,8 @@
             "max": 100,
             "result": "World"
           }
-        ]
+        ],
+        "category": "core"
       },
       {
         "id": "descriptor",
@@ -41889,7 +42388,8 @@
             "max": 100,
             "result": "Violent"
           }
-        ]
+        ],
+        "category": "core"
       },
       {
         "id": "focus",
@@ -42397,7 +42897,8 @@
             "max": 100,
             "result": "Wreckage"
           }
-        ]
+        ],
+        "category": "core"
       },
       {
         "id": "environment",
@@ -42430,7 +42931,8 @@
             "max": 100,
             "result": "Air"
           }
-        ]
+        ],
+        "category": "creatures"
       },
       {
         "id": "scale",
@@ -42475,7 +42977,8 @@
               "Roll on Ultra-scale"
             ]
           }
-        ]
+        ],
+        "category": "creatures"
       },
       {
         "id": "ultra_scale",
@@ -42498,7 +43001,8 @@
             "max": 100,
             "result": "Vast (planet-sized)"
           }
-        ]
+        ],
+        "category": "creatures"
       },
       {
         "id": "first_look",
@@ -42756,7 +43260,8 @@
             "max": 100,
             "result": "Visible symbiote"
           }
-        ]
+        ],
+        "category": "creatures"
       },
       {
         "id": "encountered_behavior",
@@ -42869,7 +43374,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "creatures"
       },
       {
         "id": "revealed_aspect",
@@ -43127,7 +43633,8 @@
             "max": 100,
             "result": "Toxic spew"
           }
-        ]
+        ],
+        "category": "creatures"
       },
       {
         "id": "basic_form_space",
@@ -43225,7 +43732,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "creatures"
       },
       {
         "id": "basic_form_interior",
@@ -43323,7 +43831,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "creatures"
       },
       {
         "id": "basic_form_land",
@@ -43421,7 +43930,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "creatures"
       },
       {
         "id": "basic_form_liquid",
@@ -43519,7 +44029,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "creatures"
       },
       {
         "id": "basic_form_air",
@@ -43617,7 +44128,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "creatures"
       },
       {
         "id": "access_area",
@@ -43665,7 +44177,8 @@
             "max": 100,
             "result": "Airlock or external"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "access_feature",
@@ -43773,7 +44286,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "access_peril",
@@ -43836,7 +44350,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "access_opportunity",
@@ -43869,7 +44384,8 @@
             "max": 100,
             "result": "Useful equipment"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "community_area",
@@ -43936,7 +44452,8 @@
             "max": 100,
             "result": "New zone via Access"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "community_feature",
@@ -44003,7 +44520,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "community_peril",
@@ -44065,7 +44583,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "community_opportunity",
@@ -44097,7 +44616,8 @@
             "max": 100,
             "result": "Valuable item"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "engineering_area",
@@ -44164,7 +44684,8 @@
             "max": 100,
             "result": "New zone via Access"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "engineering_feature",
@@ -44231,7 +44752,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "engineering_peril",
@@ -44293,7 +44815,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "engineering_opportunity",
@@ -44325,7 +44848,8 @@
             "max": 100,
             "result": "Useful tool or device"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "living_area",
@@ -44392,7 +44916,8 @@
             "max": 100,
             "result": "New zone via Access"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "living_feature",
@@ -44459,7 +44984,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "living_peril",
@@ -44521,7 +45047,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "living_opportunity",
@@ -44553,7 +45080,8 @@
             "max": 100,
             "result": "Useful personal gear"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "medical_area",
@@ -44620,7 +45148,8 @@
             "max": 100,
             "result": "New zone via Access"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "medical_feature",
@@ -44687,7 +45216,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "medical_peril",
@@ -44749,7 +45279,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "medical_opportunity",
@@ -44781,7 +45312,8 @@
             "max": 100,
             "result": "Useful medical equipment"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "operations_area",
@@ -44848,7 +45380,8 @@
             "max": 100,
             "result": "New zone via Access"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "operations_feature",
@@ -44915,7 +45448,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "operations_peril",
@@ -44977,7 +45511,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "operations_opportunity",
@@ -45009,7 +45544,8 @@
             "max": 100,
             "result": "Secure area offers a moment of peace"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "production_area",
@@ -45076,7 +45612,8 @@
             "max": 100,
             "result": "New zone via Access"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "production_feature",
@@ -45143,7 +45680,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "production_peril",
@@ -45205,7 +45743,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "production_opportunity",
@@ -45237,7 +45776,8 @@
             "max": 100,
             "result": "Valuable cargo"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "research_area",
@@ -45304,7 +45844,8 @@
             "max": 100,
             "result": "New zone via Access"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "research_feature",
@@ -45371,7 +45912,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "research_peril",
@@ -45433,7 +45975,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "research_opportunity",
@@ -45465,7 +46008,8 @@
             "max": 100,
             "result": "Useful navigational data"
           }
-        ]
+        ],
+        "category": "derelicts-zones"
       },
       {
         "id": "location",
@@ -45487,7 +46031,8 @@
             "max": 100,
             "result": "Deep Space"
           }
-        ]
+        ],
+        "category": "derelicts"
       },
       {
         "id": "condition",
@@ -45524,7 +46069,8 @@
             "max": 100,
             "result": "Impending destruction"
           }
-        ]
+        ],
+        "category": "derelicts"
       },
       {
         "id": "outer_first_look",
@@ -45582,7 +46128,8 @@
             "max": 100,
             "result": "Time or reality distortions"
           }
-        ]
+        ],
+        "category": "derelicts"
       },
       {
         "id": "inner_first_look",
@@ -45753,7 +46300,8 @@
               "Roll on Descriptor and Focus (Core Oracles)"
             ]
           }
-        ]
+        ],
+        "category": "derelicts"
       },
       {
         "id": "type_planetside",
@@ -45771,7 +46319,8 @@
             "max": 100,
             "result": "Settlement"
           }
-        ]
+        ],
+        "category": "derelicts"
       },
       {
         "id": "type_orbital",
@@ -45789,7 +46338,8 @@
             "max": 100,
             "result": "Settlement"
           }
-        ]
+        ],
+        "category": "derelicts"
       },
       {
         "id": "type_deep_space",
@@ -45807,7 +46357,8 @@
             "max": 100,
             "result": "Settlement"
           }
-        ]
+        ],
+        "category": "derelicts"
       },
       {
         "id": "zones_starship",
@@ -45850,7 +46401,8 @@
             "max": 100,
             "result": "Research"
           }
-        ]
+        ],
+        "category": "derelicts"
       },
       {
         "id": "zones_settlement",
@@ -45893,7 +46445,8 @@
             "max": 100,
             "result": "Research"
           }
-        ]
+        ],
+        "category": "derelicts"
       },
       {
         "id": "type",
@@ -45915,7 +46468,8 @@
             "max": 100,
             "result": "Fringe Group — Band of outlaws, outcasts, or rogues"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "influence",
@@ -45957,7 +46511,8 @@
             "max": 100,
             "result": "Inescapable — Pervasive influence across inhabited space"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "dominion",
@@ -46085,7 +46640,8 @@
             "max": 100,
             "result": "Wealth"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "dominion_leadership",
@@ -46143,7 +46699,8 @@
             "max": 100,
             "result": "Varied / decentralized"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "guild",
@@ -46226,7 +46783,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "fringe_group",
@@ -46294,7 +46852,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "projects",
@@ -46467,7 +47026,8 @@
             "max": 100,
             "result": "Action + Theme"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "relationships",
@@ -46615,7 +47175,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "quirks",
@@ -46788,7 +47349,8 @@
             "max": 100,
             "result": "Action + Theme"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "rumors",
@@ -46961,7 +47523,8 @@
             "max": 100,
             "result": "Action + Theme"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "name_template",
@@ -46989,7 +47552,8 @@
             "max": 100,
             "result": "[Affiliation] of the [Legacy] [Identity]"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "name_legacy",
@@ -47246,7 +47810,8 @@
             "max": 100,
             "result": "Wandering"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "name_affiliation",
@@ -47378,7 +47943,8 @@
             "max": 100,
             "result": "Union"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "name_identity",
@@ -47635,7 +48201,8 @@
             "max": 100,
             "result": "Wrights"
           }
-        ]
+        ],
+        "category": "factions"
       },
       {
         "id": "type",
@@ -47683,7 +48250,8 @@
             "max": 100,
             "result": "Sacred — Worshipers glorify strange powers in this place."
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "chaotic_feature",
@@ -47755,7 +48323,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "chaotic_peril",
@@ -47822,7 +48391,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "chaotic_opportunity",
@@ -47854,7 +48424,8 @@
             "max": 100,
             "result": "Insight into the source or nature of the chaos"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "fortified_feature",
@@ -47926,7 +48497,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "fortified_peril",
@@ -47993,7 +48565,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "fortified_opportunity",
@@ -48025,7 +48598,8 @@
             "max": 100,
             "result": "Access to useful equipment or weapons"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "haunted_feature",
@@ -48097,7 +48671,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "haunted_peril",
@@ -48164,7 +48739,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "haunted_opportunity",
@@ -48196,7 +48772,8 @@
             "max": 100,
             "result": "Useful or interesting artifact or device"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "infested_feature",
@@ -48268,7 +48845,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "infested_peril",
@@ -48335,7 +48913,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "infested_opportunity",
@@ -48367,7 +48946,8 @@
             "max": 100,
             "result": "Helpful resource or equipment"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "inhabited_feature",
@@ -48439,7 +49019,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "inhabited_peril",
@@ -48506,7 +49087,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "inhabited_opportunity",
@@ -48538,7 +49120,8 @@
             "max": 100,
             "result": "Old friend or connection resurfaces"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "mechanical_feature",
@@ -48610,7 +49193,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "mechanical_peril",
@@ -48677,7 +49261,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "mechanical_opportunity",
@@ -48709,7 +49294,8 @@
             "max": 100,
             "result": "Wondrous technology"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "ruined_feature",
@@ -48781,7 +49367,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "ruined_peril",
@@ -48848,7 +49435,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "ruined_opportunity",
@@ -48880,7 +49468,8 @@
             "max": 100,
             "result": "Shortcut or passage through the destruction"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "sacred_feature",
@@ -48952,7 +49541,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "sacred_peril",
@@ -49019,7 +49609,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "sacred_opportunity",
@@ -49051,7 +49642,8 @@
             "max": 100,
             "result": "Interesting or valuable artifact or device"
           }
-        ]
+        ],
+        "category": "location-themes"
       },
       {
         "id": "story_complication",
@@ -49204,7 +49796,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "misc"
       },
       {
         "id": "story_clue",
@@ -49370,7 +49963,8 @@
               "Roll on Descriptor and Focus (Core Oracles)"
             ]
           }
-        ]
+        ],
+        "category": "misc"
       },
       {
         "id": "anomaly_effect",
@@ -49543,7 +50137,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "misc"
       },
       {
         "id": "combat_action",
@@ -49716,7 +50311,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "misc"
       },
       {
         "id": "ask_the_oracle_almost_certain",
@@ -49734,7 +50330,8 @@
             "max": 100,
             "result": "No"
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "ask_the_oracle_likely",
@@ -49752,7 +50349,8 @@
             "max": 100,
             "result": "No"
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "ask_the_oracle_fifty_fifty",
@@ -49770,7 +50368,8 @@
             "max": 100,
             "result": "No"
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "ask_the_oracle_unlikely",
@@ -49788,7 +50387,8 @@
             "max": 100,
             "result": "No"
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "ask_the_oracle_small_chance",
@@ -49806,7 +50406,8 @@
             "max": 100,
             "result": "No"
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "begin_a_session",
@@ -49863,7 +50464,8 @@
             "max": 100,
             "result": "Unforeseen aid is on the way or within reach"
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "make_a_discovery",
@@ -49985,7 +50587,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "confront_chaos",
@@ -50107,7 +50710,8 @@
             "max": 100,
             "result": "Worshipers of great and malevolent powers"
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "take_decisive_action",
@@ -50144,7 +50748,8 @@
             "max": 100,
             "result": "It gets complicated: The true nature of a foe or objective is revealed"
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "endure_harm",
@@ -50176,7 +50781,8 @@
             "max": 100,
             "result": "You are still standing."
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "endure_stress",
@@ -50203,7 +50809,8 @@
             "max": 100,
             "result": "You persevere."
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "withstand_damage",
@@ -50250,7 +50857,8 @@
             "max": 100,
             "result": "Against all odds, the vehicle holds together."
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "pay_the_price",
@@ -50357,7 +50965,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "move-oracles"
       },
       {
         "id": "desert_settlements_terminus",
@@ -50390,7 +50999,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "desert_settlements_outlands",
@@ -50423,7 +51033,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "desert_settlements_expanse",
@@ -50446,7 +51057,8 @@
             "max": 100,
             "result": "Planetside settlement"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "desert_name",
@@ -50553,7 +51165,8 @@
             "max": 20,
             "result": "Vermillion"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "desert_atmosphere",
@@ -50590,7 +51203,8 @@
             "max": 100,
             "result": "Ideal"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "desert_observed_from_space",
@@ -50648,7 +51262,8 @@
             "max": 100,
             "result": "Precursor Vault (orbital)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "desert_feature",
@@ -50731,7 +51346,8 @@
             "max": 100,
             "result": "Precursor Vault (planetside)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "desert_life",
@@ -50768,7 +51384,8 @@
             "max": 100,
             "result": "Overrun"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "furnace_settlements_terminus",
@@ -50801,7 +51418,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "furnace_settlements_outlands",
@@ -50834,7 +51452,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "furnace_settlements_expanse",
@@ -50857,7 +51476,8 @@
             "max": 100,
             "result": "Planetside settlement"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "furnace_name",
@@ -50964,7 +51584,8 @@
             "max": 20,
             "result": "Vesuvius"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "furnace_atmosphere",
@@ -50996,7 +51617,8 @@
             "max": 100,
             "result": "Breathable"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "furnace_observed_from_space",
@@ -51054,7 +51676,8 @@
             "max": 100,
             "result": "Precursor Vault (orbital)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "furnace_feature",
@@ -51137,7 +51760,8 @@
             "max": 100,
             "result": "Precursor Vault (planetside)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "furnace_life",
@@ -51174,7 +51798,8 @@
             "max": 100,
             "result": "Overrun"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "grave_settlements_terminus",
@@ -51207,7 +51832,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "grave_settlements_outlands",
@@ -51230,7 +51856,8 @@
             "max": 100,
             "result": "Planetside settlement"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "grave_settlements_expanse",
@@ -51253,7 +51880,8 @@
             "max": 100,
             "result": "Planetside settlement"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "grave_name",
@@ -51360,7 +51988,8 @@
             "max": 20,
             "result": "Thrace"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "grave_atmosphere",
@@ -51392,7 +52021,8 @@
             "max": 100,
             "result": "Breathable"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "grave_observed_from_space",
@@ -51450,7 +52080,8 @@
             "max": 100,
             "result": "Precursor Vault (orbital)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "grave_feature",
@@ -51533,7 +52164,8 @@
             "max": 100,
             "result": "Precursor Vault (planetside)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "grave_life",
@@ -51560,7 +52192,8 @@
             "max": 100,
             "result": "Diverse"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ice_settlements_terminus",
@@ -51593,7 +52226,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ice_settlements_outlands",
@@ -51626,7 +52260,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ice_settlements_expanse",
@@ -51649,7 +52284,8 @@
             "max": 100,
             "result": "Planetside settlement"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ice_name",
@@ -51756,7 +52392,8 @@
             "max": 20,
             "result": "Varnholme"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ice_atmosphere",
@@ -51793,7 +52430,8 @@
             "max": 100,
             "result": "Ideal"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ice_observed_from_space",
@@ -51851,7 +52489,8 @@
             "max": 100,
             "result": "Precursor Vault (orbital)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ice_feature",
@@ -51934,7 +52573,8 @@
             "max": 100,
             "result": "Precursor Vault (planetside)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ice_life",
@@ -51971,7 +52611,8 @@
             "max": 100,
             "result": "Overrun"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jovian_settlements_terminus",
@@ -52004,7 +52645,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jovian_settlements_outlands",
@@ -52037,7 +52679,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jovian_settlements_expanse",
@@ -52060,7 +52703,8 @@
             "max": 100,
             "result": "Planetside settlement"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jovian_name",
@@ -52167,7 +52811,8 @@
             "max": 20,
             "result": "Zephyr"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jovian_atmosphere",
@@ -52194,7 +52839,8 @@
             "max": 100,
             "result": "Breathable"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jovian_observed_from_space",
@@ -52252,7 +52898,8 @@
             "max": 100,
             "result": "Precursor Vault (orbital)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jovian_feature",
@@ -52335,7 +52982,8 @@
             "max": 100,
             "result": "Precursor Vault (planetside)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jovian_life",
@@ -52372,7 +53020,8 @@
             "max": 100,
             "result": "Overrun"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jungle_settlements_terminus",
@@ -52405,7 +53054,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jungle_settlements_outlands",
@@ -52438,7 +53088,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jungle_settlements_expanse",
@@ -52471,7 +53122,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jungle_name",
@@ -52578,7 +53230,8 @@
             "max": 20,
             "result": "Viridian"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jungle_atmosphere",
@@ -52610,7 +53263,8 @@
             "max": 100,
             "result": "Ideal"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jungle_observed_from_space",
@@ -52668,7 +53322,8 @@
             "max": 100,
             "result": "Precursor Vault (orbital)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jungle_feature",
@@ -52751,7 +53406,8 @@
             "max": 100,
             "result": "Precursor Vault (planetside)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "jungle_life",
@@ -52778,7 +53434,8 @@
             "max": 100,
             "result": "Overrun"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ocean_settlements_terminus",
@@ -52811,7 +53468,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ocean_settlements_outlands",
@@ -52844,7 +53502,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ocean_settlements_expanse",
@@ -52877,7 +53536,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ocean_name",
@@ -52984,7 +53644,8 @@
             "max": 20,
             "result": "Triton"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ocean_atmosphere",
@@ -53021,7 +53682,8 @@
             "max": 100,
             "result": "Ideal"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ocean_observed_from_space",
@@ -53079,7 +53741,8 @@
             "max": 100,
             "result": "Precursor Vault (orbital)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ocean_feature",
@@ -53162,7 +53825,8 @@
             "max": 100,
             "result": "Precursor Vault (planetside)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "ocean_life",
@@ -53199,7 +53863,8 @@
             "max": 100,
             "result": "Overrun"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "rocky_settlements_terminus",
@@ -53232,7 +53897,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "rocky_settlements_outlands",
@@ -53265,7 +53931,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "rocky_settlements_expanse",
@@ -53288,7 +53955,8 @@
             "max": 100,
             "result": "Planetside settlement"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "rocky_name",
@@ -53395,7 +54063,8 @@
             "max": 20,
             "result": "Umbra"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "rocky_atmosphere",
@@ -53422,7 +54091,8 @@
             "max": 100,
             "result": "Marginal"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "rocky_observed_from_space",
@@ -53480,7 +54150,8 @@
             "max": 100,
             "result": "Precursor Vault (orbital)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "rocky_feature",
@@ -53563,7 +54234,8 @@
             "max": 100,
             "result": "Precursor Vault (planetside)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "rocky_life",
@@ -53600,7 +54272,8 @@
             "max": 100,
             "result": "Overrun"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "shattered_settlements_terminus",
@@ -53633,7 +54306,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "shattered_settlements_outlands",
@@ -53661,7 +54335,8 @@
             "max": 100,
             "result": "Multiple settlements"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "shattered_settlements_expanse",
@@ -53684,7 +54359,8 @@
             "max": 100,
             "result": "Planetside settlement"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "shattered_name",
@@ -53791,7 +54467,8 @@
             "max": 20,
             "result": "Zix"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "shattered_atmosphere",
@@ -53823,7 +54500,8 @@
             "max": 100,
             "result": "Breathable"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "shattered_observed_from_space",
@@ -53881,7 +54559,8 @@
             "max": 100,
             "result": "Precursor Vault (orbital)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "shattered_feature",
@@ -53964,7 +54643,8 @@
             "max": 100,
             "result": "Precursor Vault (planetside)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "shattered_life",
@@ -53991,7 +54671,8 @@
             "max": 100,
             "result": "Diverse"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "tainted_settlements_terminus",
@@ -54024,7 +54705,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "tainted_settlements_outlands",
@@ -54047,7 +54729,8 @@
             "max": 100,
             "result": "Planetside settlement"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "tainted_settlements_expanse",
@@ -54070,7 +54753,8 @@
             "max": 100,
             "result": "Planetside settlement"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "tainted_name",
@@ -54177,7 +54861,8 @@
             "max": 20,
             "result": "Xanthous"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "tainted_atmosphere",
@@ -54204,7 +54889,8 @@
             "max": 100,
             "result": "Breathable"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "tainted_observed_from_space",
@@ -54262,7 +54948,8 @@
             "max": 100,
             "result": "Precursor Vault (orbital)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "tainted_feature",
@@ -54345,7 +55032,8 @@
             "max": 100,
             "result": "Precursor Vault (planetside)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "tainted_life",
@@ -54372,7 +55060,8 @@
             "max": 100,
             "result": "Overrun"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "vital_settlements_terminus",
@@ -54405,7 +55094,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "vital_settlements_outlands",
@@ -54438,7 +55128,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "vital_settlements_expanse",
@@ -54471,7 +55162,8 @@
             "max": 100,
             "result": "Settlements in conflict"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "vital_name",
@@ -54578,7 +55270,8 @@
             "max": 20,
             "result": "Valinor"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "vital_atmosphere",
@@ -54600,7 +55293,8 @@
             "max": 100,
             "result": "Ideal"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "vital_observed_from_space",
@@ -54658,7 +55352,8 @@
             "max": 100,
             "result": "Precursor Vault (orbital)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "vital_feature",
@@ -54741,7 +55436,8 @@
             "max": 100,
             "result": "Precursor Vault (planetside)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "vital_life",
@@ -54768,7 +55464,8 @@
             "max": 100,
             "result": "Overrun"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "vital_diversity",
@@ -54796,7 +55493,8 @@
             "max": 100,
             "result": "Garden world (five or more biomes)"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "vital_biomes",
@@ -54903,7 +55601,8 @@
             "max": 100,
             "result": "Wetland"
           }
-        ]
+        ],
+        "category": "planet-types"
       },
       {
         "id": "class",
@@ -54966,7 +55665,8 @@
             "max": 100,
             "result": "Vital World"
           }
-        ]
+        ],
+        "category": "planets"
       },
       {
         "id": "peril_lifebearing",
@@ -55144,7 +55844,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "planets"
       },
       {
         "id": "peril_lifeless",
@@ -55282,7 +55983,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "planets"
       },
       {
         "id": "opportunity_lifebearing",
@@ -55415,7 +56117,8 @@
             "max": 100,
             "result": "Vantage point reveals the lay of the land"
           }
-        ]
+        ],
+        "category": "planets"
       },
       {
         "id": "opportunity_lifeless",
@@ -55523,7 +56226,8 @@
             "max": 100,
             "result": "Vantage point reveals the lay of the land"
           }
-        ]
+        ],
+        "category": "planets"
       },
       {
         "id": "population_terminus",
@@ -55556,7 +56260,8 @@
             "max": 100,
             "result": "Tens of thousands"
           }
-        ]
+        ],
+        "category": "settlements"
       },
       {
         "id": "population_outlands",
@@ -55589,7 +56294,8 @@
             "max": 100,
             "result": "Tens of thousands"
           }
-        ]
+        ],
+        "category": "settlements"
       },
       {
         "id": "population_expanse",
@@ -55622,7 +56328,8 @@
             "max": 100,
             "result": "Tens of thousands"
           }
-        ]
+        ],
+        "category": "settlements"
       },
       {
         "id": "location",
@@ -55644,7 +56351,8 @@
             "max": 100,
             "result": "Deep Space"
           }
-        ]
+        ],
+        "category": "settlements"
       },
       {
         "id": "first_look",
@@ -55757,7 +56465,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "settlements"
       },
       {
         "id": "initial_contact",
@@ -55819,7 +56528,8 @@
             "max": 100,
             "result": "Derelict"
           }
-        ]
+        ],
+        "category": "settlements"
       },
       {
         "id": "authority",
@@ -55861,7 +56571,8 @@
             "max": 100,
             "result": "Oppressive"
           }
-        ]
+        ],
+        "category": "settlements"
       },
       {
         "id": "projects",
@@ -56034,7 +56745,8 @@
             "max": 100,
             "result": "Action + Theme"
           }
-        ]
+        ],
+        "category": "settlements"
       },
       {
         "id": "trouble",
@@ -56212,7 +56924,8 @@
             "max": 100,
             "result": "Action + Theme"
           }
-        ]
+        ],
+        "category": "settlements"
       },
       {
         "id": "name",
@@ -56720,7 +57433,8 @@
             "max": 100,
             "result": "Wreck"
           }
-        ]
+        ],
+        "category": "settlements"
       },
       {
         "id": "name_tags",
@@ -56778,7 +57492,8 @@
             "max": 10,
             "result": "Terminal"
           }
-        ]
+        ],
+        "category": "settlements"
       },
       {
         "id": "sighting_terminus",
@@ -56891,7 +57606,8 @@
             "max": 100,
             "result": "Roll three times"
           }
-        ]
+        ],
+        "category": "space"
       },
       {
         "id": "sighting_outlands",
@@ -57004,7 +57720,8 @@
             "max": 100,
             "result": "Roll three times"
           }
-        ]
+        ],
+        "category": "space"
       },
       {
         "id": "sighting_expanse",
@@ -57117,7 +57834,8 @@
             "max": 100,
             "result": "Roll three times"
           }
-        ]
+        ],
+        "category": "space"
       },
       {
         "id": "sector_name_prefix",
@@ -57375,7 +58093,8 @@
             "max": 100,
             "result": "Wasted"
           }
-        ]
+        ],
+        "category": "space"
       },
       {
         "id": "sector_name_suffix",
@@ -57633,7 +58352,8 @@
             "max": 100,
             "result": "Zenith"
           }
-        ]
+        ],
+        "category": "space"
       },
       {
         "id": "stellar_object",
@@ -57705,7 +58425,8 @@
             "max": 100,
             "result": "Unstable star showing signs of impending supernova"
           }
-        ]
+        ],
+        "category": "space"
       },
       {
         "id": "peril",
@@ -57882,7 +58603,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "space"
       },
       {
         "id": "opportunity",
@@ -58014,7 +58736,8 @@
             "max": 100,
             "result": "Vehicle or equipment performs beyond expectations"
           }
-        ]
+        ],
+        "category": "space"
       },
       {
         "id": "mission_terminus",
@@ -58182,7 +58905,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "starships"
       },
       {
         "id": "mission_outlands",
@@ -58350,7 +59074,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "starships"
       },
       {
         "id": "mission_expanse",
@@ -58518,7 +59243,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "starships"
       },
       {
         "id": "type",
@@ -58636,7 +59362,8 @@
             "max": 100,
             "result": "Ships in conflict — roll twice on this table"
           }
-        ]
+        ],
+        "category": "starships"
       },
       {
         "id": "fleet",
@@ -58683,7 +59410,8 @@
             "max": 100,
             "result": "Roll on the Starship Mission table"
           }
-        ]
+        ],
+        "category": "starships"
       },
       {
         "id": "initial_contact",
@@ -58750,7 +59478,8 @@
             "max": 100,
             "result": "Derelict"
           }
-        ]
+        ],
+        "category": "starships"
       },
       {
         "id": "first_look",
@@ -58868,7 +59597,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "starships"
       },
       {
         "id": "starship_name",
@@ -59376,7 +60106,8 @@
             "max": 100,
             "result": "Vulture"
           }
-        ]
+        ],
+        "category": "starships"
       },
       {
         "id": "location",
@@ -59398,7 +60129,8 @@
             "max": 100,
             "result": "Deep Space"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "scale",
@@ -59430,7 +60162,8 @@
             "max": 100,
             "result": "World-spanning site or megastructure"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "form",
@@ -59462,7 +60195,8 @@
             "max": 100,
             "result": "Incomprehensible"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "shape",
@@ -59549,7 +60283,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "material",
@@ -59606,7 +60341,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "outer_first_look",
@@ -59764,7 +60500,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "interior_first_look",
@@ -59932,7 +60669,8 @@
             "max": 100,
             "result": "Descriptor + Focus"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "interior_feature",
@@ -60114,7 +60852,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "interior_peril",
@@ -60226,7 +60965,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "interior_opportunity",
@@ -60283,7 +61023,8 @@
             "max": 100,
             "result": "Shortcut or less perilous path speeds your way"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "sanctum_purpose",
@@ -60435,7 +61176,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "sanctum_feature",
@@ -60617,7 +61359,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "sanctum_peril",
@@ -60729,7 +61472,8 @@
             "max": 100,
             "result": "Roll twice"
           }
-        ]
+        ],
+        "category": "vaults"
       },
       {
         "id": "sanctum_opportunity",
@@ -60786,7 +61530,8 @@
             "max": 100,
             "result": "Shortcut or less perilous path speeds your way"
           }
-        ]
+        ],
+        "category": "vaults"
       }
     ]
   }

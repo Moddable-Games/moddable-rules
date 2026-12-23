@@ -42,6 +42,12 @@ jobs:
       - name: Check terrain is drawn
         run: node scripts/check-terrain-drawn.mjs
 
+      # A recipe that names a table by an id several tables share rolls
+      # whichever comes first: Starforged's creature encounter described a
+      # person's first look. Every reference must be exactly one.
+      - name: Check generator recipes
+        run: node scripts/check-generators.mjs
+
       - name: Check gap declarations
         run: node scripts/check-gap-declarations.mjs
 

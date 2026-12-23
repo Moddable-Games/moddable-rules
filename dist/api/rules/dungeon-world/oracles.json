@@ -108,7 +108,8 @@
         "To hunt the most dangerous game",
         "To hate",
         "To run away"
-      ]
+      ],
+      "category": "instant-npcs"
     },
     {
       "id": "knacks",
@@ -215,7 +216,8 @@
         "Power overwhelming",
         "Delusions of grandeur",
         "The wind at his back and a spring in his step"
-      ]
+      ],
+      "category": "instant-npcs"
     },
     {
       "id": "names",
@@ -335,7 +337,8 @@
         "Gregor",
         "Brianne",
         "Walton"
-      ]
+      ],
+      "category": "instant-npcs"
     },
     {
       "id": "services",
@@ -401,7 +404,8 @@
           "name": "Repairs to a mundane item",
           "cost": "25% of the item's cost"
         }
-      ]
+      ],
+      "category": "equipment-tables"
     },
     {
       "id": "meals",
@@ -419,7 +423,8 @@
           "name": "A feast",
           "cost": "15 coins per person"
         }
-      ]
+      ],
+      "category": "equipment-tables"
     },
     {
       "id": "transport",
@@ -469,7 +474,8 @@
           "name": "Passage on a dangerous route",
           "cost": "100 coins"
         }
-      ]
+      ],
+      "category": "equipment-tables"
     },
     {
       "id": "land-and-buildings",
@@ -507,7 +513,8 @@
           "name": "A month's upkeep",
           "cost": "1% of the cost"
         }
-      ]
+      ],
+      "category": "equipment-tables"
     },
     {
       "id": "bribes",
@@ -533,7 +540,8 @@
           "name": "An offer you can't refuse",
           "cost": "500-Charisma coins"
         }
-      ]
+      ],
+      "category": "equipment-tables"
     },
     {
       "id": "gifts-and-finery",
@@ -567,7 +575,8 @@
           "name": "A crown fit for a king",
           "cost": "5,000 coins"
         }
-      ]
+      ],
+      "category": "equipment-tables"
     },
     {
       "id": "hoards",
@@ -593,7 +602,8 @@
           "name": "A dragon's mound of coins and gems",
           "cost": "130,000 coins"
         }
-      ]
+      ],
+      "category": "equipment-tables"
     },
     {
       "id": "prosperity",
@@ -619,7 +629,8 @@
           "name": "Rich",
           "description": "(mundane items and more, if you know where to look; specialist labor at high prices)."
         }
-      ]
+      ],
+      "category": "steading-tags"
     },
     {
       "id": "population",
@@ -645,7 +656,8 @@
           "name": "Booming",
           "description": "(resources stretched thin keeping up)."
         }
-      ]
+      ],
+      "category": "steading-tags"
     },
     {
       "id": "defenses",
@@ -679,7 +691,8 @@
           "name": "Legion",
           "description": "(thousands of armed soldiers, intimidating defenses)."
         }
-      ]
+      ],
+      "category": "steading-tags"
     },
     {
       "id": "other-tags",
@@ -761,7 +774,8 @@
           "name": "Power",
           "description": "(holds sway of some type — political, divine, or arcane)."
         }
-      ]
+      ],
+      "category": "steading-tags"
     }
   ]
 }

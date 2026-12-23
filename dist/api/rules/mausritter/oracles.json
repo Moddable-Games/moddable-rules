@@ -44,7 +44,8 @@
           "sign": "Mother",
           "disposition": "Nurturing / Worrying"
         }
-      ]
+      ],
+      "category": "character-tables"
     },
     {
       "id": "color",
@@ -80,7 +81,8 @@
           "roll": "6",
           "result": "Blue"
         }
-      ]
+      ],
+      "category": "character-tables"
     },
     {
       "id": "pattern",
@@ -116,7 +118,8 @@
           "roll": "6",
           "result": "Flecked"
         }
-      ]
+      ],
+      "category": "character-tables"
     },
     {
       "id": "detail",
@@ -272,7 +275,8 @@
           "roll": "66",
           "result": "Curly tail"
         }
-      ]
+      ],
+      "category": "character-tables"
     },
     {
       "id": "weather",
@@ -322,7 +326,8 @@
           "autumn": "Clear and crisp",
           "winter": "Clear and crisp"
         }
-      ]
+      ],
+      "category": "running-tables"
     },
     {
       "id": "reactions",
@@ -354,7 +359,8 @@
           "roll": "12",
           "result": "Helpful. How can they help the mice?"
         }
-      ]
+      ],
+      "category": "running-tables"
     },
     {
       "id": "first-session",
@@ -390,7 +396,8 @@
           "roll": "6",
           "result": "Seeking shelter from a terrible storm"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "hex-type",
@@ -418,7 +425,8 @@
           "roll": "6",
           "result": "Human town"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "landmarks",
@@ -573,7 +581,8 @@
           "river": "Wooden bridge",
           "human_town": "Woodshed"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "landmark-details",
@@ -790,7 +799,8 @@
           "roll_d8": "8",
           "result": "Repurposed human construction (How is it used?)"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "settlement-size",
@@ -826,7 +836,8 @@
           "roll": "6",
           "result": "City (1000+ mice)"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "governance",
@@ -862,7 +873,8 @@
           "roll": "12",
           "result": "Seat of baronial power"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "settlement-details-inhabitants",
@@ -954,7 +966,8 @@
           "roll": "20",
           "result": "On friendly terms with a predator"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "settlement-details-notable-feature",
@@ -1046,7 +1059,8 @@
           "roll": "20",
           "result": "Spiral stairwell, leading deep underground"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "settlement-details-industry",
@@ -1138,7 +1152,8 @@
           "roll": "20",
           "result": "Beautiful furniture of carved and polished wood"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "settlement-details-event",
@@ -1230,7 +1245,8 @@
           "roll": "20",
           "result": "Wizard tower arrives on tortoise-back"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "settlement-name-seeds",
@@ -1329,7 +1345,8 @@
           "end_a": "shine",
           "end_b": "burn"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "taverns-and-inns",
@@ -1415,7 +1432,8 @@
           "name_b": "Knight",
           "specialty_meal": "Mushroom stew"
         }
-      ]
+      ],
+      "category": "hexcrawl-tables"
     },
     {
       "id": "construction",
@@ -1507,7 +1525,8 @@
           "roll": "20",
           "result": "Mouse settlement"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "ruination",
@@ -1567,7 +1586,8 @@
           "roll": "12",
           "result": "Disease"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "inhabitants",
@@ -1619,7 +1639,8 @@
           "roll": "10",
           "result": "Cat lord and their servants"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "searching-for-or-protecting",
@@ -1663,7 +1684,8 @@
           "roll": "8",
           "result": "Vast horde of pips"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "secret",
@@ -1699,7 +1721,8 @@
           "roll": "6",
           "result": "Portal to faerie realm"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "room-type",
@@ -1731,7 +1754,8 @@
           "roll": "6",
           "result": "Lair"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "room-has-a-creature",
@@ -1795,7 +1819,8 @@
           "puzzle": "",
           "lair": ""
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "room-has-treasure",
@@ -1859,7 +1884,8 @@
           "puzzle": "",
           "lair": ""
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "creatures-and-lairs",
@@ -1895,7 +1921,8 @@
           "roll": "6",
           "result": "Permanent home, comfortably appointed"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "empty-rooms",
@@ -1987,7 +2014,8 @@
           "roll": "20",
           "result": "White quartz altar"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "obstacles",
@@ -2031,7 +2059,8 @@
           "roll": "8",
           "result": "Long, smooth, upwards sloping metal or plastic tube."
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "traps",
@@ -2075,7 +2104,8 @@
           "roll": "8",
           "result": "Floor is covered in sticky glue. Requires a STR save to break a foot loose."
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "puzzles",
@@ -2111,7 +2141,8 @@
           "roll": "6",
           "result": "Baited mousetrap. The lever is wired to a stone in the wall and will collapse the corridor if triggered"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "treasure-tables-treasure",
@@ -2167,7 +2198,8 @@
           "roll": "18-20",
           "result": "Loose scattering of d6 x 5 pips"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "treasure-tables-trinkets",
@@ -2203,7 +2235,8 @@
           "roll": "6",
           "result": "Working human device (make up something fun)"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "treasure-tables-valuable-treasure",
@@ -2239,7 +2272,8 @@
           "roll": "6",
           "result": "String of pearls (2 slots, 1500p)"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "treasure-tables-large-treasure",
@@ -2275,7 +2309,8 @@
           "roll": "6",
           "result": "Giant golden wristwatch (4 slots, 1000p)"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "treasure-tables-unusual-treasure",
@@ -2311,7 +2346,8 @@
           "roll": "6",
           "result": "Treasure map"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "treasure-tables-useful-treasure",
@@ -2347,7 +2383,8 @@
           "roll": "6",
           "result": "Lost mouse, willing to help"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "magic-swords-weapon-class",
@@ -2371,7 +2408,8 @@
           "roll": "6",
           "result": "Heavy (d10 both paws)"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "magic-swords-sword",
@@ -2434,7 +2472,8 @@
           "sword": "Congealed shadow",
           "power": "While wielded: You are invisible when standing perfectly still"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "cursed-swords",
@@ -2477,7 +2516,8 @@
           "curse": "Spells cast in your presence always mark usage",
           "lifted_by": "Destroying an owl sorcerer’s source of power"
         }
-      ]
+      ],
+      "category": "adventure-site-tables"
     },
     {
       "id": "social-position",
@@ -2520,7 +2560,8 @@
           "social_position": "Noblemouse",
           "payment_for_service": "d4 x 1000p"
         }
-      ]
+      ],
+      "category": "useful-tables"
     },
     {
       "id": "birthsign",
@@ -2563,7 +2604,8 @@
           "birthsign": "Mother",
           "disposition": "Nurturing / Worrying"
         }
-      ]
+      ],
+      "category": "useful-tables"
     },
     {
       "id": "details",
@@ -2718,7 +2760,8 @@
           "wants": "Fun",
           "relationship": "Never met before"
         }
-      ]
+      ],
+      "category": "useful-tables"
     },
     {
       "id": "adventure-seeds",
@@ -2948,7 +2991,8 @@
           "problem": "Cannot get home",
           "complication": "Need to climb a tree"
         }
-      ]
+      ],
+      "category": "useful-tables"
     },
     {
       "id": "spring-weather",
@@ -2980,7 +3024,8 @@
           "roll": "12",
           "result": "Clear and warm"
         }
-      ]
+      ],
+      "category": "useful-tables"
     },
     {
       "id": "spring-seasonal-events",
@@ -3016,7 +3061,8 @@
           "roll": "6",
           "result": "Wedding festival, a joyous procession"
         }
-      ]
+      ],
+      "category": "useful-tables"
     },
     {
       "id": "summer-weather",
@@ -3048,7 +3094,8 @@
           "roll": "12",
           "result": "Beautifully warm"
         }
-      ]
+      ],
+      "category": "useful-tables"
     },
     {
       "id": "summer-seasonal-events",
@@ -3084,7 +3131,8 @@
           "roll": "6",
           "result": "Midsummer festival, a wild dance"
         }
-      ]
+      ],
+      "category": "useful-tables"
     },
     {
       "id": "autumn-weather",
@@ -3116,7 +3164,8 @@
           "roll": "12",
           "result": "Clear and crisp"
         }
-      ]
+      ],
+      "category": "useful-tables"
     },
     {
       "id": "autumn-seasonal-events",
@@ -3152,7 +3201,8 @@
           "roll": "6",
           "result": "Harvest festival, a grand feast"
         }
-      ]
+      ],
+      "category": "useful-tables"
     },
     {
       "id": "winter-weather",
@@ -3184,7 +3234,8 @@
           "roll": "12",
           "result": "Clear and crisp"
         }
-      ]
+      ],
+      "category": "useful-tables"
     },
     {
       "id": "winter-seasonal-events",
@@ -3220,7 +3271,8 @@
           "roll": "6",
           "result": "Midwinter festival, a magnificent bonfire"
         }
-      ]
+      ],
+      "category": "useful-tables"
     }
   ]
 }

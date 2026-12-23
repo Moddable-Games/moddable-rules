@@ -64,8 +64,8 @@
       "cardFields": {
         "title": "name",
         "meta": [
-          "{type} \u00b7 Damage: {damage}",
-          "Skill: {base_chance} \u00b7 Range: {range}"
+          "{type} · Damage: {damage}",
+          "Skill: {base_chance} · Range: {range}"
         ],
         "description": null
       },
@@ -89,7 +89,7 @@
       "cardFields": {
         "title": "name",
         "meta": [
-          "AP: {ap} \u00b7 Skill modifier: {skill_modifier}"
+          "AP: {ap} · Skill modifier: {skill_modifier}"
         ],
         "description": null
       },
@@ -113,7 +113,7 @@
       "cardFields": {
         "title": "name",
         "meta": [
-          "AP: {ap} \u00b7 HP: {hp}"
+          "AP: {ap} · HP: {hp}"
         ],
         "description": null
       },
@@ -156,6 +156,7 @@
       {
         "type": "stats",
         "layout": "grid",
+        "genSource": "rules/character-creation/#characteristics",
         "stats": [
           {
             "label": "STR",

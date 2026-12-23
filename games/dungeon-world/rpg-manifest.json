@@ -22,7 +22,7 @@
       "cardFields": {
         "title": "name",
         "meta": [
-          "HP: {hp} \u00b7 Damage: {damage}"
+          "HP: {hp} · Damage: {damage}"
         ],
         "description": "description"
       },
@@ -49,7 +49,7 @@
         "title": "name",
         "meta": [
           "{tags}",
-          "HP {hp} \u00b7 Armor {armor} \u00b7 {attack}"
+          "HP {hp} · Armor {armor} · {attack}"
         ],
         "description": "description"
       },
@@ -76,7 +76,7 @@
         "title": "name",
         "meta": [
           "{tags}",
-          "HP {hp} \u00b7 Armor {armor} \u00b7 {attack}"
+          "HP {hp} · Armor {armor} · {attack}"
         ],
         "description": "description"
       },
@@ -103,7 +103,7 @@
         "title": "name",
         "meta": [
           "{tags}",
-          "HP {hp} \u00b7 Armor {armor} \u00b7 {attack}"
+          "HP {hp} · Armor {armor} · {attack}"
         ],
         "description": "description"
       },
@@ -130,7 +130,7 @@
         "title": "name",
         "meta": [
           "{tags}",
-          "HP {hp} \u00b7 Armor {armor} \u00b7 {attack}"
+          "HP {hp} · Armor {armor} · {attack}"
         ],
         "description": "description"
       },
@@ -157,7 +157,7 @@
         "title": "name",
         "meta": [
           "{tags}",
-          "HP {hp} \u00b7 Armor {armor} \u00b7 {attack}"
+          "HP {hp} · Armor {armor} · {attack}"
         ],
         "description": "description"
       },
@@ -184,7 +184,7 @@
         "title": "name",
         "meta": [
           "{tags}",
-          "HP {hp} \u00b7 Armor {armor} \u00b7 {attack}"
+          "HP {hp} · Armor {armor} · {attack}"
         ],
         "description": "description"
       },
@@ -211,7 +211,7 @@
         "title": "name",
         "meta": [
           "{tags}",
-          "HP {hp} \u00b7 Armor {armor} \u00b7 {attack}"
+          "HP {hp} · Armor {armor} · {attack}"
         ],
         "description": "description"
       },
@@ -238,7 +238,7 @@
         "title": "name",
         "meta": [
           "{tags}",
-          "HP {hp} \u00b7 Armor {armor} \u00b7 {attack}"
+          "HP {hp} · Armor {armor} · {attack}"
         ],
         "description": "description"
       },
@@ -265,7 +265,7 @@
         "title": "name",
         "meta": [
           "{tags}",
-          "HP {hp} \u00b7 Armor {armor} \u00b7 {attack}"
+          "HP {hp} · Armor {armor} · {attack}"
         ],
         "description": "description"
       },
@@ -356,6 +356,7 @@
       {
         "type": "stats",
         "layout": "row",
+        "genSource": "rules/character-creation/#5-choose-stats",
         "stats": [
           {
             "label": "STR",
@@ -478,6 +479,17 @@
         ],
         "pickMethod": "random"
       }
+    }
+  },
+  "generators": {
+    "npc": {
+      "name": "Dungeon World NPC",
+      "description": "Instinct and knack",
+      "kind": "npc",
+      "tables": [
+        "instincts",
+        "knacks"
+      ]
     }
   }
 }
