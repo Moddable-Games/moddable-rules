@@ -18,6 +18,10 @@ engine:
     chess:
       # No kings, so nothing is ever in check, and a side with no move loses.
       noCheck: true
+      # A pawn reaching the far rank wins.
+      regions:
+        farRank: { rows: [[0, 0], [6, 6]] }
+      goal: { piece: pawn, in: farRank }
       stalemateMeaning: loss
       castling: false
       enPassant: false

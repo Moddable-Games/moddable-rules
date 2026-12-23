@@ -14,6 +14,10 @@ engine:
     cols: 8
   players: [white, gold]
   setup: "lhatkahl/ssssssss/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # A King reaching the far rank wins.
+  regions:
+    farRank: { rows: [[0, 0], [7, 7]] }
+  goal: { piece: king, in: farRank }
   castling:
     0: true
     1: false

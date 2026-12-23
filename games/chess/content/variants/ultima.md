@@ -14,6 +14,9 @@ engine:
     cols: 8
   players: [white, black]
   setup: "clhwkhli/pppppppp/8/8/8/8/PPPPPPPP/ILHKWHLC"
+  # A side whose King is captured has lost.
+  rules:
+    - win.no-pieces: { piece: king }
   vocabulary:
     coordinator: { symbols: { 0: C, 1: c } }
     immobilizer: { symbols: { 0: I, 1: i } }

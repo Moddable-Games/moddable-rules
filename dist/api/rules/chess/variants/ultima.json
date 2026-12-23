@@ -21,6 +21,13 @@
       "black"
     ],
     "setup": "clhwkhli/pppppppp/8/8/8/8/PPPPPPPP/ILHKWHLC",
+    "rules": [
+      {
+        "win.no-pieces": {
+          "piece": "king"
+        }
+      }
+    ],
     "vocabulary": {
       "coordinator": {
         "symbols": {

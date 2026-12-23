@@ -14,6 +14,9 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # A side that loses every piece of any one kind has lost.
+  rules:
+    - win.no-pieces: { piece: [pawn, knight, bishop, rook, queen, king], missing: any }
   plugins:
     chess:
       noCheck: true

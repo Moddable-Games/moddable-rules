@@ -21,6 +21,21 @@
       "black"
     ],
     "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+    "rules": [
+      {
+        "win.no-pieces": {
+          "piece": [
+            "pawn",
+            "knight",
+            "bishop",
+            "rook",
+            "queen",
+            "king"
+          ],
+          "missing": "any"
+        }
+      }
+    ],
     "plugins": {
       "chess": {
         "noCheck": true

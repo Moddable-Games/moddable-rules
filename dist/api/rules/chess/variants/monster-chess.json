@@ -21,6 +21,17 @@
       "black"
     ],
     "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/R3K2R",
+    "rules": [
+      {
+        "turn.continuation": {
+          "moves": [
+            2,
+            1
+          ],
+          "early": "ends"
+        }
+      }
+    ],
     "plugins": {
       "chess": {
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/R3K2R"

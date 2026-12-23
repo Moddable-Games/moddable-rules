@@ -14,6 +14,9 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # Two moves a turn, White's first turn one; a check ends a turn early.
+  rules:
+    - turn.continuation: { moves: 2, firstTurn: 1, early: ends }
 ---
 
 ## Marseillais Chess

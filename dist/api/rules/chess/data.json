@@ -1944,6 +1944,13 @@
           ]
         },
         "setup": "yC,yA,yM,3,gM,gA,gC/yR,yD,yM,3,gM,gD,gR/yM,yM,yN,3,gN,gM,gM/9/9/9/bM,bM,bN,3,rN,rM,rM/bR,bD,bM,3,rM,rD,rR/bC,bA,bM,3,rM,rA,rC",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "chief"
+            }
+          }
+        ],
         "pieces": {
           "set": "djambi-4player"
         },
@@ -2390,6 +2397,14 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          "forced-capture",
+          {
+            "win.no-pieces": {
+              "outcome": "wins"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "castling": false,
@@ -2653,6 +2668,13 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true
@@ -3197,6 +3219,13 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true
@@ -3353,7 +3382,7 @@
       "players": "2",
       "board": "8×8",
       "win": "Checkmate",
-      "special": "Delivering check grants one bonus move with a different piece.",
+      "special": "Delivering check grants one bonus move with a different piece, which may not give check.",
       "playable": true,
       "order": 99,
       "designer": null,
@@ -3368,7 +3397,16 @@
           "white",
           "black"
         ],
-        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "turn.continuation": {
+              "earns": 1,
+              "earnedBy": "other",
+              "earnedMarked": "forbidden"
+            }
+          }
+        ]
       },
       "diagram": {
         "svg": "games/chess/diagrams/svg/berserk-board.svg",
@@ -3488,6 +3526,24 @@
         "plugins": {
           "chess": {
             "noCheck": true,
+            "regions": {
+              "farRank": {
+                "rows": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    6,
+                    6
+                  ]
+                ]
+              }
+            },
+            "goal": {
+              "piece": "pawn",
+              "in": "farRank"
+            },
             "stalemateMeaning": "loss",
             "castling": false,
             "enPassant": false,
@@ -5022,7 +5078,14 @@
           "white",
           "black"
         ],
-        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "no-check": {
+              "unlessMates": true
+            }
+          }
+        ]
       },
       "diagram": {
         "svg": "games/chess/diagrams/svg/checkless-board.svg",
@@ -5998,6 +6061,14 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king",
+              "outcome": "wins"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true,
@@ -6929,6 +7000,18 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "visibility": {
+              "sees": "own"
+            }
+          },
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true
@@ -7394,6 +7477,13 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "vocabulary": {
@@ -7653,6 +7743,21 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": [
+                "pawn",
+                "knight",
+                "bishop",
+                "rook",
+                "queen",
+                "king"
+              ],
+              "missing": "any"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true
@@ -8132,10 +8237,21 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "visibility": {
+              "sees": "own-and-moves"
+            }
+          },
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
-            "noCheck": true,
-            "seesItsMoves": true
+            "noCheck": true
           }
         }
       },
@@ -8386,6 +8502,14 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          "forced-capture",
+          {
+            "win.no-pieces": {
+              "outcome": "wins"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "castling": false,
@@ -9193,6 +9317,24 @@
           "cellSize": 50
         },
         "setup": "ppp/3/PPP",
+        "regions": {
+          "farRank": {
+            "rows": [
+              [
+                0,
+                0
+              ],
+              [
+                2,
+                2
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "piece": "pawn",
+          "in": "farRank"
+        },
         "castling": false,
         "enPassant": false,
         "noCheck": true,
@@ -9451,6 +9593,13 @@
           }
         },
         "setup": "3k3/2bqr2/1ppppp1/7/7/7/7/1PPPPP1/2RQB2/3K3",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "pieces": {
           "fenMap": {
             "B": "wArcher",
@@ -9477,10 +9626,6 @@
             },
             "castling": false,
             "noCheck": true,
-            "loseWithout": [
-              "king",
-              "king"
-            ],
             "promotionRow": [
               2,
               7
@@ -9599,6 +9744,13 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/1PP2PP1/PPPPPPPP/PPPPPPPP/PPPPPPPP/PPPPPPPP",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "outcome": "loses"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "setup": "rnbqkbnr/pppppppp/8/1PP2PP1/PPPPPPPP/PPPPPPPP/PPPPPPPP/PPPPPPPP",
@@ -9802,6 +9954,24 @@
           "gold"
         ],
         "setup": "lhatkahl/ssssssss/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "regions": {
+          "farRank": {
+            "rows": [
+              [
+                0,
+                0
+              ],
+              [
+                7,
+                7
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "piece": "king",
+          "in": "farRank"
+        },
         "castling": {
           "0": true,
           "1": false
@@ -9982,6 +10152,22 @@
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
         "plugins": {
           "chess": {
+            "regions": {
+              "hill": {
+                "rows": [
+                  3,
+                  4
+                ],
+                "cols": [
+                  3,
+                  4
+                ]
+              }
+            },
+            "goal": {
+              "piece": "king",
+              "in": "hill"
+            },
             "openingBook": {
               "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -": [
                 "e2e4",
@@ -10117,7 +10303,14 @@
           "white",
           "black"
         ],
-        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "visibility": {
+              "sees": "own"
+            }
+          }
+        ]
       },
       "diagram": {
         "svg": "games/chess/diagrams/svg/kriegspiel-board.svg",
@@ -10778,6 +10971,16 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/8/4M3",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "amazon",
+              "seats": [
+                0
+              ]
+            }
+          }
+        ],
         "castling": false,
         "vocabulary": {
           "amazon": {
@@ -11478,7 +11681,16 @@
           "white",
           "black"
         ],
-        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "turn.continuation": {
+              "moves": 2,
+              "firstTurn": 1,
+              "early": "ends"
+            }
+          }
+        ]
       },
       "diagram": {
         "svg": "games/chess/diagrams/svg/marseillais-board.svg",
@@ -12109,6 +12321,17 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/R3K2R",
+        "rules": [
+          {
+            "turn.continuation": {
+              "moves": [
+                2,
+                1
+              ],
+              "early": "ends"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/R3K2R"
@@ -12745,6 +12968,13 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "outcome": "wins"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "noCheck": true,
@@ -13223,6 +13453,24 @@
         ],
         "setup": "4k3/pppppppp/8/8/8/8/PPPPPPPP/4K3",
         "promotionChoices": [],
+        "regions": {
+          "farRank": {
+            "rows": [
+              [
+                0,
+                0
+              ],
+              [
+                7,
+                7
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "piece": "pawn",
+          "in": "farRank"
+        },
         "castling": false
       },
       "diagram": {
@@ -13462,7 +13710,15 @@
           "white",
           "black"
         ],
-        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "turn.continuation": {
+              "moves": "grows",
+              "early": "forbidden"
+            }
+          }
+        ]
       },
       "diagram": {
         "svg": "games/chess/diagrams/svg/progressive-italian-board.svg",
@@ -13497,7 +13753,15 @@
           "white",
           "black"
         ],
-        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+        "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          {
+            "turn.continuation": {
+              "moves": "grows",
+              "early": "ends"
+            }
+          }
+        ]
       },
       "diagram": {
         "svg": "games/chess/diagrams/svg/progressive-board.svg",
@@ -13533,11 +13797,26 @@
           "black"
         ],
         "setup": "8/8/8/8/8/8/krbnNBRK/qrbnNBRQ",
+        "rules": [
+          "no-check"
+        ],
         "plugins": {
           "chess": {
             "setup": "8/8/8/8/8/8/krbnNBRK/qrbnNBRQ",
             "castling": false,
-            "noCheck": true,
+            "regions": {
+              "eighthRank": {
+                "rows": [
+                  0,
+                  0
+                ]
+              }
+            },
+            "goal": {
+              "piece": "king",
+              "in": "eighthRank",
+              "equalTurns": true
+            },
             "openingBook": {
               "8/8/8/8/8/8/krbnNBRK/qrbnNBRQ w - -": [
                 "h2g3",
@@ -16638,6 +16917,14 @@
           "black"
         ],
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+        "rules": [
+          "forced-capture",
+          {
+            "win.no-pieces": {
+              "outcome": "wins"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
             "castling": false,
@@ -18063,6 +18350,13 @@
           "black"
         ],
         "setup": "clhwkhli/pppppppp/8/8/8/8/PPPPPPPP/ILHKWHLC",
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "king"
+            }
+          }
+        ],
         "vocabulary": {
           "coordinator": {
             "symbols": {

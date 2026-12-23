@@ -15,6 +15,9 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/R3K2R"
+  # White makes two moves a turn and Black one; a check ends a turn early.
+  rules:
+    - turn.continuation: { moves: [2, 1], early: ends }
   plugins:
     chess:
       setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/R3K2R"

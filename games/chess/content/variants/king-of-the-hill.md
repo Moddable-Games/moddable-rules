@@ -17,6 +17,10 @@ engine:
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
   plugins:
     chess:
+      # A King on any of the four centre squares, d4, e4, d5 and e5, wins.
+      regions:
+        hill: { rows: [3, 4], cols: [3, 4] }
+      goal: { piece: king, in: hill }
       openingBook:
         "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -":
           - "e2e4"

@@ -54,6 +54,9 @@ engine:
   # things - the defenders' king escapes, the attackers take him - so each
   # variant names the squares, the capture rules and the escape.
   plugin: chess
+  # The defenders lose when their king is taken.
+  rules:
+    - win.no-pieces: { piece: king, seats: [1] }
   plugins:
     tafl:
       castling: false
@@ -64,8 +67,6 @@ engine:
         attacker: { symbols: { 0: b } }
         defender: { symbols: { 1: w } }
         king: { symbols: { 1: K } }
-      # The defenders lose when their king is taken.
-      loseWithout: [null, king]
 how_to_play: "Asymmetric Norse board game family. Defenders protect a King trying to reach safety. Attackers control a larger force trying to capture the King. Capture by surrounding enemy pieces on two opposite sides. Variants differ in board size, escape goals, and special rules."
 mechanics:
   - asymmetric

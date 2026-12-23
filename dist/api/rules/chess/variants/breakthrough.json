@@ -24,6 +24,24 @@
     "plugins": {
       "chess": {
         "noCheck": true,
+        "regions": {
+          "farRank": {
+            "rows": [
+              [
+                0,
+                0
+              ],
+              [
+                6,
+                6
+              ]
+            ]
+          }
+        },
+        "goal": {
+          "piece": "pawn",
+          "in": "farRank"
+        },
         "stalemateMeaning": "loss",
         "castling": false,
         "enPassant": false,

@@ -16,6 +16,9 @@ engine:
     layout: intersections
   players: [black, white]
   setup: ""
+  # Five in a row wins. An overline is a loss for Black and a win for White.
+  rules:
+    - win.line: { length: 5, overline: [loses, wins] }
   plugins:
     go:
       komi: 0

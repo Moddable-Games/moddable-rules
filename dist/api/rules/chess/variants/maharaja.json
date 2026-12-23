@@ -21,6 +21,16 @@
       "black"
     ],
     "setup": "rnbqkbnr/pppppppp/8/8/8/8/8/4M3",
+    "rules": [
+      {
+        "win.no-pieces": {
+          "piece": "amazon",
+          "seats": [
+            0
+          ]
+        }
+      }
+    ],
     "castling": false,
     "vocabulary": {
       "amazon": {

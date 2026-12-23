@@ -21,6 +21,14 @@
       "black"
     ],
     "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
+    "rules": [
+      "forced-capture",
+      {
+        "win.no-pieces": {
+          "outcome": "wins"
+        }
+      }
+    ],
     "plugins": {
       "chess": {
         "castling": false,

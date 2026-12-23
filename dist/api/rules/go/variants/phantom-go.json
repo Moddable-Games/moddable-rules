@@ -22,14 +22,18 @@
       "white"
     ],
     "setup": "",
+    "rules": [
+      {
+        "visibility": {
+          "sees": "own"
+        }
+      }
+    ],
     "plugins": {
       "go": {
-        "hidden": {
-          "stones": "own",
-          "announce": [
-            "capture"
-          ]
-        }
+        "announce": [
+          "capture"
+        ]
       }
     }
   },

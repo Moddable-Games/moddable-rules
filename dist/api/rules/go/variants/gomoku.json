@@ -22,6 +22,14 @@
       "white"
     ],
     "setup": "",
+    "rules": [
+      {
+        "win.line": {
+          "length": 5,
+          "overline": "nothing"
+        }
+      }
+    ],
     "plugins": {
       "go": {
         "komi": 0,

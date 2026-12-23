@@ -23,6 +23,22 @@
     "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
     "plugins": {
       "chess": {
+        "regions": {
+          "hill": {
+            "rows": [
+              3,
+              4
+            ],
+            "cols": [
+              3,
+              4
+            ]
+          }
+        },
+        "goal": {
+          "piece": "king",
+          "in": "hill"
+        },
         "openingBook": {
           "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq -": [
             "e2e4",

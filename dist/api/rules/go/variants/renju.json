@@ -22,6 +22,17 @@
       "white"
     ],
     "setup": "",
+    "rules": [
+      {
+        "win.line": {
+          "length": 5,
+          "overline": [
+            "loses",
+            "wins"
+          ]
+        }
+      }
+    ],
     "plugins": {
       "go": {
         "komi": 0,

@@ -16,6 +16,10 @@ engine:
   render:
     cellSize: 50
   setup: "ppp/3/PPP"
+  # A pawn reaching the far rank wins.
+  regions:
+    farRank: { rows: [[0, 0], [2, 2]] }
+  goal: { piece: pawn, in: farRank }
   castling: false
   enPassant: false
   noCheck: true

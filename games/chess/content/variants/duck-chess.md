@@ -15,6 +15,9 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  # Taking the King wins.
+  rules:
+    - win.no-pieces: { piece: king }
   plugins:
     chess:
       vocabulary:

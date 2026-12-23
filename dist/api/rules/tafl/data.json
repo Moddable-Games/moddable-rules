@@ -81,6 +81,16 @@
       "defenders"
     ],
     "plugin": "chess",
+    "rules": [
+      {
+        "win.no-pieces": {
+          "piece": "king",
+          "seats": [
+            1
+          ]
+        }
+      }
+    ],
     "plugins": {
       "tafl": {
         "castling": false,
@@ -105,11 +115,7 @@
               "1": "K"
             }
           }
-        },
-        "loseWithout": [
-          null,
-          "king"
-        ]
+        }
       }
     }
   },
