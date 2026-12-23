@@ -44,7 +44,7 @@ jobs:
 
       # A recipe that names a table by an id several tables share rolls
       # whichever comes first: Starforged's creature encounter described a
-      # person's first look for months. Every reference must be exactly one.
+      # person's first look. Every reference must be exactly one.
       - name: Check generator recipes
         run: node scripts/check-generators.mjs
 
