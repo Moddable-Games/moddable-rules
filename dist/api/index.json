@@ -7,12 +7,12 @@
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (58 families, 296 variants)",
+      "description": "Global enriched data (58 families, 298 variants)",
       "type": "json"
     },
     {
       "path": "/api/diagrams.json",
-      "description": "Board diagram manifest (362 rendered)",
+      "description": "Board diagram manifest (363 rendered)",
       "type": "json"
     },
     {
@@ -63,7 +63,7 @@
     },
     {
       "path": "/api/rules/asalto/variants/",
-      "description": "Asalto variant files (2 md + json)",
+      "description": "Asalto variant files (3 md + json)",
       "type": "directory",
       "listing": "/api/rules/asalto/variants/index.json"
     },
@@ -242,7 +242,7 @@
     },
     {
       "path": "/api/rules/chess/variants/",
-      "description": "Chess variant files (153 md + json)",
+      "description": "Chess variant files (154 md + json)",
       "type": "directory",
       "listing": "/api/rules/chess/variants/index.json"
     },
@@ -1476,7 +1476,7 @@
   "generated": "2026-12-23",
   "stats": {
     "totalGames": 58,
-    "totalVariants": 296,
+    "totalVariants": 298,
     "totalComponentGames": 49,
     "totalPages": 811,
     "totalOracleTables": 745,

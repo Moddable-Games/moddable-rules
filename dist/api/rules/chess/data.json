@@ -7548,6 +7548,90 @@
       }
     },
     {
+      "slug": "embassy",
+      "parent": "chess",
+      "title": "Embassy Chess",
+      "players": "2",
+      "board": "10×8",
+      "win": "Checkmate",
+      "special": "10×8 board. Adds a Marshall (Rook + Knight) on the f-file and a Cardinal (Bishop + Knight) on the g-file. The King may castle to the b, c, h or i file.",
+      "playable": true,
+      "order": 99,
+      "designer": null,
+      "category": null,
+      "engine": {
+        "topology": {
+          "type": "grid",
+          "rows": 8,
+          "cols": 10
+        },
+        "players": [
+          "white",
+          "black"
+        ],
+        "render": {
+          "cellSize": 36
+        },
+        "setup": "rnbqkmcbnr/pppppppppp/10/10/10/10/PPPPPPPPPP/RNBQKMCBNR",
+        "castlingKingSteps": {
+          "king": 4,
+          "queen": 3
+        },
+        "promotionChoices": [
+          "queen",
+          "rook",
+          "bishop",
+          "knight",
+          "marshal",
+          "cardinal"
+        ],
+        "vocabulary": {
+          "marshal": {
+            "symbols": {
+              "0": "M",
+              "1": "m"
+            }
+          },
+          "cardinal": {
+            "symbols": {
+              "0": "C",
+              "1": "c"
+            }
+          }
+        },
+        "plugins": {
+          "chess": {
+            "pieces": {
+              "marshal": {
+                "type": "compose",
+                "parts": [
+                  "rook",
+                  "knight"
+                ]
+              },
+              "cardinal": {
+                "type": "compose",
+                "parts": [
+                  "bishop",
+                  "knight"
+                ]
+              }
+            }
+          }
+        }
+      },
+      "diagram": {
+        "svg": "games/chess/diagrams/svg/embassy-board.svg",
+        "topology": "grid",
+        "status": "rendered"
+      },
+      "urls": {
+        "rules": "/api/rules/chess/variants/embassy.md",
+        "meta": "/api/rules/chess/variants/embassy.json",
+        "page": "/chess/variants/embassy/"
+      }
+    },
+    {
       "slug": "empire",
       "parent": "chess",
       "title": "Empire Chess",
@@ -16901,7 +16985,7 @@
       "players": "2",
       "board": "8×8",
       "win": "Lose all pieces",
-      "special": "Forced captures like Giveaway, but stalemate is a draw, not a loss.",
+      "special": "Losing Chess under the AISE rules. Forced captures, a King with no royal power, promotion to King allowed, and stalemate is a draw.",
       "playable": true,
       "order": 99,
       "designer": null,
@@ -16928,7 +17012,14 @@
         "plugins": {
           "chess": {
             "castling": false,
-            "noCheck": true
+            "noCheck": true,
+            "promotionChoices": [
+              "queen",
+              "rook",
+              "bishop",
+              "knight",
+              "king"
+            ]
           }
         }
       },
@@ -19857,8 +19948,8 @@
   ],
   "games": [],
   "diagrams": {
-    "total": 153,
-    "rendered": 153,
+    "total": 154,
+    "rendered": 154,
     "entries": [
       {
         "family": "chess",
@@ -20420,6 +20511,18 @@
         "topology": "grid",
         "svg": "games/chess/diagrams/svg/einstein-chess-board.svg",
         "rulesUrl": "chess/variants/einstein-chess/index.html",
+        "playable": true,
+        "status": "rendered",
+        "players": "2"
+      },
+      {
+        "family": "chess",
+        "familyTitle": "Chess",
+        "variant": "embassy",
+        "variantTitle": "Embassy Chess",
+        "topology": "grid",
+        "svg": "games/chess/diagrams/svg/embassy-board.svg",
+        "rulesUrl": "chess/variants/embassy/index.html",
         "playable": true,
         "status": "rendered",
         "players": "2"
@@ -21699,9 +21802,9 @@
     ]
   },
   "stats": {
-    "variantCount": 153,
-    "playable": 150,
-    "withDiagram": 153,
+    "variantCount": 154,
+    "playable": 151,
+    "withDiagram": 154,
     "topologies": [
       "grid",
       "hex",

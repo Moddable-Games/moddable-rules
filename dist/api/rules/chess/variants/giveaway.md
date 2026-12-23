@@ -35,7 +35,7 @@ You want to GIVE pieces away, not protect them. However, forced captures means y
 |---|---|---|---|
 | Antichess | Yes | Win for the stalemated player | Yes |
 | **Giveaway** | Yes | Loss for the stalemated player | No |
-| Suicide Chess | Yes | Draw | No |
+| Suicide Chess | Yes | Draw | Yes |
 | Omnicide | No | Draw | No |
 
 Antichess, Giveaway, Suicide Chess and Losing Chess are used interchangeably in the wider world, and different servers implement different rule combinations under each name. This library treats them as four distinct rulesets, differing on forced captures, the meaning of stalemate, and whether pawns may promote to King. Where an external source appears to contradict one of these files, it is most likely describing a different member of the family under a shared name. The table above is authoritative for this library.

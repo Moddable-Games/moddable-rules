@@ -30,9 +30,13 @@
     "tagline": "Officers defend a fortress against a siege of soldiers",
     "type": "hub",
     "status": "live",
-    "updated": "2026-07-06",
+    "updated": "2026-12-23",
     "variantHub": false,
     "variants": [
+      {
+        "slug": "fox-and-geese",
+        "title": "Fox and Geese"
+      },
       {
         "slug": "royal-garrison",
         "title": "Royal Garrison"
@@ -407,6 +411,10 @@
       {
         "slug": "einstein-chess",
         "title": "Einstein Chess"
+      },
+      {
+        "slug": "embassy",
+        "title": "Embassy Chess"
       },
       {
         "slug": "empire",

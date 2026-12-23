@@ -1,12 +1,12 @@
 {
   "generated": "2026-12-23",
-  "total": 1421,
-  "totalPages": 48310,
+  "total": 1423,
+  "totalPages": 48328,
   "families": 62,
   "byType": {
     "rulebook": 124,
     "library": 34,
-    "variant": 284,
+    "variant": 286,
     "complete": 56,
     "subPage": 874,
     "componentGame": 49
@@ -25,7 +25,7 @@
       "pages": 6
     },
     {
-      "path": "asalto/pdf/asalto-rulebook-v0.1.0.pdf",
+      "path": "asalto/pdf/asalto-rulebook-v0.1.1.pdf",
       "family": "asalto",
       "type": "rulebook",
       "pages": 3
@@ -37,16 +37,22 @@
       "pages": 3
     },
     {
-      "path": "asalto/pdf/asalto-variant-library-v0.1.0.pdf",
+      "path": "asalto/pdf/asalto-variant-library-v0.1.1.pdf",
       "family": "asalto",
       "type": "library",
-      "pages": 10
+      "pages": 13
     },
     {
       "path": "asalto/pdf/asalto-variant-library.pdf",
       "family": "asalto",
       "type": "library",
-      "pages": 10
+      "pages": 13
+    },
+    {
+      "path": "asalto/pdf/variants/fox-and-geese.pdf",
+      "family": "asalto",
+      "type": "variant",
+      "pages": 3
     },
     {
       "path": "asalto/pdf/variants/royal-garrison.pdf",
@@ -988,13 +994,13 @@
       "path": "chess/pdf/chess-variant-library-v0.6.3.pdf",
       "family": "chess",
       "type": "library",
-      "pages": 580
+      "pages": 583
     },
     {
       "path": "chess/pdf/chess-variant-library.pdf",
       "family": "chess",
       "type": "library",
-      "pages": 580
+      "pages": 583
     },
     {
       "path": "chess/pdf/variants/absorption.pdf",
@@ -1274,6 +1280,12 @@
     },
     {
       "path": "chess/pdf/variants/einstein-chess.pdf",
+      "family": "chess",
+      "type": "variant",
+      "pages": 3
+    },
+    {
+      "path": "chess/pdf/variants/embassy.pdf",
       "family": "chess",
       "type": "variant",
       "pages": 3

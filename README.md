@@ -223,6 +223,9 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-23
+- Embassy Chess (Kevin Hill, 2005): a 10×8 board with Marshall and Cardinal, and four ways to castle. The engine offers two of them, and its board stays off the page until the Cardinal is drawn with the right art
+- Fox and Geese joins the Asalto family: fifteen geese and the rules from Masters Traditional Games, with Wikipedia's thirteen-geese version recorded where the two disagree. Rules only until the engine plays it
+- Suicide Chess follows the AISE rules from the Chess Variant Pages: stalemate draws, and pawns may promote to King (previously barred)
 - The SRD 5.1 hub (`dnd-5e`) is titled System Reference Document 5.1. The Creative Commons SRD licenses the rules, not the Dungeons & Dragons name
 - Antichess says which losing-chess rules it plays (the International rules, where the stalemated player wins) and lists the FICS and joint stalemate rules
 - Every character generator names the rules heading its dice come from, and a check fails one that doesn't. D&D 5e's 4d6-keep-three had no source: SRD 5.1 gives no method, so Using Ability Scores now carries SRD 5.2.1's three methods, credited as that SRD asks. Pathfinder's method was already on its Getting Started page. The D&D hub's credit line is now the exact SRD 5.1 statement

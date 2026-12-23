@@ -74,6 +74,30 @@
   },
   "variants": [
     {
+      "slug": "fox-and-geese",
+      "parent": "asalto",
+      "title": "Fox and Geese",
+      "players": "2",
+      "board": "asalto-standard",
+      "win": "Geese: leave the Fox unable to move. Fox: capture geese until they are too few to trap it.",
+      "special": "The game Asalto grew from. One Fox against fifteen Geese on the 33-point cross. The Fox jumps to capture; the Geese never capture and may not move backwards.",
+      "playable": false,
+      "order": 99,
+      "designer": null,
+      "category": null,
+      "engine": null,
+      "diagram": {
+        "svg": null,
+        "topology": "graph",
+        "status": "missing"
+      },
+      "urls": {
+        "rules": "/api/rules/asalto/variants/fox-and-geese.md",
+        "meta": "/api/rules/asalto/variants/fox-and-geese.json",
+        "page": "/asalto/variants/fox-and-geese/"
+      }
+    },
+    {
       "slug": "royal-garrison",
       "parent": "asalto",
       "title": "Royal Garrison",
@@ -389,7 +413,7 @@
   ],
   "games": [],
   "diagrams": {
-    "total": 2,
+    "total": 3,
     "rendered": 2,
     "entries": [
       {
@@ -415,11 +439,22 @@
         "playable": true,
         "status": "rendered",
         "players": "2"
+      },
+      {
+        "family": "asalto",
+        "familyTitle": "Asalto",
+        "variant": "fox-and-geese",
+        "variantTitle": "Fox and Geese",
+        "topology": "graph",
+        "svg": null,
+        "rulesUrl": "asalto/variants/fox-and-geese/index.html",
+        "status": "missing",
+        "reason": "pending"
       }
     ]
   },
   "stats": {
-    "variantCount": 2,
+    "variantCount": 3,
     "playable": 2,
     "withDiagram": 2,
     "topologies": [
