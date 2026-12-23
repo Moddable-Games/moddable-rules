@@ -372,13 +372,11 @@
     ],
     "tables": {
       "names": {
-        "source": "../_shared/names.json",
-        "arrayKey": "tables[0].entries",
+        "shared": "names",
         "pickMethod": "random"
       },
       "feats": {
-        "source": "data/feats.json",
-        "arrayKey": "feats",
+        "category": "feats",
         "displayField": "name",
         "pickMethod": "random"
       }

@@ -337,26 +337,22 @@
     ],
     "tables": {
       "backgrounds": {
-        "source": "tables/backgrounds.json",
-        "arrayKey": "backgrounds",
+        "category": "backgrounds",
         "pickMethod": "random"
       },
       "names": {
-        "source": "tables/npc-tables.json",
-        "arrayKey": "tables",
+        "category": "npcs",
         "pickMethod": "rollPerTable",
         "tables": [
           "NPC Names (Set 1)"
         ]
       },
       "starting-gear": {
-        "source": "tables/backgrounds.json",
-        "arrayKey": "backgrounds",
+        "category": "backgrounds",
         "pickMethod": "random"
       },
       "traits": {
-        "source": "tables/npc-tables.json",
-        "arrayKey": "tables",
+        "category": "npcs",
         "pickMethod": "rollPerTable",
         "tables": [
           "Quirks",
@@ -367,8 +363,7 @@
         ]
       },
       "spellbooks": {
-        "source": "tables/spellbooks.json",
-        "arrayKey": "tables[0].entries",
+        "category": "spellbooks",
         "pickMethod": "random"
       }
     }

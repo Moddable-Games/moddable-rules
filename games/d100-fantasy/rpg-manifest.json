@@ -386,13 +386,11 @@
     ],
     "tables": {
       "names": {
-        "source": "../_shared/names.json",
-        "arrayKey": "tables[0].entries",
+        "shared": "names",
         "pickMethod": "random"
       },
       "spells": {
-        "source": "data/spells.json",
-        "arrayKey": "spells",
+        "category": "spells",
         "displayField": "name",
         "pickMethod": "random"
       }

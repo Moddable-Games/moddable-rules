@@ -429,20 +429,17 @@
     ],
     "tables": {
       "classes": {
-        "source": "data/classes.json",
-        "arrayKey": null,
+        "category": "classes",
         "displayField": "name",
         "pickMethod": "random"
       },
       "races": {
-        "source": "data/races.json",
-        "arrayKey": null,
+        "category": "races",
         "displayField": "name",
         "pickMethod": "random"
       },
       "names": {
-        "source": "../_shared/names.json",
-        "arrayKey": "tables[0].entries",
+        "shared": "names",
         "pickMethod": "random"
       },
       "alignments": {
@@ -483,13 +480,11 @@
         "pickMethod": "random"
       },
       "spells": {
-        "source": "data/spells.json",
-        "arrayKey": "",
+        "category": "spells",
         "pickMethod": "random"
       },
       "equipment": {
-        "source": "data/equipment.json",
-        "arrayKey": "",
+        "category": "equipment",
         "pickMethod": "random"
       }
     }

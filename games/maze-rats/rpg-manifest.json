@@ -298,16 +298,14 @@
     ],
     "tables": {
       "appearance": {
-        "source": "data/characters.json",
-        "arrayKey": "tables",
+        "category": "characters",
         "pickMethod": "rollPerTable",
         "tables": [
           "Appearances"
         ]
       },
       "traits": {
-        "source": "data/characters.json",
-        "arrayKey": "tables",
+        "category": "characters",
         "pickMethod": "rollPerTable",
         "tables": [
           "Appearances",
@@ -318,8 +316,7 @@
         ]
       },
       "starting-items": {
-        "source": "data/treasure-equipment.json",
-        "arrayKey": "tables",
+        "category": "treasure-equipment",
         "pickMethod": "rollMultiple",
         "count": 6
       },
@@ -359,8 +356,7 @@
         ]
       },
       "names": {
-        "source": "data/characters.json",
-        "arrayKey": "tables",
+        "category": "characters",
         "pickMethod": "rollPerTable",
         "tables": [
           "Female Names",
@@ -368,8 +364,7 @@
         ]
       },
       "spells": {
-        "source": "data/magic.json",
-        "arrayKey": "tables",
+        "category": "magic",
         "pickMethod": "rollPerTable",
         "tables": [
           "Physical Effects",

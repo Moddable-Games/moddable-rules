@@ -422,24 +422,21 @@
     ],
     "tables": {
       "given-name": {
-        "source": "oracles/characters.json",
-        "arrayKey": "tables",
+        "category": "characters",
         "pickMethod": "rollPerTable",
         "tables": [
           "Character Name \u2014 Given Name"
         ]
       },
       "family-name": {
-        "source": "oracles/characters.json",
-        "arrayKey": "tables",
+        "category": "characters",
         "pickMethod": "rollPerTable",
         "tables": [
           "Character Name \u2014 Family Name"
         ]
       },
       "callsign": {
-        "source": "oracles/characters.json",
-        "arrayKey": "tables",
+        "category": "characters",
         "pickMethod": "rollPerTable",
         "tables": [
           "Character Name \u2014 Callsign"
@@ -449,8 +446,7 @@
         "pickMethod": "random",
         "sources": [
           {
-            "source": "oracles/characters.json",
-            "arrayKey": "tables",
+            "category": "characters",
             "as": "Assets"
           }
         ]

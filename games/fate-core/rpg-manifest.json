@@ -157,18 +157,16 @@
     ],
     "tables": {
       "names": {
-        "source": "../_shared/names.json",
-        "arrayKey": "tables[0].entries",
+        "shared": "names",
         "pickMethod": "random"
       },
       "skills": {
-        "source": "data/skills.json",
-        "arrayKey": "skills",
+        "category": "skills",
         "displayField": "name",
         "pickMethod": "random"
       },
       "stunts": {
-        "source": "data/skills.json",
+        "category": "skills",
         "arrayKey": "skills[*].stunts",
         "displayField": "name",
         "pickMethod": "random"

@@ -865,30 +865,25 @@
     ],
     "tables": {
       "classes": {
-        "source": "data/classes.json",
-        "arrayKey": null,
+        "category": "classes",
         "displayField": "name",
         "pickMethod": "random"
       },
       "races": {
-        "source": "data/races.json",
-        "arrayKey": null,
+        "category": "races",
         "displayField": "name",
         "pickMethod": "random"
       },
       "skills": {
-        "source": "data/skills.json",
-        "arrayKey": null,
+        "category": "skills",
         "pickMethod": "all"
       },
       "names": {
-        "source": "../_shared/names.json",
-        "arrayKey": "tables[0].entries",
+        "shared": "names",
         "pickMethod": "random"
       },
       "equipment": {
-        "source": "data/equipment.json",
-        "arrayKey": "",
+        "category": "equipment",
         "pickMethod": "random"
       }
     }

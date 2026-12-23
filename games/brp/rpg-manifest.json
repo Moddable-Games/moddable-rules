@@ -276,18 +276,15 @@
     ],
     "tables": {
       "professions": {
-        "source": "data/professions.json",
-        "arrayKey": "tables[0].entries",
+        "category": "professions",
         "pickMethod": "random"
       },
       "skills": {
-        "source": "data/skills.json",
-        "arrayKey": "tables[0].entries",
+        "category": "skills",
         "pickMethod": "all"
       },
       "profession-skills": {
-        "source": "data/professions.json",
-        "arrayKey": "tables[0].entries",
+        "category": "professions",
         "pickMethod": "random",
         "allocate": {
           "type": "points",
@@ -296,28 +293,24 @@
         }
       },
       "names": {
-        "source": "../_shared/names.json",
-        "arrayKey": "tables[0].entries",
+        "shared": "names",
         "pickMethod": "random"
       },
       "combat-equipment": {
         "pickMethod": "random",
         "sources": [
           {
-            "source": "data/weapons.json",
-            "arrayKey": "tables[0].entries"
+            "category": "weapons"
           },
           {
-            "source": "data/weapons.json",
+            "category": "weapons",
             "arrayKey": "tables[1].entries"
           },
           {
-            "source": "data/armor.json",
-            "arrayKey": "tables[0].entries"
+            "category": "armor"
           },
           {
-            "source": "data/shields.json",
-            "arrayKey": "tables[0].entries"
+            "category": "shields"
           }
         ]
       }

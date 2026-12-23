@@ -1,0 +1,9 @@
+{
+  "description": "Tables any roleplaying game may use. A manifest's chargen table names one with \"shared\": \"<id>\" instead of giving its file and path.",
+  "tables": {
+    "names": {
+      "file": "names.json",
+      "arrayKey": "tables[0].entries"
+    }
+  }
+}

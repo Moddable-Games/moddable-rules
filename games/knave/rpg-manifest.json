@@ -187,31 +187,26 @@
     ],
     "tables": {
       "traits": {
-        "source": "data/traits.json",
-        "arrayKey": "tables",
+        "category": "traits",
         "pickMethod": "rollPerTable"
       },
       "traits-background": {
-        "source": "data/traits.json",
-        "arrayKey": "tables",
+        "category": "traits",
         "pickMethod": "rollPerTable",
         "tables": [
           "Background"
         ]
       },
       "starting-gear": {
-        "source": "data/starting-gear.json",
-        "arrayKey": "tables",
+        "category": "starting-gear",
         "pickMethod": "rollPerTable"
       },
       "names": {
-        "source": "../_shared/names.json",
-        "arrayKey": "tables[0].entries",
+        "shared": "names",
         "pickMethod": "random"
       },
       "spells": {
-        "source": "data/spells.json",
-        "arrayKey": "tables[0].entries",
+        "category": "spells",
         "pickMethod": "random"
       }
     }

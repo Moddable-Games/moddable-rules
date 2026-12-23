@@ -362,28 +362,23 @@
     ],
     "tables": {
       "names": {
-        "source": "../_shared/names.json",
-        "arrayKey": "tables[0].entries",
+        "shared": "names",
         "pickMethod": "random"
       },
       "assets": {
         "pickMethod": "random",
         "sources": [
           {
-            "source": "rules/assets/companion.json",
-            "arrayKey": "assets"
+            "category": "assets-companion"
           },
           {
-            "source": "rules/assets/path.json",
-            "arrayKey": "assets"
+            "category": "assets-path"
           },
           {
-            "source": "rules/assets/combat-talent.json",
-            "arrayKey": "assets"
+            "category": "assets-combat-talent"
           },
           {
-            "source": "rules/assets/ritual.json",
-            "arrayKey": "assets"
+            "category": "assets-ritual"
           }
         ]
       }

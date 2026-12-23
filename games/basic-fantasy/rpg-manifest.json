@@ -288,8 +288,7 @@
     ],
     "tables": {
       "names": {
-        "source": "../_shared/names.json",
-        "arrayKey": "tables[0].entries",
+        "shared": "names",
         "pickMethod": "random"
       },
       "classes": {
@@ -311,8 +310,7 @@
         "pickMethod": "random"
       },
       "equipment": {
-        "source": "data/equipment.json",
-        "arrayKey": "equipment",
+        "category": "equipment",
         "displayField": "name",
         "pickMethod": "random"
       }

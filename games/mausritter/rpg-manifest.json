@@ -143,6 +143,61 @@
       "linkPath": null
     }
   ],
+  "generators": {
+    "hexcrawl": {
+      "category": "hexcrawl-tables",
+      "procedure": "Start with a 5x5 map of one-mile hexes. Place a friendly settlement in the centre. Fill the remaining hexes. Roll on the hex contents tables. Settlement size: roll 2d6 and use the lowest value. Governance: roll d6 + settlement size. Hamlets and larger settlements furnish a friendly tavern or inn.",
+      "size": 5,
+      "centre": "settlement",
+      "hexType": "hex-type",
+      "landmark": "landmarks",
+      "detail": {
+        "table": "landmark-details",
+        "settlement": "^Mouse settlement"
+      },
+      "settlement": {
+        "size": {
+          "table": "settlement-size",
+          "dice": "2d6kl1"
+        },
+        "governance": "governance",
+        "details": [
+          "settlement-details-inhabitants",
+          "settlement-details-notable-feature",
+          "settlement-details-industry",
+          "settlement-details-event"
+        ],
+        "name": "settlement-name-seeds",
+        "tavern": {
+          "table": "taverns-and-inns",
+          "fromSize": 3
+        }
+      },
+      "hook": "first-session",
+      "terrain": {
+        "countryside": {
+          "name": "Countryside",
+          "colour": "#9CCC65"
+        },
+        "forest": {
+          "name": "Forest",
+          "colour": "#2E7D32"
+        },
+        "river": {
+          "name": "River",
+          "colour": "#1E88E5"
+        },
+        "human_town": {
+          "name": "Human town",
+          "colour": "#78909C"
+        },
+        "settlement": {
+          "name": "Mouse settlement",
+          "colour": "#F9A825"
+        }
+      }
+    }
+  },
   "chargen": {
     "title": "Mouse",
     "layout": "portrait",
@@ -255,26 +310,22 @@
     ],
     "tables": {
       "names": {
-        "source": "../_shared/names.json",
-        "arrayKey": "tables[0].entries",
+        "shared": "names",
         "pickMethod": "random"
       },
       "backgrounds": {
-        "source": "data/backgrounds.json",
-        "arrayKey": "backgrounds",
+        "category": "backgrounds",
         "pickMethod": "random"
       },
       "birthsign": {
-        "source": "data/character-tables.json",
-        "arrayKey": "tables",
+        "category": "character-tables",
         "pickMethod": "rollPerTable",
         "tables": [
           "Birthsign"
         ]
       },
       "details": {
-        "source": "data/character-tables.json",
-        "arrayKey": "tables",
+        "category": "character-tables",
         "pickMethod": "rollPerTable",
         "tables": [
           "Color",

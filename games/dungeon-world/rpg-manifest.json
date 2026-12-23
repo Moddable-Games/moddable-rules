@@ -447,13 +447,11 @@
     ],
     "tables": {
       "classes": {
-        "source": "data/classes.json",
-        "arrayKey": "classes",
+        "category": "classes",
         "pickMethod": "random"
       },
       "names": {
-        "source": "../_shared/names.json",
-        "arrayKey": "tables[0].entries",
+        "shared": "names",
         "pickMethod": "random"
       },
       "moves": {

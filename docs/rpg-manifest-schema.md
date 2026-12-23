@@ -114,6 +114,54 @@ Universal contract for structured game data consumed by moddable-engine's RPG pr
 }
 ```
 
+## Table references (chargen and generators)
+
+A character generator's tables, and a generator's tables, name the file they read in one of three ways. Name a category where one exists, so the reference browser, character generation and the map generator read the same file once.
+
+| Reference | Reads |
+|---|---|
+| `{ "category": "<id>" }` | The category's `dataPath` + `file`, at its `arrayKey` |
+| `{ "shared": "<id>" }` | A table in `games/_shared/tables.json` (`names` is the shared first names and surnames) |
+| `{ "source": "<path>" }` | A file relative to the game directory, for data no category lists |
+
+Any of the three may give its own `arrayKey` to read another part of the same file, for example `{ "category": "skills", "arrayKey": "skills[*].stunts" }`. Inline tables keep `"inline": [...]`.
+
+```jsonc
+"chargen": {
+  "tables": {
+    "background": { "category": "backgrounds", "pickMethod": "random" },
+    "names": { "shared": "names", "pickMethod": "random" },
+    "features": { "source": "data/features.json", "arrayKey": "features", "pickMethod": "random" }
+  }
+}
+```
+
+## Generators
+
+`generators.hexcrawl` declares a hexcrawl map: the category holding its tables, the procedure the engine follows, and each terrain's name and colour. The credit the tables' licence asks for is the tables file's own `attribution`, shown on every map.
+
+```jsonc
+"generators": {
+  "hexcrawl": {
+    "category": "hexcrawl-tables",
+    "size": 5,
+    "centre": "settlement",                 // the middle hex is a settlement
+    "hexType": "hex-type",                  // table ids within the category
+    "landmark": "landmarks",                // read from the terrain's own column
+    "detail": { "table": "landmark-details", "settlement": "^Mouse settlement" },  // a pattern: details that place a settlement
+    "settlement": {
+      "size": { "table": "settlement-size", "dice": "2d6kl1" },
+      "governance": "governance",           // rolled with the size added
+      "details": ["settlement-details-inhabitants"],
+      "name": "settlement-name-seeds",
+      "tavern": { "table": "taverns-and-inns", "fromSize": 3 }
+    },
+    "hook": "first-session",
+    "terrain": { "forest": { "name": "Forest", "colour": "#2E7D32" } }
+  }
+}
+```
+
 ## Data type contracts
 
 ### `"entity"` — named lookup objects
