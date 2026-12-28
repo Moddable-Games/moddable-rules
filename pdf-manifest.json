@@ -1,14 +1,14 @@
 {
   "generated": "2026-12-28",
-  "total": 1466,
-  "totalPages": 48857,
-  "families": 64,
+  "total": 1540,
+  "totalPages": 51526,
+  "families": 65,
   "byType": {
-    "rulebook": 128,
+    "rulebook": 130,
     "library": 34,
     "variant": 287,
-    "complete": 60,
-    "subPage": 906,
+    "complete": 62,
+    "subPage": 976,
     "componentGame": 51
   },
   "files": [
@@ -683,6 +683,450 @@
       "family": "bavarian-32",
       "type": "componentGame",
       "pages": 7
+    },
+    {
+      "path": "bfrd/pdf/bfrd-complete-v0.1.0.pdf",
+      "family": "bfrd",
+      "type": "complete",
+      "pages": 888
+    },
+    {
+      "path": "bfrd/pdf/bfrd-complete.pdf",
+      "family": "bfrd",
+      "type": "complete",
+      "pages": 888
+    },
+    {
+      "path": "bfrd/pdf/bfrd-rulebook-v0.1.0.pdf",
+      "family": "bfrd",
+      "type": "rulebook",
+      "pages": 5
+    },
+    {
+      "path": "bfrd/pdf/bfrd-rulebook.pdf",
+      "family": "bfrd",
+      "type": "rulebook",
+      "pages": 5
+    },
+    {
+      "path": "bfrd/pdf/classes/barbarian.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "bfrd/pdf/classes/bard.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "bfrd/pdf/classes/cleric.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "bfrd/pdf/classes/druid.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "bfrd/pdf/classes/fighter.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "bfrd/pdf/classes/mechanist.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "bfrd/pdf/classes/monk.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "bfrd/pdf/classes/paladin.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "bfrd/pdf/classes/ranger.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "bfrd/pdf/classes/rogue.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "bfrd/pdf/classes/sorcerer.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "bfrd/pdf/classes/theurge.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "bfrd/pdf/classes/vanguard.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "bfrd/pdf/classes/warlock.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "bfrd/pdf/classes/witch.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "bfrd/pdf/classes/wizard.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "bfrd/pdf/equipment/equipment.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 19
+    },
+    {
+      "path": "bfrd/pdf/equipment/firearms.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "bfrd/pdf/equipment/mounts-and-services.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "bfrd/pdf/equipment/siege-weapons.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "bfrd/pdf/equipment/vehicles.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "bfrd/pdf/gm/environmental-hazards.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "bfrd/pdf/gm/running-the-game.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "bfrd/pdf/magic-items/a-c.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "bfrd/pdf/magic-items/d-h.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "bfrd/pdf/magic-items/i-o.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "bfrd/pdf/magic-items/p-r.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 15
+    },
+    {
+      "path": "bfrd/pdf/magic-items/s-z.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 15
+    },
+    {
+      "path": "bfrd/pdf/magic-items/using-magic-items.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "bfrd/pdf/monsters/a-c.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 24
+    },
+    {
+      "path": "bfrd/pdf/monsters/animals-a-c.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 27
+    },
+    {
+      "path": "bfrd/pdf/monsters/animals-d-l.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "bfrd/pdf/monsters/animals-m-r.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 20
+    },
+    {
+      "path": "bfrd/pdf/monsters/animals-s-w.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 22
+    },
+    {
+      "path": "bfrd/pdf/monsters/d-g.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 34
+    },
+    {
+      "path": "bfrd/pdf/monsters/d.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 34
+    },
+    {
+      "path": "bfrd/pdf/monsters/dragons-black-to-bronze.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "bfrd/pdf/monsters/dragons-copper-to-green.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "bfrd/pdf/monsters/dragons-red-to-white.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "bfrd/pdf/monsters/g-h.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 30
+    },
+    {
+      "path": "bfrd/pdf/monsters/i-l.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 22
+    },
+    {
+      "path": "bfrd/pdf/monsters/m-o.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 28
+    },
+    {
+      "path": "bfrd/pdf/monsters/p-s.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 26
+    },
+    {
+      "path": "bfrd/pdf/monsters/s-z.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 25
+    },
+    {
+      "path": "bfrd/pdf/monsters/stat-blocks.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "bfrd/pdf/rules/adventuring.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "bfrd/pdf/rules/backgrounds-and-talents.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 10
+    },
+    {
+      "path": "bfrd/pdf/rules/between-adventures.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "bfrd/pdf/rules/character-creation.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "bfrd/pdf/rules/conditions.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "bfrd/pdf/rules/encounter-gameplay.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 15
+    },
+    {
+      "path": "bfrd/pdf/rules/gods-and-pantheons.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "bfrd/pdf/rules/life-and-death.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "bfrd/pdf/rules/lineage-and-heritage.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "bfrd/pdf/rules/planes-of-existence.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "bfrd/pdf/rules/playing-the-game.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 8
+    },
+    {
+      "path": "bfrd/pdf/spells/a-b.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "bfrd/pdf/spells/c.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "bfrd/pdf/spells/d-e.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 13
+    },
+    {
+      "path": "bfrd/pdf/spells/f-h.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 18
+    },
+    {
+      "path": "bfrd/pdf/spells/i-m.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 14
+    },
+    {
+      "path": "bfrd/pdf/spells/n-r.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "bfrd/pdf/spells/rituals-a-c.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "bfrd/pdf/spells/rituals-d-h.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "bfrd/pdf/spells/rituals-i-o.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "bfrd/pdf/spells/rituals-p-w.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "bfrd/pdf/spells/s.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 12
+    },
+    {
+      "path": "bfrd/pdf/spells/spell-lists.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 28
+    },
+    {
+      "path": "bfrd/pdf/spells/spellcasting.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "bfrd/pdf/spells/t-z.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 14
     },
     {
       "path": "brp/pdf/brp-complete-v0.1.0.pdf",

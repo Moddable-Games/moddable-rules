@@ -2,12 +2,12 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (60 games)",
+      "description": "Game catalogue (61 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (60 families, 301 variants)",
+      "description": "Global enriched data (61 families, 301 variants)",
       "type": "json"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "path": "/api/entities.json",
-      "description": "All RPG entities (17 games)",
+      "description": "All RPG entities (18 games)",
       "type": "json"
     },
     {
@@ -140,6 +140,38 @@
       "path": "/api/rules/bavarian-32/rulebook.md",
       "description": "Bavarian 32-Card Games hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/bfrd/data.json",
+      "description": "Black Flag Reference Document enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/bfrd/data/",
+      "description": "Black Flag Reference Document data files (4)",
+      "type": "directory",
+      "listing": "/api/rules/bfrd/data/index.json"
+    },
+    {
+      "path": "/api/rules/bfrd/meta.json",
+      "description": "Black Flag Reference Document metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/bfrd/pages/",
+      "description": "Black Flag Reference Document sub-pages (70)",
+      "type": "directory",
+      "listing": "/api/rules/bfrd/pages/index.json"
+    },
+    {
+      "path": "/api/rules/bfrd/rulebook.md",
+      "description": "Black Flag Reference Document hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/bfrd/search.json",
+      "description": "Black Flag Reference Document sub-page search (2845 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/brp/data.json",
@@ -1528,14 +1560,14 @@
   ],
   "generated": "2026-12-28",
   "stats": {
-    "totalGames": 60,
+    "totalGames": 61,
     "totalVariants": 301,
     "totalComponentGames": 52,
-    "totalPages": 843,
+    "totalPages": 913,
     "totalOracleTables": 745,
-    "totalDataFiles": 114,
+    "totalDataFiles": 118,
     "byType": {
-      "rpg": 19,
+      "rpg": 20,
       "standalone": 3,
       "hub": 2,
       "classic": 19,
@@ -1545,11 +1577,11 @@
       "game": 1
     },
     "byStatus": {
-      "live": 55,
+      "live": 56,
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 16961
+    "totalEntities": 17834
   },
   "deprecations": [
     {

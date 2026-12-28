@@ -223,6 +223,8 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-28
+- New RPG hub: the Black Flag Reference Document 1.2, Kobold Press's open fantasy rules under CC BY 4.0, transcribed from the reference PDF. 70 pages cover lineages, heritages, backgrounds, talents, all sixteen classes with their progression tables, equipment, the rules of play, spellcasting with every spell and ritual, magic items, running the game and the monster chapters, with spells, monsters, magic items and conditions as JSON
+- The broken-table check reads a table row as a line that begins with a pipe or holds a separator. A pipe inside running text is punctuation, as in Black Flag's stat blocks ("Resistant acid | Aberrant Resilience")
 - New RPG hub: Masks: A New Generation, transcribed from the core book under its CC BY 4.0 grant. 32 pages cover the rules, every move, all ten playbooks with their sheets (starting Labels read from the highlighted value on each sheet), advancement, adult moves and the GM chapters, with playbooks, moves and conditions as JSON. The book keeps its setting and characters out of the grant, so the setting chapter and the example text are left out, and rules that name the city or a character in passing read "the city" or "a villain"; a reserved-names check keeps them out
 - Wolf Chess and Nine Holes have their OG images
 - Fox and Hounds (Square Grid), Nine Holes (Morris) and Wolf Chess written and playable, each from two sources: Wikipedia with BoardGameGeek, What Do We Do All Day, and Hans Bodlaender's transcription of von Wilpert's 1943 booklet. Where they differ (the fox's square, Wolf Chess's black array and promotions) both readings are recorded

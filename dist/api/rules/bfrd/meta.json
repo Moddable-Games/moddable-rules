@@ -1,0 +1,399 @@
+{
+  "slug": "bfrd",
+  "title": "Black Flag Reference Document",
+  "players": "2–8",
+  "duration": "varies",
+  "age": "13+",
+  "tagline": "Kobold Press's open fantasy rules: sixteen classes, lineages and heritages, spells, magic items and monsters",
+  "type": "rpg",
+  "status": "live",
+  "updated": "2026-12-28",
+  "version": "0.1.0",
+  "mechanics": [
+    "dice",
+    "combat",
+    "exploration",
+    "narrative",
+    "class-based"
+  ],
+  "complexity": "complex",
+  "how_to_play": "Players build characters from a class, a lineage, a heritage and a background, then play them through adventures the GM runs. To settle an uncertain action, roll a d20, add the ability modifier and proficiency bonus that apply, and compare the total with a Difficulty Class; advantage and disadvantage roll two d20s and keep the higher or lower. Characters gain levels from 1st to 20th, casters draw on spell slots of nine circles, players spend Luck to influence checks, and the GM spends Doom to influence creatures' rolls.",
+  "related": [
+    "dnd-5e",
+    "srd-35",
+    "pathfinder-1e",
+    "basic-fantasy"
+  ],
+  "hub_type": null,
+  "variants": [],
+  "games": [],
+  "pages": [
+    {
+      "section": "classes",
+      "slug": "barbarian",
+      "title": "Barbarian"
+    },
+    {
+      "section": "classes",
+      "slug": "bard",
+      "title": "Bard"
+    },
+    {
+      "section": "classes",
+      "slug": "cleric",
+      "title": "Cleric"
+    },
+    {
+      "section": "classes",
+      "slug": "druid",
+      "title": "Druid"
+    },
+    {
+      "section": "classes",
+      "slug": "fighter",
+      "title": "Fighter"
+    },
+    {
+      "section": "classes",
+      "slug": "mechanist",
+      "title": "Mechanist"
+    },
+    {
+      "section": "classes",
+      "slug": "monk",
+      "title": "Monk"
+    },
+    {
+      "section": "classes",
+      "slug": "paladin",
+      "title": "Paladin"
+    },
+    {
+      "section": "classes",
+      "slug": "ranger",
+      "title": "Ranger"
+    },
+    {
+      "section": "classes",
+      "slug": "rogue",
+      "title": "Rogue"
+    },
+    {
+      "section": "classes",
+      "slug": "sorcerer",
+      "title": "Sorcerer"
+    },
+    {
+      "section": "classes",
+      "slug": "theurge",
+      "title": "Theurge"
+    },
+    {
+      "section": "classes",
+      "slug": "vanguard",
+      "title": "Vanguard"
+    },
+    {
+      "section": "classes",
+      "slug": "warlock",
+      "title": "Warlock"
+    },
+    {
+      "section": "classes",
+      "slug": "witch",
+      "title": "Witch"
+    },
+    {
+      "section": "classes",
+      "slug": "wizard",
+      "title": "Wizard"
+    },
+    {
+      "section": "equipment",
+      "slug": "equipment",
+      "title": "Equipment"
+    },
+    {
+      "section": "equipment",
+      "slug": "firearms",
+      "title": "Firearms"
+    },
+    {
+      "section": "equipment",
+      "slug": "mounts-and-services",
+      "title": "Mounts and Services"
+    },
+    {
+      "section": "equipment",
+      "slug": "siege-weapons",
+      "title": "Siege Weapons"
+    },
+    {
+      "section": "equipment",
+      "slug": "vehicles",
+      "title": "Vehicles"
+    },
+    {
+      "section": "gm",
+      "slug": "environmental-hazards",
+      "title": "Environmental Hazards"
+    },
+    {
+      "section": "gm",
+      "slug": "running-the-game",
+      "title": "Running the Game"
+    },
+    {
+      "section": "magic-items",
+      "slug": "a-c",
+      "title": "Magic Items A–C"
+    },
+    {
+      "section": "magic-items",
+      "slug": "d-h",
+      "title": "Magic Items D–H"
+    },
+    {
+      "section": "magic-items",
+      "slug": "i-o",
+      "title": "Magic Items I–O"
+    },
+    {
+      "section": "magic-items",
+      "slug": "p-r",
+      "title": "Magic Items P–R"
+    },
+    {
+      "section": "magic-items",
+      "slug": "s-z",
+      "title": "Magic Items S–Z"
+    },
+    {
+      "section": "magic-items",
+      "slug": "using-magic-items",
+      "title": "Using Magic Items"
+    },
+    {
+      "section": "monsters",
+      "slug": "a-c",
+      "title": "Monsters A–C"
+    },
+    {
+      "section": "monsters",
+      "slug": "animals-a-c",
+      "title": "Animals A–C"
+    },
+    {
+      "section": "monsters",
+      "slug": "animals-d-l",
+      "title": "Animals D–L"
+    },
+    {
+      "section": "monsters",
+      "slug": "animals-m-r",
+      "title": "Animals M–R"
+    },
+    {
+      "section": "monsters",
+      "slug": "animals-s-w",
+      "title": "Animals S–W"
+    },
+    {
+      "section": "monsters",
+      "slug": "d-g",
+      "title": "Monsters D–G"
+    },
+    {
+      "section": "monsters",
+      "slug": "d",
+      "title": "Monsters D"
+    },
+    {
+      "section": "monsters",
+      "slug": "dragons-black-to-bronze",
+      "title": "Dragons: Black to Bronze"
+    },
+    {
+      "section": "monsters",
+      "slug": "dragons-copper-to-green",
+      "title": "Dragons: Copper to Green"
+    },
+    {
+      "section": "monsters",
+      "slug": "dragons-red-to-white",
+      "title": "Dragons: Red to White"
+    },
+    {
+      "section": "monsters",
+      "slug": "g-h",
+      "title": "Monsters G–H"
+    },
+    {
+      "section": "monsters",
+      "slug": "i-l",
+      "title": "Monsters I–L"
+    },
+    {
+      "section": "monsters",
+      "slug": "m-o",
+      "title": "Monsters M–O"
+    },
+    {
+      "section": "monsters",
+      "slug": "p-s",
+      "title": "Monsters P–S"
+    },
+    {
+      "section": "monsters",
+      "slug": "s-z",
+      "title": "Monsters S–Z"
+    },
+    {
+      "section": "monsters",
+      "slug": "stat-blocks",
+      "title": "Monster Stat Blocks"
+    },
+    {
+      "section": "rules",
+      "slug": "adventuring",
+      "title": "Adventuring"
+    },
+    {
+      "section": "rules",
+      "slug": "backgrounds-and-talents",
+      "title": "Backgrounds and Talents"
+    },
+    {
+      "section": "rules",
+      "slug": "between-adventures",
+      "title": "Between Adventures"
+    },
+    {
+      "section": "rules",
+      "slug": "character-creation",
+      "title": "Character Creation and Leveling"
+    },
+    {
+      "section": "rules",
+      "slug": "conditions",
+      "title": "Conditions"
+    },
+    {
+      "section": "rules",
+      "slug": "encounter-gameplay",
+      "title": "Encounter Gameplay"
+    },
+    {
+      "section": "rules",
+      "slug": "gods-and-pantheons",
+      "title": "Gods and Pantheons"
+    },
+    {
+      "section": "rules",
+      "slug": "life-and-death",
+      "title": "Life and Death"
+    },
+    {
+      "section": "rules",
+      "slug": "lineage-and-heritage",
+      "title": "Lineage and Heritage"
+    },
+    {
+      "section": "rules",
+      "slug": "planes-of-existence",
+      "title": "Planes of Existence"
+    },
+    {
+      "section": "rules",
+      "slug": "playing-the-game",
+      "title": "Playing the Game"
+    },
+    {
+      "section": "spells",
+      "slug": "a-b",
+      "title": "Spells A–B"
+    },
+    {
+      "section": "spells",
+      "slug": "c",
+      "title": "Spells C"
+    },
+    {
+      "section": "spells",
+      "slug": "d-e",
+      "title": "Spells D–E"
+    },
+    {
+      "section": "spells",
+      "slug": "f-h",
+      "title": "Spells F–H"
+    },
+    {
+      "section": "spells",
+      "slug": "i-m",
+      "title": "Spells I–M"
+    },
+    {
+      "section": "spells",
+      "slug": "n-r",
+      "title": "Spells N–R"
+    },
+    {
+      "section": "spells",
+      "slug": "rituals-a-c",
+      "title": "Rituals A–C"
+    },
+    {
+      "section": "spells",
+      "slug": "rituals-d-h",
+      "title": "Rituals D–H"
+    },
+    {
+      "section": "spells",
+      "slug": "rituals-i-o",
+      "title": "Rituals I–O"
+    },
+    {
+      "section": "spells",
+      "slug": "rituals-p-w",
+      "title": "Rituals P–W"
+    },
+    {
+      "section": "spells",
+      "slug": "s",
+      "title": "Spells S"
+    },
+    {
+      "section": "spells",
+      "slug": "spell-lists",
+      "title": "Spell Lists"
+    },
+    {
+      "section": "spells",
+      "slug": "spellcasting",
+      "title": "Spellcasting"
+    },
+    {
+      "section": "spells",
+      "slug": "t-z",
+      "title": "Spells T–Z"
+    }
+  ],
+  "data": [
+    "conditions",
+    "magic-items",
+    "monsters",
+    "spells"
+  ],
+  "oracleCount": 0,
+  "sections": [
+    "Black Flag Reference Document"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/bfrd/rulebook.md",
+    "meta": "/api/rules/bfrd/meta.json",
+    "pages": "/api/rules/bfrd/pages/",
+    "search": "/api/rules/bfrd/search.json",
+    "data": "/api/rules/bfrd/data/"
+  }
+}

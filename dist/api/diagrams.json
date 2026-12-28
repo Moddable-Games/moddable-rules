@@ -1,14 +1,14 @@
 {
   "generated": "2026-12-28",
-  "total": 392,
+  "total": 393,
   "rendered": 370,
-  "missing": 22,
-  "families": 61,
+  "missing": 23,
+  "families": 62,
   "topologies": {
     "hex": 23,
     "graph": 18,
     "track": 14,
-    "rpg": 36,
+    "rpg": 37,
     "tableau": 49,
     "grid": 241,
     "hexagonal-trisection": 2,
@@ -4580,6 +4580,17 @@
       "topology": "rpg",
       "svg": null,
       "rulesUrl": "basic-fantasy/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
+      "family": "bfrd",
+      "familyTitle": "Black Flag Reference Document",
+      "variant": "reference",
+      "variantTitle": "Black Flag Reference Document",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "bfrd/index.html",
       "status": "generator",
       "reason": "rpg-provider"
     },
