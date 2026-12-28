@@ -4404,6 +4404,18 @@
       "designer": null,
       "category": null,
       "engine": {
+        "pieces": {
+          "drawnAs": {
+            "centaur": "archbishop",
+            "champion": "chancellor"
+          },
+          "fenMap": {
+            "A": "wA",
+            "a": "bA",
+            "C": "wC",
+            "c": "bC"
+          }
+        },
         "topology": {
           "type": "grid",
           "rows": 8,
@@ -7644,6 +7656,12 @@
       "designer": null,
       "category": null,
       "engine": {
+        "pieces": {
+          "fenMap": {
+            "C": "wQueenCardinal",
+            "c": "bQueenCardinal"
+          }
+        },
         "topology": {
           "type": "grid",
           "rows": 8,
@@ -10028,6 +10046,12 @@
       "designer": null,
       "category": "asymmetric-armies",
       "engine": {
+        "pieces": {
+          "fenMap": {
+            "A": "wKnightArcher",
+            "a": "bKnightArcher"
+          }
+        },
         "topology": {
           "type": "grid",
           "rows": 8,

@@ -8,6 +8,12 @@ win: Checkmate or Faceoff
 special: "Asymmetric: FIDE Kingdom vs. Empire dynasty. Empire pieces move like Queens but capture in limited piece-specific ways. Faceoff rule: open-file confrontation between royal pieces loses for the creator. Designed by Couch Tomato, 2020."
 playable: true
 engine:
+  pieces:
+    # Empire's Cardinal moves as a Queen and captures as a Bishop: not the
+    # bishop-knight Cardinal the chess set's A shows (engine#259).
+    fenMap:
+      C: wQueenCardinal
+      c: bQueenCardinal
   topology:
     type: grid
     rows: 8

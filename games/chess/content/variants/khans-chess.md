@@ -8,6 +8,12 @@ win: "Checkmate or Campmate"
 special: "Asymmetric: White plays FIDE chess, Gold commands the Mongol Horde — all Horde pieces except Khan and Kheshig are divergent (move ≠ capture). Stalemate is a loss. Campmate wins (King to opponent's back rank)."
 playable: true
 engine:
+  pieces:
+    # Khan's Archer moves as a Knight and captures as a Bishop: not the
+    # bishop-wazir Archer the chess set draws for Mansindam (engine#259).
+    fenMap:
+      A: wKnightArcher
+      a: bKnightArcher
   topology:
     type: grid
     rows: 8

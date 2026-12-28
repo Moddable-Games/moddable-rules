@@ -11,6 +11,12 @@
   "designer": null,
   "category": "asymmetric-armies",
   "engine": {
+    "pieces": {
+      "fenMap": {
+        "A": "wKnightArcher",
+        "a": "bKnightArcher"
+      }
+    },
     "topology": {
       "type": "grid",
       "rows": 8,
