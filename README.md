@@ -223,6 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-28
+- Fox and Hounds (Square Grid), Nine Holes (Morris) and Wolf Chess written and playable, each from two sources: Wikipedia with BoardGameGeek, What Do We Do All Day, and Hans Bodlaender's transcription of von Wilpert's 1943 booklet. Where they differ (the fox's square, Wolf Chess's black array and promotions) both readings are recorded
 - Giveaway now plays the FICS rules for losing chess, cited from Wikipedia and the Chess Variant Pages: a stalemate is won by the player with fewer pieces left, equal numbers draw, and a pawn may promote to King. It had made a stalemate a loss for the stalemated player, a rule no source gives. Antichess, Giveaway and Suicide Chess each name their rule set (International, FICS, AISE) in place of a sentence calling this library's own split authoritative
 - Fox and Geese, Picaria, Clobber and Three Musketeers are playable, each with its board on its page. Picaria loses when a player cannot move, as every morris game the engine plays does; neither source gives a standard rule, so this is recorded as an approximation. So is a Three Musketeers draw when the enemies cannot move, a case the sources do not cover
 - Embassy Chess shows its board, now that the Cardinal and Marshall are drawn with their own art. Grand Chess's board is corrected the same way, as are the Cannons on the Shako and Metamachy boards

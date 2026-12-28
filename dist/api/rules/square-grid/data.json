@@ -33,14 +33,19 @@
       "players": "2"
     },
     {
+      "slug": "fox-and-hounds",
+      "title": "Fox and Hounds",
+      "players": "2"
+    },
+    {
       "slug": "three-musketeers",
       "title": "Three Musketeers",
       "players": "2"
     }
   ],
   "diagrams": {
-    "total": 2,
-    "rendered": 2,
+    "total": 3,
+    "rendered": 3,
     "entries": [
       {
         "family": "square-grid",
@@ -50,6 +55,19 @@
         "topology": "grid",
         "svg": "games/square-grid/diagrams/svg/clobber-board.svg",
         "rulesUrl": "square-grid/games/clobber/index.html",
+        "playable": false,
+        "status": "rendered",
+        "reason": "component-game",
+        "players": "2"
+      },
+      {
+        "family": "square-grid",
+        "familyTitle": "Square Grid & Counters",
+        "variant": "fox-and-hounds",
+        "variantTitle": "Fox and Hounds",
+        "topology": "grid",
+        "svg": "games/square-grid/diagrams/svg/fox-and-hounds-board.svg",
+        "rulesUrl": "square-grid/games/fox-and-hounds/index.html",
         "playable": false,
         "status": "rendered",
         "reason": "component-game",
@@ -73,7 +91,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 2,
+    "withDiagram": 3,
     "topologies": []
   }
 }

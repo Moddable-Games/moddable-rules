@@ -93,6 +93,7 @@ This library includes {{variant_count}} variants from the Mill game family.
 <div class="variant-grid">
 
 - [Picaria](variants/picaria/) — Zuni and Pueblo: three pieces each on a 3×3 board with extra diagonals; place, then step along the lines
+- [Nine Holes](variants/nine-holes/) — English: three pieces each on a 3×3 board with no diagonals; place, then step along the lines; rows across or down
 
 </div>
 

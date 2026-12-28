@@ -1,16 +1,16 @@
 {
   "generated": "2026-12-28",
-  "total": 388,
-  "rendered": 367,
+  "total": 391,
+  "rendered": 370,
   "missing": 21,
   "families": 60,
   "topologies": {
     "hex": 23,
-    "graph": 17,
+    "graph": 18,
     "track": 14,
     "rpg": 35,
     "tableau": 49,
-    "grid": 239,
+    "grid": 241,
     "hexagonal-trisection": 2,
     "pit": 8,
     "triangular": 1
@@ -2060,6 +2060,18 @@
     {
       "family": "chess",
       "familyTitle": "Chess",
+      "variant": "wolf-chess",
+      "variantTitle": "Wolf Chess",
+      "topology": "grid",
+      "svg": "games/chess/diagrams/svg/wolf-chess-board.svg",
+      "rulesUrl": "chess/variants/wolf-chess/index.html",
+      "playable": true,
+      "status": "rendered",
+      "players": "2"
+    },
+    {
+      "family": "chess",
+      "familyTitle": "Chess",
       "variant": "xiang-fu",
       "variantTitle": "Xiang Fu",
       "topology": "grid",
@@ -3310,6 +3322,18 @@
     {
       "family": "morris",
       "familyTitle": "Nine Men's Morris",
+      "variant": "nine-holes",
+      "variantTitle": "Nine Holes",
+      "topology": "graph",
+      "svg": "games/morris/diagrams/svg/nine-holes-board.svg",
+      "rulesUrl": "morris/variants/nine-holes/index.html",
+      "playable": true,
+      "status": "rendered",
+      "players": "2"
+    },
+    {
+      "family": "morris",
+      "familyTitle": "Nine Men's Morris",
       "variant": "nine-mens-morris",
       "variantTitle": "Nine Men's Morris",
       "topology": "graph",
@@ -3844,6 +3868,19 @@
       "topology": "grid",
       "svg": "games/square-grid/diagrams/svg/clobber-board.svg",
       "rulesUrl": "square-grid/games/clobber/index.html",
+      "playable": false,
+      "status": "rendered",
+      "reason": "component-game",
+      "players": "2"
+    },
+    {
+      "family": "square-grid",
+      "familyTitle": "Square Grid & Counters",
+      "variant": "fox-and-hounds",
+      "variantTitle": "Fox and Hounds",
+      "topology": "grid",
+      "svg": "games/square-grid/diagrams/svg/fox-and-hounds-board.svg",
+      "rulesUrl": "square-grid/games/fox-and-hounds/index.html",
       "playable": false,
       "status": "rendered",
       "reason": "component-game",

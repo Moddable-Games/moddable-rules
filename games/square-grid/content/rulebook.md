@@ -12,7 +12,7 @@ status: "live"
 updated: "2026-12-23"
 published: true
 hub_type: component
-how_to_play: "A board ruled into squares and two colours of counters (draughts men, Go stones or coins all serve) play a family of modern abstract games: Clobber, where every move captures and the last player able to move wins, and Three Musketeers, where three pieces face twenty-two."
+how_to_play: "A board ruled into squares and two colours of counters (draughts men, Go stones or coins all serve) play a family of modern abstract games: Clobber, where every move captures and the last player able to move wins, Three Musketeers, where three pieces face twenty-two, and Fox and Hounds, where four hounds pen in a fox."
 mechanics: [abstract-strategy, capture, grid]
 complexity: simple
 related: [draughts, go, chess]
@@ -56,5 +56,6 @@ Games played on the points where lines cross (Go, Morris, Fox and Geese) have hu
 |---|---|---|---|
 | [Clobber](games/clobber/) | 5×6 or larger, chequered | One stone on every square | Every move captures an adjacent enemy stone; the last player able to move wins. |
 | [Three Musketeers](games/three-musketeers/) | 5×5 | 3 musketeers against 22 enemies | The musketeers must capture on every move; the enemies win by forcing all three into one row or column. |
+| [Fox and Hounds](games/fox-and-hounds/) | 8×8, dark squares | 1 fox against 4 hounds | The fox steps diagonally either way, the hounds only forward; the fox wins by breaking through, the hounds by trapping it. |
 
 </div>

@@ -1960,9 +1960,9 @@
       ],
       "complexity": "moderate",
       "stats": {
-        "variantCount": 154,
-        "playable": 151,
-        "withDiagram": 154,
+        "variantCount": 155,
+        "playable": 152,
+        "withDiagram": 155,
         "topologies": [
           "grid",
           "hex",
@@ -3645,9 +3645,9 @@
       ],
       "complexity": "simple",
       "stats": {
-        "variantCount": 8,
-        "playable": 8,
-        "withDiagram": 8,
+        "variantCount": 9,
+        "playable": 9,
+        "withDiagram": 9,
         "topologies": [
           "graph"
         ]
@@ -6288,7 +6288,7 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 2,
+        "withDiagram": 3,
         "topologies": []
       },
       "engine": {
@@ -7070,16 +7070,16 @@
   },
   "stats": {
     "totalFamilies": 59,
-    "totalVariants": 299,
-    "totalPlayable": 285,
-    "totalDiagrams": 367,
+    "totalVariants": 301,
+    "totalPlayable": 287,
+    "totalDiagrams": 370,
     "topologies": {
       "hex": 23,
-      "graph": 17,
+      "graph": 18,
       "track": 14,
       "rpg": 35,
       "tableau": 49,
-      "grid": 239,
+      "grid": 241,
       "hexagonal-trisection": 2,
       "pit": 8,
       "triangular": 1

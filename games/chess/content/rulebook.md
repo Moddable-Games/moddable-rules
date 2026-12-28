@@ -224,6 +224,7 @@ Moddable Chess includes {{variant_count}} variants spanning classic rules, asymm
 - [Chancellor Chess](variants/chancellor-chess/) -- 9x9 board (1889); adds one Chancellor (R+N) per side
 - [Courier Chess](variants/courier/) -- 12x8, medieval variant from 1202
 - [Embassy Chess](variants/embassy/) -- 10x8 (2005); Marshall (R+N) and Cardinal (B+N), four ways to castle
+- [Wolf Chess](variants/wolf-chess/) -- 8x10 (1943); Wolf (R+N), Fox (B+N), Nightrider and Sergeants; no castling
 - [Grand Chess](variants/grand/) -- 10x10, same new pieces, bigger stage
 - [Gustav III's Chess](variants/gustav-iii-chess/) -- 8x8 + 4 corner squares; adds 2 Amazons (Q+N) per side
 - [Gygax Chess](variants/gygax/) -- Three stacked 12x8 boards; 42 pieces per side across 15 piece types

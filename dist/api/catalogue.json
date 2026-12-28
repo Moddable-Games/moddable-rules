@@ -2,8 +2,8 @@
   "generated": "2026-12-28",
   "stats": {
     "totalGames": 59,
-    "totalVariants": 299,
-    "totalComponentGames": 51,
+    "totalVariants": 301,
+    "totalComponentGames": 52,
     "totalPages": 811,
     "totalOracleTables": 745,
     "totalDataFiles": 111,
@@ -2745,6 +2745,14 @@
           "board": "8×8",
           "win": "Checkmate",
           "special": "Weakest piece type with a legal move must move first. Strength order: Pawn < Knight < Bishop < Rook < Queen < King."
+        },
+        {
+          "slug": "wolf-chess",
+          "title": "Wolf Chess",
+          "players": "2",
+          "board": "8×10",
+          "win": "Checkmate",
+          "special": "Arno von Wilpert, 1943. Eight files and ten ranks, no knights at the start, and four new pieces: the Wolf (Rook + Knight), the Fox (Bishop + Knight), the Nightrider, and the Sergeant, a pawn that moves and captures one step straight or diagonally forward. A pawn may also promote to the Elephant (Queen + Nightrider). No castling."
         },
         {
           "slug": "xiang-fu",
@@ -5769,6 +5777,14 @@
           "board": "3×3 points with diagonals (9 points)",
           "win": "Form a three-in-a-row in any direction",
           "special": "Pueblo three-in-a-row game. Place three pieces each, then move them one step along the lines; no jumping. The diagonals that join the midpoints of the sides set its board apart from Three Men's Morris."
+        },
+        {
+          "slug": "nine-holes",
+          "title": "Nine Holes",
+          "players": "2",
+          "board": "3×3 points joined by lines, no diagonals (9 points)",
+          "win": "Make a row of three, across or down",
+          "special": "English three-in-a-row game played since the Middle Ages. Place three pieces each, then step them along the lines; diagonal rows do not count, and there are no diagonal lines to move along."
         }
       ],
       "games": [],
@@ -8245,7 +8261,7 @@
         "grid"
       ],
       "complexity": "simple",
-      "how_to_play": "A board ruled into squares and two colours of counters (draughts men, Go stones or coins all serve) play a family of modern abstract games: Clobber, where every move captures and the last player able to move wins, and Three Musketeers, where three pieces face twenty-two.",
+      "how_to_play": "A board ruled into squares and two colours of counters (draughts men, Go stones or coins all serve) play a family of modern abstract games: Clobber, where every move captures and the last player able to move wins, Three Musketeers, where three pieces face twenty-two, and Fox and Hounds, where four hounds pen in a fox.",
       "related": [
         "draughts",
         "go",
@@ -8257,6 +8273,11 @@
         {
           "slug": "clobber",
           "title": "Clobber",
+          "players": "2"
+        },
+        {
+          "slug": "fox-and-hounds",
+          "title": "Fox and Hounds",
           "players": "2"
         },
         {

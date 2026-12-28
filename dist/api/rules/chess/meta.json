@@ -1242,6 +1242,14 @@
       "special": "Weakest piece type with a legal move must move first. Strength order: Pawn < Knight < Bishop < Rook < Queen < King."
     },
     {
+      "slug": "wolf-chess",
+      "title": "Wolf Chess",
+      "players": "2",
+      "board": "8×10",
+      "win": "Checkmate",
+      "special": "Arno von Wilpert, 1943. Eight files and ten ranks, no knights at the start, and four new pieces: the Wolf (Rook + Knight), the Fox (Bishop + Knight), the Nightrider, and the Sergeant, a pawn that moves and captures one step straight or diagonally forward. A pawn may also promote to the Elephant (Queen + Nightrider). No castling."
+    },
+    {
       "slug": "xiang-fu",
       "title": "Xiang Fu",
       "players": "2",

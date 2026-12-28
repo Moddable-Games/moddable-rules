@@ -422,12 +422,61 @@
         "meta": "/api/rules/morris/variants/picaria.json",
         "page": "/morris/variants/picaria/"
       }
+    },
+    {
+      "slug": "nine-holes",
+      "parent": "morris",
+      "title": "Nine Holes",
+      "players": "2",
+      "board": "3×3 points joined by lines, no diagonals (9 points)",
+      "win": "Make a row of three, across or down",
+      "special": "English three-in-a-row game played since the Middle Ages. Place three pieces each, then step them along the lines; diagonal rows do not count, and there are no diagonal lines to move along.",
+      "playable": true,
+      "order": 9,
+      "designer": null,
+      "category": null,
+      "engine": {
+        "topology": {
+          "type": "graph",
+          "structure": "concentric-rings",
+          "params": {
+            "rings": 1,
+            "midpoints": true
+          }
+        },
+        "render": {
+          "canvasSize": 200
+        },
+        "players": [
+          "white",
+          "black"
+        ],
+        "plugins": {
+          "morris": {
+            "piecesPerPlayer": 3,
+            "movement": "adjacent",
+            "winOnMill": true,
+            "flying": false,
+            "stalemateMeaning": "draw"
+          }
+        }
+      },
+      "diagram": {
+        "svg": "games/morris/diagrams/svg/nine-holes-board.svg",
+        "topology": "graph",
+        "status": "rendered"
+      },
+      "urls": {
+        "rules": "/api/rules/morris/variants/nine-holes.md",
+        "meta": "/api/rules/morris/variants/nine-holes.json",
+        "page": "/morris/variants/nine-holes/"
+      }
     }
   ],
   "games": [],
   "diagrams": {
-    "total": 8,
-    "rendered": 8,
+    "total": 9,
+    "rendered": 9,
     "entries": [
       {
         "family": "morris",
@@ -449,6 +498,18 @@
         "topology": "graph",
         "svg": "games/morris/diagrams/svg/morabaraba-board.svg",
         "rulesUrl": "morris/variants/morabaraba/index.html",
+        "playable": true,
+        "status": "rendered",
+        "players": "2"
+      },
+      {
+        "family": "morris",
+        "familyTitle": "Nine Men's Morris",
+        "variant": "nine-holes",
+        "variantTitle": "Nine Holes",
+        "topology": "graph",
+        "svg": "games/morris/diagrams/svg/nine-holes-board.svg",
+        "rulesUrl": "morris/variants/nine-holes/index.html",
         "playable": true,
         "status": "rendered",
         "players": "2"
@@ -528,9 +589,9 @@
     ]
   },
   "stats": {
-    "variantCount": 8,
-    "playable": 8,
-    "withDiagram": 8,
+    "variantCount": 9,
+    "playable": 9,
+    "withDiagram": 9,
     "topologies": [
       "graph"
     ]

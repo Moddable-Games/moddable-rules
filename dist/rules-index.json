@@ -556,7 +556,7 @@
     "sectionType": "general",
     "section": "Variant Library",
     "heading": "Expanded Boards",
-    "content": "- Archchessvariants/archchess/ -- 10x10 variant 1683; adds Centurion and Decurion pieces - Bird's Chessvariants/birds-chess/ -- 10x8 board 1874; adds Guard R+N and Equerry B+N - Capablanca Chessvariants/capablanca/ -- 10x8 with Archbishop + Chancellor - Carrera's Chessvariants/carrera/ -- 10x8 board 1617; adds Champion R+N and Centaur B+N - Chancellor Chessvariants/chancellor-chess/ -- 9x9 board 1889; adds one Chancellor R+N per side - Courier Chessvariants/courier/ -- 12x8, medieval variant from 1202 - Embassy Chessvariants/embassy/ -- 10x8 2005; Marshall R+N and Cardinal B+N, four ways to castle - Grand Chessvariants/grand/ -- 10x10, same new pieces, bigger stage - Gustav III's Chessvariants/gustav-iii-chess/ -- 8x8 + 4 corner squares; adds 2 Amazons Q+N per side - Gygax Chessvariants/gygax/ -- Three stacked 12x8 boards; 42 pieces per side across 15 piece types - Janus Chessvariants/janus/ -- 10x8 with two Januses Archbishop: B+N per side - Omega Chessvariants/omega-chess/ -- 10x10 + 4 wizard squares; adds Champion and Wizard - Shakovariants/shako/ -- 10x10; adds Cannon platform capture and Elephant 2-diagonal leap",
+    "content": "- Archchessvariants/archchess/ -- 10x10 variant 1683; adds Centurion and Decurion pieces - Bird's Chessvariants/birds-chess/ -- 10x8 board 1874; adds Guard R+N and Equerry B+N - Capablanca Chessvariants/capablanca/ -- 10x8 with Archbishop + Chancellor - Carrera's Chessvariants/carrera/ -- 10x8 board 1617; adds Champion R+N and Centaur B+N - Chancellor Chessvariants/chancellor-chess/ -- 9x9 board 1889; adds one Chancellor R+N per side - Courier Chessvariants/courier/ -- 12x8, medieval variant from 1202 - Embassy Chessvariants/embassy/ -- 10x8 2005; Marshall R+N and Cardinal B+N, four ways to castle - Wolf Chessvariants/wolf-chess/ -- 8x10 1943; Wolf R+N, Fox B+N, Nightrider and Sergeants; no castling - Grand Chessvariants/grand/ -- 10x10, same new pieces, bigger stage - Gustav III's Chessvariants/gustav-iii-chess/ -- 8x8 + 4 corner squares; adds 2 Amazons Q+N per side - Gygax Chessvariants/gygax/ -- Three stacked 12x8 boards; 42 pieces per side across 15 piece types - Janus Chessvariants/janus/ -- 10x8 with two Januses Archbishop: B+N per side - Omega Chessvariants/omega-chess/ -- 10x10 + 4 wizard squares; adds Champion and Wizard - Shakovariants/shako/ -- 10x10; adds Cannon platform capture and Elephant 2-diagonal leap",
     "anchor": "expanded-boards"
   },
   {
@@ -2746,7 +2746,7 @@
     "sectionType": "general",
     "section": "Variant Library",
     "heading": "North American Forms",
-    "content": "- Picariavariants/picaria/ — Zuni and Pueblo: three pieces each on a 3×3 board with extra diagonals; place, then step along the lines",
+    "content": "- Picariavariants/picaria/ — Zuni and Pueblo: three pieces each on a 3×3 board with extra diagonals; place, then step along the lines - Nine Holesvariants/nine-holes/ — English: three pieces each on a 3×3 board with no diagonals; place, then step along the lines; rows across or down",
     "anchor": "north-american-forms"
   },
   {
@@ -3636,7 +3636,7 @@
     "sectionType": "general",
     "section": "Games",
     "heading": "Games",
-    "content": "\nGame — Board — Pieces — Description\n[Clobber](games/clobber/) — 5×6 or larger, chequered — One stone on every square — Every move captures an adjacent enemy stone; the last player able to move wins.\n[Three Musketeers](games/three-musketeers/) — 5×5 — 3 musketeers against 22 enemies — The musketeers must capture on every move; the enemies win by forcing all three into one row or column.",
+    "content": "\nGame — Board — Pieces — Description\n[Clobber](games/clobber/) — 5×6 or larger, chequered — One stone on every square — Every move captures an adjacent enemy stone; the last player able to move wins.\n[Three Musketeers](games/three-musketeers/) — 5×5 — 3 musketeers against 22 enemies — The musketeers must capture on every move; the enemies win by forcing all three into one row or column.\n[Fox and Hounds](games/fox-and-hounds/) — 8×8, dark squares — 1 fox against 4 hounds — The fox steps diagonally either way, the hounds only forward; the fox wins by breaking through, the hounds by trapping it.",
     "anchor": "games"
   },
   {
@@ -18890,6 +18890,66 @@
     "gameTitle": "Chess",
     "type": "variant",
     "sectionType": "general",
+    "section": "Wolf Chess",
+    "heading": "Wolf Chess",
+    "content": "Wolf Chess Wolf-Schach was invented by Dr Arno von Wilpert in 1943. He described it in a sixteen-page booklet in German, French, Russian and English, and correspondence tournaments were organised by Joseph Boyer. It is played on a board of eight files and ten ranks. There are no knights in the opening position; instead each side has a Wolf, a Fox, a Nightrider and four Sergeants, and a pawn may promote to a fifth new piece, the Elephant.",
+    "anchor": "wolf-chess",
+    "variant": "wolf-chess",
+    "variantUrl": "chess/variants/wolf-chess/"
+  },
+  {
+    "game": "chess",
+    "gameTitle": "Chess",
+    "type": "variant",
+    "sectionType": "setup",
+    "section": "Wolf Chess",
+    "heading": "Setup",
+    "content": "Board: 8 files a–h by 10 ranks. White: King a1, Nightrider b1, Bishops c1 and d1, Rook e1, Fox f1, Wolf g1, Queen h1; Sergeants b2, c2, f2, g2; Pawns a2, d2, e2, h2, b3, c3, f3, g3. Black: King a10, Nightrider b10, Bishops c10 and d10, Rook e10, Fox f10, Wolf g10, Queen h10; Sergeants b9, c9, f9, g9; Pawns a9, d9, e9, h9, b8, c8, f8, g8. FEN: khbbrfwq/pssppssp/1pp2pp1/8/8/8/8/1PP2PP1/PSSPPSSP/KHBBRFWQ w - - 0 1",
+    "anchor": "setup",
+    "variant": "wolf-chess",
+    "variantUrl": "chess/variants/wolf-chess/"
+  },
+  {
+    "game": "chess",
+    "gameTitle": "Chess",
+    "type": "variant",
+    "sectionType": "pieces",
+    "section": "Wolf Chess",
+    "heading": "Pieces",
+    "content": "- King, Queen, Rook, Bishop: as in chess. - Wolf: moves as a Rook or as a Knight. - Fox: moves as a Bishop or as a Knight. - Nightrider: makes one or more Knight moves in a straight line in the same direction. Every square it lands on along the way must be empty; it may capture only on its last step. - Sergeant: moves and captures one square straight or diagonally forward. On its first move it may instead go two squares straight or diagonally forward, through an empty square, without capturing. It promotes on the last rank to a Queen, Rook, Bishop, Knight, Wolf, Fox or Nightrider. - Pawn: as in chess, except that every pawn that has not yet moved may make a double step, including those that start on the third rank. A pawn promotes on the last rank to any piece a Sergeant may become, or to an Elephant. - Elephant: moves as a Queen or as a Nightrider. It appears only by promotion.",
+    "anchor": "pieces",
+    "variant": "wolf-chess",
+    "variantUrl": "chess/variants/wolf-chess/"
+  },
+  {
+    "game": "chess",
+    "gameTitle": "Chess",
+    "type": "variant",
+    "sectionType": "overview",
+    "section": "Wolf Chess",
+    "heading": "Rules",
+    "content": "- White moves first. The aim is checkmate. - There is no castling. - Other rules are as in chess. Von Wilpert suggested playing with two chess sets of different sizes, using the larger Rook, Bishop, Knight, Queen and pawns for the Wolf, Fox, Nightrider, Elephant and Sergeants.",
+    "anchor": "rules",
+    "variant": "wolf-chess",
+    "variantUrl": "chess/variants/wolf-chess/"
+  },
+  {
+    "game": "chess",
+    "gameTitle": "Chess",
+    "type": "variant",
+    "sectionType": "attribution",
+    "section": "Wolf Chess",
+    "heading": "Attribution",
+    "content": "Arno von Wilpert, 1943; the booklet is Wolf-Schach later edition Bad Nauheim, 1959. Rules and setup from Hans Bodlaender's Wolf chess on the Chess Variant Pages captured 2026-12-28, written from a copy of the 1943 booklet, and Wikipedia's Wolf chess read 2026-12-28. Where they differ, both readings are recorded in this page's frontmatter.",
+    "anchor": "attribution",
+    "variant": "wolf-chess",
+    "variantUrl": "chess/variants/wolf-chess/"
+  },
+  {
+    "game": "chess",
+    "gameTitle": "Chess",
+    "type": "variant",
+    "sectionType": "general",
     "section": "Xiang Fu",
     "heading": "Xiang Fu",
     "content": "Xiang Fu 象孚 is a Xiangqi/chess hybrid created by Eventlesstew for the PyChess Variant Design Contest. It combines Xiangqi's ranging pieces with a dual-Champion checkmate system inspired by Spartan Chess. Piece drops and the Crossbow a diagonal Cannon add further tactical depth.",
@@ -24200,6 +24260,78 @@
     "anchor": "attribution",
     "variant": "morabaraba",
     "variantUrl": "morris/variants/morabaraba/"
+  },
+  {
+    "game": "morris",
+    "gameTitle": "Nine Men's Morris",
+    "type": "variant",
+    "sectionType": "general",
+    "section": "Nine Holes",
+    "heading": "Nine Holes",
+    "content": "A three-in-a-row game for two, played in England since the Middle Ages. The name comes from the nine holes cut into a board, or into the ground, to take the pieces. It is a close relative of Three Men's Morris, played on a board with no diagonal lines.",
+    "anchor": "nine-holes",
+    "variant": "nine-holes",
+    "variantUrl": "morris/variants/nine-holes/"
+  },
+  {
+    "game": "morris",
+    "gameTitle": "Nine Men's Morris",
+    "type": "variant",
+    "sectionType": "board",
+    "section": "Nine Holes",
+    "heading": "Components",
+    "content": "\nItem — Qty — Notes\n**Board** — 1 — A 3×3 grid of points (the \"holes\") joined by lines across and down\n**Pieces** — 6 — 3 per player in two colours",
+    "anchor": "components",
+    "variant": "nine-holes",
+    "variantUrl": "morris/variants/nine-holes/"
+  },
+  {
+    "game": "morris",
+    "gameTitle": "Nine Men's Morris",
+    "type": "variant",
+    "sectionType": "setup",
+    "section": "Nine Holes",
+    "heading": "Setup",
+    "content": "The board begins empty.",
+    "anchor": "setup",
+    "variant": "nine-holes",
+    "variantUrl": "morris/variants/nine-holes/"
+  },
+  {
+    "game": "morris",
+    "gameTitle": "Nine Men's Morris",
+    "type": "variant",
+    "sectionType": "general",
+    "section": "Nine Holes",
+    "heading": "Play",
+    "content": "1. Placing. Players take turns placing one of their pieces on an empty point until all six are on the board. 2. Moving. Players then take turns moving one of their own pieces along a line to the next point, if it is empty. There is no jumping and no capture.",
+    "anchor": "play",
+    "variant": "nine-holes",
+    "variantUrl": "morris/variants/nine-holes/"
+  },
+  {
+    "game": "morris",
+    "gameTitle": "Nine Men's Morris",
+    "type": "variant",
+    "sectionType": "winning",
+    "section": "Nine Holes",
+    "heading": "Winning",
+    "content": "- The first player to make a row of three of their own pieces across or down wins, whether while placing or while moving. - Diagonal rows do not count. - A player who has no move on their turn cannot win, and the game is drawn.",
+    "anchor": "winning",
+    "variant": "nine-holes",
+    "variantUrl": "morris/variants/nine-holes/"
+  },
+  {
+    "game": "morris",
+    "gameTitle": "Nine Men's Morris",
+    "type": "variant",
+    "sectionType": "attribution",
+    "section": "Nine Holes",
+    "heading": "Attribution",
+    "content": "Traditional, public domain. Rules from Wikipedia's Nine holes read 2026-12-17: three pieces each on a 3×3 board, placed then moved, three in a row across or down and from \"Nine Holes: A 3 in a Row Game for Kids\", What Do We Do All Day whatdowedoallday.com/nine-holes-game, read 2026-12-28: \"To be the first player to make a row with 3 tokens. Diagonal rows are not allowed\", with pieces moved \"along the lines from \"hole\" to \"hole\"\". The draw for a trapped player is the page's author answering a reader \"Yes, that would be a draw\", not part of the rules text.",
+    "anchor": "attribution",
+    "variant": "nine-holes",
+    "variantUrl": "morris/variants/nine-holes/"
   },
   {
     "game": "morris",
@@ -31496,6 +31628,78 @@
     "anchor": "attribution",
     "variant": "clobber",
     "variantUrl": "square-grid/games/clobber/"
+  },
+  {
+    "game": "square-grid",
+    "gameTitle": "Square Grid & Counters",
+    "type": "game",
+    "sectionType": "general",
+    "section": "Fox and Hounds",
+    "heading": "Fox and Hounds",
+    "content": "A hunt game for two on the dark squares of a chessboard: four hounds try to pen in a single fox, which tries to slip through their line to the far side. It is also known as Wolf and Sheep, Hounds and Hare, and Devil and Tailors.",
+    "anchor": "fox-and-hounds",
+    "variant": "fox-and-hounds",
+    "variantUrl": "square-grid/games/fox-and-hounds/"
+  },
+  {
+    "game": "square-grid",
+    "gameTitle": "Square Grid & Counters",
+    "type": "game",
+    "sectionType": "board",
+    "section": "Fox and Hounds",
+    "heading": "Components",
+    "content": "\nItem — Qty — Notes\n**Board** — 1 — A chessboard or draughts board; only the dark squares are used\n**Hounds** — 4 — Pieces of one colour\n**Fox** — 1 — A piece of the other colour",
+    "anchor": "components",
+    "variant": "fox-and-hounds",
+    "variantUrl": "square-grid/games/fox-and-hounds/"
+  },
+  {
+    "game": "square-grid",
+    "gameTitle": "Square Grid & Counters",
+    "type": "game",
+    "sectionType": "setup",
+    "section": "Fox and Hounds",
+    "heading": "Setup",
+    "content": "The four hounds stand on the dark squares of one edge: b8, d8, f8 and h8. The fox starts on e1, on the opposite edge.",
+    "anchor": "setup",
+    "variant": "fox-and-hounds",
+    "variantUrl": "square-grid/games/fox-and-hounds/"
+  },
+  {
+    "game": "square-grid",
+    "gameTitle": "Square Grid & Counters",
+    "type": "game",
+    "sectionType": "general",
+    "section": "Fox and Hounds",
+    "heading": "Play",
+    "content": "- The fox moves first, then the players alternate. - The fox moves one square diagonally, forward or backward, to an empty square. - The hounds move one square diagonally forward only, towards the fox's edge. The hounds' player moves one hound each turn. - There is no jumping, no capture and no promotion. A hound that reaches the fox's starting row can move no further.",
+    "anchor": "play",
+    "variant": "fox-and-hounds",
+    "variantUrl": "square-grid/games/fox-and-hounds/"
+  },
+  {
+    "game": "square-grid",
+    "gameTitle": "Square Grid & Counters",
+    "type": "game",
+    "sectionType": "winning",
+    "section": "Fox and Hounds",
+    "heading": "Winning",
+    "content": "- The fox wins by reaching any square of the hounds' starting row. - The hounds win by trapping the fox, so that it has no legal move. - If the hounds have no move on their turn, the game is drawn no source gives a rule for this; see the declared approximation. With perfect play the hounds win.",
+    "anchor": "winning",
+    "variant": "fox-and-hounds",
+    "variantUrl": "square-grid/games/fox-and-hounds/"
+  },
+  {
+    "game": "square-grid",
+    "gameTitle": "Square Grid & Counters",
+    "type": "game",
+    "sectionType": "attribution",
+    "section": "Fox and Hounds",
+    "heading": "Attribution",
+    "content": "Traditional, public domain. Rules from Wikipedia's Fox games read 2026-12-28; it cites Foster's Complete Hoyle, 1897, and from BoardGameGeek's Fox and Hounds page item 148180, captured 2026-12-28, which gives the starting squares and lists the publisher as public domain.",
+    "anchor": "attribution",
+    "variant": "fox-and-hounds",
+    "variantUrl": "square-grid/games/fox-and-hounds/"
   },
   {
     "game": "square-grid",

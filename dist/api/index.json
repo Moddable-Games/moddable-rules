@@ -7,12 +7,12 @@
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (59 families, 299 variants)",
+      "description": "Global enriched data (59 families, 301 variants)",
       "type": "json"
     },
     {
       "path": "/api/diagrams.json",
-      "description": "Board diagram manifest (367 rendered)",
+      "description": "Board diagram manifest (370 rendered)",
       "type": "json"
     },
     {
@@ -242,7 +242,7 @@
     },
     {
       "path": "/api/rules/chess/variants/",
-      "description": "Chess variant files (154 md + json)",
+      "description": "Chess variant files (155 md + json)",
       "type": "directory",
       "listing": "/api/rules/chess/variants/index.json"
     },
@@ -1028,7 +1028,7 @@
     },
     {
       "path": "/api/rules/morris/variants/",
-      "description": "Nine Men's Morris variant files (8 md + json)",
+      "description": "Nine Men's Morris variant files (9 md + json)",
       "type": "directory",
       "listing": "/api/rules/morris/variants/index.json"
     },
@@ -1244,7 +1244,7 @@
     },
     {
       "path": "/api/rules/square-grid/games/",
-      "description": "Square Grid & Counters component games (2)",
+      "description": "Square Grid & Counters component games (3)",
       "type": "directory",
       "listing": "/api/rules/square-grid/games/index.json"
     },
@@ -1497,8 +1497,8 @@
   "generated": "2026-12-28",
   "stats": {
     "totalGames": 59,
-    "totalVariants": 299,
-    "totalComponentGames": 51,
+    "totalVariants": 301,
+    "totalComponentGames": 52,
     "totalPages": 811,
     "totalOracleTables": 745,
     "totalDataFiles": 111,
