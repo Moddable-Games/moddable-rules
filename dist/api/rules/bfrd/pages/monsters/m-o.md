@@ -1132,17 +1132,9 @@ At will: *darkness*, *invisibility* (self only) 1/day each: *charm*, *gaseous fo
 
 **Languages** Common, Orc
 
-**STR DEX CON INT WIS CHA**
-
-+4 +2
-
-+4
-
-−1
-
-+1
-
-+1
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +4 | +2 | +4 | −1 | +1 | +1 |
 
 ***Martial Adept.*** A melee or ranged weapon deals one extra die of its damage when the orc warlord hits with it (included in the attack).
 

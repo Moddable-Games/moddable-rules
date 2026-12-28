@@ -2,12 +2,12 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (61 games)",
+      "description": "Game catalogue (62 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (61 families, 301 variants)",
+      "description": "Global enriched data (62 families, 301 variants)",
       "type": "json"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "path": "/api/entities.json",
-      "description": "All RPG entities (18 games)",
+      "description": "All RPG entities (19 games)",
       "type": "json"
     },
     {
@@ -1355,6 +1355,38 @@
       "type": "json"
     },
     {
+      "path": "/api/rules/srd-52/data.json",
+      "description": "System Reference Document 5.2.1 enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/srd-52/data/",
+      "description": "System Reference Document 5.2.1 data files (4)",
+      "type": "directory",
+      "listing": "/api/rules/srd-52/data/index.json"
+    },
+    {
+      "path": "/api/rules/srd-52/meta.json",
+      "description": "System Reference Document 5.2.1 metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/srd-52/pages/",
+      "description": "System Reference Document 5.2.1 sub-pages (64)",
+      "type": "directory",
+      "listing": "/api/rules/srd-52/pages/index.json"
+    },
+    {
+      "path": "/api/rules/srd-52/rulebook.md",
+      "description": "System Reference Document 5.2.1 hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/srd-52/search.json",
+      "description": "System Reference Document 5.2.1 sub-page search (2745 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/standard-52/data.json",
       "description": "Standard 52-Card Deck enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1560,14 +1592,14 @@
   ],
   "generated": "2026-12-28",
   "stats": {
-    "totalGames": 61,
+    "totalGames": 62,
     "totalVariants": 301,
     "totalComponentGames": 52,
-    "totalPages": 913,
+    "totalPages": 977,
     "totalOracleTables": 745,
-    "totalDataFiles": 118,
+    "totalDataFiles": 122,
     "byType": {
-      "rpg": 20,
+      "rpg": 21,
       "standalone": 3,
       "hub": 2,
       "classic": 19,
@@ -1577,11 +1609,11 @@
       "game": 1
     },
     "byStatus": {
-      "live": 56,
+      "live": 57,
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 17834
+    "totalEntities": 18776
   },
   "deprecations": [
     {

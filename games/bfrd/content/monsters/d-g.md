@@ -902,9 +902,9 @@ An engulfed creature can try to escape by taking an action to make a DC 13 STR c
 
 **Languages** Auran, Common
 
-**STR DEX CON INT WIS CHA**
-
-+5 +6 +6 +2 +7 +9
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +5 | +6 | +6 | +2 | +7 | +9 |
 
 ***Nebulous (Cloud Form Only).*** The djinni’s Stealth is 21, it can hover while flying, can’t manipulate objects or attack, and it can pass through any space air can pass through without squeezing. In addition, it can enter and hide in any Tiny or larger container, such as a pouch, lamp, backpack, or barrel.
 

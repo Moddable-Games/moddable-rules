@@ -1,0 +1,369 @@
+{
+  "slug": "srd-52",
+  "title": "System Reference Document 5.2.1",
+  "players": "2–8",
+  "duration": "varies",
+  "age": "13+",
+  "tagline": "The 2024 open fantasy rules, fifth edition compatible: twelve classes, species, backgrounds, feats, spells, magic items and monsters",
+  "type": "rpg",
+  "status": "live",
+  "updated": "2026-12-28",
+  "version": "0.1.0",
+  "mechanics": [
+    "dice",
+    "combat",
+    "exploration",
+    "narrative",
+    "class-based"
+  ],
+  "complexity": "complex",
+  "how_to_play": "Players build characters from a class, a background and a species, then play them through adventures the Game Master runs. To settle an uncertain action, roll a d20, add the ability modifier and proficiency bonus that apply, and compare the total with a Difficulty Class or an Armor Class; Advantage and Disadvantage roll two d20s and keep the higher or lower. Characters gain levels from 1 to 20, choose feats as they rise, and casters spend spell slots of levels 1 to 9.",
+  "related": [
+    "dnd-5e",
+    "srd-35",
+    "pathfinder-1e",
+    "bfrd"
+  ],
+  "hub_type": null,
+  "variants": [],
+  "games": [],
+  "pages": [
+    {
+      "section": "classes",
+      "slug": "barbarian",
+      "title": "Barbarian"
+    },
+    {
+      "section": "classes",
+      "slug": "bard",
+      "title": "Bard"
+    },
+    {
+      "section": "classes",
+      "slug": "cleric",
+      "title": "Cleric"
+    },
+    {
+      "section": "classes",
+      "slug": "druid",
+      "title": "Druid"
+    },
+    {
+      "section": "classes",
+      "slug": "fighter",
+      "title": "Fighter"
+    },
+    {
+      "section": "classes",
+      "slug": "monk",
+      "title": "Monk"
+    },
+    {
+      "section": "classes",
+      "slug": "paladin",
+      "title": "Paladin"
+    },
+    {
+      "section": "classes",
+      "slug": "ranger",
+      "title": "Ranger"
+    },
+    {
+      "section": "classes",
+      "slug": "rogue",
+      "title": "Rogue"
+    },
+    {
+      "section": "classes",
+      "slug": "sorcerer",
+      "title": "Sorcerer"
+    },
+    {
+      "section": "classes",
+      "slug": "warlock",
+      "title": "Warlock"
+    },
+    {
+      "section": "classes",
+      "slug": "wizard",
+      "title": "Wizard"
+    },
+    {
+      "section": "equipment",
+      "slug": "adventuring-gear",
+      "title": "Adventuring Gear"
+    },
+    {
+      "section": "equipment",
+      "slug": "crafting",
+      "title": "Crafting"
+    },
+    {
+      "section": "equipment",
+      "slug": "equipment",
+      "title": "Coins, Weapons, Armor and Tools"
+    },
+    {
+      "section": "equipment",
+      "slug": "mounts-and-services",
+      "title": "Mounts, Vehicles and Services"
+    },
+    {
+      "section": "gm",
+      "slug": "combat-encounters",
+      "title": "Combat Encounters"
+    },
+    {
+      "section": "gm",
+      "slug": "gameplay-toolbox",
+      "title": "Gameplay Toolbox"
+    },
+    {
+      "section": "magic-items",
+      "slug": "a-b",
+      "title": "Magic Items A–B"
+    },
+    {
+      "section": "magic-items",
+      "slug": "c-d",
+      "title": "Magic Items C–D"
+    },
+    {
+      "section": "magic-items",
+      "slug": "e-h",
+      "title": "Magic Items E–H"
+    },
+    {
+      "section": "magic-items",
+      "slug": "i-o",
+      "title": "Magic Items I–O"
+    },
+    {
+      "section": "magic-items",
+      "slug": "p-r",
+      "title": "Magic Items P–R"
+    },
+    {
+      "section": "magic-items",
+      "slug": "s",
+      "title": "Magic Items S"
+    },
+    {
+      "section": "magic-items",
+      "slug": "t-z",
+      "title": "Magic Items T–Z"
+    },
+    {
+      "section": "magic-items",
+      "slug": "using-magic-items",
+      "title": "Using Magic Items"
+    },
+    {
+      "section": "monsters",
+      "slug": "a-b",
+      "title": "Monsters A–B"
+    },
+    {
+      "section": "monsters",
+      "slug": "animals-a-b",
+      "title": "Animals A–B"
+    },
+    {
+      "section": "monsters",
+      "slug": "animals-c-f",
+      "title": "Animals C–F"
+    },
+    {
+      "section": "monsters",
+      "slug": "animals-g",
+      "title": "Animals G"
+    },
+    {
+      "section": "monsters",
+      "slug": "animals-h-p",
+      "title": "Animals H–P"
+    },
+    {
+      "section": "monsters",
+      "slug": "animals-r-z",
+      "title": "Animals R–Z"
+    },
+    {
+      "section": "monsters",
+      "slug": "c",
+      "title": "Monsters C"
+    },
+    {
+      "section": "monsters",
+      "slug": "d",
+      "title": "Monsters D"
+    },
+    {
+      "section": "monsters",
+      "slug": "e-g",
+      "title": "Monsters E–G"
+    },
+    {
+      "section": "monsters",
+      "slug": "h-l",
+      "title": "Monsters H–L"
+    },
+    {
+      "section": "monsters",
+      "slug": "m-o",
+      "title": "Monsters M–O"
+    },
+    {
+      "section": "monsters",
+      "slug": "p-r",
+      "title": "Monsters P–R"
+    },
+    {
+      "section": "monsters",
+      "slug": "s",
+      "title": "Monsters S"
+    },
+    {
+      "section": "monsters",
+      "slug": "stat-blocks",
+      "title": "Monster Stat Blocks"
+    },
+    {
+      "section": "monsters",
+      "slug": "t-z",
+      "title": "Monsters T–Z"
+    },
+    {
+      "section": "origins",
+      "slug": "backgrounds",
+      "title": "Character Backgrounds"
+    },
+    {
+      "section": "origins",
+      "slug": "feats",
+      "title": "Feats"
+    },
+    {
+      "section": "origins",
+      "slug": "species",
+      "title": "Character Species"
+    },
+    {
+      "section": "rules",
+      "slug": "actions",
+      "title": "Actions, Social Interaction and Exploration"
+    },
+    {
+      "section": "rules",
+      "slug": "character-creation",
+      "title": "Character Creation"
+    },
+    {
+      "section": "rules",
+      "slug": "combat",
+      "title": "Combat"
+    },
+    {
+      "section": "rules",
+      "slug": "damage-and-healing",
+      "title": "Damage and Healing"
+    },
+    {
+      "section": "rules",
+      "slug": "glossary-a-c",
+      "title": "Rules Glossary A–C"
+    },
+    {
+      "section": "rules",
+      "slug": "glossary-d-h",
+      "title": "Rules Glossary D–H"
+    },
+    {
+      "section": "rules",
+      "slug": "glossary-i-r",
+      "title": "Rules Glossary I–R"
+    },
+    {
+      "section": "rules",
+      "slug": "glossary-s-z",
+      "title": "Rules Glossary S–Z"
+    },
+    {
+      "section": "rules",
+      "slug": "multiclassing",
+      "title": "Multiclassing and Trinkets"
+    },
+    {
+      "section": "rules",
+      "slug": "playing-the-game",
+      "title": "Playing the Game"
+    },
+    {
+      "section": "spells",
+      "slug": "a-b",
+      "title": "Spells A–B"
+    },
+    {
+      "section": "spells",
+      "slug": "c",
+      "title": "Spells C"
+    },
+    {
+      "section": "spells",
+      "slug": "d-e",
+      "title": "Spells D–E"
+    },
+    {
+      "section": "spells",
+      "slug": "f-h",
+      "title": "Spells F–H"
+    },
+    {
+      "section": "spells",
+      "slug": "i-l",
+      "title": "Spells I–L"
+    },
+    {
+      "section": "spells",
+      "slug": "m-o",
+      "title": "Spells M–O"
+    },
+    {
+      "section": "spells",
+      "slug": "p-r",
+      "title": "Spells P–R"
+    },
+    {
+      "section": "spells",
+      "slug": "s",
+      "title": "Spells S"
+    },
+    {
+      "section": "spells",
+      "slug": "spellcasting",
+      "title": "Spellcasting"
+    },
+    {
+      "section": "spells",
+      "slug": "t-z",
+      "title": "Spells T–Z"
+    }
+  ],
+  "data": [
+    "conditions",
+    "magic-items",
+    "monsters",
+    "spells"
+  ],
+  "oracleCount": 0,
+  "sections": [
+    "System Reference Document 5.2.1"
+  ],
+  "urls": {
+    "rulebook": "/api/rules/srd-52/rulebook.md",
+    "meta": "/api/rules/srd-52/meta.json",
+    "pages": "/api/rules/srd-52/pages/",
+    "search": "/api/rules/srd-52/search.json",
+    "data": "/api/rules/srd-52/data/"
+  }
+}

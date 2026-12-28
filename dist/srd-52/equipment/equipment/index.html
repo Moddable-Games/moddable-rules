@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="en" data-surface="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coins, Weapons, Armor and Tools — System Reference Document 5.2.1</title>
+<meta name="description" content="Complete rules for Coins, Weapons, Armor and Tools.">
+<meta property="og:title" content="Coins, Weapons, Armor and Tools — System Reference Document 5.2.1">
+<meta property="og:description" content="Complete rules for Coins, Weapons, Armor and Tools.">
+<meta property="og:image" content="https://rules.moddable.games/games/srd-52/og-image.png?v=1.4.33">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://rules.moddable.games/srd-52/equipment/equipment/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moddable Rules">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Coins, Weapons, Armor and Tools — System Reference Document 5.2.1">
+<meta name="twitter:description" content="Complete rules for Coins, Weapons, Armor and Tools.">
+<meta name="twitter:image" content="https://rules.moddable.games/games/srd-52/og-image.png?v=1.4.33">
+<link rel="icon" type="image/svg+xml" href="../../../../shared/logos/favicon.svg">
+<link rel="api-catalog" href="/.well-known/api-catalog">
+<link rel="mcp-server" href="/.well-known/mcp.json">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM context">
+<link rel="stylesheet" href="../../../../shared/css/fonts.css?v=0.1.0">
+<link rel="stylesheet" href="../../../../shared/css/tokens.css?v=0.1.0">
+<link rel="stylesheet" href="../../../../shared/css/base.css?v=0.1.0">
+<link rel="stylesheet" href="../../../../shared/css/components.css?v=0.1.0">
+<link rel="stylesheet" href="../../theme.css?v=0.1.0">
+<link rel="stylesheet" href="../../../../shared/css/variant-page.css?v=0.1.0">
+<script defer src="../../../../shared/js/analytics.js"></script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+<div class="page">
+
+<header class="doc-header" role="banner">
+  <div class="hdr-brand"><a href="../../../../index.html"><img src="../../../../shared/logos/moddable-white.png" alt="Moddable Games"></a></div>
+  <div class="hdr-links"><a href="../../index.html" class="hdr-link">Contents</a><a href="../../../../index.html" class="hdr-link">All Rules</a><a href="../../../../games/srd-52/content/equipment/equipment.md" class="hdr-link">Markdown</a><a href="https://github.com/Moddable-Games/moddable-rules/releases/download/pdfs-srd-52/srd-52--equipment--equipment.pdf" class="hdr-link" target="_blank" rel="noopener">PDF</a></div>
+  <span class="hdr-meta">Coins, Weapons, Armor and Tools · SRD 5.2.1</span>
+</header>
+
+<div class="variant-cover">
+  <div class="variant-cover-inner">
+    <span class="variant-cover-label">System Reference Document 5.2.1</span>
+    <h1 class="variant-cover-title">Coins, Weapons, Armor and Tools</h1>
+    
+  </div>
+</div>
+
+<nav class="toc" id="toc" aria-label="Table of contents"></nav>
+
+<main id="main-content" class="content">
+<div class="section">
+
+<h2 id="coins">Coins</h2>
+<p>Characters often find coins on their adventures and can spend those coins in shops, inns, and other businesses. Coins come in different denominations based on the relative worth of their material. The Coin Values table lists coins and how much they’re worth relative to the Gold Piece, which is the game’s main coin. For example, 100 Copper Pieces are worth 1 Gold Piece.</p>
+<p>A coin weighs about a third of an ounce, so fifty coins weigh a pound.</p>
+<p><strong>Coin Values</strong></p>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Coin</th>
+<th>Value in GP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copper Piece (CP)</td>
+<td>1/100</td>
+</tr>
+<tr>
+<td>Silver Piece (SP)</td>
+<td>1/10</td>
+</tr>
+<tr>
+<td>Electrum Piece (EP)</td>
+<td>1/2</td>
+</tr>
+<tr>
+<td>Gold Piece (GP)</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Platinum Piece (PP)</td>
+<td>10</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="weapons">Weapons</h2>
+<p>The Weapons table in this section shows the game’s main weapons. The table lists the cost and weight of each weapon, as well as the following details:</p>
+<p><strong>Category.</strong> Every weapon falls into a category: Simple or Martial. Weapon proficiencies are usually tied to one of these categories. For example, you might have proficiency with Simple weapons.</p>
+<p><strong>Melee or Ranged.</strong> A weapon is classified as either Melee or Ranged. A Melee weapon is used to attack a target within 5 feet, whereas a Ranged weapon is used to attack at a greater distance.</p>
+<p><strong>Damage.</strong> The table lists the amount of damage a weapon deals when an attacker hits with it as well as the type of that damage.</p>
+<p><strong>Properties.</strong> Any properties a weapon has are listed in the Properties column. Each property is defined in the “Properties” section.</p>
+<p><strong>Mastery.</strong> Each weapon has a mastery property, which is defined in the “Mastery Properties” section. To use that property, you must have a feature that lets you use it.</p>
+<h3 id="weapon-proficiency">Weapon Proficiency</h3>
+<p>Anyone can wield a weapon, but you must have proficiency with it to add your Proficiency Bonus to an attack roll you make with it. A player character’s features can provide weapon proficiencies. A monster is proficient with any weapon in its stat block.</p>
+<h3 id="properties">Properties</h3>
+<p>Here are definitions of the properties in the Properties column of the Weapons table.</p>
+<h4 id="ammunition">Ammunition</h4>
+<p>You can use a weapon that has the Ammunition property to make a ranged attack only if you have ammunition to fire from it. The type of ammunition required is specified with the weapon’s range. Each attack expends one piece of ammunition. Drawing the ammunition is part of the attack (you need a free hand to load a one-handed weapon). After a fight, you can spend 1 minute to recover half the ammunition (round down) you used in the fight; the rest is lost.</p>
+<h4 id="finesse">Finesse</h4>
+<p>When making an attack with a Finesse weapon, use your choice of your Strength or Dexterity modifier for the attack and damage rolls. You must use the same modifier for both rolls.</p>
+<h4 id="heavy">Heavy</h4>
+<p>You have Disadvantage on attack rolls with a Heavy weapon if it’s a Melee weapon and your Strength score isn’t at least 13 or if it’s a Ranged weapon and your Dexterity score isn’t at least 13.</p>
+<h4 id="light">Light</h4>
+<p>When you take the Attack action on your turn and attack with a Light weapon, you can make one extra attack as a Bonus Action later on the same turn. That extra attack must be made with a different Light weapon, and you don’t add your ability modifier to the extra attack’s damage unless that modifier is negative. For example, you can attack with a Shortsword in one hand and a Dagger in the other using the Attack action and a Bonus Action, but you don’t add your Strength or Dexterity modifier to the damage roll of the Bonus Action unless that modifier is negative.</p>
+<h4 id="selling-equipment">Selling Equipment</h4>
+<p>Equipment fetches half its cost when sold. In contrast, trade goods and valuables—like gems and art objects—retain their full value in the marketplace. “Magic Items” has prices for magic items.</p>
+<h4 id="loading">Loading</h4>
+<p>You can fire only one piece of ammunition from a Loading weapon when you use an action, a Bonus Action, or a Reaction to fire it, regardless of the number of attacks you can normally make.</p>
+<h4 id="range">Range</h4>
+<p>A Range weapon has a range in parentheses after the Ammunition or Thrown property. The range lists two numbers. The first is the weapon’s normal range in feet, and the second is the weapon’s long range. When attacking a target beyond normal range, you have Disadvantage on the attack roll. You can’t attack a target beyond the long range.</p>
+<h4 id="reach">Reach</h4>
+<p>A Reach weapon adds 5 feet to your reach when you attack with it, as well as when determining your reach for Opportunity Attacks with it.</p>
+<h4 id="thrown">Thrown</h4>
+<p>If a weapon has the Thrown property, you can throw the weapon to make a ranged attack, and you can draw that weapon as part of the attack. If the weapon is a Melee weapon, use the same ability modifier for the attack and damage rolls that you use for a melee attack with that weapon.</p>
+<h4 id="two-handed">Two-Handed</h4>
+<p>A Two-Handed weapon requires two hands when you attack with it.</p>
+<h4 id="versatile">Versatile</h4>
+<p>A Versatile weapon can be used with one or two hands. A damage value in parentheses appears with the property. The weapon deals that damage when used with two hands to make a melee attack.</p>
+<h3 id="mastery-properties">Mastery Properties</h3>
+<p>Each weapon has a mastery property, which is usable only by a character who has a feature, such as Weapon Mastery, that unlocks the property for the character. The properties are defined below.</p>
+<h4 id="improvised-weapons">Improvised Weapons</h4>
+<p>If you use an object—such as a table leg, frying pan, or bottle—as a makeshift weapon, see “Improvised Weapons” in “Rules Glossary.” Also see those rules if you wield a weapon in an unusual way, such as using a Ranged weapon to make a melee attack.</p>
+<h4 id="cleave">Cleave</h4>
+<p>If you hit a creature with a melee attack roll using this weapon, you can make a melee attack roll with the weapon against a second creature within 5 feet of the first that is also within your reach. On a hit, the second creature takes the weapon’s damage, but don’t add your ability modifier to that damage unless that modifier is negative. You can make this extra attack only once per turn.</p>
+<h4 id="graze">Graze</h4>
+<p>If your attack roll with this weapon misses a creature, you can deal damage to that creature equal to the ability modifier you used to make the attack roll. This damage is the same type dealt by the weapon, and the damage can be increased only by increasing the ability modifier.</p>
+<h4 id="nick">Nick</h4>
+<p>When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. You can make this extra attack only once per turn.</p>
+<h4 id="push">Push</h4>
+<p>If you hit a creature with this weapon, you can push the creature up to 10 feet straight away from yourself if it is Large or smaller.</p>
+<h4 id="sap">Sap</h4>
+<p>If you hit a creature with this weapon, that creature has Disadvantage on its next attack roll before the start of your next turn.</p>
+<h4 id="slow">Slow</h4>
+<p>If you hit a creature with this weapon and deal damage to it, you can reduce its Speed by 10 feet until the start of your next turn. If the creature is hit more than once by weapons that have this property, the Speed reduction doesn’t exceed 10 feet.</p>
+<h4 id="topple">Topple</h4>
+<p>If you hit a creature with this weapon, you can force the creature to make a Constitution saving throw (DC 8 plus the ability modifier used to make the attack roll and your Proficiency Bonus). On a failed save, the creature has the Prone condition.</p>
+<h4 id="vex">Vex</h4>
+<p>If you hit a creature with this weapon and deal damage to the creature, you have Advantage on your next attack roll against that creature before the end of your next turn.</p>
+<p><strong>Weapons</strong></p>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Name</th>
+<th>Damage</th>
+<th>Properties</th>
+<th>Mastery</th>
+<th>Weight</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Simple Melee Weapons</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Club</td>
+<td>1d4 Bludgeoning</td>
+<td>Light</td>
+<td>Slow</td>
+<td>2 lb.</td>
+<td>1 SP</td>
+</tr>
+<tr>
+<td>Dagger</td>
+<td>1d4 Piercing</td>
+<td>Finesse, Light, Thrown (Range 20/60)</td>
+<td>Nick</td>
+<td>1 lb.</td>
+<td>2 GP</td>
+</tr>
+<tr>
+<td>Greatclub</td>
+<td>1d8 Bludgeoning</td>
+<td>Two-Handed</td>
+<td>Push</td>
+<td>10 lb.</td>
+<td>2 SP</td>
+</tr>
+<tr>
+<td>Handaxe</td>
+<td>1d6 Slashing</td>
+<td>Light, Thrown (Range 20/60)</td>
+<td>Vex</td>
+<td>2 lb.</td>
+<td>5 GP</td>
+</tr>
+<tr>
+<td>Javelin</td>
+<td>1d6 Piercing</td>
+<td>Thrown (Range 30/120)</td>
+<td>Slow</td>
+<td>2 lb.</td>
+<td>5 SP</td>
+</tr>
+<tr>
+<td>Light Hammer</td>
+<td>1d4 Bludgeoning</td>
+<td>Light, Thrown (Range 20/60)</td>
+<td>Nick</td>
+<td>2 lb.</td>
+<td>2 GP</td>
+</tr>
+<tr>
+<td>Mace</td>
+<td>1d6 Bludgeoning</td>
+<td>—</td>
+<td>Sap</td>
+<td>4 lb.</td>
+<td>5 GP</td>
+</tr>
+<tr>
+<td>Quarterstaff</td>
+<td>1d6 Bludgeoning</td>
+<td>Versatile (1d8)</td>
+<td>Topple</td>
+<td>4 lb.</td>
+<td>2 SP</td>
+</tr>
+<tr>
+<td>Sickle</td>
+<td>1d4 Slashing</td>
+<td>Light</td>
+<td>Nick</td>
+<td>2 lb.</td>
+<td>1 GP</td>
+</tr>
+<tr>
+<td>Spear</td>
+<td>1d6 Piercing</td>
+<td>Thrown (Range 20/60), Versatile (1d8)</td>
+<td>Sap</td>
+<td>3 lb.</td>
+<td>1 GP</td>
+</tr>
+<tr>
+<td><em>Simple Ranged Weapons</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Dart</td>
+<td>1d4 Piercing</td>
+<td>Finesse, Thrown (Range 20/60)</td>
+<td>Vex</td>
+<td>1/4 lb.</td>
+<td>5 CP</td>
+</tr>
+<tr>
+<td>Light Crossbow</td>
+<td>1d8 Piercing</td>
+<td>Ammunition (Range 80/320; Bolt), Loading, Two-Handed</td>
+<td>Slow</td>
+<td>5 lb.</td>
+<td>25 GP</td>
+</tr>
+<tr>
+<td>Shortbow</td>
+<td>1d6 Piercing</td>
+<td>Ammunition (Range 80/320; Arrow), Two-Handed</td>
+<td>Vex</td>
+<td>2 lb.</td>
+<td>25 GP</td>
+</tr>
+<tr>
+<td>Sling</td>
+<td>1d4 Bludgeoning</td>
+<td>Ammunition (Range 30/120; Bullet)</td>
+<td>Slow</td>
+<td>—</td>
+<td>1 SP</td>
+</tr>
+<tr>
+<td><em>Martial Melee Weapons</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Battleaxe</td>
+<td>1d8 Slashing</td>
+<td>Versatile (1d10)</td>
+<td>Topple</td>
+<td>4 lb.</td>
+<td>10 GP</td>
+</tr>
+<tr>
+<td>Flail</td>
+<td>1d8 Bludgeoning</td>
+<td>—</td>
+<td>Sap</td>
+<td>2 lb.</td>
+<td>10 GP</td>
+</tr>
+<tr>
+<td>Glaive</td>
+<td>1d10 Slashing</td>
+<td>Heavy, Reach, Two-Handed</td>
+<td>Graze</td>
+<td>6 lb.</td>
+<td>20 GP</td>
+</tr>
+<tr>
+<td>Greataxe</td>
+<td>1d12 Slashing</td>
+<td>Heavy, Two-Handed</td>
+<td>Cleave</td>
+<td>7 lb.</td>
+<td>30 GP</td>
+</tr>
+<tr>
+<td>Greatsword</td>
+<td>2d6 Slashing</td>
+<td>Heavy, Two-Handed</td>
+<td>Graze</td>
+<td>6 lb.</td>
+<td>50 GP</td>
+</tr>
+<tr>
+<td>Halberd</td>
+<td>1d10 Slashing</td>
+<td>Heavy, Reach, Two-Handed</td>
+<td>Cleave</td>
+<td>6 lb.</td>
+<td>20 GP</td>
+</tr>
+<tr>
+<td>Lance</td>
+<td>1d10 Piercing</td>
+<td>Heavy, Reach, Two-Handed (unless mounted)</td>
+<td>Topple</td>
+<td>6 lb.</td>
+<td>10 GP</td>
+</tr>
+<tr>
+<td>Longsword</td>
+<td>1d8 Slashing</td>
+<td>Versatile (1d10)</td>
+<td>Sap</td>
+<td>3 lb.</td>
+<td>15 GP</td>
+</tr>
+<tr>
+<td>Maul</td>
+<td>2d6 Bludgeoning</td>
+<td>Heavy, Two-Handed</td>
+<td>Topple</td>
+<td>10 lb.</td>
+<td>10 GP</td>
+</tr>
+<tr>
+<td>Morningstar</td>
+<td>1d8 Piercing</td>
+<td>—</td>
+<td>Sap</td>
+<td>4 lb.</td>
+<td>15 GP</td>
+</tr>
+<tr>
+<td>Pike</td>
+<td>1d10 Piercing</td>
+<td>Heavy, Reach, Two-Handed</td>
+<td>Push</td>
+<td>18 lb.</td>
+<td>5 GP</td>
+</tr>
+<tr>
+<td>Rapier</td>
+<td>1d8 Piercing</td>
+<td>Finesse</td>
+<td>Vex</td>
+<td>2 lb.</td>
+<td>25 GP</td>
+</tr>
+<tr>
+<td>Scimitar</td>
+<td>1d6 Slashing</td>
+<td>Finesse, Light</td>
+<td>Nick</td>
+<td>3 lb.</td>
+<td>25 GP</td>
+</tr>
+<tr>
+<td>Shortsword</td>
+<td>1d6 Piercing</td>
+<td>Finesse, Light</td>
+<td>Vex</td>
+<td>2 lb.</td>
+<td>10 GP</td>
+</tr>
+<tr>
+<td>Trident</td>
+<td>1d8 Piercing</td>
+<td>Thrown (Range 20/60), Versatile (1d10)</td>
+<td>Topple</td>
+<td>4 lb.</td>
+<td>5 GP</td>
+</tr>
+<tr>
+<td>Warhammer</td>
+<td>1d8 Bludgeoning</td>
+<td>Versatile (1d10)</td>
+<td>Push</td>
+<td>5 lb.</td>
+<td>15 GP</td>
+</tr>
+<tr>
+<td>War Pick</td>
+<td>1d8 Piercing</td>
+<td>Versatile (1d10)</td>
+<td>Sap</td>
+<td>2 lb.</td>
+<td>5 GP</td>
+</tr>
+<tr>
+<td>Whip</td>
+<td>1d4 Slashing</td>
+<td>Finesse, Reach</td>
+<td>Slow</td>
+<td>3 lb.</td>
+<td>2 GP</td>
+</tr>
+<tr>
+<td><em>Martial Ranged Weapons</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Blowgun</td>
+<td>1 Piercing</td>
+<td>Ammunition (Range 25/100; Needle), Loading</td>
+<td>Vex</td>
+<td>1 lb.</td>
+<td>10 GP</td>
+</tr>
+<tr>
+<td>Hand Crossbow 1d6</td>
+<td>Piercing</td>
+<td>Ammunition (Range 30/120; Bolt), Light, Loading</td>
+<td>Vex</td>
+<td>3 lb.</td>
+<td>75 GP</td>
+</tr>
+<tr>
+<td>Heavy Crossbow 1d10</td>
+<td>Piercing</td>
+<td>Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed</td>
+<td>Push</td>
+<td>18 lb.</td>
+<td>50 GP</td>
+</tr>
+<tr>
+<td>Longbow</td>
+<td>1d8 Piercing</td>
+<td>Ammunition (Range 150/600; Arrow), Heavy, Two-Handed</td>
+<td>Slow</td>
+<td>2 lb.</td>
+<td>50 GP</td>
+</tr>
+<tr>
+<td>Musket</td>
+<td>1d12 Piercing</td>
+<td>Ammunition (Range 40/120; Bullet), Loading, Two-Handed</td>
+<td>Slow</td>
+<td>10 lb.</td>
+<td>500 GP</td>
+</tr>
+<tr>
+<td>Pistol</td>
+<td>1d10 Piercing</td>
+<td>Ammunition (Range 30/90; Bullet), Loading</td>
+<td>Vex</td>
+<td>3 lb.</td>
+<td>250 GP</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="armor">Armor</h2>
+<p>The Armor table lists the game’s main armor. The table includes the cost and weight of armor, as well as the following details:</p>
+<p><strong>Category.</strong> Every type of armor falls into a category: Light, Medium, or Heavy. The category determines how long it takes to don or doff the armor (as shown in the table).</p>
+<p><strong>Armor Class (AC).</strong> The table’s Armor Class column tells you what your base AC is when you wear a type of armor. For example, if you wear Leather Armor, your base AC is 11 plus your Dexterity modifier, whereas your AC is 16 in Chain Mail.</p>
+<p><strong>Strength.</strong> If the table shows a Strength score in the Strength column for an armor type, that armor reduces the wearer’s speed by 10 feet unless the wearer has a Strength score equal to or higher than the listed score.</p>
+<p><strong>Stealth.</strong> If the table shows “Disadvantage” in the Stealth column for an armor type, the wearer has Disadvantage on Dexterity (Stealth) checks.</p>
+<p><strong>Armor</strong></p>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Armor</th>
+<th>Armor Class (AC)</th>
+<th>Strength</th>
+<th>Stealth</th>
+<th>Weight</th>
+<th>Cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Light Armor (1 Minute to Don or</em></td>
+<td><em>Doff)</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Padded Armor</td>
+<td>11 + Dex modifier</td>
+<td>—</td>
+<td>Disadvantage</td>
+<td>8 lb.</td>
+<td>5 GP</td>
+</tr>
+<tr>
+<td>Leather Armor</td>
+<td>11 + Dex modifier</td>
+<td>—</td>
+<td>—</td>
+<td>10 lb.</td>
+<td>10 GP</td>
+</tr>
+<tr>
+<td>Studded Leather Armor</td>
+<td>12 + Dex modifier</td>
+<td>—</td>
+<td>—</td>
+<td>13 lb.</td>
+<td>45 GP</td>
+</tr>
+<tr>
+<td><em>Medium Armor (5 Minutes to Don</em></td>
+<td><em>and 1 Minute to Doff)</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Hide Armor</td>
+<td>12 + Dex modifier (max 2)</td>
+<td>—</td>
+<td>—</td>
+<td>12 lb.</td>
+<td>10 GP</td>
+</tr>
+<tr>
+<td>Chain Shirt</td>
+<td>13 + Dex modifier (max 2)</td>
+<td>—</td>
+<td>—</td>
+<td>20 lb.</td>
+<td>50 GP</td>
+</tr>
+<tr>
+<td>Scale Mail</td>
+<td>14 + Dex modifier (max 2)</td>
+<td>—</td>
+<td>Disadvantage</td>
+<td>45 lb.</td>
+<td>50 GP</td>
+</tr>
+<tr>
+<td>Breastplate</td>
+<td>14 + Dex modifier (max 2)</td>
+<td>—</td>
+<td>—</td>
+<td>20 lb.</td>
+<td>400 GP</td>
+</tr>
+<tr>
+<td>Half Plate Armor</td>
+<td>15 + Dex modifier (max 2)</td>
+<td>—</td>
+<td>Disadvantage</td>
+<td>40 lb.</td>
+<td>750 GP</td>
+</tr>
+<tr>
+<td><em>Heavy Armor (10 Minutes to Don</em></td>
+<td><em>and 5 Minutes to Doff)</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Ring Mail</td>
+<td>14</td>
+<td>—</td>
+<td>Disadvantage</td>
+<td>40 lb.</td>
+<td>30 GP</td>
+</tr>
+<tr>
+<td>Chain Mail</td>
+<td>16</td>
+<td>Str 13</td>
+<td>Disadvantage</td>
+<td>55 lb.</td>
+<td>75 GP</td>
+</tr>
+<tr>
+<td>Splint Armor</td>
+<td>17</td>
+<td>Str 15</td>
+<td>Disadvantage</td>
+<td>60 lb.</td>
+<td>200 GP</td>
+</tr>
+<tr>
+<td>Plate Armor</td>
+<td>18</td>
+<td>Str 15</td>
+<td>Disadvantage</td>
+<td>65 lb. 1,500</td>
+<td>GP</td>
+</tr>
+<tr>
+<td><em>Shield (Utilize Action to Don or Doff)</em></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Shield</td>
+<td>+2</td>
+<td>—</td>
+<td>—</td>
+<td>6 lb.</td>
+<td>10 GP</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="armor-training">Armor Training</h3>
+<p>Anyone can don armor or hold a Shield, but only those with training can use them effectively, as explained below. A character’s class and other features determine the character’s armor training. A monster has training with any armor in its stat block.</p>
+<h4 id="light-medium-or-heavy-armor">Light, Medium, or Heavy Armor</h4>
+<p>If you wear Light, Medium, or Heavy armor and lack training with it, you have Disadvantage on any D20 Test that involves Strength or Dexterity, and you can’t cast spells.</p>
+<h4 id="shield">Shield</h4>
+<p>You gain the Armor Class benefit of a Shield only if you have training with it.</p>
+<h3 id="one-at-a-time">One at a Time</h3>
+<p>A creature can wear only one suit of armor at a time and wield only one Shield at a time.</p>
+<h2 id="tools">Tools</h2>
+<p>A tool helps you make specialized ability checks, craft certain items, or both. A tool’s description includes the tool’s cost and weight, as well as the following entries:</p>
+<p><strong>Ability.</strong> This entry lists the ability to use when making an ability check with the tool.</p>
+<p><strong>Utilize.</strong> This entry lists things you can do with the tool when you take the Utilize action. You can do one of those things each time you take the action. This entry also provides the DC for the action.</p>
+<p><strong>Craft.</strong> This entry lists what, if anything, you can craft with the tool. For crafting rules, see “Crafting Nonmagical Items,” “Brewing Potions of Healing,” and “Scribing Spell Scrolls” later in “Equipment.”</p>
+<p><strong>Variants.</strong> This entry appears if the tool has variants, which are listed. Each requires a separate proficiency.</p>
+<h3 id="tool-proficiency">Tool Proficiency</h3>
+<p>If you have proficiency with a tool, add your Proficiency Bonus to any ability check you make that uses the tool. If you have proficiency in a skill that’s used with that check, you have Advantage on the check too.</p>
+<p>Your features might give you proficiency with a tool. A monster has proficiency with any tool in its stat block.</p>
+<h3 id="artisans-tools">Artisan’s Tools</h3>
+<p>Artisan’s Tools are each focused on crafting items and pursuing a trade. Each of these tools requires a separate proficiency.</p>
+<h4 id="alchemists-supplies-50-gp">Alchemist’s Supplies (50 GP)</h4>
+<p><strong>Ability:</strong> Intelligence</p>
+<p><strong>Weight:</strong> 8 lb.</p>
+<p><strong>Utilize:</strong> Identify a substance (DC 15), or start a fire (DC 15)</p>
+<p><strong>Craft:</strong> Acid, Alchemist’s Fire, Component Pouch, Oil, Paper, Perfume</p>
+<h4 id="brewers-supplies-20-gp">Brewer’s Supplies (20 GP)</h4>
+<p><strong>Ability:</strong> Intelligence</p>
+<p><strong>Weight:</strong> 9 lb.</p>
+<p><strong>Utilize:</strong> Detect poisoned drink (DC 15), or identify alcohol (DC 10)</p>
+<p><strong>Craft:</strong> Antitoxin</p>
+<h4 id="calligraphers-supplies-10-gp">Calligrapher’s Supplies (10 GP)</h4>
+<p><strong>Ability:</strong> Dexterity</p>
+<p><strong>Weight:</strong> 5 lb.</p>
+<p><strong>Utilize:</strong> Write text with impressive flourishes that guard against forgery (DC 15)</p>
+<p><strong>Craft:</strong> Ink, <em>Spell Scroll</em></p>
+<h4 id="carpenters-tools-8-gp">Carpenter’s Tools (8 GP)</h4>
+<p><strong>Ability:</strong> Strength</p>
+<p><strong>Weight:</strong> 6 lb.</p>
+<p><strong>Utilize:</strong> Seal or pry open a door or container (DC 20)</p>
+<p><strong>Craft:</strong> Club, Greatclub, Quarterstaff, Barrel, Chest, Ladder, Pole, Portable Ram, Torch</p>
+<h4 id="cartographers-tools-15-gp">Cartographer’s Tools (15 GP)</h4>
+<p><strong>Ability:</strong> Wisdom</p>
+<p><strong>Weight:</strong> 6 lb.</p>
+<p><strong>Utilize:</strong> Draft a map of a small area (DC 15)</p>
+<p><strong>Craft:</strong> Map</p>
+<h4 id="cobblers-tools-5-gp">Cobbler’s Tools (5 GP)</h4>
+<p><strong>Ability:</strong> Dexterity</p>
+<p><strong>Weight:</strong> 5 lb.</p>
+<p><strong>Utilize:</strong> Modify footwear to give Advantage on the wearer’s next Dexterity (Acrobatics) check (DC 10)</p>
+<p><strong>Craft:</strong> Climber’s Kit</p>
+<h4 id="cooks-utensils-1-gp">Cook’s Utensils (1 GP)</h4>
+<p><strong>Ability:</strong> Wisdom</p>
+<p><strong>Weight:</strong> 8 lb.</p>
+<p><strong>Utilize:</strong> Improve food’s flavor (DC 10), or detect spoiled or poisoned food (DC 15)</p>
+<p><strong>Craft:</strong> Rations</p>
+<h4 id="glassblowers-tools-30-gp">Glassblower’s Tools (30 GP)</h4>
+<p><strong>Ability:</strong> Intelligence</p>
+<p><strong>Weight:</strong> 5 lb.</p>
+<p><strong>Utilize:</strong> Discern what a glass object held in the past 24 hours (DC 15)</p>
+<p><strong>Craft:</strong> Glass Bottle, Magnifying Glass, Spyglass, Vial</p>
+<h4 id="jewelers-tools-25-gp">Jeweler’s Tools (25 GP)</h4>
+<p><strong>Ability:</strong> Intelligence</p>
+<p><strong>Weight:</strong> 2 lb.</p>
+<p><strong>Utilize:</strong> Discern a gem’s value (DC 15)</p>
+<p><strong>Craft:</strong> Arcane Focus, Holy Symbol</p>
+<h4 id="leatherworkers-tools-5-gp">Leatherworker’s Tools (5 GP)</h4>
+<p><strong>Ability:</strong> Dexterity</p>
+<p><strong>Weight:</strong> 5 lb.</p>
+<p><strong>Utilize:</strong> Add a design to a leather item (DC 10)</p>
+<p><strong>Craft:</strong> Sling, Whip, Hide Armor, Leather Armor, Studded Leather Armor, Backpack, Crossbow Bolt Case, Map or Scroll Case, Parchment, Pouch, Quiver, Waterskin</p>
+<h4 id="masons-tools-10-gp">Mason’s Tools (10 GP)</h4>
+<p><strong>Ability:</strong> Strength</p>
+<p><strong>Weight:</strong> 8 lb.</p>
+<p><strong>Utilize:</strong> Chisel a symbol or hole in stone (DC 10)</p>
+<p><strong>Craft:</strong> Block and Tackle</p>
+<h4 id="painters-supplies-10-gp">Painter’s Supplies (10 GP)</h4>
+<p><strong>Ability:</strong> Wisdom</p>
+<p><strong>Weight:</strong> 5 lb.</p>
+<p><strong>Utilize:</strong> Paint a recognizable image of something you’ve seen (DC 10)</p>
+<p><strong>Craft:</strong> Druidic Focus, Holy Symbol</p>
+<h4 id="potters-tools-10-gp">Potter’s Tools (10 GP)</h4>
+<p><strong>Ability:</strong> Intelligence</p>
+<p><strong>Weight:</strong> 3 lb.</p>
+<p><strong>Utilize:</strong> Discern what a ceramic object held in the past 24 hours (DC 15)</p>
+<p><strong>Craft:</strong> Jug, Lamp</p>
+<h4 id="smiths-tools-20-gp">Smith’s Tools (20 GP)</h4>
+<p><strong>Ability:</strong> Strength</p>
+<p><strong>Weight:</strong> 8 lb.</p>
+<p><strong>Utilize:</strong> Pry open a door or container (DC 20)</p>
+<p><strong>Craft:</strong> Any Melee weapon (except Club, Greatclub, Quarterstaff, and Whip), Medium armor (except Hide), Heavy armor, Ball Bearings, Bucket, Caltrops, Chain, Crowbar, Firearm Bullets, Grappling Hook, Iron Pot, Iron Spikes, Sling Bullets</p>
+<h4 id="tinkers-tools-50-gp">Tinker’s Tools (50 GP)</h4>
+<p><strong>Ability:</strong> Dexterity</p>
+<p><strong>Weight:</strong> 10 lb.</p>
+<p><strong>Utilize:</strong> Assemble a Tiny item composed of scrap, which falls apart in 1 minute (DC 20)</p>
+<p><strong>Craft:</strong> Musket, Pistol, Bell, Bullseye Lantern, Flask, Hooded Lantern, Hunting Trap, Lock, Manacles, Mirror, Shovel, Signal Whistle, Tinderbox</p>
+<h4 id="weavers-tools-1-gp">Weaver’s Tools (1 GP)</h4>
+<p><strong>Ability:</strong> Dexterity</p>
+<p><strong>Weight:</strong> 5 lb.</p>
+<p><strong>Utilize:</strong> Mend a tear in clothing (DC 10), or sew a Tiny design (DC 10)</p>
+<p><strong>Craft:</strong> Padded Armor, Basket, Bedroll, Blanket, Fine Clothes, Net, Robe, Rope, Sack, String, Tent, Traveler’s Clothes</p>
+<h4 id="woodcarvers-tools-1-gp">Woodcarver’s Tools (1 GP)</h4>
+<p><strong>Ability:</strong> Dexterity</p>
+<p><strong>Weight:</strong> 5 lb.</p>
+<p><strong>Utilize:</strong> Carve a pattern in wood (DC 10)</p>
+<p><strong>Craft:</strong> Club, Greatclub, Quarterstaff, Ranged weapons (except Pistol, Musket, and Sling), Arcane Focus, Arrows, Bolts, Druidic Focus, Ink Pen, Needles</p>
+<h3 id="other-tools">Other Tools</h3>
+<h4 id="disguise-kit-25-gp">Disguise Kit (25 GP)</h4>
+<p><strong>Ability:</strong> Charisma</p>
+<p><strong>Weight:</strong> 3 lb.</p>
+<p><strong>Utilize:</strong> Apply makeup (DC 10)</p>
+<p><strong>Craft:</strong> Costume</p>
+<h4 id="forgery-kit-15-gp">Forgery Kit (15 GP)</h4>
+<p><strong>Ability:</strong> Dexterity</p>
+<p><strong>Weight:</strong> 5 lb.</p>
+<p><strong>Utilize:</strong> Mimic 10 or fewer words of someone else’s handwriting (DC 15), or duplicate a wax seal (DC 20)</p>
+<h4 id="gaming-set-varies">Gaming Set (Varies)</h4>
+<p><strong>Ability:</strong> Wisdom</p>
+<p><strong>Weight:</strong> —</p>
+<p><strong>Utilize:</strong> Discern whether someone is cheating (DC 10), or win the game (DC 20)</p>
+<p><strong>Variants:</strong> Dice (1 SP), dragonchess (1 GP), playing cards (5 SP), three-dragon ante (1 GP)</p>
+<h4 id="herbalism-kit-5-gp">Herbalism Kit (5 GP)</h4>
+<p><strong>Ability:</strong> Intelligence</p>
+<p><strong>Weight:</strong> 3 lb.</p>
+<p><strong>Utilize:</strong> Identify a plant (DC 10)</p>
+<p><strong>Craft:</strong> Antitoxin, Candle, Healer’s Kit, <em>Potion of Healing</em> cimer (25 GP, 10 lb.), flute (2 GP, 1 lb.), horn (3 GP, 2 lb.), lute (35 GP, 2 lb.), lyre (30 GP, 2 lb.), pan flute (12 GP, 2 lb.), shawm (2 GP, 1 lb.), viol (30 GP, 1 lb.)</p>
+<h4 id="navigators-tools-25-gp">Navigator’s Tools (25 GP)</h4>
+<p><strong>Ability:</strong> Wisdom</p>
+<p><strong>Weight:</strong> 2 lb.</p>
+<p><strong>Utilize:</strong> Plot a course (DC 10), or determine position by stargazing (DC 15)</p>
+<h4 id="poisoners-kit-50-gp">Poisoner’s Kit (50 GP)</h4>
+<p><strong>Ability:</strong> Intelligence</p>
+<p><strong>Weight:</strong> 2 lb.</p>
+<p><strong>Utilize:</strong> Detect a poisoned object (DC 10)</p>
+<p><strong>Craft:</strong> Basic Poison</p>
+<h4 id="thieves-tools-25-gp">Thieves’ Tools (25 GP)</h4>
+<p><strong>Ability:</strong> Dexterity</p>
+<p><strong>Weight:</strong> 1 lb.</p>
+<p><strong>Utilize:</strong> Pick a lock (DC 15), or disarm a trap (DC 15)</p>
+
+</div>
+</main>
+
+<nav class="variant-pager" aria-label="Variant navigation">
+  <span class="variant-pager-spacer"></span>
+  <a href="../../index.html" class="variant-pager-hub">Contents</a>
+  <span class="variant-pager-spacer"></span>
+</nav>
+
+<footer class="doc-footer" role="contentinfo">
+  <span class="ftr-copy">SRD 5.2.1 · Published by Moddable Games · v1.4.33</span>
+</footer>
+
+</div>
+
+<script defer src="../../../../js/toc.js?v=1.4.33"></script>
+<script defer src="../../../../shared/js/surface-toggle.js"></script>
+</body>
+</html>

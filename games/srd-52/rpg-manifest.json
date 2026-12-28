@@ -1,0 +1,75 @@
+{
+  "label": "SRD 5.2.1",
+  "version": "2",
+  "dataPath": "games/srd-52/data/",
+  "rulesUrl": "srd-52/",
+  "categories": [
+    {
+      "id": "spells",
+      "label": "Spells",
+      "file": "spells.json",
+      "color": "#3949ab",
+      "dataType": "entity",
+      "arrayKey": "spells",
+      "displayField": "name",
+      "searchFields": ["name", "school", "classes", "summary"],
+      "tag": {"field": "school"},
+      "cardFields": {
+        "title": "name",
+        "meta": ["Level {level} · {school}", "{casting_time} · {range} · {duration}"],
+        "description": "summary"
+      },
+      "linkPath": "{page}/#{anchor}"
+    },
+    {
+      "id": "monsters",
+      "label": "Monsters",
+      "file": "monsters.json",
+      "color": "#b71c1c",
+      "dataType": "entity",
+      "arrayKey": "monsters",
+      "displayField": "name",
+      "searchFields": ["name", "type", "category"],
+      "tag": {"field": "category"},
+      "cardFields": {
+        "title": "name",
+        "meta": ["CR {cr} · {type}", "AC {armor_class} · HP {hit_points} · Speed {speed}"],
+        "description": "type"
+      },
+      "linkPath": "{page}/#{anchor}"
+    },
+    {
+      "id": "magic-items",
+      "label": "Magic Items",
+      "file": "magic-items.json",
+      "color": "#f9a825",
+      "dataType": "entity",
+      "arrayKey": "magic_items",
+      "displayField": "name",
+      "searchFields": ["name", "category", "rarity", "summary"],
+      "tag": {"field": "rarity"},
+      "cardFields": {
+        "title": "name",
+        "meta": ["{category} · {rarity}"],
+        "description": "summary"
+      },
+      "linkPath": "{page}/#{anchor}"
+    },
+    {
+      "id": "conditions",
+      "label": "Conditions",
+      "file": "conditions.json",
+      "color": "#37474f",
+      "dataType": "entity",
+      "arrayKey": "conditions",
+      "displayField": "name",
+      "searchFields": ["name", "text"],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "text"
+      },
+      "linkPath": "{page}/#{anchor}"
+    }
+  ]
+}

@@ -1152,17 +1152,9 @@ The wall lasts 1 minute, until the devil creates a new wall, or until the devil 
 
 **Languages** Infernal
 
-**STR DEX CON INT WIS CHA**
-
-+2 −2
-
-+1
-
-−3
-
-+0
-
-−4
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +2 | −2 | +1 | −3 | +0 | −4 |
 
 **Devil’s Sight.** Magical darkness doesn’t impede the lemure’s darkvision.
 
@@ -1396,7 +1388,9 @@ The wall lasts 1 minute, until the devil creates a new wall, or until the devil 
 
 **Stealth** 16
 
-**Immune charmed Senses** darkvision 60 ft.
+**Immune charmed**
+
+**Senses** darkvision 60 ft.
 
 **Languages** Common, telepathy 60 ft.
 

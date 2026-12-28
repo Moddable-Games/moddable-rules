@@ -18,7 +18,7 @@ KEEP = {"GM": "GM", "GMS": "GMs", "PC": "PC", "PCS": "PCs", "NPC": "NPC", "NPCS"
         "I": "I", "II": "II", "III": "III", "IV": "IV", "V": "V", "VS": "vs", "VS.": "vs."}
 HEADINGS = ("h2", "h3", "h4", "h5", "h6")
 SIGNED = re.compile(r"^[+−-]?\d+$")
-ABILITY_ROW = re.compile(r"^STR\s+DEX\s+CON\s+INT\s+WIS\s+CHA$")
+ABILITIES = ("STR", "DEX", "CON", "INT", "WIS", "CHA")
 # the type line under a siege weapon, curse, disease, hazard or trap names the entry above it
 OBJECT = re.compile(r"^((Tiny|Small|Medium|Large|Huge|Gargantuan) Object|Curse|Disease|Hazard|Trap( \(.+\))?)$")
 LEAD_LABEL = re.compile(r"^[A-Z][\w’' ]{0,30}:$")
@@ -124,6 +124,22 @@ def whole_bold(ln):
     return bool(fonts) and all(f in BOLD for f in fonts) and len(text) <= 45 and not text.endswith(":")
 
 
+def same_run(text, body):
+    """Does a bold or bold-italic run at the end of `text`, unfinished, carry on
+    in the same style at the start of `body`?"""
+    m = re.search(r"[^.:!?*](\*{2,3})$", text)
+    return bool(m) and body.startswith(m.group(1)) and not body.startswith(m.group(1) + "*")
+
+
+def runs_on(cur, ln, body):
+    """A line carrying on a bold run from the line above: a bold-italic label
+    always ("... Short or Long" / "Rest)."); a bold one ("giant" / "spider")
+    when it goes on in lower case ("Senses" after "Immune charmed" is a new line)."""
+    if not same_run(cur.text, body):
+        return False
+    return body.startswith("***") or bool(re.match(r"\*\*[a-z]", body))
+
+
 def blocks(lines, words):
     out = []
     cur = None
@@ -206,10 +222,17 @@ def blocks(lines, words):
             cur.level = min(title_level + 1, 6)
             out.append(cur)
             continue
-        if ABILITY_ROW.match(plain):
-            cur = Block("abilities", "", ln.left, ln.top, ln.page)
-            out.append(cur)
-            continue
+        names = plain.split()
+        if names and all(n in ABILITIES for n in names):
+            # the six names, sometimes over two lines ("STR DEX CON INT" / "WIS CHA")
+            if cur and cur.kind == "abilities" and not cur.rows and len(cur.names) + len(names) <= 6:
+                cur.names += names
+                continue
+            if names[0] == "STR":
+                cur = Block("abilities", "", ln.left, ln.top, ln.page)
+                cur.names = names
+                out.append(cur)
+                continue
         if cur and cur.kind == "abilities":
             tokens = plain.split()
             if tokens and all(SIGNED.match(t) for t in tokens) and len(cur.rows) < 6:
@@ -230,6 +253,13 @@ def blocks(lines, words):
             # a spell's school pushed onto the line below its circle and sources
             cur.text = cur.text.rstrip("*") + " " + plain + "*"
             cur.last_top = ln.top
+            continue
+        if cur and cur.kind in ("bullet", "para") and ln.page == cur.page and 0 < gap < 26 \
+                and runs_on(cur, ln, body):
+            # a bold or italic run broken over two lines ("... Short or Long" / "Rest).")
+            cur.text = join(cur.text, body, words)
+            cur.last_top, cur.last_left, cur.last_width = ln.top, ln.left, ln.right - ln.left
+            cur.lines += 1
             continue
         if cur and cur.kind in ("bullet", "para") and not starts_new(ln) and not cur.closed:
             same_page = ln.page == cur.page
@@ -327,8 +357,8 @@ def render(blocks_):
         else:
             out.append(("\n\n" if i else "") + chunk)
     text = "".join(out).strip() + "\n"
-    text = re.sub(r"\*\*\*\s*\*\*\*", " ", text)
-    text = re.sub(r"\*\*\s*\*\*", " ", text)
+    text = re.sub(r"\*\*\*[ \t]*\*\*\*", " ", text)
+    text = re.sub(r"\*\*[ \t]*\*\*", " ", text)
     text = re.sub(r"(?<=[\w,.’])\* \*(?=[\w’“])", " ", text)
     text = re.sub(r":\*\*(?=\S)", ":** ", text)
     # a price that wrapped onto the attunement line below its rarity

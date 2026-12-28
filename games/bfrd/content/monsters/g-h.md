@@ -889,9 +889,7 @@ The changes wrought by this effect fail to hold up to physical inspection. For e
 
 ***Torment.*** *Ranged Spell Attack:* +6 to hit, range 60 ft., one target. *Hit:* 14 (3d6 + 4) psychic damage.
 
-***Poisonous Allies (1/Day).*** The hag magically calls 1 **giant spider**, 2 **giant poisonous snakes**, or 2d4 **poisonous snakes**. They arrive in 1d4 rounds, acting as allies of the hag
-
-and obeying its spoken commands. The creatures remain for 1 hour, until the hag dies, or until the hag dismisses them as a bonus action.
+***Poisonous Allies (1/Day).*** The hag magically calls 1 **giant spider**, 2 **giant poisonous snakes**, or 2d4 **poisonous snakes**. They arrive in 1d4 rounds, acting as allies of the hag and obeying its spoken commands. The creatures remain for 1 hour, until the hag dies, or until the hag dismisses them as a bonus action.
 
 ***Invisible Passage.*** The hag magically turns invisible until it attacks or casts a spell, or until its concentration ends (as if concentrating on a spell). While invisible, it leaves no physical evidence of its passage and can be tracked only by magic. Any equipment it wears or carries is invisible with it.
 

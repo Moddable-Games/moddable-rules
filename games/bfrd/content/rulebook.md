@@ -2,7 +2,7 @@
 title: "Black Flag Reference Document"
 short_title: "Black Flag"
 display_title: "Black Flag<br>Reference Document"
-version: "0.1.0"
+version: "0.1.1"
 slug: "bfrd"
 players: "2–8"
 duration: "varies"

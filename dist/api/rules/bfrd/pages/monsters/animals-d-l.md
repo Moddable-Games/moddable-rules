@@ -246,7 +246,9 @@
 
 ***Standing Leap.*** The frog’s long jump is up to 10 feet and its high jump is up to 5 feet, with or without a running start.
 
-**Actions *Bite.*** *Melee Weapon Attack:* +2 to hit, reach 5 ft., one creature. *Hit:* 2 (1d4) bludgeoning damage.
+**Actions**
+
+***Bite.*** *Melee Weapon Attack:* +2 to hit, reach 5 ft., one creature. *Hit:* 2 (1d4) bludgeoning damage.
 
 ### Frog, Giant
 
@@ -624,17 +626,9 @@ the frog must succeed on a DC 11 CON save at the end of that turn or regurgitate
 
 **Languages** —
 
-**STR DEX CON INT WIS CHA**
-
-+3 +2
-
-+2
-
-−4
-
-+1
-
-−2
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +3 | +2 | +2 | −4 | +1 | −2 |
 
 ***Cackling Chorus.*** If three or more hyenas are all within 30 feet of each other, their cackling, grunts, whoops, and yips create a deafening chorus. A creature that starts its turn within 10 feet of such a hyena must succeed on a **CON** save or be deafened until the start of its next turn. The DC is equal to 8 plus the number of participating hyenas.
 
@@ -646,7 +640,9 @@ the frog must succeed on a DC 11 CON save at the end of that turn or regurgitate
 
 ***Warning Yip.*** The hyena can emit a brief yip at one friendly hyena or gnoll it can see within 30 feet of it, warning the target of danger. The next attack roll against the target before the start of the hyena’s turn has disadvantage.
 
-**Reactions *Rampage.*** When the hyena reduces a creature to 0 HP, it can move up to half its speed and make one Bite attack. If it does, attack rolls against it have advantage until the start of its next turn.
+**Reactions**
+
+***Rampage.*** When the hyena reduces a creature to 0 HP, it can move up to half its speed and make one Bite attack. If it does, attack rolls against it have advantage until the start of its next turn.
 
 ### Insect, Giant Centipede
 

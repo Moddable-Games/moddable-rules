@@ -27,23 +27,17 @@ published: true
 
 **Languages** —
 
-**STR DEX CON INT WIS CHA**
-
-−5 +0
-
-−1
-
-−5
-
-+0
-
-−4
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| −5 | +0 | −1 | −5 | +0 | −4 |
 
 ***Underwater Camouflage.*** The seahorse’s Stealth is 17 while underwater.
 
 ***Water Breathing.*** The seahorse can breathe only underwater.
 
-**Actions *Ram.*** *Melee Weapon Attack:* +2 to hit, reach 5 ft., one target. *Hit:* 2 (1d4) bludgeoning damage.
+**Actions**
+
+***Ram.*** *Melee Weapon Attack:* +2 to hit, reach 5 ft., one target. *Hit:* 2 (1d4) bludgeoning damage.
 
 ### Seahorse, Giant
 
@@ -65,17 +59,9 @@ published: true
 
 **Languages** —
 
-**STR DEX CON INT WIS CHA**
-
-+1 +2
-
-+0
-
-−4
-
-+1
-
-−3
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +1 | +2 | +0 | −4 | +1 | −3 |
 
 ***Charge.*** If the seahorse moves at least 20 feet straight toward a target and then hits it with a Ram attack on the same turn, the target takes an extra 5 (2d4) bludgeoning damage. If the target is a creature, it must succeed on a DC 12 STR save or be knocked prone.
 

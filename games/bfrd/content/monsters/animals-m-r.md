@@ -171,17 +171,9 @@ published: true
 
 **Languages** —
 
-**STR DEX CON INT WIS CHA**
-
-+3 +1
-
-+1
-
-−3
-
-+0
-
-−3
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +3 | +1 | +1 | −3 | +0 | −3 |
 
 ***Hold Breath.*** While out of water, the octopus can hold its breath for 1 hour.
 
@@ -223,17 +215,9 @@ published: true
 
 **Languages** —
 
-**STR DEX CON INT WIS CHA**
-
-+4 +0
-
-+1
-
-−4
-
-+1
-
-−2
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +4 | +0 | +1 | −4 | +1 | −2 |
 
 ***Echolocation.*** The orca can’t use its keensense while deafened.
 
@@ -449,17 +433,9 @@ published: true
 
 **Languages** —
 
-**STR DEX CON INT WIS CHA**
-
-+1 +3
-
-+0
-
-−5
-
-+0
-
-−4
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +1 | +3 | +0 | −5 | +0 | −4 |
 
 ***Blood Frenzy.*** The swarm has advantage on melee attack rolls against any creature that doesn’t have all its HP.
 
@@ -495,17 +471,9 @@ published: true
 
 **Languages** —
 
-**STR DEX CON INT WIS CHA**
-
-−4 +0
-
-−1
-
-−4
-
-+0
-
-−3
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| −4 | +0 | −1 | −4 | +0 | −3 |
 
 ***Accustomed to Filth.*** The rat has advantage on saves against contracting diseases.
 
@@ -689,17 +657,9 @@ next turn (the GM’s choice).
 
 **Languages** —
 
-**STR DEX CON INT WIS CHA**
-
-+5 −1
-
-+2
-
-−4
-
-+1
-
-−2
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +5 | −1 | +2 | −4 | +1 | −2 |
 
 ***Charge.*** If the rhinoceros moves at least 20 feet straight toward a target and then hits it with a Gore attack on the same turn, the target takes an extra 7 (2d6) piercing damage. If the target is a creature, it must succeed on a DC 15 STR save or be pushed up to 10 feet away from the rhinoceros and knocked prone.
 

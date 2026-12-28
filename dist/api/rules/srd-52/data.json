@@ -1,0 +1,52 @@
+{
+  "slug": "srd-52",
+  "title": "System Reference Document 5.2.1",
+  "type": "rpg",
+  "hub_type": null,
+  "players": "2–8",
+  "status": "live",
+  "mechanics": [
+    "dice",
+    "combat",
+    "exploration",
+    "narrative",
+    "class-based"
+  ],
+  "complexity": "complex",
+  "engine": {
+    "topology": {
+      "type": "none"
+    },
+    "content": {
+      "source": "data/",
+      "schema": {
+        "type": "category-list"
+      }
+    }
+  },
+  "variants": [],
+  "games": [],
+  "diagrams": {
+    "total": 1,
+    "rendered": 0,
+    "entries": [
+      {
+        "family": "srd-52",
+        "familyTitle": "System Reference Document 5.2.1",
+        "variant": "reference",
+        "variantTitle": "System Reference Document 5.2.1",
+        "topology": "rpg",
+        "svg": null,
+        "rulesUrl": "srd-52/index.html",
+        "status": "generator",
+        "reason": "rpg-provider"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 0,
+    "topologies": []
+  }
+}

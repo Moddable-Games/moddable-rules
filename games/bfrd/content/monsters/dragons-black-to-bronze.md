@@ -357,9 +357,9 @@ The dragon can take 3 legendary actions, choosing from the options below. Only o
 
 **Languages** Common, Draconic
 
-**STR DEX CON INT WIS CHA**
-
-+9 +6 +14 +4 +9 +11
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| +9 | +6 | +14 | +4 | +9 | +11 |
 
 ***Charged Hide.*** When the blue dragon hasn’t exhaled its Lightning Breath, the electric charge builds up across its body. While the dragon’s Lightning Breath is available, it emits wild sparks of electricity, and each creature that starts its turn within 30 feet of the dragon must succeed on a DC 22 CON save or be incapacitated until the start of its next turn.
 

@@ -6400,6 +6400,38 @@
         }
       }
     },
+    "srd-52": {
+      "title": "System Reference Document 5.2.1",
+      "type": "rpg",
+      "hub_type": null,
+      "players": "2–8",
+      "status": "live",
+      "mechanics": [
+        "dice",
+        "combat",
+        "exploration",
+        "narrative",
+        "class-based"
+      ],
+      "complexity": "complex",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 0,
+        "topologies": []
+      },
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "content": {
+          "source": "data/",
+          "schema": {
+            "type": "category-list"
+          }
+        }
+      }
+    },
     "standard-52": {
       "title": "Standard 52-Card Deck",
       "type": "component",
@@ -7131,7 +7163,7 @@
     }
   },
   "stats": {
-    "totalFamilies": 61,
+    "totalFamilies": 62,
     "totalVariants": 301,
     "totalPlayable": 287,
     "totalDiagrams": 370,
@@ -7139,7 +7171,7 @@
       "hex": 23,
       "graph": 18,
       "track": 14,
-      "rpg": 37,
+      "rpg": 38,
       "tableau": 49,
       "grid": 241,
       "hexagonal-trisection": 2,
@@ -7150,7 +7182,7 @@
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "rpg": 20,
+      "rpg": 21,
       "component": 11,
       "platform": 1,
       "mod": 4,

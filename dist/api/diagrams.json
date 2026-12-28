@@ -1,14 +1,14 @@
 {
   "generated": "2026-12-28",
-  "total": 393,
+  "total": 394,
   "rendered": 370,
-  "missing": 23,
-  "families": 62,
+  "missing": 24,
+  "families": 63,
   "topologies": {
     "hex": 23,
     "graph": 18,
     "track": 14,
-    "rpg": 37,
+    "rpg": 38,
     "tableau": 49,
     "grid": 241,
     "hexagonal-trisection": 2,
@@ -4817,6 +4817,17 @@
       "topology": "rpg",
       "svg": null,
       "rulesUrl": "srd-35/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
+      "family": "srd-52",
+      "familyTitle": "System Reference Document 5.2.1",
+      "variant": "reference",
+      "variantTitle": "System Reference Document 5.2.1",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "srd-52/index.html",
       "status": "generator",
       "reason": "rpg-provider"
     },

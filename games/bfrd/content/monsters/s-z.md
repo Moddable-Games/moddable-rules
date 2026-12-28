@@ -149,11 +149,9 @@ published: true
 
 **Languages** Abyssal, Common, Infernal, telepathy 60 ft.
 
-**STR DEX CON INT WIS CHA**
-
-−1 +3 +1 +2
-
-+1 +7
+| STR | DEX | CON | INT | WIS | CHA |
+|---|---|---|---|---|---|
+| −1 | +3 | +1 | +2 | +1 | +7 |
 
 ***Telepathic Bond.*** The succubus ignores the range restriction on its telepathy when communicating with a creature it has charmed. The two don’t even need to be on the same plane of existence.
 
