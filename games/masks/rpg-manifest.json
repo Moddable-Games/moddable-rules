@@ -1,0 +1,57 @@
+{
+  "label": "Masks",
+  "version": "2",
+  "dataPath": "games/masks/data/",
+  "rulesUrl": "masks/",
+  "categories": [
+    {
+      "id": "playbooks",
+      "label": "Playbooks",
+      "file": "playbooks.json",
+      "color": "#ad1457",
+      "dataType": "entity",
+      "arrayKey": "playbooks",
+      "displayField": "name",
+      "searchFields": ["name", "summary", "important_labels"],
+      "cardFields": {
+        "title": "name",
+        "meta": ["Danger {labels.Danger} · Freak {labels.Freak} · Savior {labels.Savior} · Superior {labels.Superior} · Mundane {labels.Mundane}"],
+        "description": "summary"
+      },
+      "linkPath": "{page}/#{anchor}"
+    },
+    {
+      "id": "moves",
+      "label": "Moves",
+      "file": "moves.json",
+      "color": "#6a1b9a",
+      "dataType": "entity",
+      "arrayKey": "moves",
+      "displayField": "name",
+      "searchFields": ["name", "kind", "from", "text"],
+      "tag": {"field": "kind"},
+      "cardFields": {
+        "title": "name",
+        "meta": ["{from}"],
+        "description": "text"
+      },
+      "linkPath": "{page}/#{anchor}"
+    },
+    {
+      "id": "conditions",
+      "label": "Conditions",
+      "file": "conditions.json",
+      "color": "#37474f",
+      "dataType": "entity",
+      "arrayKey": "conditions",
+      "displayField": "name",
+      "searchFields": ["name", "penalty"],
+      "cardFields": {
+        "title": "name",
+        "meta": [],
+        "description": "penalty"
+      },
+      "linkPath": "{page}/#{anchor}"
+    }
+  ]
+}

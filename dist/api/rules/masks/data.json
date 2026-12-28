@@ -1,0 +1,50 @@
+{
+  "slug": "masks",
+  "title": "Masks: A New Generation",
+  "type": "rpg",
+  "hub_type": null,
+  "players": "3–5",
+  "status": "live",
+  "mechanics": [
+    "dice",
+    "narrative",
+    "combat"
+  ],
+  "complexity": "moderate",
+  "engine": {
+    "topology": {
+      "type": "none"
+    },
+    "content": {
+      "source": "data/",
+      "schema": {
+        "type": "category-list"
+      }
+    }
+  },
+  "variants": [],
+  "games": [],
+  "diagrams": {
+    "total": 1,
+    "rendered": 0,
+    "entries": [
+      {
+        "family": "masks",
+        "familyTitle": "Masks: A New Generation",
+        "variant": "reference",
+        "variantTitle": "Masks: A New Generation",
+        "topology": "rpg",
+        "svg": null,
+        "rulesUrl": "masks/index.html",
+        "status": "generator",
+        "reason": "rpg-provider"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 0,
+    "topologies": []
+  }
+}

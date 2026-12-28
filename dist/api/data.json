@@ -3567,6 +3567,36 @@
         ]
       }
     },
+    "masks": {
+      "title": "Masks: A New Generation",
+      "type": "rpg",
+      "hub_type": null,
+      "players": "3–5",
+      "status": "live",
+      "mechanics": [
+        "dice",
+        "narrative",
+        "combat"
+      ],
+      "complexity": "moderate",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 0,
+        "topologies": []
+      },
+      "engine": {
+        "topology": {
+          "type": "none"
+        },
+        "content": {
+          "source": "data/",
+          "schema": {
+            "type": "category-list"
+          }
+        }
+      }
+    },
     "mausritter": {
       "title": "Mausritter",
       "type": "rpg",
@@ -7069,7 +7099,7 @@
     }
   },
   "stats": {
-    "totalFamilies": 59,
+    "totalFamilies": 60,
     "totalVariants": 301,
     "totalPlayable": 287,
     "totalDiagrams": 370,
@@ -7077,7 +7107,7 @@
       "hex": 23,
       "graph": 18,
       "track": 14,
-      "rpg": 35,
+      "rpg": 36,
       "tableau": 49,
       "grid": 241,
       "hexagonal-trisection": 2,
@@ -7088,7 +7118,7 @@
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "rpg": 18,
+      "rpg": 19,
       "component": 11,
       "platform": 1,
       "mod": 4,

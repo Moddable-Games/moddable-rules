@@ -1,14 +1,14 @@
 {
   "generated": "2026-12-28",
   "stats": {
-    "totalGames": 59,
+    "totalGames": 60,
     "totalVariants": 301,
     "totalComponentGames": 52,
-    "totalPages": 811,
+    "totalPages": 843,
     "totalOracleTables": 745,
-    "totalDataFiles": 111,
+    "totalDataFiles": 114,
     "byType": {
-      "rpg": 18,
+      "rpg": 19,
       "standalone": 3,
       "hub": 2,
       "classic": 19,
@@ -18,7 +18,7 @@
       "game": 1
     },
     "byStatus": {
-      "live": 54,
+      "live": 55,
       "alpha": 2,
       "playtest": 3
     }
@@ -5500,6 +5500,211 @@
         "rulebook": "/api/rules/mancala/rulebook.md",
         "meta": "/api/rules/mancala/meta.json",
         "variants": "/api/rules/mancala/variants/"
+      }
+    },
+    {
+      "slug": "masks",
+      "title": "Masks: A New Generation",
+      "players": "3–5",
+      "duration": "120–240 min",
+      "age": "13+",
+      "tagline": "Young superheroes finding out who they are, while everyone tells them who to be",
+      "type": "rpg",
+      "status": "live",
+      "updated": "2026-12-28",
+      "version": "0.1.0",
+      "mechanics": [
+        "dice",
+        "narrative",
+        "combat"
+      ],
+      "complexity": "moderate",
+      "how_to_play": "Each player picks a playbook and plays a teenage hero. Moves trigger from what the characters do in the fiction: roll two six-sided dice plus a Label (Danger, Freak, Savior, Superior or Mundane); 10+ is a full hit, 7–9 a hit with a cost, 6 or less a miss that marks potential. Labels shift as other people's opinions sink in, and emotional conditions (Afraid, Angry, Guilty, Hopeless, Insecure) stand in for physical harm.",
+      "related": [
+        "dungeon-world",
+        "fate-core",
+        "forged-in-the-dark"
+      ],
+      "hub_type": null,
+      "variants": [],
+      "games": [],
+      "pages": [
+        {
+          "section": "gm",
+          "slug": "behind-the-masks",
+          "title": "Behind the Masks"
+        },
+        {
+          "section": "gm",
+          "slug": "chain-reactions",
+          "title": "Chain Reactions"
+        },
+        {
+          "section": "gm",
+          "slug": "custom-moves",
+          "title": "Custom Moves"
+        },
+        {
+          "section": "gm",
+          "slug": "gm-moves",
+          "title": "Your Moves"
+        },
+        {
+          "section": "gm",
+          "slug": "hooks-and-arcs",
+          "title": "Hooks and Arcs"
+        },
+        {
+          "section": "gm",
+          "slug": "npcs-and-villains",
+          "title": "NPCs and Villains"
+        },
+        {
+          "section": "gm",
+          "slug": "spin-offs",
+          "title": "Spin-Offs and Imaginary Stories"
+        },
+        {
+          "section": "gm",
+          "slug": "the-first-session",
+          "title": "The First Session"
+        },
+        {
+          "section": "gm",
+          "slug": "the-gm",
+          "title": "The GM"
+        },
+        {
+          "section": "gm",
+          "slug": "when-youre-not-busy",
+          "title": "When You’re Not Busy"
+        },
+        {
+          "section": "playbooks",
+          "slug": "the-beacon",
+          "title": "The Beacon"
+        },
+        {
+          "section": "playbooks",
+          "slug": "the-bull",
+          "title": "The Bull"
+        },
+        {
+          "section": "playbooks",
+          "slug": "the-delinquent",
+          "title": "The Delinquent"
+        },
+        {
+          "section": "playbooks",
+          "slug": "the-doomed",
+          "title": "The Doomed"
+        },
+        {
+          "section": "playbooks",
+          "slug": "the-janus",
+          "title": "The Janus"
+        },
+        {
+          "section": "playbooks",
+          "slug": "the-legacy",
+          "title": "The Legacy"
+        },
+        {
+          "section": "playbooks",
+          "slug": "the-nova",
+          "title": "The Nova"
+        },
+        {
+          "section": "playbooks",
+          "slug": "the-outsider",
+          "title": "The Outsider"
+        },
+        {
+          "section": "playbooks",
+          "slug": "the-protege",
+          "title": "The Protégé"
+        },
+        {
+          "section": "playbooks",
+          "slug": "the-roster",
+          "title": "The Roster"
+        },
+        {
+          "section": "playbooks",
+          "slug": "the-transformed",
+          "title": "The Transformed"
+        },
+        {
+          "section": "rules",
+          "slug": "adult-moves",
+          "title": "Adult Moves"
+        },
+        {
+          "section": "rules",
+          "slug": "advancement",
+          "title": "Advancement"
+        },
+        {
+          "section": "rules",
+          "slug": "basic-moves",
+          "title": "Basic Moves"
+        },
+        {
+          "section": "rules",
+          "slug": "conditions",
+          "title": "Conditions"
+        },
+        {
+          "section": "rules",
+          "slug": "influence",
+          "title": "Influence"
+        },
+        {
+          "section": "rules",
+          "slug": "introduction",
+          "title": "Introduction"
+        },
+        {
+          "section": "rules",
+          "slug": "potential-and-session-moves",
+          "title": "Potential and Session Moves"
+        },
+        {
+          "section": "rules",
+          "slug": "team-moves",
+          "title": "Team Moves"
+        },
+        {
+          "section": "rules",
+          "slug": "the-basics",
+          "title": "The Basics"
+        },
+        {
+          "section": "rules",
+          "slug": "the-heroes",
+          "title": "The Heroes"
+        },
+        {
+          "section": "rules",
+          "slug": "using-moves",
+          "title": "Using Moves in Play"
+        }
+      ],
+      "data": [
+        "conditions",
+        "moves",
+        "playbooks"
+      ],
+      "oracleCount": 0,
+      "sections": [
+        "Masks: A New Generation"
+      ],
+      "urls": {
+        "rulebook": "/api/rules/masks/rulebook.md",
+        "meta": "/api/rules/masks/meta.json",
+        "pages": "/api/rules/masks/pages/",
+        "search": "/api/rules/masks/search.json",
+        "data": "/api/rules/masks/data/"
       }
     },
     {

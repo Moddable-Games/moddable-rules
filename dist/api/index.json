@@ -2,12 +2,12 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (59 games)",
+      "description": "Game catalogue (60 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (59 families, 301 variants)",
+      "description": "Global enriched data (60 families, 301 variants)",
       "type": "json"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "path": "/api/entities.json",
-      "description": "All RPG entities (16 games)",
+      "description": "All RPG entities (17 games)",
       "type": "json"
     },
     {
@@ -938,6 +938,38 @@
       "listing": "/api/rules/mancala/variants/index.json"
     },
     {
+      "path": "/api/rules/masks/data.json",
+      "description": "Masks: A New Generation enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/masks/data/",
+      "description": "Masks: A New Generation data files (3)",
+      "type": "directory",
+      "listing": "/api/rules/masks/data/index.json"
+    },
+    {
+      "path": "/api/rules/masks/meta.json",
+      "description": "Masks: A New Generation metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/masks/pages/",
+      "description": "Masks: A New Generation sub-pages (32)",
+      "type": "directory",
+      "listing": "/api/rules/masks/pages/index.json"
+    },
+    {
+      "path": "/api/rules/masks/rulebook.md",
+      "description": "Masks: A New Generation hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/masks/search.json",
+      "description": "Masks: A New Generation sub-page search (464 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/mausritter/data.json",
       "description": "Mausritter enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1496,14 +1528,14 @@
   ],
   "generated": "2026-12-28",
   "stats": {
-    "totalGames": 59,
+    "totalGames": 60,
     "totalVariants": 301,
     "totalComponentGames": 52,
-    "totalPages": 811,
+    "totalPages": 843,
     "totalOracleTables": 745,
-    "totalDataFiles": 111,
+    "totalDataFiles": 114,
     "byType": {
-      "rpg": 18,
+      "rpg": 19,
       "standalone": 3,
       "hub": 2,
       "classic": 19,
@@ -1513,11 +1545,11 @@
       "game": 1
     },
     "byStatus": {
-      "live": 54,
+      "live": 55,
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 16870
+    "totalEntities": 16961
   },
   "deprecations": [
     {

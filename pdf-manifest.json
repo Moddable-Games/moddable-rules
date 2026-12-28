@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-23",
-  "total": 1430,
-  "totalPages": 48367,
-  "families": 63,
+  "generated": "2026-12-28",
+  "total": 1466,
+  "totalPages": 48857,
+  "families": 64,
   "byType": {
-    "rulebook": 126,
+    "rulebook": 128,
     "library": 34,
     "variant": 287,
-    "complete": 58,
-    "subPage": 874,
+    "complete": 60,
+    "subPage": 906,
     "componentGame": 51
   },
   "files": [
@@ -4649,6 +4649,222 @@
       "family": "mancala",
       "type": "variant",
       "pages": 3
+    },
+    {
+      "path": "masks/pdf/gm/behind-the-masks.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "masks/pdf/gm/chain-reactions.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "masks/pdf/gm/custom-moves.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "masks/pdf/gm/gm-moves.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "masks/pdf/gm/hooks-and-arcs.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 11
+    },
+    {
+      "path": "masks/pdf/gm/npcs-and-villains.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "masks/pdf/gm/spin-offs.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "masks/pdf/gm/the-first-session.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 5
+    },
+    {
+      "path": "masks/pdf/gm/the-gm.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "masks/pdf/gm/when-youre-not-busy.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "masks/pdf/masks-complete-v0.1.0.pdf",
+      "family": "masks",
+      "type": "complete",
+      "pages": 162
+    },
+    {
+      "path": "masks/pdf/masks-complete.pdf",
+      "family": "masks",
+      "type": "complete",
+      "pages": 162
+    },
+    {
+      "path": "masks/pdf/masks-rulebook-v0.1.0.pdf",
+      "family": "masks",
+      "type": "rulebook",
+      "pages": 4
+    },
+    {
+      "path": "masks/pdf/masks-rulebook.pdf",
+      "family": "masks",
+      "type": "rulebook",
+      "pages": 4
+    },
+    {
+      "path": "masks/pdf/playbooks/the-beacon.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "masks/pdf/playbooks/the-bull.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "masks/pdf/playbooks/the-delinquent.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "masks/pdf/playbooks/the-doomed.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "masks/pdf/playbooks/the-janus.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "masks/pdf/playbooks/the-legacy.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "masks/pdf/playbooks/the-nova.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "masks/pdf/playbooks/the-outsider.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "masks/pdf/playbooks/the-protege.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "masks/pdf/playbooks/the-roster.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "masks/pdf/playbooks/the-transformed.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "masks/pdf/rules/adult-moves.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 4
+    },
+    {
+      "path": "masks/pdf/rules/advancement.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "masks/pdf/rules/basic-moves.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 9
+    },
+    {
+      "path": "masks/pdf/rules/conditions.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "masks/pdf/rules/influence.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "masks/pdf/rules/introduction.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "masks/pdf/rules/potential-and-session-moves.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 2
+    },
+    {
+      "path": "masks/pdf/rules/team-moves.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
+      "path": "masks/pdf/rules/the-basics.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 6
+    },
+    {
+      "path": "masks/pdf/rules/the-heroes.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 7
+    },
+    {
+      "path": "masks/pdf/rules/using-moves.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 2
     },
     {
       "path": "mausritter/pdf/gm/adventure-site-toolbox.pdf",

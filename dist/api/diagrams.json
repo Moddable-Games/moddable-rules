@@ -1,14 +1,14 @@
 {
   "generated": "2026-12-28",
-  "total": 391,
+  "total": 392,
   "rendered": 370,
-  "missing": 21,
-  "families": 60,
+  "missing": 22,
+  "families": 61,
   "topologies": {
     "hex": 23,
     "graph": 18,
     "track": 14,
-    "rpg": 35,
+    "rpg": 36,
     "tableau": 49,
     "grid": 241,
     "hexagonal-trisection": 2,
@@ -4724,6 +4724,17 @@
       "topology": "rpg",
       "svg": null,
       "rulesUrl": "knave/index.html",
+      "status": "generator",
+      "reason": "rpg-provider"
+    },
+    {
+      "family": "masks",
+      "familyTitle": "Masks: A New Generation",
+      "variant": "reference",
+      "variantTitle": "Masks: A New Generation",
+      "topology": "rpg",
+      "svg": null,
+      "rulesUrl": "masks/index.html",
       "status": "generator",
       "reason": "rpg-provider"
     },
