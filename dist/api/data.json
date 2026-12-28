@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-28",
   "families": {
     "agon": {
       "title": "Agon",
@@ -138,8 +138,8 @@
       "complexity": "moderate",
       "stats": {
         "variantCount": 3,
-        "playable": 2,
-        "withDiagram": 2,
+        "playable": 3,
+        "withDiagram": 3,
         "topologies": [
           "graph"
         ]
@@ -1960,9 +1960,9 @@
       ],
       "complexity": "moderate",
       "stats": {
-        "variantCount": 154,
-        "playable": 151,
-        "withDiagram": 154,
+        "variantCount": 155,
+        "playable": 152,
+        "withDiagram": 155,
         "topologies": [
           "grid",
           "hex",
@@ -3645,9 +3645,9 @@
       ],
       "complexity": "simple",
       "stats": {
-        "variantCount": 7,
-        "playable": 7,
-        "withDiagram": 7,
+        "variantCount": 9,
+        "playable": 9,
+        "withDiagram": 9,
         "topologies": [
           "graph"
         ]
@@ -6273,6 +6273,39 @@
         ]
       }
     },
+    "square-grid": {
+      "title": "Square Grid & Counters",
+      "type": "component",
+      "hub_type": "component",
+      "players": "2",
+      "status": "live",
+      "mechanics": [
+        "abstract-strategy",
+        "capture",
+        "grid"
+      ],
+      "complexity": "simple",
+      "stats": {
+        "variantCount": 0,
+        "playable": 0,
+        "withDiagram": 3,
+        "topologies": []
+      },
+      "engine": {
+        "topology": {
+          "type": "grid"
+        },
+        "surface": "wood-classic",
+        "pieces": {
+          "set": "playstrategy-go-classic"
+        },
+        "players": [
+          "white",
+          "black"
+        ],
+        "plugin": "chess"
+      }
+    },
     "srd-35": {
       "title": "3.5 System Reference Document",
       "type": "rpg",
@@ -7036,17 +7069,17 @@
     }
   },
   "stats": {
-    "totalFamilies": 58,
-    "totalVariants": 298,
-    "totalPlayable": 283,
-    "totalDiagrams": 363,
+    "totalFamilies": 59,
+    "totalVariants": 301,
+    "totalPlayable": 287,
+    "totalDiagrams": 370,
     "topologies": {
       "hex": 23,
-      "graph": 16,
+      "graph": 18,
       "track": 14,
       "rpg": 35,
       "tableau": 49,
-      "grid": 237,
+      "grid": 241,
       "hexagonal-trisection": 2,
       "pit": 8,
       "triangular": 1
@@ -7056,7 +7089,7 @@
       "hub": 2,
       "classic": 19,
       "rpg": 18,
-      "component": 10,
+      "component": 11,
       "platform": 1,
       "mod": 4,
       "game": 1

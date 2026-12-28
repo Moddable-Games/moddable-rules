@@ -4404,6 +4404,18 @@
       "designer": null,
       "category": null,
       "engine": {
+        "pieces": {
+          "drawnAs": {
+            "centaur": "archbishop",
+            "champion": "chancellor"
+          },
+          "fenMap": {
+            "A": "wA",
+            "a": "bA",
+            "C": "wC",
+            "c": "bC"
+          }
+        },
         "topology": {
           "type": "grid",
           "rows": 8,
@@ -7644,6 +7656,12 @@
       "designer": null,
       "category": null,
       "engine": {
+        "pieces": {
+          "fenMap": {
+            "C": "wQueenCardinal",
+            "c": "bQueenCardinal"
+          }
+        },
         "topology": {
           "type": "grid",
           "rows": 8,
@@ -8566,11 +8584,11 @@
     {
       "slug": "giveaway",
       "parent": "chess",
-      "title": "Giveaway",
+      "title": "Giveaway (FICS rules)",
       "players": "2",
       "board": "8×8",
       "win": "Lose all pieces",
-      "special": "Forced captures. King is not royal. Stalemate is a loss.",
+      "special": "Losing chess under the FICS rules: forced captures, a King with no royal power, and a stalemate won by the player with fewer pieces left.",
       "playable": true,
       "order": 99,
       "designer": null,
@@ -8598,7 +8616,14 @@
           "chess": {
             "castling": false,
             "noCheck": true,
-            "stalemateMeaning": "loss"
+            "stalemateMeaning": "fewer-pieces",
+            "promotionChoices": [
+              "queen",
+              "rook",
+              "bishop",
+              "knight",
+              "king"
+            ]
           }
         }
       },
@@ -10028,6 +10053,12 @@
       "designer": null,
       "category": "asymmetric-armies",
       "engine": {
+        "pieces": {
+          "fenMap": {
+            "A": "wKnightArcher",
+            "a": "bKnightArcher"
+          }
+        },
         "topology": {
           "type": "grid",
           "rows": 8,
@@ -19317,6 +19348,314 @@
       }
     },
     {
+      "slug": "wolf-chess",
+      "parent": "chess",
+      "title": "Wolf Chess",
+      "players": "2",
+      "board": "8×10",
+      "win": "Checkmate",
+      "special": "Arno von Wilpert, 1943. Eight files and ten ranks, no knights at the start, and four new pieces: the Wolf (Rook + Knight), the Fox (Bishop + Knight), the Nightrider, and the Sergeant, a pawn that moves and captures one step straight or diagonally forward. A pawn may also promote to the Elephant (Queen + Nightrider). No castling.",
+      "playable": true,
+      "order": 99,
+      "designer": null,
+      "category": null,
+      "engine": {
+        "pieces": {
+          "drawnAs": {
+            "wolf": "chancellor",
+            "fox": "archbishop"
+          },
+          "fenMap": {
+            "W": "wC",
+            "w": "bC",
+            "F": "wA",
+            "f": "bA",
+            "H": "wNightrider",
+            "h": "bNightrider",
+            "S": "wSergeant",
+            "s": "bSergeant",
+            "E": "wQueenNightrider",
+            "e": "bQueenNightrider"
+          }
+        },
+        "topology": {
+          "type": "grid",
+          "rows": 10,
+          "cols": 8
+        },
+        "players": [
+          "white",
+          "black"
+        ],
+        "render": {
+          "cellSize": 40
+        },
+        "setup": "khbbrfwq/pssppssp/1pp2pp1/8/8/8/8/1PP2PP1/PSSPPSSP/KHBBRFWQ",
+        "vocabulary": {
+          "wolf": {
+            "symbols": {
+              "0": "W",
+              "1": "w"
+            }
+          },
+          "fox": {
+            "symbols": {
+              "0": "F",
+              "1": "f"
+            }
+          },
+          "nightrider": {
+            "symbols": {
+              "0": "H",
+              "1": "h"
+            }
+          },
+          "sergeant": {
+            "symbols": {
+              "0": "S",
+              "1": "s"
+            }
+          },
+          "elephant": {
+            "symbols": {
+              "0": "E",
+              "1": "e"
+            }
+          }
+        },
+        "plugins": {
+          "chess": {
+            "castling": false,
+            "pawnStartCells": "setup",
+            "promotionChoices": [
+              "queen",
+              "rook",
+              "bishop",
+              "knight",
+              "wolf",
+              "fox",
+              "nightrider",
+              "elephant"
+            ],
+            "regions": {
+              "sergeantStart": {
+                "rows": [
+                  [
+                    8,
+                    8
+                  ],
+                  [
+                    1,
+                    1
+                  ]
+                ]
+              },
+              "lastRank": {
+                "rows": [
+                  [
+                    0,
+                    0
+                  ],
+                  [
+                    9,
+                    9
+                  ]
+                ]
+              }
+            },
+            "promotion": [
+              {
+                "piece": "sergeant",
+                "in": "lastRank",
+                "to": [
+                  "queen",
+                  "rook",
+                  "bishop",
+                  "knight",
+                  "wolf",
+                  "fox",
+                  "nightrider"
+                ]
+              }
+            ],
+            "pieces": {
+              "wolf": {
+                "type": "compose",
+                "parts": [
+                  "rook",
+                  "knight"
+                ]
+              },
+              "fox": {
+                "type": "compose",
+                "parts": [
+                  "bishop",
+                  "knight"
+                ]
+              },
+              "nightrider": {
+                "type": "rider",
+                "dirs": [
+                  [
+                    -2,
+                    -1
+                  ],
+                  [
+                    -2,
+                    1
+                  ],
+                  [
+                    -1,
+                    -2
+                  ],
+                  [
+                    -1,
+                    2
+                  ],
+                  [
+                    1,
+                    -2
+                  ],
+                  [
+                    1,
+                    2
+                  ],
+                  [
+                    2,
+                    -1
+                  ],
+                  [
+                    2,
+                    1
+                  ]
+                ]
+              },
+              "elephant": {
+                "type": "compose",
+                "parts": [
+                  "queen",
+                  {
+                    "type": "rider",
+                    "dirs": [
+                      [
+                        -2,
+                        -1
+                      ],
+                      [
+                        -2,
+                        1
+                      ],
+                      [
+                        -1,
+                        -2
+                      ],
+                      [
+                        -1,
+                        2
+                      ],
+                      [
+                        1,
+                        -2
+                      ],
+                      [
+                        1,
+                        2
+                      ],
+                      [
+                        2,
+                        -1
+                      ],
+                      [
+                        2,
+                        1
+                      ]
+                    ]
+                  }
+                ]
+              },
+              "sergeant": {
+                "directional": true,
+                "type": "positional",
+                "cases": [
+                  {
+                    "in": "sergeantStart",
+                    "move": {
+                      "divergent": {
+                        "move": {
+                          "type": "rider",
+                          "dirs": [
+                            [
+                              -1,
+                              0
+                            ],
+                            [
+                              -1,
+                              -1
+                            ],
+                            [
+                              -1,
+                              1
+                            ]
+                          ],
+                          "maxSteps": 2
+                        },
+                        "capture": {
+                          "type": "leaper",
+                          "offsets": [
+                            [
+                              -1,
+                              0
+                            ],
+                            [
+                              -1,
+                              -1
+                            ],
+                            [
+                              -1,
+                              1
+                            ]
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "move": {
+                      "type": "leaper",
+                      "offsets": [
+                        [
+                          -1,
+                          0
+                        ],
+                        [
+                          -1,
+                          -1
+                        ],
+                        [
+                          -1,
+                          1
+                        ]
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        }
+      },
+      "diagram": {
+        "svg": "games/chess/diagrams/svg/wolf-chess-board.svg",
+        "topology": "grid",
+        "status": "rendered"
+      },
+      "urls": {
+        "rules": "/api/rules/chess/variants/wolf-chess.md",
+        "meta": "/api/rules/chess/variants/wolf-chess.json",
+        "page": "/chess/variants/wolf-chess/"
+      }
+    },
+    {
       "slug": "xiang-fu",
       "parent": "chess",
       "title": "Xiang Fu",
@@ -19948,8 +20287,8 @@
   ],
   "games": [],
   "diagrams": {
-    "total": 154,
-    "rendered": 154,
+    "total": 155,
+    "rendered": 155,
     "entries": [
       {
         "family": "chess",
@@ -20639,7 +20978,7 @@
         "family": "chess",
         "familyTitle": "Chess",
         "variant": "giveaway",
-        "variantTitle": "Giveaway",
+        "variantTitle": "Giveaway (FICS rules)",
         "topology": "grid",
         "svg": "games/chess/diagrams/svg/giveaway-board.svg",
         "rulesUrl": "chess/variants/giveaway/index.html",
@@ -21778,6 +22117,18 @@
       {
         "family": "chess",
         "familyTitle": "Chess",
+        "variant": "wolf-chess",
+        "variantTitle": "Wolf Chess",
+        "topology": "grid",
+        "svg": "games/chess/diagrams/svg/wolf-chess-board.svg",
+        "rulesUrl": "chess/variants/wolf-chess/index.html",
+        "playable": true,
+        "status": "rendered",
+        "players": "2"
+      },
+      {
+        "family": "chess",
+        "familyTitle": "Chess",
         "variant": "xiang-fu",
         "variantTitle": "Xiang Fu",
         "topology": "grid",
@@ -21802,9 +22153,9 @@
     ]
   },
   "stats": {
-    "variantCount": 154,
-    "playable": 151,
-    "withDiagram": 154,
+    "variantCount": 155,
+    "playable": 152,
+    "withDiagram": 155,
     "topologies": [
       "grid",
       "hex",

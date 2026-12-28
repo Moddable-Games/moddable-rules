@@ -15,6 +15,8 @@ A cross-shaped board of 33 points: a 3×3 square of points in the middle, with a
 
 The Geese fill all six points of one arm of the cross, the whole row of seven points next to that arm, and the two end points of the central row. The Fox starts on the centre point.
 
+{{svg:fox-and-geese-board.svg "Fox and Geese — starting position"}}
+
 Players toss a coin to decide who plays the Fox. The Geese move first.
 
 ### Movement

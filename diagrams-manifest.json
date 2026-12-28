@@ -14,6 +14,18 @@
   {
     "family": "asalto",
     "familyTitle": "Asalto",
+    "variant": "fox-and-geese",
+    "variantTitle": "Fox and Geese",
+    "topology": "graph",
+    "svg": "games/asalto/diagrams/svg/fox-and-geese-board.svg",
+    "rulesUrl": "asalto/variants/fox-and-geese/index.html",
+    "playable": true,
+    "status": "rendered",
+    "players": "2"
+  },
+  {
+    "family": "asalto",
+    "familyTitle": "Asalto",
     "variant": "royal-garrison",
     "variantTitle": "Royal Garrison",
     "topology": "graph",
@@ -892,7 +904,7 @@
     "family": "chess",
     "familyTitle": "Chess",
     "variant": "giveaway",
-    "variantTitle": "Giveaway",
+    "variantTitle": "Giveaway (FICS rules)",
     "topology": "grid",
     "svg": "games/chess/diagrams/svg/giveaway-board.svg",
     "rulesUrl": "chess/variants/giveaway/index.html",
@@ -2024,6 +2036,18 @@
     "topology": "grid",
     "svg": "games/chess/diagrams/svg/wildebeest-board.svg",
     "rulesUrl": "chess/variants/wildebeest/index.html",
+    "playable": true,
+    "status": "rendered",
+    "players": "2"
+  },
+  {
+    "family": "chess",
+    "familyTitle": "Chess",
+    "variant": "wolf-chess",
+    "variantTitle": "Wolf Chess",
+    "topology": "grid",
+    "svg": "games/chess/diagrams/svg/wolf-chess-board.svg",
+    "rulesUrl": "chess/variants/wolf-chess/index.html",
     "playable": true,
     "status": "rendered",
     "players": "2"
@@ -3281,11 +3305,35 @@
   {
     "family": "morris",
     "familyTitle": "Nine Men's Morris",
+    "variant": "nine-holes",
+    "variantTitle": "Nine Holes",
+    "topology": "graph",
+    "svg": "games/morris/diagrams/svg/nine-holes-board.svg",
+    "rulesUrl": "morris/variants/nine-holes/index.html",
+    "playable": true,
+    "status": "rendered",
+    "players": "2"
+  },
+  {
+    "family": "morris",
+    "familyTitle": "Nine Men's Morris",
     "variant": "nine-mens-morris",
     "variantTitle": "Nine Men's Morris",
     "topology": "graph",
     "svg": "games/morris/diagrams/svg/nine-mens-morris-board.svg",
     "rulesUrl": "morris/variants/nine-mens-morris/index.html",
+    "playable": true,
+    "status": "rendered",
+    "players": "2"
+  },
+  {
+    "family": "morris",
+    "familyTitle": "Nine Men's Morris",
+    "variant": "picaria",
+    "variantTitle": "Picaria",
+    "topology": "graph",
+    "svg": "games/morris/diagrams/svg/picaria-board.svg",
+    "rulesUrl": "morris/variants/picaria/index.html",
     "playable": true,
     "status": "rendered",
     "players": "2"
@@ -3793,6 +3841,45 @@
     "rulesUrl": "shogi/variants/yari-shogi/index.html",
     "playable": true,
     "status": "rendered",
+    "players": "2"
+  },
+  {
+    "family": "square-grid",
+    "familyTitle": "Square Grid & Counters",
+    "variant": "clobber",
+    "variantTitle": "Clobber",
+    "topology": "grid",
+    "svg": "games/square-grid/diagrams/svg/clobber-board.svg",
+    "rulesUrl": "square-grid/games/clobber/index.html",
+    "playable": false,
+    "status": "rendered",
+    "reason": "component-game",
+    "players": "2"
+  },
+  {
+    "family": "square-grid",
+    "familyTitle": "Square Grid & Counters",
+    "variant": "fox-and-hounds",
+    "variantTitle": "Fox and Hounds",
+    "topology": "grid",
+    "svg": "games/square-grid/diagrams/svg/fox-and-hounds-board.svg",
+    "rulesUrl": "square-grid/games/fox-and-hounds/index.html",
+    "playable": false,
+    "status": "rendered",
+    "reason": "component-game",
+    "players": "2"
+  },
+  {
+    "family": "square-grid",
+    "familyTitle": "Square Grid & Counters",
+    "variant": "three-musketeers",
+    "variantTitle": "Three Musketeers",
+    "topology": "grid",
+    "svg": "games/square-grid/diagrams/svg/three-musketeers-board.svg",
+    "rulesUrl": "square-grid/games/three-musketeers/index.html",
+    "playable": false,
+    "status": "rendered",
+    "reason": "component-game",
     "players": "2"
   },
   {
@@ -4467,17 +4554,6 @@
     "playable": true,
     "status": "rendered",
     "players": 2
-  },
-  {
-    "family": "asalto",
-    "familyTitle": "Asalto",
-    "variant": "fox-and-geese",
-    "variantTitle": "Fox and Geese",
-    "topology": "graph",
-    "svg": null,
-    "rulesUrl": "asalto/variants/fox-and-geese/index.html",
-    "status": "missing",
-    "reason": "pending"
   },
   {
     "family": "basic-fantasy",

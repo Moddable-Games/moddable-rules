@@ -1,0 +1,97 @@
+{
+  "slug": "square-grid",
+  "title": "Square Grid & Counters",
+  "type": "component",
+  "hub_type": "component",
+  "players": "2",
+  "status": "live",
+  "mechanics": [
+    "abstract-strategy",
+    "capture",
+    "grid"
+  ],
+  "complexity": "simple",
+  "engine": {
+    "topology": {
+      "type": "grid"
+    },
+    "surface": "wood-classic",
+    "pieces": {
+      "set": "playstrategy-go-classic"
+    },
+    "players": [
+      "white",
+      "black"
+    ],
+    "plugin": "chess"
+  },
+  "variants": [],
+  "games": [
+    {
+      "slug": "clobber",
+      "title": "Clobber",
+      "players": "2"
+    },
+    {
+      "slug": "fox-and-hounds",
+      "title": "Fox and Hounds",
+      "players": "2"
+    },
+    {
+      "slug": "three-musketeers",
+      "title": "Three Musketeers",
+      "players": "2"
+    }
+  ],
+  "diagrams": {
+    "total": 3,
+    "rendered": 3,
+    "entries": [
+      {
+        "family": "square-grid",
+        "familyTitle": "Square Grid & Counters",
+        "variant": "clobber",
+        "variantTitle": "Clobber",
+        "topology": "grid",
+        "svg": "games/square-grid/diagrams/svg/clobber-board.svg",
+        "rulesUrl": "square-grid/games/clobber/index.html",
+        "playable": false,
+        "status": "rendered",
+        "reason": "component-game",
+        "players": "2"
+      },
+      {
+        "family": "square-grid",
+        "familyTitle": "Square Grid & Counters",
+        "variant": "fox-and-hounds",
+        "variantTitle": "Fox and Hounds",
+        "topology": "grid",
+        "svg": "games/square-grid/diagrams/svg/fox-and-hounds-board.svg",
+        "rulesUrl": "square-grid/games/fox-and-hounds/index.html",
+        "playable": false,
+        "status": "rendered",
+        "reason": "component-game",
+        "players": "2"
+      },
+      {
+        "family": "square-grid",
+        "familyTitle": "Square Grid & Counters",
+        "variant": "three-musketeers",
+        "variantTitle": "Three Musketeers",
+        "topology": "grid",
+        "svg": "games/square-grid/diagrams/svg/three-musketeers-board.svg",
+        "rulesUrl": "square-grid/games/three-musketeers/index.html",
+        "playable": false,
+        "status": "rendered",
+        "reason": "component-game",
+        "players": "2"
+      }
+    ]
+  },
+  "stats": {
+    "variantCount": 0,
+    "playable": 0,
+    "withDiagram": 3,
+    "topologies": []
+  }
+}

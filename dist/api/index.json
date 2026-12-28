@@ -2,17 +2,17 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (58 games)",
+      "description": "Game catalogue (59 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (58 families, 298 variants)",
+      "description": "Global enriched data (59 families, 301 variants)",
       "type": "json"
     },
     {
       "path": "/api/diagrams.json",
-      "description": "Board diagram manifest (363 rendered)",
+      "description": "Board diagram manifest (370 rendered)",
       "type": "json"
     },
     {
@@ -242,7 +242,7 @@
     },
     {
       "path": "/api/rules/chess/variants/",
-      "description": "Chess variant files (154 md + json)",
+      "description": "Chess variant files (155 md + json)",
       "type": "directory",
       "listing": "/api/rules/chess/variants/index.json"
     },
@@ -1028,7 +1028,7 @@
     },
     {
       "path": "/api/rules/morris/variants/",
-      "description": "Nine Men's Morris variant files (7 md + json)",
+      "description": "Nine Men's Morris variant files (9 md + json)",
       "type": "directory",
       "listing": "/api/rules/morris/variants/index.json"
     },
@@ -1236,6 +1236,27 @@
       "description": "Shogi variant files (24 md + json)",
       "type": "directory",
       "listing": "/api/rules/shogi/variants/index.json"
+    },
+    {
+      "path": "/api/rules/square-grid/data.json",
+      "description": "Square Grid & Counters enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/square-grid/games/",
+      "description": "Square Grid & Counters component games (3)",
+      "type": "directory",
+      "listing": "/api/rules/square-grid/games/index.json"
+    },
+    {
+      "path": "/api/rules/square-grid/meta.json",
+      "description": "Square Grid & Counters metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/square-grid/rulebook.md",
+      "description": "Square Grid & Counters hub rulebook",
+      "type": "markdown"
     },
     {
       "path": "/api/rules/srd-35/data.json",
@@ -1473,11 +1494,11 @@
       "type": "json"
     }
   ],
-  "generated": "2026-12-23",
+  "generated": "2026-12-28",
   "stats": {
-    "totalGames": 58,
-    "totalVariants": 298,
-    "totalComponentGames": 49,
+    "totalGames": 59,
+    "totalVariants": 301,
+    "totalComponentGames": 52,
     "totalPages": 811,
     "totalOracleTables": 745,
     "totalDataFiles": 111,
@@ -1486,13 +1507,13 @@
       "standalone": 3,
       "hub": 2,
       "classic": 19,
-      "component": 10,
+      "component": 11,
       "platform": 1,
       "mod": 4,
       "game": 1
     },
     "byStatus": {
-      "live": 53,
+      "live": 54,
       "alpha": 2,
       "playtest": 3
     },

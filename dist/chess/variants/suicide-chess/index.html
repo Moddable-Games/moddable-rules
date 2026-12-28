@@ -41,7 +41,7 @@
 
 <div class="variant-cover">
   <div class="variant-cover-inner">
-    <span class="variant-cover-label">Chess · Variant 138 of 154</span>
+    <span class="variant-cover-label">Chess · Variant 138 of 155</span>
     <h1 class="variant-cover-title">Suicide Chess</h1>
     <div class="variant-cover-stats"><span class="variant-stat"><span class="variant-stat-val">8×8</span><span class="variant-stat-lbl">Board</span></span>
       <span class="variant-stat"><span class="variant-stat-val">2</span><span class="variant-stat-lbl">Players</span></span></div>
@@ -110,10 +110,10 @@
 <td>Yes</td>
 </tr>
 <tr>
-<td>Giveaway</td>
+<td>Giveaway (FICS rules)</td>
 <td>Yes</td>
-<td>Loss for the stalemated player</td>
-<td>No</td>
+<td>Fewer pieces left wins; equal draws</td>
+<td>Yes</td>
 </tr>
 <tr>
 <td><strong>Suicide Chess</strong></td>
@@ -129,7 +129,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>Antichess, Giveaway, Suicide Chess and Losing Chess are used interchangeably in the wider world, and different servers implement different rule combinations under each name. This library treats them as four distinct rulesets, differing on forced captures, the meaning of stalemate, and whether pawns may promote to King. Where an external source appears to contradict one of these files, it is most likely describing a different member of the family under a shared name. The table above is authoritative for this library.</p>
+<p>Antichess, Giveaway, Suicide Chess and Losing Chess are used interchangeably in the wider world, and servers settle a stalemate differently under each name. Antichess plays the International rules, Giveaway the FICS rules and Suicide Chess the AISE rules, each as its page cites.</p>
 <h3 id="strategy">Strategy</h3>
 <p>Similar to Giveaway, but the draw-by-stalemate option adds a defensive layer. If you’re losing (i.e., your opponent is losing pieces faster than you), you can aim for a stalemate position. This makes the endgame more complex and gives the “losing” side more fighting chances.</p>
 <h3 id="attribution">Attribution</h3>

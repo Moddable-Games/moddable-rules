@@ -222,7 +222,16 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 ## Changelog
 
+#### 2026-12-28
+- Fox and Hounds (Square Grid), Nine Holes (Morris) and Wolf Chess written and playable, each from two sources: Wikipedia with BoardGameGeek, What Do We Do All Day, and Hans Bodlaender's transcription of von Wilpert's 1943 booklet. Where they differ (the fox's square, Wolf Chess's black array and promotions) both readings are recorded
+- Giveaway now plays the FICS rules for losing chess, cited from Wikipedia and the Chess Variant Pages: a stalemate is won by the player with fewer pieces left, equal numbers draw, and a pawn may promote to King. It had made a stalemate a loss for the stalemated player, a rule no source gives. Antichess, Giveaway and Suicide Chess each name their rule set (International, FICS, AISE) in place of a sentence calling this library's own split authoritative
+- Fox and Geese, Picaria, Clobber and Three Musketeers are playable, each with its board on its page. Picaria loses when a player cannot move, as every morris game the engine plays does; neither source gives a standard rule, so this is recorded as an approximation. So is a Three Musketeers draw when the enemies cannot move, a case the sources do not cover
+- Embassy Chess shows its board, now that the Cardinal and Marshall are drawn with their own art. Grand Chess's board is corrected the same way, as are the Cannons on the Shako and Metamachy boards
+- Seventeen chess boards draw each fairy piece with an image of that piece, where they had borrowed whatever image shared its letter: Camels, an Eagle, Khan's Kheshig, Shinobi's Monk and Chunin (a lance), Spartan's Captain, Synochess's Advisor and the Turkish Ratha (a chariot) from licensed art, and a lettered disc for the Mann, Crocodile, Centurion, Champion, Coordinator, Empire's Cardinal and Khan's Archer, which no set draws
+
 #### 2026-12-23
+- Picaria, the Zuni and Pueblo three-in-a-row game, joins the Morris family from Wikipedia and Math Central (two sources that differ only on whether the centre is barred at the start). Rules only until the engine plays it
+- New hub, Square Grid & Counters: games for a board of squares of any size and plain counters. Clobber (Albert, Grossman and Nowakowski, 2001), from the inventors' paper and Science News, and Three Musketeers (Sackson's *A Gamut of Games*, 1969). Rules only until the engine plays them
 - Embassy Chess (Kevin Hill, 2005): a 10×8 board with Marshall and Cardinal, and four ways to castle. The engine offers two of them, and its board stays off the page until the Cardinal is drawn with the right art
 - Fox and Geese joins the Asalto family: fifteen geese and the rules from Masters Traditional Games, with Wikipedia's thirteen-geese version recorded where the two disagree. Rules only until the engine plays it
 - Suicide Chess follows the AISE rules from the Chess Variant Pages: stalemate draws, and pawns may promote to King (previously barred)

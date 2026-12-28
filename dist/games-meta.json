@@ -454,7 +454,7 @@
       },
       {
         "slug": "giveaway",
-        "title": "Giveaway"
+        "title": "Giveaway (FICS rules)"
       },
       {
         "slug": "glinski",
@@ -831,6 +831,10 @@
       {
         "slug": "wildebeest",
         "title": "Standard Wildebeest Chess"
+      },
+      {
+        "slug": "wolf-chess",
+        "title": "Wolf Chess"
       },
       {
         "slug": "xiang-fu",
@@ -1748,7 +1752,7 @@
     "tagline": "The ancient mill game, played on stone, cloth, and wood across five continents",
     "type": "classic",
     "status": "live",
-    "updated": "2026-06-15",
+    "updated": "2026-12-23",
     "variantHub": true,
     "variants": [
       {
@@ -1760,8 +1764,16 @@
         "title": "Morabaraba"
       },
       {
+        "slug": "nine-holes",
+        "title": "Nine Holes"
+      },
+      {
         "slug": "nine-mens-morris",
         "title": "Nine Men's Morris"
+      },
+      {
+        "slug": "picaria",
+        "title": "Picaria"
       },
       {
         "slug": "shax",
@@ -2113,6 +2125,37 @@
     ],
     "sections": [
       "Variant Library"
+    ],
+    "howToPlay": null
+  },
+  {
+    "slug": "square-grid",
+    "title": "Square Grid & Counters",
+    "players": "2",
+    "duration": "10–30 min",
+    "age": "8+",
+    "tagline": "Games for a board of squares, any size, and a handful of counters",
+    "type": "component",
+    "status": "live",
+    "updated": "2026-12-23",
+    "variantHub": false,
+    "variants": [
+      {
+        "slug": "clobber",
+        "title": "Clobber"
+      },
+      {
+        "slug": "fox-and-hounds",
+        "title": "Fox and Hounds"
+      },
+      {
+        "slug": "three-musketeers",
+        "title": "Three Musketeers"
+      }
+    ],
+    "sections": [
+      "Square Grid & Counters",
+      "Games"
     ],
     "howToPlay": null
   },

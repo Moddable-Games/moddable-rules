@@ -41,7 +41,7 @@
 
 <div class="variant-cover">
   <div class="variant-cover-inner">
-    <span class="variant-cover-label">Chess · Variant 103 of 154</span>
+    <span class="variant-cover-label">Chess · Variant 103 of 155</span>
     <h1 class="variant-cover-title">Omnicide</h1>
     <div class="variant-cover-stats"><span class="variant-stat"><span class="variant-stat-val">8×8</span><span class="variant-stat-lbl">Board</span></span>
       <span class="variant-stat"><span class="variant-stat-val">2</span><span class="variant-stat-lbl">Players</span></span></div>
@@ -111,10 +111,10 @@
 <td>Yes</td>
 </tr>
 <tr>
-<td>Giveaway</td>
+<td>Giveaway (FICS rules)</td>
 <td>Yes</td>
-<td>Loss for the stalemated player</td>
-<td>No</td>
+<td>Fewer pieces left wins; equal draws</td>
+<td>Yes</td>
 </tr>
 <tr>
 <td>Suicide Chess</td>
@@ -130,7 +130,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>Antichess, Giveaway, Suicide Chess and Losing Chess are used interchangeably in the wider world, and different servers implement different rule combinations under each name. This library treats them as four distinct rulesets, differing on forced captures, the meaning of stalemate, and whether pawns may promote to King. Where an external source appears to contradict one of these files, it is most likely describing a different member of the family under a shared name. The table above is authoritative for this library.</p>
+<p>Antichess, Giveaway, Suicide Chess and Losing Chess are used interchangeably in the wider world, and servers settle a stalemate differently under each name. Antichess plays the International rules, Giveaway the FICS rules and Suicide Chess the AISE rules, each as its page cites.</p>
 <h3 id="strategy">Strategy</h3>
 <p>Since captures are not forced, you cannot simply “feed” pieces to your opponent as in Antichess. You must create positions where capturing your pieces benefits the opponent (or where leaving them alive is worse). Pawns are liabilities — they are hard to get captured without cooperation. Try to create positions where your pieces are en prise AND the opponent gains something by taking them (e.g., clearing a promotion path for their own pawn while taking yours).</p>
 <h3 id="attribution">Attribution</h3>

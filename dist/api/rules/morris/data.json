@@ -366,12 +366,117 @@
         "meta": "/api/rules/morris/variants/shax.json",
         "page": "/morris/variants/shax/"
       }
+    },
+    {
+      "slug": "picaria",
+      "parent": "morris",
+      "title": "Picaria",
+      "players": "2",
+      "board": "3×3 points with diagonals (9 points)",
+      "win": "Form a three-in-a-row in any direction",
+      "special": "Pueblo three-in-a-row game. Place three pieces each, then move them one step along the lines; no jumping. The diagonals that join the midpoints of the sides set its board apart from Three Men's Morris.",
+      "playable": true,
+      "order": 8,
+      "designer": null,
+      "category": null,
+      "engine": {
+        "topology": {
+          "type": "graph",
+          "structure": "concentric-rings",
+          "params": {
+            "rings": 1,
+            "midpoints": true,
+            "diagonals": true,
+            "midpointDiagonals": true
+          }
+        },
+        "render": {
+          "canvasSize": 200
+        },
+        "players": [
+          "white",
+          "black"
+        ],
+        "plugins": {
+          "morris": {
+            "piecesPerPlayer": 3,
+            "movement": "adjacent",
+            "winOnMill": true,
+            "flying": false,
+            "barred": {
+              "points": [
+                "n9"
+              ],
+              "untilPlaced": 1
+            }
+          }
+        }
+      },
+      "diagram": {
+        "svg": "games/morris/diagrams/svg/picaria-board.svg",
+        "topology": "graph",
+        "status": "rendered"
+      },
+      "urls": {
+        "rules": "/api/rules/morris/variants/picaria.md",
+        "meta": "/api/rules/morris/variants/picaria.json",
+        "page": "/morris/variants/picaria/"
+      }
+    },
+    {
+      "slug": "nine-holes",
+      "parent": "morris",
+      "title": "Nine Holes",
+      "players": "2",
+      "board": "3×3 points joined by lines, no diagonals (9 points)",
+      "win": "Make a row of three, across or down",
+      "special": "English three-in-a-row game played since the Middle Ages. Place three pieces each, then step them along the lines; diagonal rows do not count, and there are no diagonal lines to move along.",
+      "playable": true,
+      "order": 9,
+      "designer": null,
+      "category": null,
+      "engine": {
+        "topology": {
+          "type": "graph",
+          "structure": "concentric-rings",
+          "params": {
+            "rings": 1,
+            "midpoints": true
+          }
+        },
+        "render": {
+          "canvasSize": 200
+        },
+        "players": [
+          "white",
+          "black"
+        ],
+        "plugins": {
+          "morris": {
+            "piecesPerPlayer": 3,
+            "movement": "adjacent",
+            "winOnMill": true,
+            "flying": false,
+            "stalemateMeaning": "draw"
+          }
+        }
+      },
+      "diagram": {
+        "svg": "games/morris/diagrams/svg/nine-holes-board.svg",
+        "topology": "graph",
+        "status": "rendered"
+      },
+      "urls": {
+        "rules": "/api/rules/morris/variants/nine-holes.md",
+        "meta": "/api/rules/morris/variants/nine-holes.json",
+        "page": "/morris/variants/nine-holes/"
+      }
     }
   ],
   "games": [],
   "diagrams": {
-    "total": 7,
-    "rendered": 7,
+    "total": 9,
+    "rendered": 9,
     "entries": [
       {
         "family": "morris",
@@ -400,11 +505,35 @@
       {
         "family": "morris",
         "familyTitle": "Nine Men's Morris",
+        "variant": "nine-holes",
+        "variantTitle": "Nine Holes",
+        "topology": "graph",
+        "svg": "games/morris/diagrams/svg/nine-holes-board.svg",
+        "rulesUrl": "morris/variants/nine-holes/index.html",
+        "playable": true,
+        "status": "rendered",
+        "players": "2"
+      },
+      {
+        "family": "morris",
+        "familyTitle": "Nine Men's Morris",
         "variant": "nine-mens-morris",
         "variantTitle": "Nine Men's Morris",
         "topology": "graph",
         "svg": "games/morris/diagrams/svg/nine-mens-morris-board.svg",
         "rulesUrl": "morris/variants/nine-mens-morris/index.html",
+        "playable": true,
+        "status": "rendered",
+        "players": "2"
+      },
+      {
+        "family": "morris",
+        "familyTitle": "Nine Men's Morris",
+        "variant": "picaria",
+        "variantTitle": "Picaria",
+        "topology": "graph",
+        "svg": "games/morris/diagrams/svg/picaria-board.svg",
+        "rulesUrl": "morris/variants/picaria/index.html",
         "playable": true,
         "status": "rendered",
         "players": "2"
@@ -460,9 +589,9 @@
     ]
   },
   "stats": {
-    "variantCount": 7,
-    "playable": 7,
-    "withDiagram": 7,
+    "variantCount": 9,
+    "playable": 9,
+    "withDiagram": 9,
     "topologies": [
       "graph"
     ]

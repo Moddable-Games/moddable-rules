@@ -1,7 +1,6 @@
-## Giveaway
+## Giveaway (FICS rules)
 
-Forced captures. Lose all your pieces to win. Stalemate counts as a loss for the stalemated player. The ultimate inversion of chess logic.
-
+Forced captures. Lose all your pieces to win. When a player cannot move, the player with fewer pieces left wins. These are the FICS rules for losing chess, one of the three ways servers settle a stalemate.
 
 {{svg:giveaway-board.svg "Giveaway — starting position"}}
 
@@ -15,31 +14,31 @@ Forced captures. Lose all your pieces to win. Stalemate counts as a loss for the
 
 ### Rules
 
-- If you can capture, you MUST capture. If multiple captures are available, you choose which one.
-- The King is not royal — there is no check or checkmate. The King can be captured like any other piece.
-- No castling (the King has no special status).
-- Pawns promote normally (Queen, Rook, Bishop, or Knight).
-- Stalemate = loss for the stalemated player (the player who cannot move loses).
+- If you can capture, you must capture. If more than one capture is available, you choose which.
+- The King has no royal power: there is no check or checkmate, and the King can be captured like any other piece.
+- No castling.
+- A pawn promotes to a Queen, Rook, Bishop, Knight or King.
 
-### Win Condition
+### Winning
 
-Lose all of your pieces (including the King).
+- Lose all of your pieces, the King included, and you win.
+- **Stalemate:** if the player to move has no legal move, the player with fewer pieces left wins. With equal numbers, the game is drawn.
 
 ### Strategy
 
-You want to GIVE pieces away, not protect them. However, forced captures means your opponent can force you to capture their pieces too — creating bizarre tactical lines. The ideal position has your pieces offering themselves while your opponent's pieces have no captures available. Pawns are hard to lose (they only capture diagonally) and become liabilities in the endgame. Underpromotion to Bishop is sometimes correct to limit your own capture options.
+You want to give pieces away, not protect them. Forced captures mean your opponent can force you to capture their pieces too, creating bizarre tactical lines. The ideal position has your pieces offering themselves while your opponent's pieces have no captures available. Pawns are hard to lose (they only capture diagonally) and become liabilities in the endgame. Under the FICS rules a stalemate is a race to have shed more pieces, so a blocked position late in the game is not a lottery.
 
-### The Antichess Family
+### The losing chess family
 
-| Variant | Captures forced | Stalemate | King promotion |
-|---|---|---|---|
-| Antichess | Yes | Win for the stalemated player | Yes |
-| **Giveaway** | Yes | Loss for the stalemated player | No |
-| Suicide Chess | Yes | Draw | Yes |
-| Omnicide | No | Draw | No |
+| Variant | Captures forced | Stalemate | King promotion | Rules |
+|---|---|---|---|---|
+| Antichess | Yes | Win for the stalemated player | Yes | International |
+| **Giveaway (FICS rules)** | Yes | Fewer pieces left wins; equal draws | Yes | FICS |
+| Suicide Chess | Yes | Draw | Yes | AISE |
+| Omnicide | No | Draw | No | |
 
-Antichess, Giveaway, Suicide Chess and Losing Chess are used interchangeably in the wider world, and different servers implement different rule combinations under each name. This library treats them as four distinct rulesets, differing on forced captures, the meaning of stalemate, and whether pawns may promote to King. Where an external source appears to contradict one of these files, it is most likely describing a different member of the family under a shared name. The table above is authoritative for this library.
+Antichess, Giveaway, Suicide Chess and Losing Chess are used interchangeably in the wider world, and servers settle a stalemate differently under each name. Each page here names the rule set it plays.
 
 ### Attribution
 
-Traditional variant. Also known as "Giveaway Chess." Public domain.
+Traditional variant, also known as giveaway chess. Public domain. Rules from Wikipedia's *Losing chess* (read 2026-12-28): "FICS rules resolve stalemate as a win for the player with the fewer number of pieces remaining", and "a pawn may also be promoted to a king". The Chess Variant Pages' *Losing Chess* gives the same FICS rule, with equal numbers drawing.

@@ -8,6 +8,12 @@ parent: chess
 win: "Checkmate"
 special: "1617 historical variant on a 10×8 board. Adds Champion (Rook+Knight) and Centaur (Bishop+Knight). No castling, no en passant. A pawn double move is forbidden if it would both block a check and pass through an enemy pawn’s capture square."
 engine:
+  pieces:
+    # The Centaur is a Bishop and Knight, the Champion a Rook and Knight: the
+    # set draws them as its Archbishop and Chancellor (engine#259).
+    drawnAs: { centaur: archbishop, champion: chancellor }
+    # Omega Chess's Champion is another piece of the same name; say which image.
+    fenMap: { A: wA, a: bA, C: wC, c: bC }
   topology:
     type: grid
     rows: 8

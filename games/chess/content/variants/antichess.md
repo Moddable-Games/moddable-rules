@@ -73,11 +73,11 @@ You want to force your opponent to capture your pieces while avoiding being forc
 | Variant | Captures forced | Stalemate | King promotion |
 |---|---|---|---|
 | **Antichess** | Yes | Win for the stalemated player | Yes |
-| Giveaway | Yes | Loss for the stalemated player | No |
+| Giveaway (FICS rules) | Yes | Fewer pieces left wins; equal draws | Yes |
 | Suicide Chess | Yes | Draw | Yes |
 | Omnicide | No | Draw | No |
 
-Antichess, Giveaway, Suicide Chess and Losing Chess are used interchangeably in the wider world, and different servers implement different rule combinations under each name. This library treats them as four distinct rulesets, differing on forced captures, the meaning of stalemate, and whether pawns may promote to King. Where an external source appears to contradict one of these files, it is most likely describing a different member of the family under a shared name. The table above is authoritative for this library.
+Antichess, Giveaway, Suicide Chess and Losing Chess are used interchangeably in the wider world, and servers settle a stalemate differently under each name. Antichess plays the International rules, Giveaway the FICS rules and Suicide Chess the AISE rules, each as its page cites.
 
 **Other stalemate rules:** Wikipedia's *Losing chess* names the rule followed here (the stalemated player wins) as the International rules. Under the AISE rules a stalemate is a draw (played here as [Suicide Chess](../suicide-chess/)). Under the FICS rules a stalemate is won by the player with fewer pieces left, and equal numbers draw. Under the joint FICS/International rules a stalemate is a draw unless both rule sets give the win to the same player.
 

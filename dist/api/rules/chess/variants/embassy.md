@@ -6,6 +6,8 @@ Created by Kevin Hill in 2005 as an alternative to the then-patented Gothic Ches
 
 **Board:** 10×8 (ten files, a to j; eight ranks).
 
+{{svg:embassy-board.svg "Embassy Chess — starting position (10×8)"}}
+
 **FEN:** `rnbqkmcbnr/pppppppppp/10/10/10/10/PPPPPPPPPP/RNBQKMCBNR w KQkq - 0 1`
 
 **White, first rank (from the a-file):** Rook, Knight, Bishop, Queen, King, Marshall, Cardinal, Bishop, Knight, Rook. Ten Pawns on the second rank.
