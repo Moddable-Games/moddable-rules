@@ -8,8 +8,10 @@
  * this, one of them 169 rows long, and it showed only because that paragraph
  * was too tall for a PDF page and lost 2,534px off it (#285).
  *
- * So: no rendered paragraph in dist/ may hold two or more pipes outside code.
- * Run after npm run build.
+ * So: no rendered paragraph in dist/ may hold a table row, a line that begins
+ * with a pipe or a |---| separator, outside code. A pipe inside running text
+ * is punctuation: Black Flag stat blocks set "Resistant acid | Aberrant
+ * Resilience", and those paragraphs are not tables. Run after npm run build.
  */
 
 import { readFileSync, readdirSync, statSync } from 'fs';
@@ -31,7 +33,8 @@ const failures = [];
 for (const page of pages(DIST)) {
   const html = readFileSync(page, 'utf8').replace(/<pre[\s\S]*?<\/pre>|<code[\s\S]*?<\/code>/g, '');
   for (const [, body] of html.matchAll(/<p>([\s\S]*?)<\/p>/g)) {
-    if ((body.match(/\|/g) || []).length >= 2) {
+    const rows = body.split(/\n|<br\s*\/?>/).filter((line) => /^\s*\|/.test(line) || /\|\s*:?-{3,}/.test(line));
+    if (rows.length) {
       const text = body.replace(/<[^>]+>/g, '').replace(/\s+/g, ' ').trim();
       failures.push(`${relative(DIST, page)}: "${text.slice(0, 70)}"`);
     }

@@ -2,12 +2,12 @@
   "endpoints": [
     {
       "path": "/api/catalogue.json",
-      "description": "Game catalogue (59 games)",
+      "description": "Game catalogue (62 games)",
       "type": "json"
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (59 families, 301 variants)",
+      "description": "Global enriched data (62 families, 301 variants)",
       "type": "json"
     },
     {
@@ -17,7 +17,7 @@
     },
     {
       "path": "/api/entities.json",
-      "description": "All RPG entities (16 games)",
+      "description": "All RPG entities (19 games)",
       "type": "json"
     },
     {
@@ -140,6 +140,38 @@
       "path": "/api/rules/bavarian-32/rulebook.md",
       "description": "Bavarian 32-Card Games hub rulebook",
       "type": "markdown"
+    },
+    {
+      "path": "/api/rules/bfrd/data.json",
+      "description": "Black Flag Reference Document enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/bfrd/data/",
+      "description": "Black Flag Reference Document data files (4)",
+      "type": "directory",
+      "listing": "/api/rules/bfrd/data/index.json"
+    },
+    {
+      "path": "/api/rules/bfrd/meta.json",
+      "description": "Black Flag Reference Document metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/bfrd/pages/",
+      "description": "Black Flag Reference Document sub-pages (70)",
+      "type": "directory",
+      "listing": "/api/rules/bfrd/pages/index.json"
+    },
+    {
+      "path": "/api/rules/bfrd/rulebook.md",
+      "description": "Black Flag Reference Document hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/bfrd/search.json",
+      "description": "Black Flag Reference Document sub-page search (2845 sections)",
+      "type": "json"
     },
     {
       "path": "/api/rules/brp/data.json",
@@ -938,6 +970,38 @@
       "listing": "/api/rules/mancala/variants/index.json"
     },
     {
+      "path": "/api/rules/masks/data.json",
+      "description": "Masks: A New Generation enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/masks/data/",
+      "description": "Masks: A New Generation data files (3)",
+      "type": "directory",
+      "listing": "/api/rules/masks/data/index.json"
+    },
+    {
+      "path": "/api/rules/masks/meta.json",
+      "description": "Masks: A New Generation metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/masks/pages/",
+      "description": "Masks: A New Generation sub-pages (32)",
+      "type": "directory",
+      "listing": "/api/rules/masks/pages/index.json"
+    },
+    {
+      "path": "/api/rules/masks/rulebook.md",
+      "description": "Masks: A New Generation hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/masks/search.json",
+      "description": "Masks: A New Generation sub-page search (464 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/mausritter/data.json",
       "description": "Mausritter enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1291,6 +1355,38 @@
       "type": "json"
     },
     {
+      "path": "/api/rules/srd-52/data.json",
+      "description": "System Reference Document 5.2.1 enriched data (variants + diagrams + engine)",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/srd-52/data/",
+      "description": "System Reference Document 5.2.1 data files (4)",
+      "type": "directory",
+      "listing": "/api/rules/srd-52/data/index.json"
+    },
+    {
+      "path": "/api/rules/srd-52/meta.json",
+      "description": "System Reference Document 5.2.1 metadata",
+      "type": "json"
+    },
+    {
+      "path": "/api/rules/srd-52/pages/",
+      "description": "System Reference Document 5.2.1 sub-pages (64)",
+      "type": "directory",
+      "listing": "/api/rules/srd-52/pages/index.json"
+    },
+    {
+      "path": "/api/rules/srd-52/rulebook.md",
+      "description": "System Reference Document 5.2.1 hub rulebook",
+      "type": "markdown"
+    },
+    {
+      "path": "/api/rules/srd-52/search.json",
+      "description": "System Reference Document 5.2.1 sub-page search (2745 sections)",
+      "type": "json"
+    },
+    {
       "path": "/api/rules/standard-52/data.json",
       "description": "Standard 52-Card Deck enriched data (variants + diagrams + engine)",
       "type": "json"
@@ -1496,14 +1592,14 @@
   ],
   "generated": "2026-12-28",
   "stats": {
-    "totalGames": 59,
+    "totalGames": 62,
     "totalVariants": 301,
     "totalComponentGames": 52,
-    "totalPages": 811,
+    "totalPages": 977,
     "totalOracleTables": 745,
-    "totalDataFiles": 111,
+    "totalDataFiles": 122,
     "byType": {
-      "rpg": 18,
+      "rpg": 21,
       "standalone": 3,
       "hub": 2,
       "classic": 19,
@@ -1513,11 +1609,11 @@
       "game": 1
     },
     "byStatus": {
-      "live": 54,
+      "live": 57,
       "alpha": 2,
       "playtest": 3
     },
-    "totalEntities": 16870
+    "totalEntities": 18776
   },
   "deprecations": [
     {

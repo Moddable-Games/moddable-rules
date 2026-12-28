@@ -1,0 +1,34 @@
+{
+  "conditions": [
+    {
+      "name": "Afraid",
+      "penalty": "-2 to directly engage a threat",
+      "page": "rules/conditions",
+      "anchor": "conditions"
+    },
+    {
+      "name": "Angry",
+      "penalty": "-2 to comfort or support or pierce the mask",
+      "page": "rules/conditions",
+      "anchor": "conditions"
+    },
+    {
+      "name": "Guilty",
+      "penalty": "-2 to provoke someone or assess the situation",
+      "page": "rules/conditions",
+      "anchor": "conditions"
+    },
+    {
+      "name": "Hopeless",
+      "penalty": "-2 to unleash your powers",
+      "page": "rules/conditions",
+      "anchor": "conditions"
+    },
+    {
+      "name": "Insecure",
+      "penalty": "-2 to defend someone or reject others’ influence",
+      "page": "rules/conditions",
+      "anchor": "conditions"
+    }
+  ]
+}

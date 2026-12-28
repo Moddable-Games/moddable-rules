@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en" data-surface="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monster Stat Blocks — Black Flag Reference Document</title>
+<meta name="description" content="Complete rules for Monster Stat Blocks.">
+<meta property="og:title" content="Monster Stat Blocks — Black Flag Reference Document">
+<meta property="og:description" content="Complete rules for Monster Stat Blocks.">
+<meta property="og:image" content="https://rules.moddable.games/games/bfrd/og-image.png?v=1.4.34">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://rules.moddable.games/bfrd/monsters/stat-blocks/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Moddable Rules">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Monster Stat Blocks — Black Flag Reference Document">
+<meta name="twitter:description" content="Complete rules for Monster Stat Blocks.">
+<meta name="twitter:image" content="https://rules.moddable.games/games/bfrd/og-image.png?v=1.4.34">
+<link rel="icon" type="image/svg+xml" href="../../../../shared/logos/favicon.svg">
+<link rel="api-catalog" href="/.well-known/api-catalog">
+<link rel="mcp-server" href="/.well-known/mcp.json">
+<link rel="alternate" type="text/plain" href="/llms.txt" title="LLM context">
+<link rel="stylesheet" href="../../../../shared/css/fonts.css?v=0.1.1">
+<link rel="stylesheet" href="../../../../shared/css/tokens.css?v=0.1.1">
+<link rel="stylesheet" href="../../../../shared/css/base.css?v=0.1.1">
+<link rel="stylesheet" href="../../../../shared/css/components.css?v=0.1.1">
+<link rel="stylesheet" href="../../theme.css?v=0.1.1">
+<link rel="stylesheet" href="../../../../shared/css/variant-page.css?v=0.1.1">
+<script defer src="../../../../shared/js/analytics.js"></script>
+</head>
+<body>
+<a href="#main-content" class="skip-link">Skip to content</a>
+<div class="page">
+
+<header class="doc-header" role="banner">
+  <div class="hdr-brand"><a href="../../../../index.html"><img src="../../../../shared/logos/moddable-white.png" alt="Moddable Games"></a></div>
+  <div class="hdr-links"><a href="../../index.html" class="hdr-link">Contents</a><a href="../../../../index.html" class="hdr-link">All Rules</a><a href="../../../../games/bfrd/content/monsters/stat-blocks.md" class="hdr-link">Markdown</a><a href="https://github.com/Moddable-Games/moddable-rules/releases/download/pdfs-bfrd/bfrd--monsters--stat-blocks.pdf" class="hdr-link" target="_blank" rel="noopener">PDF</a></div>
+  <span class="hdr-meta">Monster Stat Blocks · Black Flag</span>
+</header>
+
+<div class="variant-cover">
+  <div class="variant-cover-inner">
+    <span class="variant-cover-label">Black Flag Reference Document</span>
+    <h1 class="variant-cover-title">Monster Stat Blocks</h1>
+    
+  </div>
+</div>
+
+<nav class="toc" id="toc" aria-label="Table of contents"></nav>
+
+<main id="main-content" class="content">
+<div class="section">
+
+<h2 id="elements-of-a-stat-block">Elements of a Stat Block</h2>
+<h3 id="name">Name</h3>
+<p>This is what most people call this kind of creature. Some creatures have alternate names, regional names, or even specific titles, all of which are included in its lore.</p>
+<h3 id="challenge-rating-cr">Challenge Rating (CR)</h3>
+<p>A creature’s challenge rating (CR) tells you how great a threat the creature is. An appropriately equipped and well-rested party of four adventurers should be able to defeat a creature with a CR equal to its level without suffering any deaths. For example, a party of four 3rd-level characters should find a creature with a CR of 3 to be a worthy challenge, but not a deadly one.</p>
+<p>Creatures that are significantly weaker than 1st-level characters have a challenge rating lower than 1. Creatures with a challenge rating of 0 are insignificant except in large numbers. Some creatures present a greater challenge than even a typical 20th-level party can handle. These creatures have a CR of 21 or higher and are specifically designed to test player skill.</p>
+<p>At the start of each combat encounter, the GM gains a special resource called Doom based on the CR of the encounter, as detailed in the Doom by Encounter Tier table. The GM can use Doom to influence the results of creature die rolls, turning the tide on the PCs or helping a creature last just one turn longer. The GM can spend Doom in the following ways:</p>
+<ul class="rules">
+<li>Give a creature advantage on an attack roll.</li>
+<li>Give a PC disadvantage on a save.</li>
+</ul>
+<p>A creature’s CR is used to determine several aspects of the creature, such as the experience points (XP) it provides when defeated and its proficiency bonus (PB).</p>
+<h4 id="experience-points-xp">Experience Points (XP)</h4>
+<p>The number of experience points a creature is worth is based on its CR, as detailed in the Experience Points by Challenging Rating table. Typically, XP is awarded for defeating a creature, although the GM may also award XP for creatively avoiding or neutralizing the threat posed by the creature.</p>
+<p><strong>Experience Points by Challenge Rating</strong></p>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>10</td>
+<td>9</td>
+<td>5,000</td>
+<td>21</td>
+<td>33,000</td>
+</tr>
+<tr>
+<td>1/8</td>
+<td>25</td>
+<td>10</td>
+<td>5,900</td>
+<td>22</td>
+<td>41,000</td>
+</tr>
+<tr>
+<td>1/4</td>
+<td>50</td>
+<td>11</td>
+<td>7,200</td>
+<td>23</td>
+<td>50,000</td>
+</tr>
+<tr>
+<td>1/2</td>
+<td>100</td>
+<td>12</td>
+<td>8,400</td>
+<td>24</td>
+<td>62,000</td>
+</tr>
+<tr>
+<td>1</td>
+<td>200</td>
+<td>13</td>
+<td>10,000</td>
+<td>25</td>
+<td>75,000</td>
+</tr>
+<tr>
+<td>2</td>
+<td>450</td>
+<td>14</td>
+<td>11,500</td>
+<td>26</td>
+<td>90,000</td>
+</tr>
+<tr>
+<td>3</td>
+<td>700</td>
+<td>15</td>
+<td>13,000</td>
+<td>27</td>
+<td>105,000</td>
+</tr>
+<tr>
+<td>4</td>
+<td>1,100</td>
+<td>16</td>
+<td>15,000</td>
+<td>28</td>
+<td>120,000</td>
+</tr>
+<tr>
+<td>5</td>
+<td>1,800</td>
+<td>17</td>
+<td>18,000</td>
+<td>29</td>
+<td>135,000</td>
+</tr>
+<tr>
+<td>6</td>
+<td>2,300</td>
+<td>18</td>
+<td>20,000</td>
+<td>30</td>
+<td>155,000</td>
+</tr>
+<tr>
+<td>7</td>
+<td>2,900</td>
+<td>19</td>
+<td>22,000</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td>3,900</td>
+<td>20</td>
+<td>25,000</td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul class="rules">
+<li>Once per encounter, refresh, recharge, or otherwise gain one additional use of a limited-use feature, such as a dragon’s Breath Weapon, a legendary creature’s Legendary Resistance, or a spell in a mage’s Spellcasting.</li>
+</ul>
+<p><strong>Doom by Encounter Tier</strong></p>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Encounter CR</th>
+<th>Doom</th>
+<th>Encounter CR</th>
+<th>Doom</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–4</td>
+<td>1</td>
+<td>13–16</td>
+<td>4</td>
+</tr>
+<tr>
+<td>5–8</td>
+<td>2</td>
+<td>17–20</td>
+<td>5</td>
+</tr>
+<tr>
+<td>9–12</td>
+<td>3</td>
+<td>21+</td>
+<td>6</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="proficiency-bonus-pb">Proficiency Bonus (PB)</h4>
+<p>Like PCs, creatures have a proficiency bonus (PB) based on their CR, as detailed in the Proficiency Bonus by Challenging Rating table. The PB is used to calculate many of the statistics within a creature’s stat block, but the PB doesn’t actually appear in the stat block.</p>
+<p>All statistics derived from a creature’s PB have the PB already included in the stat block. <strong>You don’t need to add the PB to any number in a creature’s stat block.</strong> You might need a creature’s PB for other things, however, such as when a creature casts a spell that requires an attack roll.</p>
+<p><strong>Proficiency Bonus by Challenge Rating</strong></p>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>CR</th>
+<th>PB</th>
+<th>CR</th>
+<th>PB</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0–4</td>
+<td>+2</td>
+<td>17–20</td>
+<td>+6</td>
+</tr>
+<tr>
+<td>5–8</td>
+<td>+3</td>
+<td>21–24</td>
+<td>+7</td>
+</tr>
+<tr>
+<td>9–12</td>
+<td>+4</td>
+<td>25–28</td>
+<td>+8</td>
+</tr>
+<tr>
+<td>13–16</td>
+<td>+5</td>
+<td>29+</td>
+<td>+9</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="size">Size</h3>
+<p>This is the relative size of the creature. A creature can be Tiny, Small, Medium, Large, Huge, or Gargantuan. The Size Categories table shows how much space a creature of a particular size occupies on a battle map or grid.</p>
+<p><strong>Size Categories</strong></p>
+<div class="table-wrap"><table class="t">
+<thead>
+<tr>
+<th>Size</th>
+<th>Space</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tiny</td>
+<td>2.5 x 2.5 ft.</td>
+<td>Imp, sprite</td>
+</tr>
+<tr>
+<td>Small</td>
+<td>5 x 5 ft.</td>
+<td>Giant rat, goblin</td>
+</tr>
+<tr>
+<td>Medium</td>
+<td>5 x 5 ft.</td>
+<td>Orc, werewolf</td>
+</tr>
+<tr>
+<td>Large</td>
+<td>10 x 10 ft.</td>
+<td>Hippogriff, ogre</td>
+</tr>
+<tr>
+<td>Huge</td>
+<td>15 x 15 ft.</td>
+<td>Fire giant, treant</td>
+</tr>
+<tr>
+<td>Gargantuan</td>
+<td>20 x 20 ft. or larger</td>
+<td>Kraken, purple worm</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="type">Type</h3>
+<p>A creature’s type speaks to its fundamental nature. Certain spells, magic items, class features, and other effects interact in special ways with creatures of a particular type. For example, an <em>arrow of dragon slaying</em> deals extra damage to creatures of the Dragon type, such as red dragons, dragon turtles, and wyverns. Here is an overview of each of the creature types.</p>
+<p><strong>Aberrations</strong> are utterly alien beings.</p>
+<p><strong>Beasts</strong> are living creatures of the natural world.</p>
+<p><strong>Celestials</strong> dwell in higher realms outside of measurable</p>
+<p>or material reality.</p>
+<p><strong>Constructs</strong> are made, not born.</p>
+<p><strong>Dragons</strong> are large, reptilian creatures of ancient origin</p>
+<p>and tremendous power.</p>
+<p><strong>Elementals</strong> are creatures born of raw elemental forces.</p>
+<p><strong>Fey</strong> are magical creatures closely tied to the forces of</p>
+<p>nature.</p>
+<p><strong>Fiends</strong> dwell in lower realms outside of measurable or</p>
+<p>material reality.</p>
+<p><strong>Giants</strong> are enormous, powerful beings that tower over</p>
+<p>most creatures.</p>
+<p><strong>Humanoids</strong> are usually bipedal and often warm-blooded,</p>
+<p>including humans and a prodigious variety of other lineages.</p>
+<p><strong>Monstrosities</strong> are frightening, abnormal, unnatural</p>
+<p>creatures that are almost never benign.</p>
+<p><strong>Oozes</strong> are gelatinous predators typically without fixed</p>
+<p>forms.</p>
+<p><strong>Plants</strong> are vegetable creatures, not ordinary flora.</p>
+<p><strong>Undead</strong> are creatures that have previously died and</p>
+<p>been brought to a state of nightmarish undeath through necromantic magic, curses, or divine intervention.</p>
+<h4 id="categories">Categories</h4>
+<p>Some creatures fall into categories that are a bit more specific than their creature types but not as game rule-related as tags (though some categories are the same as some tags, such as demon or golem). This categorization denotes the creatures are more closely related to each other than they are to other creatures of their same creature type, but there aren’t many game rules that reference or rely on that category. However, categories can be helpful when determining which creatures are similar to each other, might be found together, or might work alongside each other. For example, bugbears, goblins, and hobgoblins are all part of the goblin family, regularly work together, and often inhabit the same areas. As such, they are listed as “Goblin, Creature Name” in this book.</p>
+<h4 id="tags">Tags</h4>
+<p>Creatures may have various tags that further specify their creature type. If a creature has a tag, it is listed in the creature’s stat block in parentheses after size and type. Tags indicate creatures that can be targeted by specific spells, magic items, and other features available to PCs. For example, the <em>moonbeam</em> spell has special effects against creatures with the Shapechanger tag.</p>
+<p>If a creature has a subtag, the creature is subject to effects related to both its tag and its subtag, though only the subtag is listed in its stat block. For example, a werewolf is both a Lycanthrope and a Shapechanger—though only Lycanthrope is listed in its stat block—and it is affected by spells, magic items, and other features that affect Shapechangers or Lycanthropes. The following are the most commonly used tags and their associated subtags:</p>
+<p><strong>Animal.</strong> A creature not of the Beast type but that shares</p>
+<p>enough characteristics with Beasts that it can be affected by spells, features, or other abilities that specifically target Beasts, such as the <em>speak with animals</em> spell.</p>
+<p><strong>Golem.</strong> A specific type of Construct that is almost always</p>
+<p>humanoid in shape, is typically crafted wholly out of a specific material, and has some magical connection to its creator. This connection might be that the golem was made from the remains of the creator’s loved one, made with some of the creator’s blood, made from an object with great sentimental significance to the creator, or made with some other object or material personal to the creator.</p>
+<p><strong>Outsider.</strong> A creature from another plane or realm not</p>
+<p>bound by laws of material or measurable reality. When an outsider is slain, its physical remains, other than any equipment it is wearing or carrying, disappear after 1 hour, and revives on its home plane. An outsider can be permanently destroyed only if it is slain on its home plane, or if a <em>wish</em> spell is cast after it is slain on the Material Plane. There are a wide range of Outsiders from a variety of planes and realms. Some of the most common Outsiders are Angels, Demons, and Devils, which are defined as the following:</p>
+<ul class="rules">
+<li><strong>Angel.</strong> A specific kind of Celestial Outsider bound in service to gods of good and order.</li>
+<li><strong>Demon.</strong> A specific type of Fiend Outsider bound to the forces of evil and chaos.</li>
+<li><strong>Devil.</strong> A specific type of Fiend Outsider bound in service to gods or fiendish lords of evil and order.</li>
+</ul>
+<p><strong>Shapechanger.</strong> A creature capable of changing form,</p>
+<p>such as a werewolf, doppelganger, or vampire. This tag applies only to creatures with the natural ability to change their shape. It doesn’t apply to creatures that use magic—whether or not that magic is innate to the creature—to change their shape, such as gold dragons.</p>
+<ul class="rules">
+<li><strong>Lycanthrope.</strong> A specific kind of Humanoid Shapechanger that changes its shape due to an animalistic curse called lycanthropy, allowing the creature to transform to and from a Beast form, its Humanoid form, and a hybrid of the two. The curse is typically passed by an attack from another Lycanthrope or by the creature having a Lycanthrope parent. Though all Lycanthropes are Shapechangers, not all Shapechangers are Lycanthropes.</li>
+</ul>
+<h3 id="armor-class-ac">Armor Class (AC)</h3>
+<p>Armor class (AC) represents the creature’s defenses. The higher the number, the more difficult the creature is to hit in combat. The kind of armor a creature uses (if any) or any special defenses a creature has (if any) are placed in parentheses after the AC value to help you alter the creature’s AC if the armor is removed or the special defense is negated.</p>
+<p>The AC included in each stat block has been calculated using the following formula. Keep in mind that AC is calculated before proficiency bonus (PB) is added to the Ability Modifiers:</p>
+<p><strong>AC</strong> = 10 + DEX modifier + any additional bonuses (from</p>
+<p>equipment, natural armor, or special traits)</p>
+<h3 id="hit-points-hp">Hit Points (HP)</h3>
+<p>Hit points (HP) represent the health and vitality of the creature. The higher the number, the harder it is to kill or knock out the creature. Unlike PCs, creatures typically die or are destroyed when reduced to 0 HP.</p>
+<h3 id="speed">Speed</h3>
+<p>A creature’s speed defines how far it can move during a single round of combat. If the creature has multiple ways to move (such as swimming or flying), those are also listed in this section.</p>
+<p>All creatures have a walking speed, simply called speed. Creatures with no ground-based movement have a walking speed of 0 feet. Some creatures have one or more of the following additional ways to move.</p>
+<h4 id="burrow">Burrow</h4>
+<p>A creature with a burrowing speed can move through sand, earth, mud, or ice. A creature can’t burrow through solid rock unless it has a trait that allows it to do so. A creature can’t drag a grappled creature along with it while burrowing, unless it has the ability to leave a tunnel when it burrows.</p>
+<h4 id="climb">Climb</h4>
+<p>A creature with a climbing speed can move on vertical surfaces with no check required. The creature doesn’t need to spend extra movement to climb.</p>
+<h4 id="fly">Fly</h4>
+<p>A creature with a flying speed can move by flying. Some creatures can hover, which makes them hard to knock out of the air. Such a creature stops hovering when it dies. If a creature can hover, the word “hover” appears in parentheses after its flying speed.</p>
+<h4 id="swim">Swim</h4>
+<p>A creature with a swimming speed can move easily through liquid and doesn’t need to spend extra movement to swim.</p>
+<h4 id="using-different-speeds">Using Different Speeds</h4>
+<p>If a creature has more than one speed, such as a walking and flying speed, it can switch back and forth between its speeds during its move. Whenever the creature switches, subtract the distance the creature has already moved from the new speed. The result determines how much farther the creature can move. If the result is 0 or less, the creature can’t use the new speed during the current move.</p>
+<p>For example, if a creature has a speed of 30 and a flying speed of 60, the creature could fly 20 feet, then walk 10 feet, and then leap into the air to fly 30 feet more.</p>
+<h3 id="perception">Perception</h3>
+<p>The Perception Value shows how observant the creature is, regardless of whether it’s actively observing its surroundings. This Perception Value is calculated using a creature’s Wisdom (WIS).</p>
+<p>A PC attempting to hide from, sneak around, or stage a surprise attack against a creature must make a DEX (Stealth) check. If the result is equal to or higher than the creature’s Perception Value, the PC succeeds and remains undetected. If it is lower, the PC fails, and the creature detects the character. For example, a goblin has a Perception Value of 9. A PC’s DEX (Stealth) check result must be a 9 or better for the PC to successfully sneak past the goblin.</p>
+<p>The Perception Value included in each stat block has been calculated using the following formula. Some creatures are naturally perceptive, which allows them to add their PB or even double their PB when calculating their Perception Value. In such cases, the Perception Value in the stat block already includes that bonus.</p>
+<p><strong>Perception Value</strong> = 10 + WIS modifier</p>
+<h3 id="stealth">Stealth</h3>
+<p>The Stealth Value shows how readily a creature evades notice—either to sneak around or stage a surprise attack. Stealth is calculated using a creature’s Dexterity (DEX).</p>
+<p>A PC searching for unseen foes must make a WIS (Perception) check. If the result is equal to or higher than the creature’s Stealth score, the PC succeeds and detects signs of the creature. If it is lower, the PC fails, and the creature remains undetected. For example, a goblin has a Stealth Value of 14. A PC’s WIS (Perception) check result must be a 14 or better to detect the goblin when it is trying to hide from the PC.</p>
+<p>The Stealth Value included in each stat block has been calculated using the following formula. Some creatures are naturally stealthy, which allows them to add their PB or even double their PB when calculating their Stealth Value. In such cases, the Stealth Value in the stat block already includes that bonus.</p>
+<p><strong>Stealth Value</strong> = 10 + DEX modifier</p>
+<p><em><strong>Hiding.</strong></em> When a monster takes the Hide action, it doesn’t roll a DEX (Stealth) check. Instead, it uses the Stealth Value in its stat block.</p>
+<h3 id="vulnerable-resistant-and-immune">Vulnerable, Resistant, and Immune</h3>
+<p>Some creatures are vulnerable, resistant, or immune to certain kinds of damage or conditions. Particular creatures are even vulnerable, resistant, or immune to damage from nonmagical attacks. A magical attack is an attack delivered by a spell, a magic item, or another magical source.</p>
+<p><em><strong>Multiple Protective Sources.</strong></em> Multiple instances of a creature being resistant or vulnerable to a type of damage count as only one instance. For example, if a creature has resistance to fire damage, such as a from its natural capabilities or the <em>protection from energy</em> spell, as well as resistance to nonmagical damage, such as from the <em>gaseous form</em> spell, the damage of a nonmagical fire is reduced by half against the creature, not reduced by three-quarters.</p>
+<p><em><strong>Conditions and Damage.</strong></em> Each creature has only one line for each of the following categories. This means that a creature resistant to cold damage and the grappled condition lists both cold and grappled in the Resistant line. In many cases, a creature being vulnerable, resistant, or immune to a condition or type of damage is due to its creature type, which is noted as the associated trait’s name in the appropriate category line and detailed in the traits section of the stat block. For example, the ettercap’s Monstrosity Resilience trait makes it resistant to exhaustion and the frightened condition. The ettercap’s Resistant line, therefore, lists Monstrosity Resilience.</p>
+<h4 id="vulnerable">Vulnerable</h4>
+<p>If a creature is vulnerable to a type of damage and it takes damage of that type, the damage is doubled against the creature. For example, a creature vulnerable to fire damage takes double damage from a <em>fireball</em> spell or flaming oil.</p>
+<p>A creature that is vulnerable to a condition has disadvantage on checks and saves made to avoid becoming affected by that condition or to end it.</p>
+<h4 id="resistant">Resistant</h4>
+<p>If a creature is resistant to a type of damage and it takes damage of that type, the damage is halved (rounded down) against the creature.</p>
+<p>A creature that is resistant to a condition has advantage on checks and saves made to avoid becoming affected by that condition or to end it.</p>
+<h4 id="immune">Immune</h4>
+<p>If a creature is immune to a type of damage, it doesn’t take damage of that type or lose hit points when subjected to that type of damage. If a spell, class feature, or other effect deals damage of a type to which a creature is immune and has an extra effect, such as causing the charmed or frightened condition, the creature doesn’t take that damage, but it might still be subjected to that extra effect. For example, a creature immune to slashing damage would be immune to the slashing damage of a ghoul’s Claws, but it might still become paralyzed if it fails the Claws’ CON save.</p>
+<p>A creature that is immune to a condition automatically succeeds on checks and saves to avoid the condition and otherwise can’t be affected by that condition.</p>
+<h3 id="senses">Senses</h3>
+<p>Creatures primarily perceive the world by sight. This is called vision. Creatures usually have secondary senses of hearing, smell, and touch that also allow them to interact with the environment, but vision is considered the “standard” primary sense.</p>
+<p>If a creature has no unusual sensory capacity, the Senses section is marked with “—” and denotes a creature can see as an average human.</p>
+<p>If a creature has one of the following specialized senses that allows it to perceive in some way other than “standard” vision, it is noted in the Senses line, followed by a radius in feet that defines the sense’s maximum range.</p>
+<p><em><strong>Senses and Targeting.</strong></em> When a creature targets another with an attack, effect, or other feature, the creature must be able to see or sense the target with at least one of its listed senses, and the target can’t be behind total cover, unless that attack, effect, or feature states otherwise.</p>
+<h4 id="darkvision">Darkvision</h4>
+<p>A creature with darkvision can see in nonmagical darkness. The creature can see in dim light within the radius as if it were bright light and can see in darkness as if it were dim light. A creature can’t discern color in darkness, only shades of gray. Many nocturnal creatures and creatures that live underground have this special sense.</p>
+<h4 id="keensense">Keensense</h4>
+<p>A creature with keensense can precisely perceive its surroundings using some other sense than vision. Creatures without vision, such as morlocks and gelatinous cubes, typically have this special sense, as do creatures with echolocation or other extraordinary sense, such as bats and true dragons.</p>
+<p>If a creature has no other form of sensing, it has a parenthetical note to this effect, indicating that the radius of its keensense defines the maximum range of its perception.</p>
+<h4 id="tremorsense">Tremorsense</h4>
+<p>A creature with tremorsense can detect and pinpoint the source of vibrations if it and the source are in contact with the same ground or similar solid substance. Tremorsense can’t be used to detect flying creatures or creatures with the Incorporeal Movement trait. A creature with tremorsense is considered to have line of sight to any creature in contact with the same ground as it, although obstacles between the creature and its target can still provide the target with cover. Many burrowing creatures, such as ankhegs and purple worms, have this special sense.</p>
+<h4 id="truesight">Truesight</h4>
+<p>A creature with truesight can see clearly in normal and magical darkness, see invisible creatures and objects, automatically detect and succeed on saves against visual illusions, and perceive the original form of a shapechanger or creature that is transformed by magic. Furthermore, the creature can see into the Ethereal Plane within range. Powerful or exceptionally magical creatures, such as balors and solars, have this special sense.</p>
+<h3 id="languages">Languages</h3>
+<p>The languages that a creature can speak are listed in alphabetical order. If a creature can understand a language but can’t speak it, that is noted on this line. A “—” indicates that a creature neither speaks nor understands any language. Most languages are specific to a particular heritage or culture; a few are based on faith, commerce, or traveler’s tongues.</p>
+<h4 id="telepathy">Telepathy</h4>
+<p>Telepathy is a magical ability that allows a creature to mentally communicate with another creature within a specified range. A telepathic creature can start or end a telepathic conversation at will, without using an action, like talking. A telepathic creature doesn’t need to see a contacted creature to communicate, it only needs to be in range.</p>
+<p>A telepathic creature can communicate with a creature that doesn’t have telepathy. The contacted creature doesn’t need to share a language with the telepathic creature to communicate, but it must understand at least one language. The contacted creature can receive and respond to telepathic messages, but it can’t start or end telepathic communication.</p>
+<p>Contact breaks if two creatures are no longer within range of each other or if the telepathic creature contacts a different creature. While a telepathic creature is incapacitated, it can’t start telepathy, and any contact ends.</p>
+<p>A creature in an <em>antimagic field</em> or in any location where magic doesn’t function can’t send or receive telepathic messages.</p>
+<h3 id="ability-modifiers">Ability Modifiers</h3>
+<p>Every creature has six ability modifiers: Strength (STR), Dexterity (DEX), Constitution (CON), Intelligence (INT), Wisdom (WIS), and Charisma (CHA). These modifiers are used to determine pre-calculated elements of a stat block, such as attack and damage. More importantly, the GM uses them whenever a creature must make:</p>
+<ul class="rules">
+<li>A save. The GM rolls a d20 and adds the relevant ability modifier.</li>
+<li>An ability check. The GM rolls a d20 and adds whichever ability modifier is most relevant.</li>
+</ul>
+<p>If a creature is particularly good at checks and saves involving a certain ability, the creature’s proficiency bonus (PB) has already been added into the ability modifiers presented in the stat block. <strong>You don’t need to add PB to any number in a stat block</strong>—it is already included.</p>
+<h3 id="traits">Traits</h3>
+<p>Traits are a creature’s special characteristics that are likely to be relevant in combat. These are often passive features the creature has, such as the ability to breathe underwater or increased Stealth in particular types of terrain. In a stat block, traits appear after a creature’s ability modifiers but before any actions.</p>
+<p><em><strong>Is It Magical or Not?</strong></em> Creatures have a variety of magical and nonmagical traits and other features. If a trait or feature is described as working like a spell, then it is considered magical and doesn’t function inside an area where magic doesn’t function, such as the area of the <em>antimagic field</em> spell. If a trait or feature doesn’t name a spell or if that trait or feature’s text states it isn’t magical, then it can function normally regardless of if magic functions in an area. For example, the storm giant’s Influence Weather trait and the lich’s Levitate bonus action are both described as working like specific spells and are therefore magical.</p>
+<h3 id="actions">Actions</h3>
+<p>When a creature takes its action, it can choose from the options in the Actions section of its stat block or use one of the actions available to all creatures, such as the Dash or Hide action.</p>
+<h4 id="melee-and-ranged-attacks">Melee and Ranged Attacks</h4>
+<p>The most common actions that a creature takes in combat are melee and ranged attacks. These can be spell attacks or weapon attacks, where the “weapon” might be a manufactured item or a natural weapon, such as a claw or tail spike.</p>
+<p><em><strong>Creature vs. Target.</strong></em> The target of a melee or ranged attack is usually either one creature or one target. The difference is that a “target” can be a creature, object, or structure. This designator on an attack reflects the creature’s natural inclination, but it doesn’t mean a tyrannosaurus rex can’t or won’t bite at a door to get to a creature it can smell on the other side. This designator helps reflect that a creature like a tyrannosaurus rex isn’t likely to strategically attack pillars of a building to make the building collapse on its prey or to otherwise attack an object or structure in a way that isn’t directly related to reaching its prey.</p>
+<p><em><strong>Hit.</strong></em> Any damage dealt and other effects that occur when an attack hits a target are described after the “Hit:” notation.</p>
+<p><em><strong>Ammunition.</strong></em> A creature carries enough ammunition to make its ranged attacks. A creature generally has 2d4 pieces of ammunition for a thrown weapon attack, and 2d10 pieces of ammunition for a projectile weapon, such as a bow or crossbow.</p>
+<p><em><strong>Spell Attacks and Antimagic.</strong></em> A creature in an <em>antimagic field</em> or in any location where magic doesn’t function can’t cast spells or make spell attacks. Similarly, targets in an <em>antimagic field</em> are immune to the damage and effects of spell attacks and spells from outside of the field.</p>
+<h4 id="multiattack">Multiattack</h4>
+<p>A creature that can make multiple attacks on its turn has the Multiattack action. A creature can’t use Multiattack when making an opportunity attack, which must be a single melee attack.</p>
+<h4 id="spellcasting">Spellcasting</h4>
+<p>A creature with the Spellcasting action can cast spells through innate magical talent. Unless noted otherwise, a spell of 1st circle or higher is always cast at its lowest possible circle and can’t be cast at a higher circle. If a creature has a cantrip where its spellcaster level matters and no level is given, use the creature’s challenge rating.</p>
+<p>A creature doesn’t adhere to the tenets, restrictions, or requirements of specific spellcasting classes, sources of magic, or similar spellcasting structures found among player characters, as a creature’s spellcasting is unique to the creature. A creature’s spells can’t be swapped out with other spells.</p>
+<h5 id="spell-save-dcs-and-spells-with-attacks">Spell Save Dcs and Spells with Attacks</h5>
+<p>The Spellcasting action always lists the creature’s spellcasting ability and the spell save DC for its spells. When a spell listed in this action requires an attack roll, use the creature’s spellcasting ability modifier + the creature’s PB to determine the creature’s total attack bonus.</p>
+<h5 id="spell-components">Spell Components</h5>
+<p>The Spellcasting action always notes if the creature doesn’t need to use a particular type of spell component, such as material components. If no exception is listed in the creature’s Spellcasting action, the creature must provide all necessary components to cast the spell. For the purposes of casting a spell, a creature needs free use of at least one limb to produce gestures for somatic components rather than specifically free use of one hand.</p>
+<h3 id="bonus-actions">Bonus Actions</h3>
+<p>If a creature can do something special with its bonus action, that information is contained here. If a creature has no special bonus action, this section is absent.</p>
+<h3 id="reactions">Reactions</h3>
+<p>If a creature can do something special with its reaction, that information is contained here. If a creature has no special reaction, this section is absent.</p>
+<h3 id="limited-usage">Limited Usage</h3>
+<p>Some traits or actions have restrictions on the number of times they can be used. Common examples:</p>
+<p><em><strong>X/Day.</strong></em> This means a special ability can be used a limited number of times in a day, where “X” is a number (often 1 or 3). The creature must finish a long rest to regain expended uses. For example, “1/Day” means a special ability can be used once and then the creature must finish a long rest to use it again.</p>
+<p><em><strong>Recharge X–Y.</strong></em> This means a creature can use a special ability once. Afterward, the ability has a random chance of recharging during each round of combat. “X” and “Y” are values on a d6 (often 5 and 6). At the start of each of the creature’s turns, roll a d6. If the result is in the range of numbers in the recharge notation, the creature regains the use of the special ability. The ability also recharges when the creature finishes a short or long rest. For example, “Recharge 5–6” means a creature can use the special ability once. Then, at the start of the creature’s turn, it regains the use of that ability if it rolls a 5 or 6 on a d6.</p>
+<p><em><strong>Recharge after a Short or Long Rest.</strong></em> This means that a creature can use a special ability once and then must finish a short or long rest to use it again.</p>
+<p><em><strong>Situational.</strong></em> This covers a lot of territory where an ability can be used only after a certain requirement is met. This information always appears in parentheses. For example, Vicious Bound (44 HP or Fewer) means a creature can’t use the Vicious Bound action unless it has 44 hit points (HP) or fewer remaining.</p>
+<h3 id="equipment">Equipment</h3>
+<p>A stat block rarely refers to equipment, other than a creature’s armor or weapons. A creature that customarily wears clothes, such as a Humanoid, is assumed to be dressed appropriately.</p>
+<p>If a spellcasting creature needs material components to cast its spells, assume that it has what it needs to cast the spells in its stat block.</p>
+<h2 id="legendary-creatures">Legendary Creatures</h2>
+<p>A legendary creature can do things that ordinary creatures can’t. It can take special actions outside its turn, and it might exert magical influence for miles around. If a creature assumes the form of a legendary creature, such as through a spell, it doesn’t gain that form’s legendary actions, lair actions, or regional effects.</p>
+<h3 id="legendary-actions">Legendary Actions</h3>
+<p>A legendary creature can take a certain number of special actions—called legendary actions—outside its turn. Only one legendary action option can be used at a time and only at the end of another creature’s turn. A creature regains its spent legendary actions at the start of its turn. It doesn’t have to use them, and it can’t use them while incapacitated or otherwise unable to take actions. If surprised, it can’t use them until after its first turn in the combat.</p>
+<h3 id="lairs">Lairs</h3>
+<p>A legendary creature might have a section describing its lair and the special effects it can create while there, either by act of will or simply by being present. Such a section applies only to a legendary creature that spends a great deal of time in its lair.</p>
+<h4 id="lair-actions">Lair Actions</h4>
+<p>If a legendary creature has lair actions, it can use them to harness the ambient magic in its lair. On initiative count 20 (losing all initiative ties), it can use one of its lair action options. It can’t do so while incapacitated or otherwise unable to take actions. If surprised, it can’t use one until after its first turn in the combat.</p>
+<h4 id="regional-effects">Regional Effects</h4>
+<p>The mere presence of a legendary creature can have strange and wondrous effects on its environment, as noted in this section. Regional effects end abruptly or dissipate over time when the legendary creature dies.</p>
+
+</div>
+</main>
+
+<nav class="variant-pager" aria-label="Variant navigation">
+  <span class="variant-pager-spacer"></span>
+  <a href="../../index.html" class="variant-pager-hub">Contents</a>
+  <span class="variant-pager-spacer"></span>
+</nav>
+
+<footer class="doc-footer" role="contentinfo">
+  <span class="ftr-copy">Black Flag · Published by Moddable Games · v1.4.34</span>
+</footer>
+
+</div>
+
+<script defer src="../../../../js/toc.js?v=1.4.34"></script>
+<script defer src="../../../../shared/js/surface-toggle.js"></script>
+</body>
+</html>
