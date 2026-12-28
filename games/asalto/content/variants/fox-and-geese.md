@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: Fox and Geese
 slug: fox-and-geese
 board: "asalto-standard"
@@ -8,6 +8,33 @@ parent: asalto
 win: "Geese: leave the Fox unable to move. Fox: capture geese until they are too few to trap it."
 special: "The game Asalto grew from. One Fox against fifteen Geese on the 33-point cross. The Fox jumps to capture; the Geese never capture and may not move backwards."
 published: true
+engine:
+  topology:
+    type: graph
+    structure: grid-cross
+    params:
+      rows: [[2,3,4],[2,3,4],[0,1,2,3,4,5,6],[0,1,2,3,4,5,6],[0,1,2,3,4,5,6],[2,3,4],[2,3,4]]
+      # No fortress: Fox and Geese has no goal points.
+      fortressRows: 0
+      diagonals: true
+  players: [fox, geese]
+  # Masters Traditional Games: "The geese move first."
+  firstPlayer: geese
+  # The Fox on the centre point; the Geese on the lower arm, the seven-point
+  # row above it and the two end points of the central row.
+  setup: "n17:w,n14:b,n20:b,n21:b,n22:b,n23:b,n24:b,n25:b,n26:b,n27:b,n28:b,n29:b,n30:b,n31:b,n32:b,n33:b"
+  plugins:
+    asalto:
+      goals: []
+      seats:
+        # The Fox steps along any line and jumps a Goose to take it, chaining
+        # jumps if it likes. Capture is not compulsory, so it is never huffed.
+        - { steps: all, hops: capture }
+        # The Geese step forward, diagonally forward or sideways; they never jump.
+        - { steps: { rows: [-1, 0] }, hops: none }
+      # "A player loses ... by being reduced to two pieces or by being unable to move."
+      fewerThan: [0, 3]
+      noMovesLoses: true
 disputed:
   - feature: "How many Geese, and how they move"
     readings:
@@ -18,7 +45,7 @@ disputed:
         says: "13 geese are placed on one side of the board; there are no restraints on the defender's (the geese's) movements"
         describes: "Thirteen Geese, moving to any adjacent point, diagonals included. Fifteen, seventeen or eighteen Geese, or two Foxes, are named as more balanced versions."
     engine: "15 geese; the geese are restricted to being able to move directly forwards, diagonally forwards or sideways only"
-    because: "This page follows Masters Traditional Games, the fuller and attributed source; Wikipedia cites nothing for its version. The engine does not play Fox and Geese yet (see the family's unsupported list); this is the reading it will play."
+    because: "This page follows Masters Traditional Games, the fuller and attributed source; Wikipedia cites nothing for its version. This is the reading the engine plays."
 ---
 
 ## Fox and Geese
@@ -37,6 +64,8 @@ A cross-shaped board of 33 points: a 3×3 square of points in the middle, with a
 ### Setup
 
 The Geese fill all six points of one arm of the cross, the whole row of seven points next to that arm, and the two end points of the central row. The Fox starts on the centre point.
+
+{{svg:fox-and-geese-board.svg "Fox and Geese — starting position"}}
 
 Players toss a coin to decide who plays the Fox. The Geese move first.
 

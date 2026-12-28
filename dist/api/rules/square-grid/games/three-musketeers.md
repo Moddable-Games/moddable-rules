@@ -11,6 +11,8 @@ A game of unequal forces, credited to Haar Hoolim and first published in Sid Sac
 
 The musketeers stand on the bottom-left corner, the centre square and the top-right corner. An enemy piece fills every one of the other 22 squares.
 
+{{svg:three-musketeers-board.svg "Three Musketeers — starting position (musketeers light, enemies dark)"}}
+
 ### Play
 
 The musketeers move first, and the players then take turns, each moving one piece.

@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: Three Musketeers
 slug: three-musketeers
 board: "5×5"
@@ -7,6 +7,58 @@ players: "2"
 parent: square-grid
 win: "Enemies: force all three musketeers into one row or column. Musketeers: be left with no move."
 special: "Three musketeers against 22 enemies on a 5×5 board. A musketeer must capture on every move; an enemy may only step onto an empty square. The two sides are trying for opposite things."
+engine:
+  topology:
+    type: grid
+    rows: 5
+    cols: 5
+  render:
+    cellSize: 56
+  pieces:
+    set: playstrategy-go-classic
+    fenMap:
+      M: wS
+      e: bS
+  players: [musketeers, enemies]
+  # Musketeers on the bottom-left corner, the centre and the top-right corner;
+  # an enemy on every other square. The musketeers move first.
+  setup: "eeeeM/eeeee/eeMee/eeeee/Meeee"
+  vocabulary:
+    musketeer:
+      symbols:
+        0: M
+    enemy:
+      symbols:
+        1: e
+  rules:
+    # "The enemies win if all three musketeers are ever in the same row or the
+    # same column", after either side's move.
+    - win.aligned: { seats: [0], outcome: loses }
+  plugins:
+    square-grid:
+      noCheck: true
+      # "The musketeers win if, on their turn, none of them can move."
+      stalemateMeaning: [win, draw]
+      castling: false
+      enPassant: false
+      pieces:
+        # A musketeer must capture: onto an orthogonally adjacent enemy, never
+        # onto an empty square.
+        musketeer:
+          type: divergent
+          divergent:
+            capture: { type: leaper, offsets: [[-1, 0], [1, 0], [0, -1], [0, 1]] }
+        # An enemy steps orthogonally to an empty square and never captures.
+        enemy:
+          type: divergent
+          divergent:
+            move: { type: leaper, offsets: [[-1, 0], [1, 0], [0, -1], [0, 1]] }
+approximations:
+  - feature: "Enemies with no move"
+    source: "This page's Winning section, from Wikipedia, BoardGameGeek and Board Game Rules"
+    says: "The musketeers win if, on their turn, none of them can move, because no musketeer is next to an enemy piece."
+    engine: "If the enemies cannot move on their turn, the game is drawn."
+    because: "The sources give no rule for enemies left without a move; it can happen only when every empty square is walled in by musketeers and the board's edge."
 ---
 
 ## Three Musketeers
@@ -21,6 +73,8 @@ A game of unequal forces, credited to Haar Hoolim and first published in Sid Sac
 ### Setup
 
 The musketeers stand on the bottom-left corner, the centre square and the top-right corner. An enemy piece fills every one of the other 22 squares.
+
+{{svg:three-musketeers-board.svg "Three Musketeers — starting position (musketeers light, enemies dark)"}}
 
 ### Play
 

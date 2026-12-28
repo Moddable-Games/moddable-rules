@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: Clobber
 slug: clobber
 board: "5×6 (any rectangle)"
@@ -7,6 +7,40 @@ players: "2"
 parent: square-grid
 win: "The last player able to move wins: a player who cannot move on their turn loses"
 special: "Every square starts with a stone, coloured to match its square. A move picks up one of your stones and puts it on an orthogonally adjacent enemy stone, which is removed. There is no other kind of move."
+engine:
+  topology:
+    type: grid
+    rows: 5
+    cols: 6
+  render:
+    cellSize: 48
+  pieces:
+    set: playstrategy-go-classic
+    fenMap:
+      S: wS
+      s: bS
+  players: [white, black]
+  # Every square holds a stone of its own colour: white on the light squares.
+  setup: "SsSsSs/sSsSsS/SsSsSs/sSsSsS/SsSsSs"
+  vocabulary:
+    stone:
+      symbols:
+        0: S
+        1: s
+  plugins:
+    square-grid:
+      # No King, so nothing is in check; a player who cannot move loses.
+      noCheck: true
+      stalemateMeaning: loss
+      castling: false
+      enPassant: false
+      pieces:
+        # A stone moves only by clobbering: onto an orthogonally adjacent
+        # enemy stone, which is removed. There is no move to an empty square.
+        stone:
+          type: divergent
+          divergent:
+            capture: { type: leaper, offsets: [[-1, 0], [1, 0], [0, -1], [0, 1]] }
 ---
 
 ## Clobber
@@ -21,6 +55,8 @@ Clobber was invented in 2001 by the combinatorial game theorists Michael H. Albe
 ### Setup
 
 Every square holds a stone of the same colour as the square: white stones on the white squares, black stones on the black squares. The colours of the stones therefore alternate along every row and column.
+
+{{svg:clobber-board.svg "Clobber — starting position (5×6)"}}
 
 ### Play
 

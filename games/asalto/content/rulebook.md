@@ -58,8 +58,6 @@ engine:
         - { steps: all, hops: capture, huffable: true }
         - { steps: { rows: [-1, 0] }, hops: none }
       noMovesLoses: true
-unsupported:
-  fox-and-geese: "The hop plugin plays Asalto with a fortress goal and a huffable Officer. Fox and Geese has no fortress, and its Fox may decline a capture without being huffed (huffing is listed only as an old variation), so it needs a seat setup of its own that has not been written or tested. Sources checked: Masters Traditional Games' rules page and Wikipedia's Fox games."
 disputed:
   - feature: "Which way a Soldier may step"
     readings:

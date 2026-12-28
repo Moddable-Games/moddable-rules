@@ -11,6 +11,8 @@ Clobber was invented in 2001 by the combinatorial game theorists Michael H. Albe
 
 Every square holds a stone of the same colour as the square: white stones on the white squares, black stones on the black squares. The colours of the stones therefore alternate along every row and column.
 
+{{svg:clobber-board.svg "Clobber — starting position (5×6)"}}
+
 ### Play
 
 White moves first, and the players then take turns.

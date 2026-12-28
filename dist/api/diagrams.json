@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-28",
   "total": 388,
-  "rendered": 363,
-  "missing": 25,
+  "rendered": 367,
+  "missing": 21,
   "families": 60,
   "topologies": {
     "hex": 23,
@@ -10,11 +10,10 @@
     "track": 14,
     "rpg": 35,
     "tableau": 49,
-    "grid": 237,
+    "grid": 239,
     "hexagonal-trisection": 2,
     "pit": 8,
-    "triangular": 1,
-    "cards": 2
+    "triangular": 1
   },
   "entries": [
     {
@@ -25,6 +24,18 @@
       "topology": "hex",
       "svg": "games/agon/diagrams/svg/standard-board.svg",
       "rulesUrl": "agon/index.html",
+      "playable": true,
+      "status": "rendered",
+      "players": "2"
+    },
+    {
+      "family": "asalto",
+      "familyTitle": "Asalto",
+      "variant": "fox-and-geese",
+      "variantTitle": "Fox and Geese",
+      "topology": "graph",
+      "svg": "games/asalto/diagrams/svg/fox-and-geese-board.svg",
+      "rulesUrl": "asalto/variants/fox-and-geese/index.html",
       "playable": true,
       "status": "rendered",
       "players": "2"
@@ -3311,6 +3322,18 @@
     {
       "family": "morris",
       "familyTitle": "Nine Men's Morris",
+      "variant": "picaria",
+      "variantTitle": "Picaria",
+      "topology": "graph",
+      "svg": "games/morris/diagrams/svg/picaria-board.svg",
+      "rulesUrl": "morris/variants/picaria/index.html",
+      "playable": true,
+      "status": "rendered",
+      "players": "2"
+    },
+    {
+      "family": "morris",
+      "familyTitle": "Nine Men's Morris",
       "variant": "shax",
       "variantTitle": "Shax",
       "topology": "graph",
@@ -3811,6 +3834,32 @@
       "rulesUrl": "shogi/variants/yari-shogi/index.html",
       "playable": true,
       "status": "rendered",
+      "players": "2"
+    },
+    {
+      "family": "square-grid",
+      "familyTitle": "Square Grid & Counters",
+      "variant": "clobber",
+      "variantTitle": "Clobber",
+      "topology": "grid",
+      "svg": "games/square-grid/diagrams/svg/clobber-board.svg",
+      "rulesUrl": "square-grid/games/clobber/index.html",
+      "playable": false,
+      "status": "rendered",
+      "reason": "component-game",
+      "players": "2"
+    },
+    {
+      "family": "square-grid",
+      "familyTitle": "Square Grid & Counters",
+      "variant": "three-musketeers",
+      "variantTitle": "Three Musketeers",
+      "topology": "grid",
+      "svg": "games/square-grid/diagrams/svg/three-musketeers-board.svg",
+      "rulesUrl": "square-grid/games/three-musketeers/index.html",
+      "playable": false,
+      "status": "rendered",
+      "reason": "component-game",
       "players": "2"
     },
     {
@@ -4487,17 +4536,6 @@
       "players": 2
     },
     {
-      "family": "asalto",
-      "familyTitle": "Asalto",
-      "variant": "fox-and-geese",
-      "variantTitle": "Fox and Geese",
-      "topology": "graph",
-      "svg": null,
-      "rulesUrl": "asalto/variants/fox-and-geese/index.html",
-      "status": "missing",
-      "reason": "pending"
-    },
-    {
       "family": "basic-fantasy",
       "familyTitle": "Basic Fantasy Role-Playing Game",
       "variant": "reference",
@@ -4687,17 +4725,6 @@
       "generator": "mongo"
     },
     {
-      "family": "morris",
-      "familyTitle": "Nine Men's Morris",
-      "variant": "picaria",
-      "variantTitle": "Picaria",
-      "topology": "graph",
-      "svg": null,
-      "rulesUrl": "morris/variants/picaria/index.html",
-      "status": "missing",
-      "reason": "pending"
-    },
-    {
       "family": "nukes",
       "familyTitle": "Nukes",
       "variant": "standard",
@@ -4722,30 +4749,6 @@
       "rulesUrl": "pathfinder-1e/index.html",
       "status": "generator",
       "reason": "rpg-provider"
-    },
-    {
-      "family": "square-grid",
-      "familyTitle": "Square Grid & Counters",
-      "variant": "clobber",
-      "variantTitle": "Clobber",
-      "topology": "cards",
-      "svg": null,
-      "rulesUrl": "square-grid/games/clobber/index.html",
-      "status": "missing",
-      "reason": "component-game",
-      "players": "2"
-    },
-    {
-      "family": "square-grid",
-      "familyTitle": "Square Grid & Counters",
-      "variant": "three-musketeers",
-      "variantTitle": "Three Musketeers",
-      "topology": "cards",
-      "svg": null,
-      "rulesUrl": "square-grid/games/three-musketeers/index.html",
-      "status": "missing",
-      "reason": "component-game",
-      "players": "2"
     },
     {
       "family": "srd-35",

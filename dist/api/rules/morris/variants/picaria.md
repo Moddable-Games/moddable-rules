@@ -6,6 +6,8 @@ Picaria is a two-player alignment game of the Zuni or Pueblo peoples of the Amer
 
 A square of 3×3 points. Three horizontal lines form the rows and three vertical lines the columns. Two diagonal lines join the opposite corners, and four more diagonal lines join the midpoints of the sides. Those four extra diagonals are what make a Picaria board different from the boards of Tapatan or Achi. Pieces are played on the points where the lines cross.
 
+{{svg:picaria-board.svg "Picaria — the 9-point board"}}
+
 A larger version adds four more points, where the four short diagonals cross the two long ones, for 13 points in all. The rules are the same.
 
 ### Pieces

@@ -25,10 +25,15 @@ theme:
   accent: teal
 engine:
   topology:
-    type: none
-unsupported:
-  clobber: "No rules plugin plays it yet. Every move must land on an orthogonally adjacent enemy stone and remove it, there is no other move, and the last player able to move wins."
-  three-musketeers: "No rules plugin plays it yet. The two sides move differently (a musketeer must capture an adjacent enemy; an enemy may only step to an empty square), and the musketeers lose when all three share a row or column."
+    type: grid
+  surface: wood-classic
+  pieces:
+    set: playstrategy-go-classic
+  players: [white, black]
+  # Pieces that move or capture one square orthogonally, with no King and no
+  # check, are what the chess plugin already reads, so it plays these games
+  # with the declarations in each game's page.
+  plugin: chess
 ---
 
 <div class="section">

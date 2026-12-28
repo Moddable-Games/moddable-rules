@@ -6,15 +6,104 @@
   "board": "asalto-standard",
   "win": "Geese: leave the Fox unable to move. Fox: capture geese until they are too few to trap it.",
   "special": "The game Asalto grew from. One Fox against fifteen Geese on the 33-point cross. The Fox jumps to capture; the Geese never capture and may not move backwards.",
-  "playable": false,
+  "playable": true,
   "order": 99,
   "designer": null,
   "category": null,
-  "engine": null,
+  "engine": {
+    "topology": {
+      "type": "graph",
+      "structure": "grid-cross",
+      "params": {
+        "rows": [
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            2,
+            3,
+            4
+          ],
+          [
+            2,
+            3,
+            4
+          ]
+        ],
+        "fortressRows": 0,
+        "diagonals": true
+      }
+    },
+    "players": [
+      "fox",
+      "geese"
+    ],
+    "firstPlayer": "geese",
+    "setup": "n17:w,n14:b,n20:b,n21:b,n22:b,n23:b,n24:b,n25:b,n26:b,n27:b,n28:b,n29:b,n30:b,n31:b,n32:b,n33:b",
+    "plugins": {
+      "asalto": {
+        "goals": [],
+        "seats": [
+          {
+            "steps": "all",
+            "hops": "capture"
+          },
+          {
+            "steps": {
+              "rows": [
+                -1,
+                0
+              ]
+            },
+            "hops": "none"
+          }
+        ],
+        "fewerThan": [
+          0,
+          3
+        ],
+        "noMovesLoses": true
+      }
+    }
+  },
   "diagram": {
-    "svg": null,
+    "svg": "games/asalto/diagrams/svg/fox-and-geese-board.svg",
     "topology": "graph",
-    "status": "missing"
+    "status": "rendered"
   },
   "urls": {
     "rules": "/api/rules/asalto/variants/fox-and-geese.md",

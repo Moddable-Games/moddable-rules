@@ -222,6 +222,10 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 ## Changelog
 
+#### 2026-12-28
+- Fox and Geese, Picaria, Clobber and Three Musketeers are playable, each with its board on its page. Picaria loses when a player cannot move, as every morris game the engine plays does; neither source gives a standard rule, so this is recorded as an approximation. So is a Three Musketeers draw when the enemies cannot move, a case the sources do not cover
+- Embassy Chess shows its board, now that the Cardinal and Marshall are drawn with their own art. Grand Chess's board is corrected the same way, as are the Cannons on the Shako and Metamachy boards
+
 #### 2026-12-23
 - Picaria, the Zuni and Pueblo three-in-a-row game, joins the Morris family from Wikipedia and Math Central (two sources that differ only on whether the centre is barred at the start). Rules only until the engine plays it
 - New hub, Square Grid & Counters: games for a board of squares of any size and plain counters. Clobber (Albert, Grossman and Nowakowski, 2001), from the inventors' paper and Science News, and Three Musketeers (Sackson's *A Gamut of Games*, 1969). Rules only until the engine plays them

@@ -1,6 +1,5 @@
 ---
 playable: true
-board_hidden: "The exported board draws the Cardinal with Chancellor art and the Marshall as a queen and knight (moddable-engine#257). The FEN and the rank listing give the position until it is fixed."
 title: Embassy Chess
 slug: embassy
 board: "10×8"
@@ -56,6 +55,8 @@ Created by Kevin Hill in 2005 as an alternative to the then-patented Gothic Ches
 ### Setup
 
 **Board:** 10×8 (ten files, a to j; eight ranks).
+
+{{svg:embassy-board.svg "Embassy Chess — starting position (10×8)"}}
 
 **FEN:** `rnbqkmcbnr/pppppppppp/10/10/10/10/PPPPPPPPPP/RNBQKMCBNR w KQkq - 0 1`
 

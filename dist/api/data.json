@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-28",
   "families": {
     "agon": {
       "title": "Agon",
@@ -138,8 +138,8 @@
       "complexity": "moderate",
       "stats": {
         "variantCount": 3,
-        "playable": 2,
-        "withDiagram": 2,
+        "playable": 3,
+        "withDiagram": 3,
         "topologies": [
           "graph"
         ]
@@ -3646,8 +3646,8 @@
       "complexity": "simple",
       "stats": {
         "variantCount": 8,
-        "playable": 7,
-        "withDiagram": 7,
+        "playable": 8,
+        "withDiagram": 8,
         "topologies": [
           "graph"
         ]
@@ -6288,13 +6288,22 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 0,
+        "withDiagram": 2,
         "topologies": []
       },
       "engine": {
         "topology": {
-          "type": "none"
-        }
+          "type": "grid"
+        },
+        "surface": "wood-classic",
+        "pieces": {
+          "set": "playstrategy-go-classic"
+        },
+        "players": [
+          "white",
+          "black"
+        ],
+        "plugin": "chess"
       }
     },
     "srd-35": {
@@ -7062,19 +7071,18 @@
   "stats": {
     "totalFamilies": 59,
     "totalVariants": 299,
-    "totalPlayable": 283,
-    "totalDiagrams": 363,
+    "totalPlayable": 285,
+    "totalDiagrams": 367,
     "topologies": {
       "hex": 23,
       "graph": 17,
       "track": 14,
       "rpg": 35,
       "tableau": 49,
-      "grid": 237,
+      "grid": 239,
       "hexagonal-trisection": 2,
       "pit": 8,
-      "triangular": 1,
-      "cards": 2
+      "triangular": 1
     },
     "byType": {
       "standalone": 3,

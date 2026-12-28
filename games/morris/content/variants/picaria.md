@@ -1,5 +1,5 @@
 ---
-playable: false
+playable: true
 title: "Picaria"
 slug: picaria
 board: "3×3 points with diagonals (9 points)"
@@ -8,6 +8,36 @@ parent: morris
 order: 8
 win: Form a three-in-a-row in any direction
 special: "Pueblo three-in-a-row game. Place three pieces each, then move them one step along the lines; no jumping. The diagonals that join the midpoints of the sides set its board apart from Three Men's Morris."
+engine:
+  topology:
+    type: graph
+    structure: concentric-rings
+    params:
+      rings: 1
+      midpoints: true
+      # The two long diagonals through the centre, and the four short ones
+      # joining the midpoints of the sides.
+      diagonals: true
+      midpointDiagonals: true
+  render:
+    canvasSize: 200
+  players: [white, black]
+  plugins:
+    morris:
+      # Three pieces each, placed and then stepped along the lines; a row of
+      # three wins at once, while placing or moving.
+      piecesPerPlayer: 3
+      movement: adjacent
+      winOnMill: true
+      flying: false
+      # The centre point is closed until each player has placed a piece.
+      barred: { points: [n9], untilPlaced: 1 }
+approximations:
+  - feature: "A player who cannot move"
+    source: "This page, Variations and house rules (from Wikipedia's Picaria)"
+    says: "By agreement, a player who cannot move may be held to draw or to lose, and a position repeated three times may be a draw. Wikipedia lists these as house rules, not standard."
+    engine: "A player with no move on their turn loses, as in every morris game the engine plays."
+    because: "Neither source gives a standard rule, and the morris plugin has one ending for a blocked player."
 disputed:
   - feature: "Whether the centre point is barred at the start"
     readings:
@@ -18,7 +48,7 @@ disputed:
         says: "The two players take turns placing one counter at a time on an empty space on the board"
         describes: "Any empty point may be used from the first placement; no restriction is stated."
     engine: "The center space (central intersection point) cannot be used until after each player drops their first piece"
-    because: "Wikipedia gives the rule outright and cites a printed source for it; the mathcentral page is silent rather than contrary. The engine does not play Picaria yet (see the family's unsupported list); this is the reading it will play."
+    because: "Wikipedia gives the rule outright and cites a printed source for it; the mathcentral page is silent rather than contrary. This is the reading the engine plays."
 ---
 
 ## Picaria
@@ -28,6 +58,8 @@ Picaria is a two-player alignment game of the Zuni or Pueblo peoples of the Amer
 ### Board
 
 A square of 3×3 points. Three horizontal lines form the rows and three vertical lines the columns. Two diagonal lines join the opposite corners, and four more diagonal lines join the midpoints of the sides. Those four extra diagonals are what make a Picaria board different from the boards of Tapatan or Achi. Pieces are played on the points where the lines cross.
+
+{{svg:picaria-board.svg "Picaria — the 9-point board"}}
 
 A larger version adds four more points, where the four short diagonals cross the two long ones, for 13 points in all. The rules are the same.
 

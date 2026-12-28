@@ -50,8 +50,6 @@ related:
   - go
   - reversi
   - agon
-unsupported:
-  picaria: "The morris plugin plays Three Men's Morris on its 3×3 board, where a piece moves to any empty point. Picaria needs the four extra diagonals joining the midpoints of the sides, steps along the lines only, and no placement on the centre with each player's first piece. That board and those rules have not been written or tested."
 ---
 
 <div class="section variant-hub">
