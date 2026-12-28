@@ -223,6 +223,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-28
+- Giveaway now plays the FICS rules for losing chess, cited from Wikipedia and the Chess Variant Pages: a stalemate is won by the player with fewer pieces left, equal numbers draw, and a pawn may promote to King. It had made a stalemate a loss for the stalemated player, a rule no source gives. Antichess, Giveaway and Suicide Chess each name their rule set (International, FICS, AISE) in place of a sentence calling this library's own split authoritative
 - Fox and Geese, Picaria, Clobber and Three Musketeers are playable, each with its board on its page. Picaria loses when a player cannot move, as every morris game the engine plays does; neither source gives a standard rule, so this is recorded as an approximation. So is a Three Musketeers draw when the enemies cannot move, a case the sources do not cover
 - Embassy Chess shows its board, now that the Cardinal and Marshall are drawn with their own art. Grand Chess's board is corrected the same way, as are the Cannons on the Shako and Metamachy boards
 - Seventeen chess boards draw each fairy piece with an image of that piece, where they had borrowed whatever image shared its letter: Camels, an Eagle, Khan's Kheshig, Shinobi's Monk and Chunin (a lance), Spartan's Captain, Synochess's Advisor and the Turkish Ratha (a chariot) from licensed art, and a lettered disc for the Mann, Crocodile, Centurion, Champion, Coordinator, Empire's Cardinal and Khan's Archer, which no set draws

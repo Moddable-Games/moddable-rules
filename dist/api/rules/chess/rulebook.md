@@ -68,7 +68,7 @@ Moddable Chess includes {{variant_count}} variants spanning classic rules, asymm
 - [Chennis](variants/chennis/) -- 7x7; advance a Pawn to the opponent's back rank to win (no checkmate)
 - [Codrus](variants/codrus/) -- Lose your King to win, no check concept
 - [Five-Check](variants/five-check/) -- Five checks to win
-- [Giveaway](variants/giveaway/) -- Forced captures, lose all pieces to win (stalemate = loss)
+- [Giveaway (FICS rules)](variants/giveaway/) -- Forced captures, lose all pieces to win (stalemate: fewer pieces left wins)
 - [Omnicide](variants/omnicide/) -- Lose all pieces to win, captures NOT forced
 - [Single-Check](variants/single-check/) -- One check wins instantly
 - [Stalemate Wins](variants/stalemate-wins/) -- Stalemating your opponent wins

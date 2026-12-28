@@ -8584,11 +8584,11 @@
     {
       "slug": "giveaway",
       "parent": "chess",
-      "title": "Giveaway",
+      "title": "Giveaway (FICS rules)",
       "players": "2",
       "board": "8×8",
       "win": "Lose all pieces",
-      "special": "Forced captures. King is not royal. Stalemate is a loss.",
+      "special": "Losing chess under the FICS rules: forced captures, a King with no royal power, and a stalemate won by the player with fewer pieces left.",
       "playable": true,
       "order": 99,
       "designer": null,
@@ -8616,7 +8616,14 @@
           "chess": {
             "castling": false,
             "noCheck": true,
-            "stalemateMeaning": "loss"
+            "stalemateMeaning": "fewer-pieces",
+            "promotionChoices": [
+              "queen",
+              "rook",
+              "bishop",
+              "knight",
+              "king"
+            ]
           }
         }
       },
@@ -20663,7 +20670,7 @@
         "family": "chess",
         "familyTitle": "Chess",
         "variant": "giveaway",
-        "variantTitle": "Giveaway",
+        "variantTitle": "Giveaway (FICS rules)",
         "topology": "grid",
         "svg": "games/chess/diagrams/svg/giveaway-board.svg",
         "rulesUrl": "chess/variants/giveaway/index.html",

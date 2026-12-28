@@ -58,11 +58,11 @@ Lose all your pieces (including King). First player with zero pieces remaining w
 | Variant | Captures forced | Stalemate | King promotion |
 |---|---|---|---|
 | Antichess | Yes | Win for the stalemated player | Yes |
-| Giveaway | Yes | Loss for the stalemated player | No |
+| Giveaway (FICS rules) | Yes | Fewer pieces left wins; equal draws | Yes |
 | Suicide Chess | Yes | Draw | No |
 | **Omnicide** | No | Draw | No |
 
-Antichess, Giveaway, Suicide Chess and Losing Chess are used interchangeably in the wider world, and different servers implement different rule combinations under each name. This library treats them as four distinct rulesets, differing on forced captures, the meaning of stalemate, and whether pawns may promote to King. Where an external source appears to contradict one of these files, it is most likely describing a different member of the family under a shared name. The table above is authoritative for this library.
+Antichess, Giveaway, Suicide Chess and Losing Chess are used interchangeably in the wider world, and servers settle a stalemate differently under each name. Antichess plays the International rules, Giveaway the FICS rules and Suicide Chess the AISE rules, each as its page cites.
 
 ### Strategy
 
