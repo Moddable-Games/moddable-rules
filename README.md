@@ -228,6 +228,7 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 - Mausritter's index links its character sheet, as every other RPG hub's does
 - Homepage: each filter shows how many games it holds, and a Playable switch narrows any filter to games the engine can play; cards say how many variants, games or rules pages they hold (Chess: 155 variants)
 - Homepage: Chess sits with the classics, with a pawn for its logo; the Platforms filter is gone, and the six games with no filter of their own (Agon, Jungle, Nyout, Asalto, L'Attaque, Harvesters) now appear under Classics or Games
+- GUMSHOE's QuickShock foes give their tags as a list, as every other hub does, where they were a single string
 - SRD 5.2.1 and Black Flag tables: a cell run that crosses a column edge is split there even when its capitals push the estimate short, mending the Warlock row of the Class Overview, the Hand Crossbow's damage, three two-column tables and the armour captions, and Black Flag's Lightning and Citrine row; the Unaligned Creatures box now follows the nine alignments rather than splitting them
 
 #### 2026-12-28
