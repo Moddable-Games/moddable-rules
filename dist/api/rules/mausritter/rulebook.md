@@ -21,6 +21,7 @@ This is not an official Mausritter product and is not endorsed by Losing Games o
 
 - [Brave Mice in a Dangerous World](rules/brave-mice/) — what Mausritter is, what you need to play, dice notation
 - [Make a Mouse](rules/make-a-mouse/) — attributes, HP, pips, the 36 backgrounds, birthsign, coat and details
+- [Character Sheet](rules/character-sheet/) — a blank printable sheet, with an interactive generator that rolls a new mouse
 - [Inventory](rules/inventory/) — paw, body and pack slots, Conditions, usage, encumbrance, banking, weapons, armour and essential items
 - [How to Play](rules/how-to-play/) — Saves, combat, damage, rest and healing, time, overland travel, advancement and grit
 - [Magic](rules/magic/) — casting, recharging and miscasting spells, and the list of spells

@@ -294,7 +294,7 @@ You have resistance to one damage type while wearing this ring. The gem in the r
 | 2 | Cold | Tourmaline | 7 | Poison | Amethyst |
 | 3 | Fire | Garnet | 8 | Psychic | Jade |
 | 4 | Force | Sapphire | 9 | Radiant | Topaz |
-| 5 | Lightning Citrine | | 10 | Thunder | Spinel |
+| 5 | Lightning | Citrine | 10 | Thunder | Spinel |
 
 ### Ring of Shooting Stars
 

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "families": {
     "agon": {
       "title": "Agon",
@@ -350,7 +350,7 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 0,
+        "withDiagram": 1,
         "topologies": []
       },
       "engine": {
@@ -1979,7 +1979,7 @@
     },
     "chess": {
       "title": "Chess",
-      "type": "platform",
+      "type": "classic",
       "hub_type": null,
       "players": "2-6",
       "status": "alpha",
@@ -3100,7 +3100,7 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 0,
+        "withDiagram": 1,
         "topologies": []
       },
       "engine": {
@@ -3614,7 +3614,7 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 0,
+        "withDiagram": 1,
         "topologies": []
       },
       "engine": {
@@ -6417,7 +6417,7 @@
       "stats": {
         "variantCount": 0,
         "playable": 0,
-        "withDiagram": 0,
+        "withDiagram": 1,
         "topologies": []
       },
       "engine": {
@@ -7166,12 +7166,12 @@
     "totalFamilies": 62,
     "totalVariants": 301,
     "totalPlayable": 287,
-    "totalDiagrams": 370,
+    "totalDiagrams": 374,
     "topologies": {
       "hex": 23,
       "graph": 18,
       "track": 14,
-      "rpg": 38,
+      "rpg": 42,
       "tableau": 49,
       "grid": 241,
       "hexagonal-trisection": 2,
@@ -7181,10 +7181,9 @@
     "byType": {
       "standalone": 3,
       "hub": 2,
-      "classic": 19,
+      "classic": 20,
       "rpg": 21,
       "component": 11,
-      "platform": 1,
       "mod": 4,
       "game": 1
     }

@@ -1,7 +1,7 @@
 ---
 title: "GUMSHOE SRD"
 short_title: "GUMSHOE"
-version: "0.1.0"
+version: "0.1.1"
 slug: "gumshoe"
 players: "2+"
 duration: "varies"
@@ -9,7 +9,7 @@ age: "varies"
 tagline: "Investigative roleplaying in which the clues are never left to a roll"
 type: "rpg"
 status: "live"
-updated: "2026-12-17"
+updated: "2026-12-29"
 published: true
 variants: false
 how_to_play: "Investigative abilities always find the clues a scene needs, without a roll; points spent from them buy extra benefits. General abilities are tested with one six-sided die against a Difficulty Number the GM does not reveal beforehand. QuickShock swaps hit points for Injury and Shock cards and spends for Pushes; One-2-One is for one player and one GM, with Edge and Problem cards."
@@ -58,6 +58,7 @@ These pages are the GUMSHOE SRD, Creative Commons version 3, transcribed in full
 
 - [Introduction](rules/introduction/) — what the SRD is for and how its designer notes work
 - [Your Character](rules/your-character/) — concept, packages, investigative and general build points, ratings and pools
+- [Character Sheet](rules/character-sheet/) — a blank printable sheet with rating and pool boxes, and an interactive generator
 - [Investigative Abilities](rules/investigative-abilities/) — Academic, Interpersonal and Technical abilities and what each can find
 - [General Abilities](rules/general-abilities/) — Physical, Focus and Presence abilities, exotic abilities and Drives
 - [The GUMSHOE Rules System](rules/the-gumshoe-rules-system/) — mystery structure, gathering clues, spends, tests and Difficulty Numbers

@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-28",
-  "total": 1610,
-  "totalPages": 54177,
+  "generated": "2026-12-29",
+  "total": 1614,
+  "totalPages": 54207,
   "families": 66,
   "byType": {
     "rulebook": 132,
     "library": 34,
     "variant": 289,
     "complete": 64,
-    "subPage": 1040,
+    "subPage": 1044,
     "componentGame": 51
   },
   "files": [
@@ -685,19 +685,19 @@
       "pages": 7
     },
     {
-      "path": "bfrd/pdf/bfrd-complete-v0.1.1.pdf",
+      "path": "bfrd/pdf/bfrd-complete-v0.1.2.pdf",
       "family": "bfrd",
       "type": "complete",
-      "pages": 889
+      "pages": 892
     },
     {
       "path": "bfrd/pdf/bfrd-complete.pdf",
       "family": "bfrd",
       "type": "complete",
-      "pages": 889
+      "pages": 892
     },
     {
-      "path": "bfrd/pdf/bfrd-rulebook-v0.1.1.pdf",
+      "path": "bfrd/pdf/bfrd-rulebook-v0.1.2.pdf",
       "family": "bfrd",
       "type": "rulebook",
       "pages": 5
@@ -1001,6 +1001,12 @@
       "family": "bfrd",
       "type": "subPage",
       "pages": 8
+    },
+    {
+      "path": "bfrd/pdf/rules/character-sheet.pdf",
+      "family": "bfrd",
+      "type": "subPage",
+      "pages": 3
     },
     {
       "path": "bfrd/pdf/rules/conditions.pdf",
@@ -4369,19 +4375,19 @@
       "pages": 3
     },
     {
-      "path": "gumshoe/pdf/gumshoe-complete-v0.1.0.pdf",
+      "path": "gumshoe/pdf/gumshoe-complete-v0.1.1.pdf",
       "family": "gumshoe",
       "type": "complete",
-      "pages": 281
+      "pages": 283
     },
     {
       "path": "gumshoe/pdf/gumshoe-complete.pdf",
       "family": "gumshoe",
       "type": "complete",
-      "pages": 281
+      "pages": 283
     },
     {
-      "path": "gumshoe/pdf/gumshoe-rulebook-v0.1.0.pdf",
+      "path": "gumshoe/pdf/gumshoe-rulebook-v0.1.1.pdf",
       "family": "gumshoe",
       "type": "rulebook",
       "pages": 4
@@ -4451,6 +4457,12 @@
       "family": "gumshoe",
       "type": "subPage",
       "pages": 4
+    },
+    {
+      "path": "gumshoe/pdf/rules/character-sheet.pdf",
+      "family": "gumshoe",
+      "type": "subPage",
+      "pages": 2
     },
     {
       "path": "gumshoe/pdf/rules/contests.pdf",
@@ -5161,19 +5173,19 @@
       "pages": 2
     },
     {
-      "path": "masks/pdf/masks-complete-v0.1.0.pdf",
+      "path": "masks/pdf/masks-complete-v0.1.1.pdf",
       "family": "masks",
       "type": "complete",
-      "pages": 162
+      "pages": 165
     },
     {
       "path": "masks/pdf/masks-complete.pdf",
       "family": "masks",
       "type": "complete",
-      "pages": 162
+      "pages": 165
     },
     {
-      "path": "masks/pdf/masks-rulebook-v0.1.0.pdf",
+      "path": "masks/pdf/masks-rulebook-v0.1.1.pdf",
       "family": "masks",
       "type": "rulebook",
       "pages": 4
@@ -5269,6 +5281,12 @@
       "pages": 9
     },
     {
+      "path": "masks/pdf/rules/character-sheet.pdf",
+      "family": "masks",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
       "path": "masks/pdf/rules/conditions.pdf",
       "family": "masks",
       "type": "subPage",
@@ -5347,7 +5365,7 @@
       "pages": 6
     },
     {
-      "path": "mausritter/pdf/mausritter-complete-v0.1.0.pdf",
+      "path": "mausritter/pdf/mausritter-complete-v0.1.1.pdf",
       "family": "mausritter",
       "type": "complete",
       "pages": 75
@@ -5359,7 +5377,7 @@
       "pages": 75
     },
     {
-      "path": "mausritter/pdf/mausritter-rulebook-v0.1.0.pdf",
+      "path": "mausritter/pdf/mausritter-rulebook-v0.1.1.pdf",
       "family": "mausritter",
       "type": "rulebook",
       "pages": 4
@@ -8911,6 +8929,12 @@
       "pages": 12
     },
     {
+      "path": "srd-52/pdf/rules/character-sheet.pdf",
+      "family": "srd-52",
+      "type": "subPage",
+      "pages": 3
+    },
+    {
       "path": "srd-52/pdf/rules/combat.pdf",
       "family": "srd-52",
       "type": "subPage",
@@ -9019,19 +9043,19 @@
       "pages": 16
     },
     {
-      "path": "srd-52/pdf/srd-52-complete-v0.1.0.pdf",
+      "path": "srd-52/pdf/srd-52-complete-v0.1.1.pdf",
       "family": "srd-52",
       "type": "complete",
-      "pages": 872
+      "pages": 875
     },
     {
       "path": "srd-52/pdf/srd-52-complete.pdf",
       "family": "srd-52",
       "type": "complete",
-      "pages": 872
+      "pages": 875
     },
     {
-      "path": "srd-52/pdf/srd-52-rulebook-v0.1.0.pdf",
+      "path": "srd-52/pdf/srd-52-rulebook-v0.1.1.pdf",
       "family": "srd-52",
       "type": "rulebook",
       "pages": 5
@@ -9298,7 +9322,7 @@
       "path": "starforged/pdf/data/moves.pdf",
       "family": "starforged",
       "type": "subPage",
-      "pages": 6
+      "pages": 5
     },
     {
       "path": "starforged/pdf/data/planets.pdf",
@@ -9406,13 +9430,13 @@
       "path": "starforged/pdf/starforged-complete-v0.1.0.pdf",
       "family": "starforged",
       "type": "complete",
-      "pages": 244
+      "pages": 243
     },
     {
       "path": "starforged/pdf/starforged-complete.pdf",
       "family": "starforged",
       "type": "complete",
-      "pages": 244
+      "pages": 243
     },
     {
       "path": "starforged/pdf/starforged-rulebook-v0.1.0.pdf",

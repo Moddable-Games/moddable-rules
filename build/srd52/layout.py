@@ -649,15 +649,19 @@ def extract_tables(page, frags, width):
         if not anchors:
             anchors = [c[0] for c in _clusters({f.top for f in cells}, 3)]
         # a run that reaches into the next column ("Bardic Inspiration (d12) 5")
-        # carries that column's figure: part it at the column edge
+        # carries that column's figure: part it at the column edge. The edge is
+        # estimated from the run's text, a capital-heavy start ("Warlock Occult
+        # lore") puts it up to 12px short. An italic run alone on its line is
+        # a caption across the table ("Shield (Utilize Action to Don or Doff)")
         parted = []
         for f in cells:
             k = cell_column(f)
             words = f.text.split()
-            if k + 1 < len(col_lefts) and f.left + f.width > col_lefts[k + 1] + 2 and len(words) > 1 \
+            caption = f.font in ITALIC and not any(g is not f and abs(g.top - f.top) <= 3 for g in cells)
+            if k + 1 < len(col_lefts) and f.left + f.width > col_lefts[k + 1] + 2 and len(words) > 1 and not caption \
                     and f.font not in CATEGORY and not all(NUMERIC.match(w) or w in ("gp", "sp", "cp", "lb.") for w in words):
                 starts = _word_starts(f)
-                cut = next((i for i, x in enumerate(starts) if x >= col_lefts[k + 1] - 6), None)
+                cut = next((i for i, x in enumerate(starts) if x >= col_lefts[k + 1] - 12), None)
                 if cut:
                     parted.append(Frag(f.top, f.left, int(starts[cut] - f.left), f.font, " ".join(words[:cut])))
                     parted.append(Frag(f.top, int(starts[cut]), int(f.left + f.width - starts[cut]), f.font, " ".join(words[cut:])))

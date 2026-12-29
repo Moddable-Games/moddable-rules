@@ -12,7 +12,7 @@
     },
     {
       "path": "/api/diagrams.json",
-      "description": "Board diagram manifest (370 rendered)",
+      "description": "Board diagram manifest (374 rendered)",
       "type": "json"
     },
     {
@@ -159,7 +159,7 @@
     },
     {
       "path": "/api/rules/bfrd/pages/",
-      "description": "Black Flag Reference Document sub-pages (70)",
+      "description": "Black Flag Reference Document sub-pages (71)",
       "type": "directory",
       "listing": "/api/rules/bfrd/pages/index.json"
     },
@@ -170,7 +170,7 @@
     },
     {
       "path": "/api/rules/bfrd/search.json",
-      "description": "Black Flag Reference Document sub-page search (2845 sections)",
+      "description": "Black Flag Reference Document sub-page search (2846 sections)",
       "type": "json"
     },
     {
@@ -719,7 +719,7 @@
     },
     {
       "path": "/api/rules/gumshoe/pages/",
-      "description": "GUMSHOE SRD sub-pages (21)",
+      "description": "GUMSHOE SRD sub-pages (22)",
       "type": "directory",
       "listing": "/api/rules/gumshoe/pages/index.json"
     },
@@ -730,7 +730,7 @@
     },
     {
       "path": "/api/rules/gumshoe/search.json",
-      "description": "GUMSHOE SRD sub-page search (515 sections)",
+      "description": "GUMSHOE SRD sub-page search (516 sections)",
       "type": "json"
     },
     {
@@ -987,7 +987,7 @@
     },
     {
       "path": "/api/rules/masks/pages/",
-      "description": "Masks: A New Generation sub-pages (32)",
+      "description": "Masks: A New Generation sub-pages (33)",
       "type": "directory",
       "listing": "/api/rules/masks/pages/index.json"
     },
@@ -998,7 +998,7 @@
     },
     {
       "path": "/api/rules/masks/search.json",
-      "description": "Masks: A New Generation sub-page search (464 sections)",
+      "description": "Masks: A New Generation sub-page search (465 sections)",
       "type": "json"
     },
     {
@@ -1372,7 +1372,7 @@
     },
     {
       "path": "/api/rules/srd-52/pages/",
-      "description": "System Reference Document 5.2.1 sub-pages (64)",
+      "description": "System Reference Document 5.2.1 sub-pages (65)",
       "type": "directory",
       "listing": "/api/rules/srd-52/pages/index.json"
     },
@@ -1383,7 +1383,7 @@
     },
     {
       "path": "/api/rules/srd-52/search.json",
-      "description": "System Reference Document 5.2.1 sub-page search (2745 sections)",
+      "description": "System Reference Document 5.2.1 sub-page search (2746 sections)",
       "type": "json"
     },
     {
@@ -1590,21 +1590,20 @@
       "type": "json"
     }
   ],
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "stats": {
     "totalGames": 62,
     "totalVariants": 301,
     "totalComponentGames": 52,
-    "totalPages": 977,
+    "totalPages": 981,
     "totalOracleTables": 745,
     "totalDataFiles": 122,
     "byType": {
       "rpg": 21,
       "standalone": 3,
       "hub": 2,
-      "classic": 19,
+      "classic": 20,
       "component": 11,
-      "platform": 1,
       "mod": 4,
       "game": 1
     },

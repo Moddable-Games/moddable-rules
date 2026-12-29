@@ -1,19 +1,18 @@
 {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "stats": {
     "totalGames": 62,
     "totalVariants": 301,
     "totalComponentGames": 52,
-    "totalPages": 977,
+    "totalPages": 981,
     "totalOracleTables": 745,
     "totalDataFiles": 122,
     "byType": {
       "rpg": 21,
       "standalone": 3,
       "hub": 2,
-      "classic": 19,
+      "classic": 20,
       "component": 11,
-      "platform": 1,
       "mod": 4,
       "game": 1
     },
@@ -1328,8 +1327,8 @@
       "tagline": "Kobold Press's open fantasy rules: sixteen classes, lineages and heritages, spells, magic items and monsters",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-12-28",
-      "version": "0.1.1",
+      "updated": "2026-12-29",
+      "version": "0.1.2",
       "mechanics": [
         "dice",
         "combat",
@@ -1593,6 +1592,11 @@
           "section": "rules",
           "slug": "character-creation",
           "title": "Character Creation and Leveling"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "rules",
@@ -1909,7 +1913,7 @@
       "duration": "10-120 min",
       "age": "10+",
       "tagline": "Every chess variant, one engine",
-      "type": "platform",
+      "type": "classic",
       "status": "alpha",
       "updated": "2026-12-23",
       "version": "0.6.3",
@@ -5084,8 +5088,8 @@
       "tagline": "Investigative roleplaying in which the clues are never left to a roll",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-12-17",
-      "version": "0.1.0",
+      "updated": "2026-12-29",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "narrative",
@@ -5162,6 +5166,11 @@
           "section": "quickshock",
           "slug": "quickshock-gumshoe",
           "title": "QuickShock GUMSHOE"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "rules",
@@ -5910,8 +5919,8 @@
       "tagline": "Young superheroes finding out who they are, while everyone tells them who to be",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-12-28",
-      "version": "0.1.0",
+      "updated": "2026-12-29",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "narrative",
@@ -6050,6 +6059,11 @@
         },
         {
           "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
+        },
+        {
+          "section": "rules",
           "slug": "conditions",
           "title": "Conditions"
         },
@@ -6115,8 +6129,8 @@
       "tagline": "Sword-and-whiskers role-playing: brave mice in a dangerous world",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-12-17",
-      "version": "0.1.0",
+      "updated": "2026-12-29",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "combat",
@@ -9681,8 +9695,8 @@
       "tagline": "The 2024 open fantasy rules, fifth edition compatible: twelve classes, species, backgrounds, feats, spells, magic items and monsters",
       "type": "rpg",
       "status": "live",
-      "updated": "2026-12-28",
-      "version": "0.1.0",
+      "updated": "2026-12-29",
+      "version": "0.1.1",
       "mechanics": [
         "dice",
         "combat",
@@ -9931,6 +9945,11 @@
           "section": "rules",
           "slug": "character-creation",
           "title": "Character Creation"
+        },
+        {
+          "section": "rules",
+          "slug": "character-sheet",
+          "title": "Character Sheet"
         },
         {
           "section": "rules",

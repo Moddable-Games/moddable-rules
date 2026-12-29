@@ -78,7 +78,7 @@ Each spell belongs to a school of magic. The schools are listed in the Schools o
 | Evocation | Channels energy to create effects that are often destructive |
 | Illusion | Deceives the mind or senses |
 | Necromancy | Manipulates life and death |
-| Transmutation Transforms | creatures or objects |
+| Transmutation | Transforms creatures or objects |
 
 ### Class Spell Lists
 

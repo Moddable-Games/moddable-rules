@@ -222,6 +222,14 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 ## Changelog
 
+#### 2026-12-29
+- Character sheets for the System Reference Document 5.2.1, Black Flag Reference Document, Masks and GUMSHOE hubs, each a printable page linked from its hub's index, with an interactive generator. SRD 5.2.1 rolls ability scores by its Random Generation method and Black Flag assigns its standard array; the Masks sheet holds what every playbook shares, with the five Labels from -2 to +3; the GUMSHOE sheet leaves its ability rows to be filled in, since the SRD leaves the lists to each game
+- Character sheets with figures worked out from the ability scores (Armor Class, Initiative, Speed and the like) now print them under the scores; death saves print as a successes row and a failures row; a blank numbered track no longer comes with 0 circled. The Fifth Edition, Pathfinder, Ironsworn and Starforged sheets change with them
+- Mausritter's index links its character sheet, as every other RPG hub's does
+- Homepage: each filter shows how many games it holds, and a Playable switch narrows any filter to games the engine can play; cards say how many variants, games or rules pages they hold (Chess: 155 variants)
+- Homepage: Chess sits with the classics, with a pawn for its logo; the Platforms filter is gone, and the six games with no filter of their own (Agon, Jungle, Nyout, Asalto, L'Attaque, Harvesters) now appear under Classics or Games
+- SRD 5.2.1 and Black Flag tables: a cell run that crosses a column edge is split there even when its capitals push the estimate short, mending the Warlock row of the Class Overview, the Hand Crossbow's damage, three two-column tables and the armour captions, and Black Flag's Lightning and Citrine row; the Unaligned Creatures box now follows the nine alignments rather than splitting them
+
 #### 2026-12-28
 - New RPG hub: the System Reference Document 5.2.1, the 2024 fifth edition rules under CC BY 4.0, transcribed from the publisher's PDF beside the existing SRD 5.1 hub. 64 pages cover playing the game, character creation, the twelve classes with their tables and spell lists, backgrounds, species and feats, equipment and crafting, spellcasting and every spell, the rules glossary, the Game Master's toolbox, magic items, and the monsters and animals with their ability tables, with spells, monsters, magic items and conditions as JSON. The licence grants no trademark, so the three sentences that name the game are reworded and a check keeps the name out
 - Black Flag's monster pages: ability lines whose names wrap are read as one row, a bold or bold-italic name broken over two lines is joined, and paragraphs no longer run together where a cleanup crossed a blank line

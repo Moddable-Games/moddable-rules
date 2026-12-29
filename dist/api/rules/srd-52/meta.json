@@ -7,8 +7,8 @@
   "tagline": "The 2024 open fantasy rules, fifth edition compatible: twelve classes, species, backgrounds, feats, spells, magic items and monsters",
   "type": "rpg",
   "status": "live",
-  "updated": "2026-12-28",
-  "version": "0.1.0",
+  "updated": "2026-12-29",
+  "version": "0.1.1",
   "mechanics": [
     "dice",
     "combat",
@@ -257,6 +257,11 @@
       "section": "rules",
       "slug": "character-creation",
       "title": "Character Creation"
+    },
+    {
+      "section": "rules",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
     },
     {
       "section": "rules",

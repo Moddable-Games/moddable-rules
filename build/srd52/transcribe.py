@@ -22,7 +22,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from layout import read_book  # noqa: E402
 from markdown import blocks, render  # noqa: E402
-from pages import PAGES, ALPHABETICAL, FLOATS, FLOATS_BEFORE  # noqa: E402
+from pages import PAGES, ALPHABETICAL, FLOATS, FLOATS_BEFORE, SIDEBARS  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 HUB = ROOT / "games" / "srd-52"
@@ -82,6 +82,25 @@ def move_floats(bs):
             bs.insert(end, table)
         else:
             bs.insert(at, table)
+    return missing
+
+
+def move_sidebars(bs):
+    """Move each sidebar in SIDEBARS, its heading and the paragraphs that go
+    with it, to just before the heading named."""
+    missing = []
+    for caption, (target, paragraphs) in SIDEBARS.items():
+        at = next((i for i, b in enumerate(bs) if b.kind in HEADING_KINDS and key(b) == caption), None)
+        if at is None:
+            missing.append(f"sidebar not found: {caption}")
+            continue
+        box = bs[at:at + 1 + paragraphs]
+        del bs[at:at + 1 + paragraphs]
+        to = next((i for i, b in enumerate(bs) if b.kind in HEADING_KINDS and key(b) == target), None)
+        if to is None:
+            missing.append(f"heading for sidebar not found: {target}")
+            continue
+        bs[to:to] = box
     return missing
 
 
@@ -159,7 +178,7 @@ def main():
     words = book_words(book)
     lines = [ln for page in sorted(book) if page >= FIRST_PAGE for ln in book[page]]
     bs = blocks(lines, words)
-    failures = move_floats(bs)
+    failures = move_floats(bs) + move_sidebars(bs)
     pages = split(bs)
     rendered = {(folder, slug): render(part) for folder, slug, title, part in pages}
     for old, new in WORDING:

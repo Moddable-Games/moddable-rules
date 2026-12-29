@@ -7,7 +7,7 @@ players: "2-6"
 duration: "10-120 min"
 age: "10+"
 tagline: "Every chess variant, one engine"
-type: "platform"
+type: "classic"
 status: "alpha"
 updated: "2026-12-23"
 published: true

@@ -53,5 +53,174 @@
       },
       "linkPath": "{page}/#{anchor}"
     }
-  ]
+  ],
+  "chargen": {
+    "title": "Hero",
+    "layout": "portrait",
+    "theme": {
+      "accent": "#8B1A3B",
+      "background": "#faf6f0",
+      "borderStyle": "clean"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "hero-name",
+            "label": "Hero Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "real-name",
+            "label": "Real Name",
+            "width": 2
+          },
+          {
+            "id": "playbook",
+            "label": "Playbook",
+            "width": 2,
+            "gen": "playbooks"
+          }
+        ]
+      },
+      {
+        "type": "notes",
+        "label": "Look",
+        "lines": 1
+      },
+      {
+        "type": "list",
+        "label": "Abilities",
+        "count": 3,
+        "style": "lined"
+      },
+      {
+        "type": "track",
+        "label": "Danger",
+        "style": "numbered",
+        "min": -2,
+        "max": 3,
+        "signed": true
+      },
+      {
+        "type": "track",
+        "label": "Freak",
+        "style": "numbered",
+        "min": -2,
+        "max": 3,
+        "signed": true
+      },
+      {
+        "type": "track",
+        "label": "Savior",
+        "style": "numbered",
+        "min": -2,
+        "max": 3,
+        "signed": true
+      },
+      {
+        "type": "track",
+        "label": "Superior",
+        "style": "numbered",
+        "min": -2,
+        "max": 3,
+        "signed": true
+      },
+      {
+        "type": "track",
+        "label": "Mundane",
+        "style": "numbered",
+        "min": -2,
+        "max": 3,
+        "signed": true
+      },
+      {
+        "type": "list",
+        "label": "Conditions",
+        "style": "checkbox",
+        "count": 5,
+        "items": [
+          "Afraid (-2 to directly engage a threat)",
+          "Angry (-2 to comfort or support or pierce the mask)",
+          "Guilty (-2 to provoke someone or assess the situation)",
+          "Hopeless (-2 to unleash your powers)",
+          "Insecure (-2 to defend someone or reject others’ Influence)"
+        ]
+      },
+      {
+        "type": "track",
+        "label": "Potential",
+        "max": 5,
+        "style": "boxes"
+      },
+      {
+        "type": "list",
+        "label": "Influence",
+        "count": 2,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Relationships",
+        "count": 2,
+        "style": "lined"
+      },
+      {
+        "type": "notes",
+        "label": "Backstory",
+        "lines": 3
+      },
+      {
+        "type": "notes",
+        "label": "When Our Team First Came Together",
+        "lines": 2
+      },
+      {
+        "type": "list",
+        "label": "Playbook Moves",
+        "count": 5,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Moves from Other Playbooks",
+        "count": 4,
+        "style": "lined"
+      },
+      {
+        "type": "notes",
+        "label": "Playbook Extras",
+        "lines": 12
+      },
+      {
+        "type": "notes",
+        "label": "Moment of Truth",
+        "lines": 3
+      },
+      {
+        "type": "list",
+        "label": "Advancement",
+        "count": 8,
+        "style": "checkbox"
+      },
+      {
+        "type": "notes",
+        "label": "Notes",
+        "lines": 8
+      }
+    ],
+    "tables": {
+      "names": {
+        "shared": "names",
+        "pickMethod": "random"
+      },
+      "playbooks": {
+        "category": "playbooks",
+        "displayField": "name",
+        "pickMethod": "random"
+      }
+    }
+  }
 }

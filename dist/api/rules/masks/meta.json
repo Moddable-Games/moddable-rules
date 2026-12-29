@@ -7,8 +7,8 @@
   "tagline": "Young superheroes finding out who they are, while everyone tells them who to be",
   "type": "rpg",
   "status": "live",
-  "updated": "2026-12-28",
-  "version": "0.1.0",
+  "updated": "2026-12-29",
+  "version": "0.1.1",
   "mechanics": [
     "dice",
     "narrative",
@@ -144,6 +144,11 @@
       "section": "rules",
       "slug": "basic-moves",
       "title": "Basic Moves"
+    },
+    {
+      "section": "rules",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
     },
     {
       "section": "rules",

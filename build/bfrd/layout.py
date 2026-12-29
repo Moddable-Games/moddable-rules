@@ -373,7 +373,7 @@ def extract_tables(page, frags, width):
             if k + 1 < len(col_lefts) and f.left + f.width > col_lefts[k + 1] + 2 and len(words) > 1 \
                     and f.font not in CATEGORY and not all(NUMERIC.match(w) or w in ("gp", "sp", "cp", "lb.") for w in words):
                 starts = _word_starts(f)
-                cut = next((i for i, x in enumerate(starts) if x >= col_lefts[k + 1] - 6), None)
+                cut = next((i for i, x in enumerate(starts) if x >= col_lefts[k + 1] - 12), None)
                 if cut:
                     parted.append(Frag(f.top, f.left, int(starts[cut] - f.left), f.font, " ".join(words[:cut])))
                     parted.append(Frag(f.top, int(starts[cut]), int(f.left + f.width - starts[cut]), f.font, " ".join(words[cut:])))

@@ -71,5 +71,454 @@
       },
       "linkPath": "{page}/#{anchor}"
     }
-  ]
+  ],
+  "chargen": {
+    "title": "Character",
+    "layout": "portrait",
+    "theme": {
+      "accent": "#2d3a8c",
+      "background": "#faf6f0",
+      "borderStyle": "ornate"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Character Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "class",
+            "label": "Class",
+            "gen": "classes"
+          },
+          {
+            "id": "subclass",
+            "label": "Subclass"
+          },
+          {
+            "id": "level",
+            "label": "Level",
+            "default": "1",
+            "inputType": "number",
+            "min": 1,
+            "max": 20
+          },
+          {
+            "id": "xp",
+            "label": "XP",
+            "default": "0"
+          },
+          {
+            "id": "background",
+            "label": "Background",
+            "gen": "backgrounds"
+          },
+          {
+            "id": "species",
+            "label": "Species",
+            "gen": "species"
+          },
+          {
+            "id": "size",
+            "label": "Size"
+          },
+          {
+            "id": "alignment",
+            "label": "Alignment",
+            "gen": "alignments"
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "layout": "row",
+        "genSource": "rules/character-creation/#generate-your-scores",
+        "stats": [
+          {
+            "label": "STR",
+            "gen": "4d6kh3",
+            "range": "3-18",
+            "modifier": true
+          },
+          {
+            "label": "DEX",
+            "gen": "4d6kh3",
+            "range": "3-18",
+            "modifier": true
+          },
+          {
+            "label": "CON",
+            "gen": "4d6kh3",
+            "range": "3-18",
+            "modifier": true
+          },
+          {
+            "label": "INT",
+            "gen": "4d6kh3",
+            "range": "3-18",
+            "modifier": true
+          },
+          {
+            "label": "WIS",
+            "gen": "4d6kh3",
+            "range": "3-18",
+            "modifier": true
+          },
+          {
+            "label": "CHA",
+            "gen": "4d6kh3",
+            "range": "3-18",
+            "modifier": true
+          }
+        ],
+        "derived": [
+          {
+            "label": "Proficiency Bonus",
+            "formula": "+2"
+          },
+          {
+            "label": "Armor Class",
+            "formula": "10+DEX_mod",
+            "editable": true
+          },
+          {
+            "label": "Initiative",
+            "formula": "DEX_mod"
+          },
+          {
+            "label": "Speed",
+            "formula": "30",
+            "editable": true
+          },
+          {
+            "label": "Passive Perception",
+            "formula": "10+WIS_mod",
+            "editable": true
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Hit Points",
+        "columns": [
+          "Hit Point Maximum",
+          "Current Hit Points",
+          "Temporary Hit Points",
+          "Hit Point Dice"
+        ]
+      },
+      {
+        "type": "track",
+        "label": "Death Saving Throws",
+        "max": 3,
+        "style": "boxes",
+        "tracks": 2,
+        "labels": [
+          "Successes",
+          "Failures"
+        ]
+      },
+      {
+        "type": "skills",
+        "label": "Saving Throws",
+        "model": "proficiency",
+        "skills": [
+          {
+            "name": "Strength"
+          },
+          {
+            "name": "Dexterity"
+          },
+          {
+            "name": "Constitution"
+          },
+          {
+            "name": "Intelligence"
+          },
+          {
+            "name": "Wisdom"
+          },
+          {
+            "name": "Charisma"
+          }
+        ],
+        "columns": [
+          "Prof",
+          "Saving Throw",
+          "Mod"
+        ]
+      },
+      {
+        "type": "skills",
+        "label": "Skills",
+        "model": "proficiency",
+        "skills": [
+          {
+            "name": "Acrobatics",
+            "stat": "DEX"
+          },
+          {
+            "name": "Animal Handling",
+            "stat": "WIS"
+          },
+          {
+            "name": "Arcana",
+            "stat": "INT"
+          },
+          {
+            "name": "Athletics",
+            "stat": "STR"
+          },
+          {
+            "name": "Deception",
+            "stat": "CHA"
+          },
+          {
+            "name": "History",
+            "stat": "INT"
+          },
+          {
+            "name": "Insight",
+            "stat": "WIS"
+          },
+          {
+            "name": "Intimidation",
+            "stat": "CHA"
+          },
+          {
+            "name": "Investigation",
+            "stat": "INT"
+          },
+          {
+            "name": "Medicine",
+            "stat": "WIS"
+          },
+          {
+            "name": "Nature",
+            "stat": "INT"
+          },
+          {
+            "name": "Perception",
+            "stat": "WIS"
+          },
+          {
+            "name": "Performance",
+            "stat": "CHA"
+          },
+          {
+            "name": "Persuasion",
+            "stat": "CHA"
+          },
+          {
+            "name": "Religion",
+            "stat": "INT"
+          },
+          {
+            "name": "Sleight of Hand",
+            "stat": "DEX"
+          },
+          {
+            "name": "Stealth",
+            "stat": "DEX"
+          },
+          {
+            "name": "Survival",
+            "stat": "WIS"
+          }
+        ],
+        "columns": [
+          "Prof",
+          "Skill",
+          "Mod"
+        ]
+      },
+      {
+        "type": "skills",
+        "label": "Armor Training",
+        "model": "proficiency",
+        "skills": [
+          {
+            "name": "Light"
+          },
+          {
+            "name": "Medium"
+          },
+          {
+            "name": "Heavy"
+          },
+          {
+            "name": "Shields"
+          }
+        ],
+        "columns": [
+          "Trained",
+          "Armor"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Weapon and Tool Proficiencies",
+        "count": 2,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Weapons & Damage Cantrips",
+        "columns": [
+          "Name",
+          "Attack Bonus / DC",
+          "Damage & Type",
+          "Notes"
+        ],
+        "count": 4
+      },
+      {
+        "type": "list",
+        "label": "Coins",
+        "columns": [
+          "CP",
+          "SP",
+          "EP",
+          "GP",
+          "PP"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Class Features",
+        "count": 5,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Species Traits",
+        "count": 2,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Feats",
+        "count": 2,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Languages",
+        "count": 2,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Spellcasting",
+        "columns": [
+          "Spellcasting Ability",
+          "Spell Save DC",
+          "Spell Attack Bonus"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Spell Slots",
+        "columns": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Cantrips and Prepared Spells",
+        "count": 6,
+        "style": "lined",
+        "gen": "spells"
+      },
+      {
+        "type": "inventory",
+        "label": "Equipment",
+        "model": "weight",
+        "columns": [
+          "Item",
+          "Qty",
+          "Weight"
+        ],
+        "slots": 8
+      },
+      {
+        "type": "notes",
+        "label": "Appearance, Personality and History",
+        "lines": 3
+      }
+    ],
+    "tables": {
+      "names": {
+        "shared": "names",
+        "pickMethod": "random"
+      },
+      "classes": {
+        "inline": [
+          "Barbarian",
+          "Bard",
+          "Cleric",
+          "Druid",
+          "Fighter",
+          "Monk",
+          "Paladin",
+          "Ranger",
+          "Rogue",
+          "Sorcerer",
+          "Warlock",
+          "Wizard"
+        ],
+        "pickMethod": "random"
+      },
+      "backgrounds": {
+        "inline": [
+          "Acolyte",
+          "Criminal",
+          "Sage",
+          "Soldier"
+        ],
+        "pickMethod": "random"
+      },
+      "species": {
+        "inline": [
+          "Dragonborn",
+          "Dwarf",
+          "Elf",
+          "Gnome",
+          "Goliath",
+          "Halfling",
+          "Human",
+          "Orc",
+          "Tiefling"
+        ],
+        "pickMethod": "random"
+      },
+      "alignments": {
+        "inline": [
+          "Lawful Good",
+          "Neutral Good",
+          "Chaotic Good",
+          "Lawful Neutral",
+          "Neutral",
+          "Chaotic Neutral"
+        ],
+        "pickMethod": "random"
+      },
+      "spells": {
+        "category": "spells",
+        "pickMethod": "random"
+      }
+    }
+  }
 }

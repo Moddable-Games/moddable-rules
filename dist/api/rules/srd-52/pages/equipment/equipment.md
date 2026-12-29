@@ -161,7 +161,7 @@ If you hit a creature with this weapon and deal damage to the creature, you have
 | Whip | 1d4 Slashing | Finesse, Reach | Slow | 3 lb. | 2 GP |
 | *Martial Ranged Weapons* | | | | | |
 | Blowgun | 1 Piercing | Ammunition (Range 25/100; Needle), Loading | Vex | 1 lb. | 10 GP |
-| Hand Crossbow 1d6 | Piercing | Ammunition (Range 30/120; Bolt), Light, Loading | Vex | 3 lb. | 75 GP |
+| Hand Crossbow | 1d6 Piercing | Ammunition (Range 30/120; Bolt), Light, Loading | Vex | 3 lb. | 75 GP |
 | Heavy Crossbow 1d10 | Piercing | Ammunition (Range 100/400; Bolt), Heavy, Loading, Two-Handed | Push | 18 lb. | 50 GP |
 | Longbow | 1d8 Piercing | Ammunition (Range 150/600; Arrow), Heavy, Two-Handed | Slow | 2 lb. | 50 GP |
 | Musket | 1d12 Piercing | Ammunition (Range 40/120; Bullet), Loading, Two-Handed | Slow | 10 lb. | 500 GP |
@@ -183,17 +183,17 @@ The Armor table lists the game’s main armor. The table includes the cost and w
 
 | Armor | Armor Class (AC) | Strength | Stealth | Weight | Cost |
 |---|---|---|---|---|---|
-| *Light Armor (1 Minute to Don or* | *Doff)* | | | | |
+| *Light Armor (1 Minute to Don or Doff)* | | | | | |
 | Padded Armor | 11 + Dex modifier | — | Disadvantage | 8 lb. | 5 GP |
 | Leather Armor | 11 + Dex modifier | — | — | 10 lb. | 10 GP |
 | Studded Leather Armor | 12 + Dex modifier | — | — | 13 lb. | 45 GP |
-| *Medium Armor (5 Minutes to Don* | *and 1 Minute to Doff)* | | | | |
+| *Medium Armor (5 Minutes to Don and 1 Minute to Doff)* | | | | | |
 | Hide Armor | 12 + Dex modifier (max 2) | — | — | 12 lb. | 10 GP |
 | Chain Shirt | 13 + Dex modifier (max 2) | — | — | 20 lb. | 50 GP |
 | Scale Mail | 14 + Dex modifier (max 2) | — | Disadvantage | 45 lb. | 50 GP |
 | Breastplate | 14 + Dex modifier (max 2) | — | — | 20 lb. | 400 GP |
 | Half Plate Armor | 15 + Dex modifier (max 2) | — | Disadvantage | 40 lb. | 750 GP |
-| *Heavy Armor (10 Minutes to Don* | *and 5 Minutes to Doff)* | | | | |
+| *Heavy Armor (10 Minutes to Don and 5 Minutes to Doff)* | | | | | |
 | Ring Mail | 14 | — | Disadvantage | 40 lb. | 30 GP |
 | Chain Mail | 16 | Str 13 | Disadvantage | 55 lb. | 75 GP |
 | Splint Armor | 17 | Str 15 | Disadvantage | 60 lb. | 200 GP |

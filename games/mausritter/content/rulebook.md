@@ -1,6 +1,6 @@
 ---
 title: "Mausritter"
-version: "0.1.0"
+version: "0.1.1"
 slug: "mausritter"
 players: "3–6"
 duration: "varies"
@@ -8,7 +8,7 @@ age: "varies"
 tagline: "Sword-and-whiskers role-playing: brave mice in a dangerous world"
 type: "rpg"
 status: "live"
-updated: "2026-12-17"
+updated: "2026-12-29"
 published: true
 variants: false
 how_to_play: "Roll a d20 equal to or under STR, DEX or WIL to Save. Attacks always hit: damage comes off HP, then STR. Inventory is a grid of paw, body and pack slots, and Conditions take up slots too. Spells are physical objects that run out and must be recharged."
@@ -55,6 +55,7 @@ This is not an official Mausritter product and is not endorsed by Losing Games o
 
 - [Brave Mice in a Dangerous World](rules/brave-mice/) — what Mausritter is, what you need to play, dice notation
 - [Make a Mouse](rules/make-a-mouse/) — attributes, HP, pips, the 36 backgrounds, birthsign, coat and details
+- [Character Sheet](rules/character-sheet/) — a blank printable sheet, with an interactive generator that rolls a new mouse
 - [Inventory](rules/inventory/) — paw, body and pack slots, Conditions, usage, encumbrance, banking, weapons, armour and essential items
 - [How to Play](rules/how-to-play/) — Saves, combat, damage, rest and healing, time, overland travel, advancement and grit
 - [Magic](rules/magic/) — casting, recharging and miscasting spells, and the list of spells

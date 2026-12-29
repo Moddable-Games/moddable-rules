@@ -695,6 +695,47 @@ function buildLanding() {
     return `games/${slug}/logos/${logo}`;
   }
 
+  // The filter each card sits under. Several frontmatter types share one:
+  // a standalone classic or a one-variant hub is still a classic
+  const FILTER_GROUP = { game: 'game', original: 'game', mod: 'mod', classic: 'classic', standalone: 'classic', hub: 'classic', component: 'component', rpg: 'rpg' };
+  const groupOf = g => FILTER_GROUP[g.type || 'game'] || 'game';
+
+  // Playable: the engine plays at least one of its variants or games (frontmatter playable: true)
+  function isPlayable(slug) {
+    const content = resolve(GAMES_DIR, slug, 'content');
+    const files = [];
+    const variantsDir = resolve(content, 'variants');
+    if (existsSync(variantsDir)) files.push(...readdirSync(variantsDir).filter(f => f.endsWith('.md')).map(f => resolve(variantsDir, f)));
+    const gamesDir = resolve(content, 'games');
+    if (existsSync(gamesDir)) {
+      for (const d of readdirSync(gamesDir, { withFileTypes: true }).filter(d => d.isDirectory())) {
+        files.push(...readdirSync(resolve(gamesDir, d.name)).filter(f => f.endsWith('.md')).map(f => resolve(gamesDir, d.name, f)));
+      }
+    }
+    return files.some(f => matter(readFileSync(f, 'utf8')).data.playable === true);
+  }
+  // What a card holds, counted from its files: variants, games played with the
+  // component, or rules pages. One alone goes unsaid (a standalone game's single variant)
+  function contentCount(slug) {
+    const content = resolve(GAMES_DIR, slug, 'content');
+    const published = f => matter(readFileSync(f, 'utf8')).data.published !== false;
+    const variantsDir = resolve(content, 'variants');
+    if (existsSync(variantsDir)) {
+      const n = readdirSync(variantsDir).filter(f => f.endsWith('.md') && published(resolve(variantsDir, f))).length;
+      return n > 1 ? `${n} variants` : '';
+    }
+    const games = listComponentGames(resolve(content, 'games')).filter(cg => cg.meta.published !== false);
+    if (games.length) return games.length > 1 ? `${games.length} games` : '';
+    let pages = 0;
+    for (const d of readdirSync(content, { withFileTypes: true }).filter(d => d.isDirectory())) {
+      pages += readdirSync(resolve(content, d.name)).filter(f => f.endsWith('.md') && published(resolve(content, d.name, f))).length;
+    }
+    return pages > 1 ? `${pages} pages` : '';
+  }
+  for (const g of visible) { g.filterGroup = groupOf(g); g.playable = isPlayable(g.slug); g.contentCount = contentCount(g.slug); }
+  const countOf = group => visible.filter(g => g.filterGroup === group).length;
+  const filterPill = (group, label) => `<button class="filter-pill filter-pill--${group}" data-filter="${group}">${label} <span class="filter-count">${countOf(group)}</span></button>`;
+
   const cards = visible.map(g => {
     const logo = logoPath(g.slug);
     const logoImg = logo ? `<img class="card-logo" src="${logo}" alt="">` : '';
@@ -702,7 +743,7 @@ function buildLanding() {
     const badge = statusLabels[g.status] || g.status || '';
     const badgeClass = statusClasses[g.status] || 'badge--dev';
     const title = g.short_title || (g.title ? g.title.replace(/\s*[—–:]\s*Official Rulebook$/i, '').replace(/\s*[—–]\s*Component Hub$/i, '') : g.slug);
-    return `    <a href="dist/${g.slug}/index.html" class="game-card" data-type="${g.type || 'game'}">
+    return `    <a href="dist/${g.slug}/index.html" class="game-card" data-type="${g.filterGroup}" data-playable="${g.playable}">
       <span class="badge ${badgeClass}">${badge}</span>
       <div class="card-logo-wrap">
         ${logoImg}
@@ -712,6 +753,7 @@ function buildLanding() {
         <div class="card-header"><span class="card-title">${title}</span><span class="card-version">v${g.version || '0.0.0'}</span></div>
         ${metaType}
         <div class="card-meta"><span>${g.players || ''} players</span><span class="sep">/</span><span>${g.duration || ''}</span></div>
+        ${g.contentCount ? `<div class="card-count">${g.contentCount}</div>` : ''}
       </div>
     </a>`;
   }).join('\n\n');
@@ -766,13 +808,13 @@ function buildLanding() {
 
   <div class="toolbar">
     <div class="filter-bar">
-      <button class="filter-pill filter-pill--all active" data-filter="all">All</button>
-      <button class="filter-pill filter-pill--game" data-filter="game">Games</button>
-      <button class="filter-pill filter-pill--mod" data-filter="mod">Mods</button>
-      <button class="filter-pill filter-pill--platform" data-filter="platform">Platforms</button>
-      <button class="filter-pill filter-pill--classic" data-filter="classic">Classics</button>
-      <button class="filter-pill filter-pill--component" data-filter="component">Components</button>
-      <button class="filter-pill filter-pill--rpg" data-filter="rpg">RPGs</button>
+      <button class="filter-pill filter-pill--all active" data-filter="all">All <span class="filter-count">${visible.length}</span></button>
+      ${filterPill('game', 'Games')}
+      ${filterPill('mod', 'Mods')}
+      ${filterPill('classic', 'Classics')}
+      ${filterPill('component', 'Components')}
+      ${filterPill('rpg', 'RPGs')}
+      <button class="filter-toggle" aria-pressed="false" title="Only games the engine can play">Playable <span class="filter-count">${visible.filter(g => g.playable).length}</span></button>
     </div>
     <div class="search-bar">
       <svg class="search-icon" viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 100 11 5.5 5.5 0 000-11zM2 9a7 7 0 1112.452 4.391l3.328 3.329a.75.75 0 11-1.06 1.06l-3.329-3.328A7 7 0 012 9z" clip-rule="evenodd"/></svg>
