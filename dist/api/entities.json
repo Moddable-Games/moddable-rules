@@ -129960,7 +129960,9 @@
             "difficulty": "Superior (Escape 3, Other 4, Kill 6)",
             "adjustments": "-1 for each past encounter between the assassin and the PCs",
             "toll": "1",
-            "tags": "Carcosan",
+            "tags": [
+              "Carcosan"
+            ],
             "injuries": "Stab Wound/Slashed Throat",
             "page": "quickshock/foes",
             "anchor": "alien-assassin"
@@ -129972,7 +129974,9 @@
             "difficulty": "Evenly Matched (Escape 3, Other 4, Kill 5)",
             "adjustments": "-1 if at least one of the combatants has figured out who the brute really is",
             "toll": "1",
-            "tags": "Alt",
+            "tags": [
+              "Alt"
+            ],
             "injuries": "Cudgel Blow/A Thorough Thrashing",
             "page": "quickshock/foes",
             "anchor": "brute"
@@ -129984,7 +129988,9 @@
             "difficulty": "Evenly Matched (Escape 3, Other 4, Kill 5)",
             "adjustments": "+1 if characters have eaten recently and are fragrant with garlic, or have been marinating in wine",
             "toll": "1",
-            "tags": "Human",
+            "tags": [
+              "Human"
+            ],
             "injuries": "Broken Bone/Knockout Dart",
             "page": "quickshock/foes",
             "anchor": "cannibal-rural"
@@ -129996,7 +130002,9 @@
             "difficulty": "Weak (Escape 2, Other 3, Kill 3)",
             "adjustments": "-1 for each PC present after the first (penalties for fighting at less than full strength do not apply)",
             "toll": "0",
-            "tags": "Human",
+            "tags": [
+              "Human"
+            ],
             "injuries": "Not a Significant Bullet/Shot",
             "page": "quickshock/foes",
             "anchor": "civilian-with-a-gun"
@@ -130008,7 +130016,9 @@
             "difficulty": "Weak (Escape 2, Other 3, Kill 3)",
             "adjustments": "-1 if character is not surprised by the attack; -1 for each PC present after the first (penalties for fighting at less than full strength do not apply)",
             "toll": "0",
-            "tags": "Human",
+            "tags": [
+              "Human"
+            ],
             "injuries": "Laceration/Flesh Wound",
             "page": "quickshock/foes",
             "anchor": "civilian-with-a-knife"
@@ -130020,7 +130030,9 @@
             "difficulty": "Weak (Escape 1, Other 3, Kill 4)",
             "adjustments": "-2 on a Natural History Push",
             "toll": "0",
-            "tags": "Animal",
+            "tags": [
+              "Animal"
+            ],
             "injuries": "The Atavistic Terror of an Animal Attack/Bitten",
             "page": "quickshock/foes",
             "anchor": "dogs"
@@ -130032,7 +130044,9 @@
             "difficulty": "Weak (Escape 2, Other 2, Kill 2)",
             "adjustments": "-1 if surprised; +1 if attacking with surprise",
             "toll": "0",
-            "tags": "Mundane",
+            "tags": [
+              "Mundane"
+            ],
             "injuries": "Knife Wound/Bayonet Wound",
             "page": "quickshock/foes",
             "anchor": "hapless"
@@ -130044,7 +130058,9 @@
             "difficulty": "Tough but Outmatched (Escape 2, Other 4, Kill 3)",
             "adjustments": "-1 if surprised; +1 if attacking with surprise",
             "toll": "0",
-            "tags": "Mundane",
+            "tags": [
+              "Mundane"
+            ],
             "injuries": "Barely a Scratch/Bullet Wound",
             "page": "quickshock/foes",
             "anchor": "outnumbered-but-determined"
@@ -130056,7 +130072,9 @@
             "difficulty": "Evenly Matched (Escape 3, Other 5, Kill 4)",
             "adjustments": "-1 if surprised; +1 if attacking with surprise",
             "toll": "1",
-            "tags": "Mundane",
+            "tags": [
+              "Mundane"
+            ],
             "injuries": "Barely a Scratch/Bullet Wound",
             "page": "quickshock/foes",
             "anchor": "equally-capable"
@@ -130068,7 +130086,9 @@
             "difficulty": "Superior (Escape 4, Other 5, Kill 4)",
             "adjustments": "-1 if surprised; +1 if attacking with surprise",
             "toll": "2/4",
-            "tags": "Mundane",
+            "tags": [
+              "Mundane"
+            ],
             "injuries": "Gash/Bullet Wound",
             "page": "quickshock/foes",
             "anchor": "elite"
@@ -130080,7 +130100,9 @@
             "difficulty": "Overwhelming (Escape 4, Other 7, Kill 8)",
             "adjustments": "+1 if in sight of their home waters",
             "toll": "3",
-            "tags": "Carcosan",
+            "tags": [
+              "Carcosan"
+            ],
             "injuries": "Clawed/Eviscerated",
             "page": "quickshock/foes",
             "anchor": "fish-humanoids"
@@ -130091,7 +130113,9 @@
             "numbers": "1",
             "difficulty": "Evenly Matched (Escape 3, Other 4, Kill 5)",
             "toll": "1",
-            "tags": "Construct",
+            "tags": [
+              "Construct"
+            ],
             "injuries": "Gargoyle Strike/Crushing Gargoyle Strike",
             "page": "quickshock/foes",
             "anchor": "gargoyle-solitary"
@@ -130103,7 +130127,9 @@
             "difficulty": "Superior (Escape 3, Other 4, Kill 6)",
             "adjustments": "+3 vs. a single character; +2 vs. only two characters",
             "toll": "1",
-            "tags": "Construct",
+            "tags": [
+              "Construct"
+            ],
             "injuries": "Gargoyle Strike/Crushing Gargoyle Strike",
             "page": "quickshock/foes",
             "anchor": "gargoyles-pack"
@@ -130180,7 +130206,9 @@
             "difficulty": "Vastly Superior (Escape 4, Other 4, Kill 7)",
             "adjustments": "-1 if you know the story of the spirit inside the doll; -1 if a character has a blowtorch or other weapon that melts plastic",
             "toll": "3",
-            "tags": "Construct",
+            "tags": [
+              "Construct"
+            ],
             "injuries": "Stab Wound/Slashed Throat",
             "page": "quickshock/foes",
             "anchor": "killer-doll"
@@ -130224,7 +130252,9 @@
             "numbers": "Half the number of characters, or 1, whichever is higher",
             "difficulty": "Superior (Escape 2, Other 4, Kill 6)",
             "toll": "1",
-            "tags": "Human",
+            "tags": [
+              "Human"
+            ],
             "injuries": "Cane Blow/Sword Cane Stab",
             "page": "quickshock/foes",
             "anchor": "operatives"
@@ -130268,7 +130298,9 @@
             "numbers": "1",
             "difficulty": "(when suddenly attacking an unsuspecting PC) Overwhelming (Escape 4, Other 7, Kill 7)",
             "toll": "0",
-            "tags": "Mundane",
+            "tags": [
+              "Mundane"
+            ],
             "injuries": "Seeing Double/Skull Fracture",
             "page": "quickshock/foes",
             "anchor": "peasant-who-seems-lovely-until-you-turn-your-back"

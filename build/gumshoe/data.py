@@ -78,7 +78,10 @@ def foes(path, page):
         record = {"name": heading if level == 3 else f"{parent}: {heading}", "description": ""}
         for line in lines:
             m = re.match(r"^([A-Za-z ,]+): (.*)$", line)
-            if m and m.group(1) in FOE_FIELDS:
+            if m and m.group(1) == "Tags":
+                # A list, as every hub writes tags; the SRD's "None" is no tags
+                record["tags"] = [t.strip() for t in m.group(2).split(",") if t.strip() and t.strip() != "None"]
+            elif m and m.group(1) in FOE_FIELDS:
                 record[FOE_FIELDS[m.group(1)]] = m.group(2)
             else:
                 record["description"] = (record["description"] + " " + line).strip()
