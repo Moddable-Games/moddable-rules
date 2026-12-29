@@ -1,14 +1,14 @@
 {
-  "generated": "2026-12-28",
-  "total": 394,
-  "rendered": 370,
+  "generated": "2026-12-29",
+  "total": 398,
+  "rendered": 374,
   "missing": 24,
   "families": 63,
   "topologies": {
     "hex": 23,
     "graph": 18,
     "track": 14,
-    "rpg": 38,
+    "rpg": 42,
     "tableau": 49,
     "grid": 241,
     "hexagonal-trisection": 2,
@@ -198,6 +198,17 @@
       "reason": "component-game",
       "deckType": "bavarian-32",
       "players": "3"
+    },
+    {
+      "family": "bfrd",
+      "familyTitle": "Black Flag Reference Document",
+      "variant": "character-sheet",
+      "variantTitle": "Character Sheet",
+      "topology": "rpg",
+      "svg": "games/bfrd/diagrams/svg/bfrd-character-sheet-page-1.svg",
+      "rulesUrl": "bfrd/rules/character-sheet/index.html",
+      "status": "rendered",
+      "reason": "rpg-chargen"
     },
     {
       "family": "brp",
@@ -2830,6 +2841,17 @@
       "players": "2"
     },
     {
+      "family": "gumshoe",
+      "familyTitle": "GUMSHOE SRD",
+      "variant": "character-sheet",
+      "variantTitle": "Character Sheet",
+      "topology": "rpg",
+      "svg": "games/gumshoe/diagrams/svg/gumshoe-character-sheet.svg",
+      "rulesUrl": "gumshoe/rules/character-sheet/index.html",
+      "status": "rendered",
+      "reason": "rpg-chargen"
+    },
+    {
       "family": "halma",
       "familyTitle": "Halma",
       "variant": "standard-2p",
@@ -3272,6 +3294,17 @@
       "playable": true,
       "status": "rendered",
       "players": "2"
+    },
+    {
+      "family": "masks",
+      "familyTitle": "Masks: A New Generation",
+      "variant": "character-sheet",
+      "variantTitle": "Character Sheet",
+      "topology": "rpg",
+      "svg": "games/masks/diagrams/svg/masks-character-sheet-page-1.svg",
+      "rulesUrl": "masks/rules/character-sheet/index.html",
+      "status": "rendered",
+      "reason": "rpg-chargen"
     },
     {
       "family": "mausritter",
@@ -3907,6 +3940,17 @@
       "topology": "rpg",
       "svg": "games/srd-35/diagrams/svg/srd-35-character-sheet-page-1.svg",
       "rulesUrl": "srd-35/rules/character-sheet/index.html",
+      "status": "rendered",
+      "reason": "rpg-chargen"
+    },
+    {
+      "family": "srd-52",
+      "familyTitle": "System Reference Document 5.2.1",
+      "variant": "character-sheet",
+      "variantTitle": "Character Sheet",
+      "topology": "rpg",
+      "svg": "games/srd-52/diagrams/svg/srd-52-character-sheet-page-1.svg",
+      "rulesUrl": "srd-52/rules/character-sheet/index.html",
       "status": "rendered",
       "reason": "rpg-chargen"
     },

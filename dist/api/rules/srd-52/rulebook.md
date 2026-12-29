@@ -30,6 +30,7 @@ This site is compatible with fifth edition and is not affiliated with or endorse
 ### Characters
 
 - [Character Creation](rules/character-creation/) — choosing a class and origin, generating and assigning ability scores, alignment, details, leveling up, starting at higher levels
+- [Character Sheet](rules/character-sheet/) — a blank printable sheet, with an interactive generator that rolls a new character
 - [Multiclassing and Trinkets](rules/multiclassing/) — prerequisites, Hit Points, proficiencies and spellcasting across classes, and the trinket table
 - [Character Backgrounds](origins/backgrounds/) — the parts of a background; the Acolyte, Criminal, Sage and Soldier
 - [Character Species](origins/species/) — creature type, size and speed; the Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc and Tiefling

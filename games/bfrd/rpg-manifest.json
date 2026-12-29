@@ -71,5 +71,437 @@
       },
       "linkPath": "{page}/#{anchor}"
     }
-  ]
+  ],
+  "chargen": {
+    "title": "Character",
+    "layout": "portrait",
+    "theme": {
+      "accent": "#9b1b30",
+      "background": "#faf6f0",
+      "borderStyle": "ornate"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Character Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "class",
+            "label": "Class",
+            "gen": "classes"
+          },
+          {
+            "id": "subclass",
+            "label": "Subclass"
+          },
+          {
+            "id": "level",
+            "label": "Level",
+            "default": "1",
+            "inputType": "number",
+            "min": 1,
+            "max": 20
+          },
+          {
+            "id": "xp",
+            "label": "XP",
+            "default": "0"
+          },
+          {
+            "id": "lineage",
+            "label": "Lineage",
+            "gen": "lineages"
+          },
+          {
+            "id": "heritage",
+            "label": "Heritage",
+            "gen": "heritages"
+          },
+          {
+            "id": "background",
+            "label": "Background",
+            "gen": "backgrounds"
+          }
+        ]
+      },
+      {
+        "type": "stats",
+        "layout": "row",
+        "gen": "assign",
+        "genValues": [
+          16,
+          14,
+          14,
+          13,
+          10,
+          8
+        ],
+        "genSource": "rules/character-creation/#method-3-standard-array",
+        "stats": [
+          {
+            "label": "STR",
+            "range": "8-18",
+            "modifier": true
+          },
+          {
+            "label": "DEX",
+            "range": "8-18",
+            "modifier": true
+          },
+          {
+            "label": "CON",
+            "range": "8-18",
+            "modifier": true
+          },
+          {
+            "label": "INT",
+            "range": "8-18",
+            "modifier": true
+          },
+          {
+            "label": "WIS",
+            "range": "8-18",
+            "modifier": true
+          },
+          {
+            "label": "CHA",
+            "range": "8-18",
+            "modifier": true
+          }
+        ],
+        "derived": [
+          {
+            "label": "Proficiency Bonus",
+            "formula": "+2"
+          },
+          {
+            "label": "Armor Class",
+            "formula": "10+DEX_mod",
+            "editable": true
+          },
+          {
+            "label": "Initiative",
+            "formula": "DEX_mod"
+          },
+          {
+            "label": "Speed",
+            "formula": "30",
+            "editable": true
+          },
+          {
+            "label": "Passive Perception",
+            "formula": "10+WIS_mod",
+            "editable": true
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Hit Points",
+        "columns": [
+          "Hit Point Maximum",
+          "Current Hit Points",
+          "Temporary Hit Points",
+          "Hit Dice"
+        ]
+      },
+      {
+        "type": "track",
+        "label": "Death Saves",
+        "max": 3,
+        "style": "boxes",
+        "tracks": 2,
+        "labels": [
+          "Successes",
+          "Failures"
+        ]
+      },
+      {
+        "type": "track",
+        "label": "Luck",
+        "max": 5,
+        "style": "pips"
+      },
+      {
+        "type": "skills",
+        "label": "Saving Throws",
+        "model": "proficiency",
+        "skills": [
+          {
+            "name": "Strength"
+          },
+          {
+            "name": "Dexterity"
+          },
+          {
+            "name": "Constitution"
+          },
+          {
+            "name": "Intelligence"
+          },
+          {
+            "name": "Wisdom"
+          },
+          {
+            "name": "Charisma"
+          }
+        ],
+        "columns": [
+          "Prof",
+          "Save",
+          "Mod"
+        ]
+      },
+      {
+        "type": "skills",
+        "label": "Skills",
+        "model": "proficiency",
+        "skills": [
+          {
+            "name": "Acrobatics",
+            "stat": "DEX"
+          },
+          {
+            "name": "Animal Handling",
+            "stat": "WIS"
+          },
+          {
+            "name": "Arcana",
+            "stat": "INT"
+          },
+          {
+            "name": "Athletics",
+            "stat": "STR"
+          },
+          {
+            "name": "Deception",
+            "stat": "CHA"
+          },
+          {
+            "name": "History",
+            "stat": "INT"
+          },
+          {
+            "name": "Insight",
+            "stat": "WIS"
+          },
+          {
+            "name": "Intimidation",
+            "stat": "CHA"
+          },
+          {
+            "name": "Investigation",
+            "stat": "INT"
+          },
+          {
+            "name": "Medicine",
+            "stat": "WIS"
+          },
+          {
+            "name": "Nature",
+            "stat": "INT"
+          },
+          {
+            "name": "Perception",
+            "stat": "WIS"
+          },
+          {
+            "name": "Performance",
+            "stat": "CHA"
+          },
+          {
+            "name": "Persuasion",
+            "stat": "CHA"
+          },
+          {
+            "name": "Religion",
+            "stat": "INT"
+          },
+          {
+            "name": "Sleight of Hand",
+            "stat": "DEX"
+          },
+          {
+            "name": "Stealth",
+            "stat": "DEX"
+          },
+          {
+            "name": "Survival",
+            "stat": "WIS"
+          }
+        ],
+        "columns": [
+          "Prof",
+          "Skill",
+          "Mod"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Armor, Weapon and Tool Proficiencies",
+        "count": 2,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Attacks",
+        "columns": [
+          "Name",
+          "Attack Bonus / DC",
+          "Damage & Type",
+          "Notes"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Coins",
+        "columns": [
+          "CP",
+          "SP",
+          "GP",
+          "PP"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Class Features",
+        "count": 5,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Lineage and Heritage Traits",
+        "count": 3,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Talents",
+        "count": 2,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Languages",
+        "count": 1,
+        "style": "lined"
+      },
+      {
+        "type": "list",
+        "label": "Spellcasting",
+        "columns": [
+          "Spellcasting Ability",
+          "Spell Save DC",
+          "Spell Attack Bonus"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Spell Slots by Circle",
+        "columns": [
+          "1st",
+          "2nd",
+          "3rd",
+          "4th",
+          "5th",
+          "6th",
+          "7th",
+          "8th",
+          "9th"
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Prepared Spells",
+        "count": 6,
+        "style": "lined",
+        "gen": "spells"
+      },
+      {
+        "type": "inventory",
+        "label": "Equipment",
+        "model": "weight",
+        "slots": 8,
+        "columns": [
+          "Item",
+          "Qty",
+          "Weight"
+        ]
+      },
+      {
+        "type": "notes",
+        "label": "Notes",
+        "lines": 3
+      }
+    ],
+    "tables": {
+      "names": {
+        "shared": "names",
+        "pickMethod": "random"
+      },
+      "classes": {
+        "inline": [
+          "Barbarian",
+          "Bard",
+          "Cleric",
+          "Druid",
+          "Fighter",
+          "Mechanist",
+          "Monk",
+          "Paladin",
+          "Ranger",
+          "Rogue",
+          "Sorcerer",
+          "Theurge",
+          "Vanguard",
+          "Warlock",
+          "Witch",
+          "Wizard"
+        ],
+        "pickMethod": "random"
+      },
+      "lineages": {
+        "inline": [
+          "Beastkin",
+          "Dwarf",
+          "Elf",
+          "Human",
+          "Orc",
+          "Smallfolk"
+        ],
+        "pickMethod": "random"
+      },
+      "heritages": {
+        "inline": [
+          "Cosmopolitan",
+          "Cottage",
+          "Diaspora",
+          "Grove",
+          "Nomadic",
+          "Slayer",
+          "Stone",
+          "Supplicant",
+          "Wildlands"
+        ],
+        "pickMethod": "random"
+      },
+      "backgrounds": {
+        "inline": [
+          "Criminal",
+          "Scholar",
+          "Soldier"
+        ],
+        "pickMethod": "random"
+      },
+      "spells": {
+        "category": "spells",
+        "pickMethod": "random"
+      }
+    }
+  }
 }

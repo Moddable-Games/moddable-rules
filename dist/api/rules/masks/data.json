@@ -25,9 +25,20 @@
   "variants": [],
   "games": [],
   "diagrams": {
-    "total": 1,
-    "rendered": 0,
+    "total": 2,
+    "rendered": 1,
     "entries": [
+      {
+        "family": "masks",
+        "familyTitle": "Masks: A New Generation",
+        "variant": "character-sheet",
+        "variantTitle": "Character Sheet",
+        "topology": "rpg",
+        "svg": "games/masks/diagrams/svg/masks-character-sheet-page-1.svg",
+        "rulesUrl": "masks/rules/character-sheet/index.html",
+        "status": "rendered",
+        "reason": "rpg-chargen"
+      },
       {
         "family": "masks",
         "familyTitle": "Masks: A New Generation",
@@ -44,7 +55,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 0,
+    "withDiagram": 1,
     "topologies": []
   }
 }

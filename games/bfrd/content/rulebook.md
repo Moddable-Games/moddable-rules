@@ -2,7 +2,7 @@
 title: "Black Flag Reference Document"
 short_title: "Black Flag"
 display_title: "Black Flag<br>Reference Document"
-version: "0.1.1"
+version: "0.1.2"
 slug: "bfrd"
 players: "2–8"
 duration: "varies"
@@ -10,7 +10,7 @@ age: "13+"
 tagline: "Kobold Press's open fantasy rules: sixteen classes, lineages and heritages, spells, magic items and monsters"
 type: "rpg"
 status: "live"
-updated: "2026-12-28"
+updated: "2026-12-29"
 published: true
 variants: false
 how_to_play: "Players build characters from a class, a lineage, a heritage and a background, then play them through adventures the GM runs. To settle an uncertain action, roll a d20, add the ability modifier and proficiency bonus that apply, and compare the total with a Difficulty Class; advantage and disadvantage roll two d20s and keep the higher or lower. Characters gain levels from 1st to 20th, casters draw on spell slots of nine circles, players spend Luck to influence checks, and the GM spends Doom to influence creatures' rolls."
@@ -56,6 +56,7 @@ This site is not affiliated with or endorsed by Kobold Press.
 ### Characters
 
 - [Character Creation and Leveling](rules/character-creation/) — choosing a class, ability scores, lineage, heritage and background, starting equipment, leveling up and multiclassing
+- [Character Sheet](rules/character-sheet/) — a blank printable sheet, with an interactive generator that makes a new character
 - [Lineage and Heritage](rules/lineage-and-heritage/) — the beastkin, dwarf, elf, human, orc and smallfolk lineages and nine heritages
 - [Backgrounds and Talents](rules/backgrounds-and-talents/) — the criminal, scholar and soldier backgrounds; magic, martial and technical talents
 - [Gods and Pantheons](rules/gods-and-pantheons/) — the Egyptian, Greek and Norse pantheons

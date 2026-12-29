@@ -27,9 +27,20 @@
   "variants": [],
   "games": [],
   "diagrams": {
-    "total": 1,
-    "rendered": 0,
+    "total": 2,
+    "rendered": 1,
     "entries": [
+      {
+        "family": "bfrd",
+        "familyTitle": "Black Flag Reference Document",
+        "variant": "character-sheet",
+        "variantTitle": "Character Sheet",
+        "topology": "rpg",
+        "svg": "games/bfrd/diagrams/svg/bfrd-character-sheet-page-1.svg",
+        "rulesUrl": "bfrd/rules/character-sheet/index.html",
+        "status": "rendered",
+        "reason": "rpg-chargen"
+      },
       {
         "family": "bfrd",
         "familyTitle": "Black Flag Reference Document",
@@ -46,7 +57,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 0,
+    "withDiagram": 1,
     "topologies": []
   }
 }

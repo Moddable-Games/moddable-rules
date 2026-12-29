@@ -22,6 +22,7 @@ The setting and the other fictional elements unique to *Masks* are copyright Mag
 - [Introduction](rules/introduction/) — what the game is about, playing to find out, what you need
 - [The Basics](rules/the-basics/) — the conversation, framing scenes, moves and dice, starting the game
 - [The Heroes](rules/the-heroes/) — choosing a playbook, names and looks, abilities, Labels, conditions, backstory, relationships and Influence
+- [Character Sheet](rules/character-sheet/) — a blank printable sheet for the parts every playbook shares, with an interactive generator
 - [Using Moves in Play](rules/using-moves/) — hold, +1 forward and +1 ongoing
 - [Basic Moves](rules/basic-moves/) — the seven basic moves and taking a powerful blow
 - [Influence](rules/influence/) — using Influence and rejecting it

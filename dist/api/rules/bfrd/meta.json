@@ -7,8 +7,8 @@
   "tagline": "Kobold Press's open fantasy rules: sixteen classes, lineages and heritages, spells, magic items and monsters",
   "type": "rpg",
   "status": "live",
-  "updated": "2026-12-28",
-  "version": "0.1.1",
+  "updated": "2026-12-29",
+  "version": "0.1.2",
   "mechanics": [
     "dice",
     "combat",
@@ -272,6 +272,11 @@
       "section": "rules",
       "slug": "character-creation",
       "title": "Character Creation and Leveling"
+    },
+    {
+      "section": "rules",
+      "slug": "character-sheet",
+      "title": "Character Sheet"
     },
     {
       "section": "rules",

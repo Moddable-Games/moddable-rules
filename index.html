@@ -48,13 +48,13 @@
 
   <div class="toolbar">
     <div class="filter-bar">
-      <button class="filter-pill filter-pill--all active" data-filter="all">All</button>
-      <button class="filter-pill filter-pill--game" data-filter="game">Games</button>
-      <button class="filter-pill filter-pill--mod" data-filter="mod">Mods</button>
-      <button class="filter-pill filter-pill--platform" data-filter="platform">Platforms</button>
-      <button class="filter-pill filter-pill--classic" data-filter="classic">Classics</button>
-      <button class="filter-pill filter-pill--component" data-filter="component">Components</button>
-      <button class="filter-pill filter-pill--rpg" data-filter="rpg">RPGs</button>
+      <button class="filter-pill filter-pill--all active" data-filter="all">All <span class="filter-count">66</span></button>
+      <button class="filter-pill filter-pill--game" data-filter="game">Games <span class="filter-count">5</span></button>
+      <button class="filter-pill filter-pill--mod" data-filter="mod">Mods <span class="filter-count">4</span></button>
+      <button class="filter-pill filter-pill--classic" data-filter="classic">Classics <span class="filter-count">25</span></button>
+      <button class="filter-pill filter-pill--component" data-filter="component">Components <span class="filter-count">11</span></button>
+      <button class="filter-pill filter-pill--rpg" data-filter="rpg">RPGs <span class="filter-count">21</span></button>
+      <button class="filter-toggle" aria-pressed="false" title="Only games the engine can play">Playable <span class="filter-count">36</span></button>
     </div>
     <div class="search-bar">
       <svg class="search-icon" viewBox="0 0 20 20" fill="currentColor" width="16" height="16"><path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 100 11 5.5 5.5 0 000-11zM2 9a7 7 0 1112.452 4.391l3.328 3.329a.75.75 0 11-1.06 1.06l-3.329-3.328A7 7 0 012 9z" clip-rule="evenodd"/></svg>
@@ -64,46 +64,77 @@
 
   <div class="game-grid">
 
-    <a href="dist/bfrd/index.html" class="game-card" data-type="rpg">
+    <a href="dist/bfrd/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/bfrd/logos/bfrd-logo.svg" alt="">
         <p class="card-desc">Kobold Press's open fantasy rules: sixteen classes, lineages and heritages, spells, magic items and monsters</p>
       </div>
       <div class="card-body">
-        <div class="card-header"><span class="card-title">Black Flag</span><span class="card-version">v0.1.1</span></div>
+        <div class="card-header"><span class="card-title">Black Flag</span><span class="card-version">v0.1.2</span></div>
         
         <div class="card-meta"><span>2–8 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">71 pages</div>
       </div>
     </a>
 
-    <a href="dist/masks/index.html" class="game-card" data-type="rpg">
+    <a href="dist/gumshoe/index.html" class="game-card" data-type="rpg" data-playable="false">
+      <span class="badge badge--live">Live</span>
+      <div class="card-logo-wrap">
+        <img class="card-logo" src="games/gumshoe/logos/gumshoe-logo.svg" alt="">
+        <p class="card-desc">Investigative roleplaying in which the clues are never left to a roll</p>
+      </div>
+      <div class="card-body">
+        <div class="card-header"><span class="card-title">GUMSHOE</span><span class="card-version">v0.1.1</span></div>
+        
+        <div class="card-meta"><span>2+ players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">22 pages</div>
+      </div>
+    </a>
+
+    <a href="dist/masks/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/masks/logos/masks-logo.svg" alt="">
         <p class="card-desc">Young superheroes finding out who they are, while everyone tells them who to be</p>
       </div>
       <div class="card-body">
-        <div class="card-header"><span class="card-title">Masks</span><span class="card-version">v0.1.0</span></div>
+        <div class="card-header"><span class="card-title">Masks</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>3–5 players</span><span class="sep">/</span><span>120–240 min</span></div>
+        <div class="card-count">33 pages</div>
       </div>
     </a>
 
-    <a href="dist/srd-52/index.html" class="game-card" data-type="rpg">
+    <a href="dist/mausritter/index.html" class="game-card" data-type="rpg" data-playable="false">
+      <span class="badge badge--live">Live</span>
+      <div class="card-logo-wrap">
+        <img class="card-logo" src="games/mausritter/logos/mausritter-logo.svg" alt="">
+        <p class="card-desc">Sword-and-whiskers role-playing: brave mice in a dangerous world</p>
+      </div>
+      <div class="card-body">
+        <div class="card-header"><span class="card-title">Mausritter</span><span class="card-version">v0.1.1</span></div>
+        
+        <div class="card-meta"><span>3–6 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">13 pages</div>
+      </div>
+    </a>
+
+    <a href="dist/srd-52/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/srd-52/logos/srd-52-logo.svg" alt="">
         <p class="card-desc">The 2024 open fantasy rules, fifth edition compatible: twelve classes, species, backgrounds, feats, spells, magic items and monsters</p>
       </div>
       <div class="card-body">
-        <div class="card-header"><span class="card-title">SRD 5.2.1</span><span class="card-version">v0.1.0</span></div>
+        <div class="card-header"><span class="card-title">SRD 5.2.1</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>2–8 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">65 pages</div>
       </div>
     </a>
 
-    <a href="dist/asalto/index.html" class="game-card" data-type="hub">
+    <a href="dist/asalto/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/asalto/logos/asalto-logo.svg" alt="">
@@ -113,10 +144,11 @@
         <div class="card-header"><span class="card-title">Asalto</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>15–30 min</span></div>
+        <div class="card-count">3 variants</div>
       </div>
     </a>
 
-    <a href="dist/chess/index.html" class="game-card" data-type="platform">
+    <a href="dist/chess/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--alpha">Alpha</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/chess/logos/chess-logo.svg" alt="">
@@ -126,10 +158,11 @@
         <div class="card-header"><span class="card-title">Chess</span><span class="card-version">v0.6.3</span></div>
         
         <div class="card-meta"><span>2-6 players</span><span class="sep">/</span><span>10-120 min</span></div>
+        <div class="card-count">155 variants</div>
       </div>
     </a>
 
-    <a href="dist/dnd-5e/index.html" class="game-card" data-type="rpg">
+    <a href="dist/dnd-5e/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/dnd-5e/logos/dnd-5e-logo.svg" alt="">
@@ -139,10 +172,11 @@
         <div class="card-header"><span class="card-title">SRD 5.1</span><span class="card-version">v0.1.3</span></div>
         
         <div class="card-meta"><span>2–8 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">50 pages</div>
       </div>
     </a>
 
-    <a href="dist/morris/index.html" class="game-card" data-type="classic">
+    <a href="dist/morris/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/morris/logos/morris-logo.svg" alt="">
@@ -152,10 +186,11 @@
         <div class="card-header"><span class="card-title">Nine Men's Morris</span><span class="card-version">v0.1.2</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>15–45 min</span></div>
+        <div class="card-count">9 variants</div>
       </div>
     </a>
 
-    <a href="dist/square-grid/index.html" class="game-card" data-type="component">
+    <a href="dist/square-grid/index.html" class="game-card" data-type="component" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/square-grid/logos/square-grid-logo.svg" alt="">
@@ -165,10 +200,11 @@
         <div class="card-header"><span class="card-title">Square Grid</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>10–30 min</span></div>
+        <div class="card-count">3 games</div>
       </div>
     </a>
 
-    <a href="dist/french-32/index.html" class="game-card" data-type="component">
+    <a href="dist/french-32/index.html" class="game-card" data-type="component" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/french-32/logos/french-32-logo.svg" alt="">
@@ -178,23 +214,11 @@
         <div class="card-header"><span class="card-title">French 32</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>4 players</span><span class="sep">/</span><span>45–60 min</span></div>
-      </div>
-    </a>
-
-    <a href="dist/gumshoe/index.html" class="game-card" data-type="rpg">
-      <span class="badge badge--live">Live</span>
-      <div class="card-logo-wrap">
-        <img class="card-logo" src="games/gumshoe/logos/gumshoe-logo.svg" alt="">
-        <p class="card-desc">Investigative roleplaying in which the clues are never left to a roll</p>
-      </div>
-      <div class="card-body">
-        <div class="card-header"><span class="card-title">GUMSHOE</span><span class="card-version">v0.1.0</span></div>
         
-        <div class="card-meta"><span>2+ players</span><span class="sep">/</span><span>varies</span></div>
       </div>
     </a>
 
-    <a href="dist/italian-40/index.html" class="game-card" data-type="component">
+    <a href="dist/italian-40/index.html" class="game-card" data-type="component" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/italian-40/logos/italian-40-logo.svg" alt="">
@@ -204,23 +228,11 @@
         <div class="card-header"><span class="card-title">Italian 40</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2–4 players</span><span class="sep">/</span><span>15–30 min</span></div>
+        <div class="card-count">2 games</div>
       </div>
     </a>
 
-    <a href="dist/mausritter/index.html" class="game-card" data-type="rpg">
-      <span class="badge badge--live">Live</span>
-      <div class="card-logo-wrap">
-        <img class="card-logo" src="games/mausritter/logos/mausritter-logo.svg" alt="">
-        <p class="card-desc">Sword-and-whiskers role-playing: brave mice in a dangerous world</p>
-      </div>
-      <div class="card-body">
-        <div class="card-header"><span class="card-title">Mausritter</span><span class="card-version">v0.1.0</span></div>
-        
-        <div class="card-meta"><span>3–6 players</span><span class="sep">/</span><span>varies</span></div>
-      </div>
-    </a>
-
-    <a href="dist/russian-36/index.html" class="game-card" data-type="component">
+    <a href="dist/russian-36/index.html" class="game-card" data-type="component" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/russian-36/logos/russian-36-logo.svg" alt="">
@@ -230,10 +242,11 @@
         <div class="card-header"><span class="card-title">Russian 36</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2–6 players</span><span class="sep">/</span><span>10–20 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/standard-52/index.html" class="game-card" data-type="component">
+    <a href="dist/standard-52/index.html" class="game-card" data-type="component" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/standard-52/logos/standard-52-logo.svg" alt="">
@@ -243,10 +256,11 @@
         <div class="card-header"><span class="card-title">52 Cards</span><span class="card-version">v0.2.3</span></div>
         
         <div class="card-meta"><span>1–8 players</span><span class="sep">/</span><span>10–120 min</span></div>
+        <div class="card-count">23 games</div>
       </div>
     </a>
 
-    <a href="dist/tarot-78/index.html" class="game-card" data-type="component">
+    <a href="dist/tarot-78/index.html" class="game-card" data-type="component" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/tarot-78/logos/tarot-78-logo.svg" alt="">
@@ -256,10 +270,11 @@
         <div class="card-header"><span class="card-title">Tarot 78</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>4 players</span><span class="sep">/</span><span>45–90 min</span></div>
+        <div class="card-count">2 games</div>
       </div>
     </a>
 
-    <a href="dist/basic-fantasy/index.html" class="game-card" data-type="rpg">
+    <a href="dist/basic-fantasy/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/basic-fantasy/logos/basic-fantasy-logo.svg" alt="">
@@ -269,10 +284,11 @@
         <div class="card-header"><span class="card-title">Basic Fantasy RPG</span><span class="card-version">v0.2.1</span></div>
         
         <div class="card-meta"><span>2–8 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">79 pages</div>
       </div>
     </a>
 
-    <a href="dist/cairn/index.html" class="game-card" data-type="rpg">
+    <a href="dist/cairn/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/cairn/logos/cairn-logo.svg" alt="">
@@ -282,10 +298,11 @@
         <div class="card-header"><span class="card-title">Cairn</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>1–6 players</span><span class="sep">/</span><span>60–240 min</span></div>
+        <div class="card-count">16 pages</div>
       </div>
     </a>
 
-    <a href="dist/d100-fantasy/index.html" class="game-card" data-type="rpg">
+    <a href="dist/d100-fantasy/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/d100-fantasy/logos/d100-fantasy-logo.svg" alt="">
@@ -295,10 +312,11 @@
         <div class="card-header"><span class="card-title">D100 Fantasy SRD</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>varies players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">71 pages</div>
       </div>
     </a>
 
-    <a href="dist/dungeon-world/index.html" class="game-card" data-type="rpg">
+    <a href="dist/dungeon-world/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/dungeon-world/logos/dungeon-world-logo.svg" alt="">
@@ -308,10 +326,11 @@
         <div class="card-header"><span class="card-title">Dungeon World</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>2-5 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">25 pages</div>
       </div>
     </a>
 
-    <a href="dist/fate-accelerated/index.html" class="game-card" data-type="rpg">
+    <a href="dist/fate-accelerated/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/fate-accelerated/logos/fate-accelerated-logo.svg" alt="">
@@ -321,10 +340,11 @@
         <div class="card-header"><span class="card-title">Fate Accelerated</span><span class="card-version">v0.1.2</span></div>
         
         <div class="card-meta"><span>3-5 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">12 pages</div>
       </div>
     </a>
 
-    <a href="dist/fate-condensed/index.html" class="game-card" data-type="rpg">
+    <a href="dist/fate-condensed/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/fate-condensed/logos/fate-condensed-logo.svg" alt="">
@@ -334,10 +354,11 @@
         <div class="card-header"><span class="card-title">Fate Condensed</span><span class="card-version">v0.1.2</span></div>
         
         <div class="card-meta"><span>3-5 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">10 pages</div>
       </div>
     </a>
 
-    <a href="dist/fate-core/index.html" class="game-card" data-type="rpg">
+    <a href="dist/fate-core/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/fate-core/logos/fate-core-logo.svg" alt="">
@@ -347,10 +368,11 @@
         <div class="card-header"><span class="card-title">Fate Core</span><span class="card-version">v0.1.2</span></div>
         
         <div class="card-meta"><span>3-5 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">13 pages</div>
       </div>
     </a>
 
-    <a href="dist/forged-in-the-dark/index.html" class="game-card" data-type="rpg">
+    <a href="dist/forged-in-the-dark/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/forged-in-the-dark/logos/forged-in-the-dark-logo.svg" alt="">
@@ -360,10 +382,11 @@
         <div class="card-header"><span class="card-title">Forged in the Dark</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>3-6 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">34 pages</div>
       </div>
     </a>
 
-    <a href="dist/knave/index.html" class="game-card" data-type="rpg">
+    <a href="dist/knave/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/knave/logos/knave-logo.svg" alt="">
@@ -373,10 +396,11 @@
         <div class="card-header"><span class="card-title">Knave</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>2–5 players</span><span class="sep">/</span><span>60–240 min</span></div>
+        <div class="card-count">5 pages</div>
       </div>
     </a>
 
-    <a href="dist/maze-rats/index.html" class="game-card" data-type="rpg">
+    <a href="dist/maze-rats/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/maze-rats/logos/maze-rats-logo.svg" alt="">
@@ -386,10 +410,11 @@
         <div class="card-header"><span class="card-title">Maze Rats</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>2–5 players</span><span class="sep">/</span><span>60–180 min</span></div>
+        <div class="card-count">3 pages</div>
       </div>
     </a>
 
-    <a href="dist/pathfinder-1e/index.html" class="game-card" data-type="rpg">
+    <a href="dist/pathfinder-1e/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/pathfinder-1e/logos/pathfinder-1e-logo.svg" alt="">
@@ -399,10 +424,11 @@
         <div class="card-header"><span class="card-title">Pathfinder 1e</span><span class="card-version">v0.2.3</span></div>
         
         <div class="card-meta"><span>2–7 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">346 pages</div>
       </div>
     </a>
 
-    <a href="dist/srd-35/index.html" class="game-card" data-type="rpg">
+    <a href="dist/srd-35/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/srd-35/logos/srd-35-logo.svg" alt="">
@@ -412,10 +438,11 @@
         <div class="card-header"><span class="card-title">3.5 SRD: Open Fantasy Rules</span><span class="card-version">v0.1.2</span></div>
         
         <div class="card-meta"><span>3-7 players</span><span class="sep">/</span><span>varies</span></div>
+        <div class="card-count">87 pages</div>
       </div>
     </a>
 
-    <a href="dist/backgammon/index.html" class="game-card" data-type="classic">
+    <a href="dist/backgammon/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/backgammon/logos/backgammon-logo.svg" alt="">
@@ -425,10 +452,11 @@
         <div class="card-header"><span class="card-title">Backgammon</span><span class="card-version">v0.1.2</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>15–60 min</span></div>
+        <div class="card-count">8 variants</div>
       </div>
     </a>
 
-    <a href="dist/draughts/index.html" class="game-card" data-type="classic">
+    <a href="dist/draughts/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/draughts/logos/draughts-logo.svg" alt="">
@@ -438,10 +466,11 @@
         <div class="card-header"><span class="card-title">Draughts</span><span class="card-version">v0.3.2</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>15–60 min</span></div>
+        <div class="card-count">20 variants</div>
       </div>
     </a>
 
-    <a href="dist/econopoly/index.html" class="game-card" data-type="mod">
+    <a href="dist/econopoly/index.html" class="game-card" data-type="mod" data-playable="false">
       <span class="badge badge--playtest">Playtest</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/econopoly/logos/econopoly-logo.png" alt="">
@@ -451,10 +480,11 @@
         <div class="card-header"><span class="card-title">Econopoly</span><span class="card-version">v0.2.1</span></div>
         <span class="card-base">Mod of Monopoly</span>
         <div class="card-meta"><span>2–6 players</span><span class="sep">/</span><span>60 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/go/index.html" class="game-card" data-type="classic">
+    <a href="dist/go/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/go/logos/go-logo.svg" alt="">
@@ -464,10 +494,11 @@
         <div class="card-header"><span class="card-title">Go</span><span class="card-version">v0.3.1</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>15–180 min</span></div>
+        <div class="card-count">14 variants</div>
       </div>
     </a>
 
-    <a href="dist/landlords-game/index.html" class="game-card" data-type="classic">
+    <a href="dist/landlords-game/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/landlords-game/logos/landlords-game-logo.svg" alt="">
@@ -477,10 +508,11 @@
         <div class="card-header"><span class="card-title">The Landlord's Game</span><span class="card-version">v0.2.1</span></div>
         
         <div class="card-meta"><span>2–6 players</span><span class="sep">/</span><span>60–120 min</span></div>
+        <div class="card-count">5 variants</div>
       </div>
     </a>
 
-    <a href="dist/lattaque/index.html" class="game-card" data-type="hub">
+    <a href="dist/lattaque/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/lattaque/logos/lattaque-logo.svg" alt="">
@@ -490,10 +522,11 @@
         <div class="card-header"><span class="card-title">L'Attaque</span><span class="card-version">v0.4.1</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>20–60 min</span></div>
+        <div class="card-count">4 variants</div>
       </div>
     </a>
 
-    <a href="dist/reversi/index.html" class="game-card" data-type="classic">
+    <a href="dist/reversi/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/reversi/logos/reversi-logo.svg" alt="">
@@ -503,10 +536,11 @@
         <div class="card-header"><span class="card-title">Reversi</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>10–30 min</span></div>
+        <div class="card-count">3 variants</div>
       </div>
     </a>
 
-    <a href="dist/tafl/index.html" class="game-card" data-type="classic">
+    <a href="dist/tafl/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/tafl/logos/tafl-logo.svg" alt="">
@@ -516,10 +550,11 @@
         <div class="card-header"><span class="card-title">Tafl</span><span class="card-version">v1.0.1</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>10–45 min</span></div>
+        <div class="card-count">4 variants</div>
       </div>
     </a>
 
-    <a href="dist/talisman-worlds/index.html" class="game-card" data-type="mod">
+    <a href="dist/talisman-worlds/index.html" class="game-card" data-type="mod" data-playable="false">
       <span class="badge badge--playtest">Playtest</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/talisman-worlds/logos/talisman-worlds-logo.png" alt="">
@@ -529,10 +564,11 @@
         <div class="card-header"><span class="card-title">Talisman Worlds</span><span class="card-version">v0.4.0</span></div>
         <span class="card-base">Mod of Talisman 4e</span>
         <div class="card-meta"><span>2–6 players</span><span class="sep">/</span><span>90 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/brp/index.html" class="game-card" data-type="rpg">
+    <a href="dist/brp/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/brp/logos/brp-logo.svg" alt="">
@@ -542,10 +578,11 @@
         <div class="card-header"><span class="card-title">Basic Roleplaying</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2–6 players</span><span class="sep">/</span><span>60–240 min</span></div>
+        <div class="card-count">8 pages</div>
       </div>
     </a>
 
-    <a href="dist/bavarian-32/index.html" class="game-card" data-type="component">
+    <a href="dist/bavarian-32/index.html" class="game-card" data-type="component" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/bavarian-32/logos/bavarian-32-logo.svg" alt="">
@@ -555,10 +592,11 @@
         <div class="card-header"><span class="card-title">Bavarian 32</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>3 players</span><span class="sep">/</span><span>30–60 min</span></div>
+        <div class="card-count">2 games</div>
       </div>
     </a>
 
-    <a href="dist/double-six-dominoes/index.html" class="game-card" data-type="component">
+    <a href="dist/double-six-dominoes/index.html" class="game-card" data-type="component" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/double-six-dominoes/logos/double-six-dominoes-logo.svg" alt="">
@@ -568,10 +606,11 @@
         <div class="card-header"><span class="card-title">D6 Dominoes</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>2–8 players</span><span class="sep">/</span><span>15–60 min</span></div>
+        <div class="card-count">4 games</div>
       </div>
     </a>
 
-    <a href="dist/flower-48/index.html" class="game-card" data-type="component">
+    <a href="dist/flower-48/index.html" class="game-card" data-type="component" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/flower-48/logos/flower-48-logo.svg" alt="">
@@ -581,10 +620,11 @@
         <div class="card-header"><span class="card-title">48 Flowers</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>2–4 players</span><span class="sep">/</span><span>15–60 min</span></div>
+        <div class="card-count">4 games</div>
       </div>
     </a>
 
-    <a href="dist/mahjong/index.html" class="game-card" data-type="component">
+    <a href="dist/mahjong/index.html" class="game-card" data-type="component" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/mahjong/logos/mahjong-logo.svg" alt="">
@@ -594,10 +634,11 @@
         <div class="card-header"><span class="card-title">Mahjong</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>4 players</span><span class="sep">/</span><span>30–120 min</span></div>
+        <div class="card-count">5 games</div>
       </div>
     </a>
 
-    <a href="dist/senet/index.html" class="game-card" data-type="classic">
+    <a href="dist/senet/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/senet/logos/senet-logo.svg" alt="">
@@ -607,10 +648,11 @@
         <div class="card-header"><span class="card-title">Senet</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>15–30 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/standard-dice/index.html" class="game-card" data-type="component">
+    <a href="dist/standard-dice/index.html" class="game-card" data-type="component" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/standard-dice/logos/standard-dice-logo.svg" alt="">
@@ -620,10 +662,11 @@
         <div class="card-header"><span class="card-title">Standard Dice</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>1–8 players</span><span class="sep">/</span><span>10–60 min</span></div>
+        <div class="card-count">5 games</div>
       </div>
     </a>
 
-    <a href="dist/starforged/index.html" class="game-card" data-type="rpg">
+    <a href="dist/starforged/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/starforged/logos/starforged-logo.svg" alt="">
@@ -633,10 +676,11 @@
         <div class="card-header"><span class="card-title">Starforged</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>1–4 players</span><span class="sep">/</span><span>60–240 min</span></div>
+        <div class="card-count">12 pages</div>
       </div>
     </a>
 
-    <a href="dist/xiangqi/index.html" class="game-card" data-type="classic">
+    <a href="dist/xiangqi/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/xiangqi/logos/xiangqi-logo.svg" alt="">
@@ -646,10 +690,11 @@
         <div class="card-header"><span class="card-title">Xiangqi</span><span class="card-version">v1.2.1</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>15–45 min</span></div>
+        <div class="card-count">10 variants</div>
       </div>
     </a>
 
-    <a href="dist/baristasaurus/index.html" class="game-card" data-type="game">
+    <a href="dist/baristasaurus/index.html" class="game-card" data-type="game" data-playable="false">
       <span class="badge badge--alpha">Alpha</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/baristasaurus/logos/baristasaurus-logo.png" alt="">
@@ -659,10 +704,11 @@
         <div class="card-header"><span class="card-title">Baristasaurus</span><span class="card-version">v0.1.2</span></div>
         
         <div class="card-meta"><span>2–5 players</span><span class="sep">/</span><span>~20 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/shogi/index.html" class="game-card" data-type="classic">
+    <a href="dist/shogi/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/shogi/logos/shogi-logo.svg" alt="">
@@ -672,10 +718,11 @@
         <div class="card-header"><span class="card-title">Shogi</span><span class="card-version">v1.2.0</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>30–120 min</span></div>
+        <div class="card-count">24 variants</div>
       </div>
     </a>
 
-    <a href="dist/agon/index.html" class="game-card" data-type="standalone">
+    <a href="dist/agon/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/agon/logos/agon-logo.svg" alt="">
@@ -685,10 +732,11 @@
         <div class="card-header"><span class="card-title">Agon</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>20–40 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/dou-shou-qi/index.html" class="game-card" data-type="standalone">
+    <a href="dist/dou-shou-qi/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/dou-shou-qi/logos/dou-shou-qi-logo.svg" alt="">
@@ -698,10 +746,11 @@
         <div class="card-header"><span class="card-title">Jungle</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>20–40 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/nyout/index.html" class="game-card" data-type="standalone">
+    <a href="dist/nyout/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/nyout/logos/nyout-logo.svg" alt="">
@@ -711,10 +760,11 @@
         <div class="card-header"><span class="card-title">Nyout</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2–4 players</span><span class="sep">/</span><span>20–40 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/hex/index.html" class="game-card" data-type="classic">
+    <a href="dist/hex/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/hex/logos/hex-logo.svg" alt="">
@@ -724,10 +774,11 @@
         <div class="card-header"><span class="card-title">Hex</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>15–45 min</span></div>
+        <div class="card-count">8 variants</div>
       </div>
     </a>
 
-    <a href="dist/ironsworn/index.html" class="game-card" data-type="rpg">
+    <a href="dist/ironsworn/index.html" class="game-card" data-type="rpg" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/ironsworn/logos/ironsworn-logo.svg" alt="">
@@ -737,10 +788,11 @@
         <div class="card-header"><span class="card-title">Ironsworn</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>1–4 players</span><span class="sep">/</span><span>60–240 min</span></div>
+        <div class="card-count">6 pages</div>
       </div>
     </a>
 
-    <a href="dist/stern-halma/index.html" class="game-card" data-type="classic">
+    <a href="dist/stern-halma/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/stern-halma/logos/stern-halma-logo.svg" alt="">
@@ -750,10 +802,11 @@
         <div class="card-header"><span class="card-title">Stern-Halma</span><span class="card-version">v0.2.0</span></div>
         
         <div class="card-meta"><span>2–6 players</span><span class="sep">/</span><span>20–45 min</span></div>
+        <div class="card-count">5 variants</div>
       </div>
     </a>
 
-    <a href="dist/nukes/index.html" class="game-card" data-type="game">
+    <a href="dist/nukes/index.html" class="game-card" data-type="game" data-playable="false">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/nukes/logos/nukes-logo.png" alt="">
@@ -763,10 +816,11 @@
         <div class="card-header"><span class="card-title">Nukes</span><span class="card-version">v0.9.8</span></div>
         
         <div class="card-meta"><span>2–3 players</span><span class="sep">/</span><span>45+ min</span></div>
+        <div class="card-count">4 variants</div>
       </div>
     </a>
 
-    <a href="dist/fanorona/index.html" class="game-card" data-type="classic">
+    <a href="dist/fanorona/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/fanorona/logos/fanorona-logo.svg" alt="">
@@ -776,10 +830,11 @@
         <div class="card-header"><span class="card-title">Fanorona</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>20–40 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/surakarta/index.html" class="game-card" data-type="classic">
+    <a href="dist/surakarta/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/surakarta/logos/surakarta-logo.svg" alt="">
@@ -789,10 +844,11 @@
         <div class="card-header"><span class="card-title">Surakarta</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>10–30 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/harvesters/index.html" class="game-card" data-type="original">
+    <a href="dist/harvesters/index.html" class="game-card" data-type="game" data-playable="false">
       <span class="badge badge--dev">draft</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/harvesters/logos/harvesters-logo.svg" alt="">
@@ -802,10 +858,11 @@
         <div class="card-header"><span class="card-title">Harvesters</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>3–6 players</span><span class="sep">/</span><span>75–90 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/halma/index.html" class="game-card" data-type="classic">
+    <a href="dist/halma/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/halma/logos/halma-logo.svg" alt="">
@@ -815,10 +872,11 @@
         <div class="card-header"><span class="card-title">Halma</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2–4 players</span><span class="sep">/</span><span>15–45 min</span></div>
+        <div class="card-count">2 variants</div>
       </div>
     </a>
 
-    <a href="dist/hyper-imperium/index.html" class="game-card" data-type="mod">
+    <a href="dist/hyper-imperium/index.html" class="game-card" data-type="mod" data-playable="false">
       <span class="badge badge--playtest">Playtest</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/hyper-imperium/logos/hyper-imperium-logo.png" alt="">
@@ -828,10 +886,11 @@
         <div class="card-header"><span class="card-title">Hyper Imperium</span><span class="card-version">v0.7.0</span></div>
         <span class="card-base">Mod of Twilight Imperium 4e</span>
         <div class="card-meta"><span>4–6 players</span><span class="sep">/</span><span>4–6 hr</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/chaupar/index.html" class="game-card" data-type="classic">
+    <a href="dist/chaupar/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/chaupar/logos/chaupar-logo.svg" alt="">
@@ -841,10 +900,11 @@
         <div class="card-header"><span class="card-title">Chaupar</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>4 players</span><span class="sep">/</span><span>45–120 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/pachisi/index.html" class="game-card" data-type="classic">
+    <a href="dist/pachisi/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/pachisi/logos/pachisi-logo.svg" alt="">
@@ -854,10 +914,11 @@
         <div class="card-header"><span class="card-title">Pachisi</span><span class="card-version">v0.1.0</span></div>
         
         <div class="card-meta"><span>2–4 players</span><span class="sep">/</span><span>30–90 min</span></div>
+        <div class="card-count">3 variants</div>
       </div>
     </a>
 
-    <a href="dist/mancala/index.html" class="game-card" data-type="classic">
+    <a href="dist/mancala/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/mancala/logos/mancala-logo.svg" alt="">
@@ -867,10 +928,11 @@
         <div class="card-header"><span class="card-title">Mancala</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>5–30 min</span></div>
+        <div class="card-count">8 variants</div>
       </div>
     </a>
 
-    <a href="dist/royal-ur/index.html" class="game-card" data-type="classic">
+    <a href="dist/royal-ur/index.html" class="game-card" data-type="classic" data-playable="true">
       <span class="badge badge--live">Live</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/royal-ur/logos/royal-ur-logo.svg" alt="">
@@ -880,10 +942,11 @@
         <div class="card-header"><span class="card-title">Royal Game of Ur</span><span class="card-version">v0.1.1</span></div>
         
         <div class="card-meta"><span>2 players</span><span class="sep">/</span><span>10–20 min</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/dungeon-chess/index.html" class="game-card" data-type="mod">
+    <a href="dist/dungeon-chess/index.html" class="game-card" data-type="mod" data-playable="false">
       <span class="badge badge--alpha">Alpha</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/dungeon-chess/logos/dungeon-chess-logo.png" alt="">
@@ -893,10 +956,11 @@
         <div class="card-header"><span class="card-title">Dungeon Chess</span><span class="card-version">v0.2.2</span></div>
         <span class="card-base">Mod of Chess</span>
         <div class="card-meta"><span>2–4 players</span><span class="sep">/</span><span>30–120 min</span></div>
+        <div class="card-count">3 variants</div>
       </div>
     </a>
 
-    <a href="dist/endless-skies/index.html" class="game-card" data-type="game">
+    <a href="dist/endless-skies/index.html" class="game-card" data-type="game" data-playable="false">
       <span class="badge badge--dev">In Dev</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/endless-skies/logos/endless-skies-logo.png" alt="">
@@ -906,10 +970,11 @@
         <div class="card-header"><span class="card-title">Endless Skies</span><span class="card-version">v0.4.0</span></div>
         
         <div class="card-meta"><span>2–8 players</span><span class="sep">/</span><span>TBD</span></div>
+        
       </div>
     </a>
 
-    <a href="dist/mongo/index.html" class="game-card" data-type="game">
+    <a href="dist/mongo/index.html" class="game-card" data-type="game" data-playable="false">
       <span class="badge badge--dev">In Dev</span>
       <div class="card-logo-wrap">
         <img class="card-logo" src="games/mongo/logos/mongo-logo.png" alt="">
@@ -919,6 +984,7 @@
         <div class="card-header"><span class="card-title">Planet Mongo</span><span class="card-version">v0.9.2</span></div>
         
         <div class="card-meta"><span>2–8 players</span><span class="sep">/</span><span>120+ min</span></div>
+        
       </div>
     </a>
 

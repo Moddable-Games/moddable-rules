@@ -23,6 +23,7 @@ These pages are the GUMSHOE SRD, Creative Commons version 3, transcribed in full
 
 - [Introduction](rules/introduction/) — what the SRD is for and how its designer notes work
 - [Your Character](rules/your-character/) — concept, packages, investigative and general build points, ratings and pools
+- [Character Sheet](rules/character-sheet/) — a blank printable sheet with rating and pool boxes, and an interactive generator
 - [Investigative Abilities](rules/investigative-abilities/) — Academic, Interpersonal and Technical abilities and what each can find
 - [General Abilities](rules/general-abilities/) — Physical, Focus and Presence abilities, exotic abilities and Drives
 - [The GUMSHOE Rules System](rules/the-gumshoe-rules-system/) — mystery structure, gathering clues, spends, tests and Difficulty Numbers

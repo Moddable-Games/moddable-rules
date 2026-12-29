@@ -2,7 +2,7 @@
 title: "Masks: A New Generation"
 short_title: "Masks"
 display_title: "Masks:<br>A New Generation"
-version: "0.1.0"
+version: "0.1.1"
 slug: "masks"
 players: "3–5"
 duration: "120–240 min"
@@ -10,7 +10,7 @@ age: "13+"
 tagline: "Young superheroes finding out who they are, while everyone tells them who to be"
 type: "rpg"
 status: "live"
-updated: "2026-12-28"
+updated: "2026-12-29"
 published: true
 variants: false
 how_to_play: "Each player picks a playbook and plays a teenage hero. Moves trigger from what the characters do in the fiction: roll two six-sided dice plus a Label (Danger, Freak, Savior, Superior or Mundane); 10+ is a full hit, 7–9 a hit with a cost, 6 or less a miss that marks potential. Labels shift as other people's opinions sink in, and emotional conditions (Afraid, Angry, Guilty, Hopeless, Insecure) stand in for physical harm."
@@ -58,6 +58,7 @@ The setting and the other fictional elements unique to *Masks* are copyright Mag
 - [Introduction](rules/introduction/) — what the game is about, playing to find out, what you need
 - [The Basics](rules/the-basics/) — the conversation, framing scenes, moves and dice, starting the game
 - [The Heroes](rules/the-heroes/) — choosing a playbook, names and looks, abilities, Labels, conditions, backstory, relationships and Influence
+- [Character Sheet](rules/character-sheet/) — a blank printable sheet for the parts every playbook shares, with an interactive generator
 - [Using Moves in Play](rules/using-moves/) — hold, +1 forward and +1 ongoing
 - [Basic Moves](rules/basic-moves/) — the seven basic moves and taking a powerful blow
 - [Influence](rules/influence/) — using Influence and rejecting it

@@ -64,3 +64,10 @@ FLOATS = {}
 # Tables set inside the section after the one they belong to, moved to just
 # before the heading named.
 FLOATS_BEFORE = {}
+
+# Boxed sidebars the reading order puts inside the text they stand beside:
+# heading -> (heading to move it before, paragraphs that go with it). The
+# Unaligned Creatures box heads page 21, halfway through the nine alignments.
+SIDEBARS = {
+    "UNALIGNED CREATURES": ("STEP 5: CHARACTER CREATION DETAILS", 1),
+}

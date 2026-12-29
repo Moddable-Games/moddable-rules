@@ -1,24 +1,35 @@
 const pills = document.querySelectorAll('.filter-pill');
+const playableToggle = document.querySelector('.filter-toggle');
 const cards = document.querySelectorAll('.game-card');
 const searchInput = document.querySelector('.search-input');
 
-const filterGroups = {
-  game: ['game', 'original'],
-  classic: ['classic', 'standalone', 'hub'],
-};
-
+// Each card's data-type is its filter group (the build folds standalone classics
+// and the like into theirs). Playable narrows whichever group is chosen, and the
+// counts on the group buttons follow it.
 function filterCards() {
   const activePill = document.querySelector('.filter-pill.active');
   const filter = activePill ? activePill.dataset.filter : 'all';
+  const onlyPlayable = playableToggle?.getAttribute('aria-pressed') === 'true';
   const query = searchInput ? searchInput.value.toLowerCase().trim() : '';
-  const types = filterGroups[filter] || [filter];
+  const counts = { all: 0 };
 
   cards.forEach(card => {
-    const matchesFilter = filter === 'all' || types.includes(card.dataset.type);
+    const type = card.dataset.type;
+    const playableOk = !onlyPlayable || card.dataset.playable === 'true';
+    if (playableOk) {
+      counts.all++;
+      counts[type] = (counts[type] || 0) + 1;
+    }
+    const matchesFilter = filter === 'all' || type === filter;
     const title = card.querySelector('.card-title').textContent.toLowerCase();
     const desc = card.querySelector('.card-desc').textContent.toLowerCase();
     const matchesSearch = !query || title.includes(query) || desc.includes(query);
-    card.style.display = (matchesFilter && matchesSearch) ? '' : 'none';
+    card.style.display = (matchesFilter && playableOk && matchesSearch) ? '' : 'none';
+  });
+
+  pills.forEach(pill => {
+    const count = pill.querySelector('.filter-count');
+    if (count) count.textContent = counts[pill.dataset.filter] || 0;
   });
 }
 
@@ -29,6 +40,14 @@ pills.forEach(pill => {
     filterCards();
   });
 });
+
+if (playableToggle) {
+  playableToggle.addEventListener('click', () => {
+    const on = playableToggle.getAttribute('aria-pressed') === 'true';
+    playableToggle.setAttribute('aria-pressed', String(!on));
+    filterCards();
+  });
+}
 
 if (searchInput) {
   searchInput.addEventListener('input', filterCards);

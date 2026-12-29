@@ -141,5 +141,214 @@
       },
       "linkPath": "{page}/#{anchor}"
     }
-  ]
+  ],
+  "chargen": {
+    "title": "Investigator",
+    "layout": "portrait",
+    "theme": {
+      "accent": "#4a6fa5",
+      "background": "#f6f6f4",
+      "borderStyle": "clean"
+    },
+    "sections": [
+      {
+        "type": "header",
+        "fields": [
+          {
+            "id": "name",
+            "label": "Name",
+            "width": 2,
+            "gen": "names"
+          },
+          {
+            "id": "concept",
+            "label": "Concept",
+            "width": 2
+          },
+          {
+            "id": "occupation",
+            "label": "Occupation",
+            "width": 2
+          }
+        ]
+      },
+      {
+        "type": "notes",
+        "label": "Drive",
+        "lines": 1
+      },
+      {
+        "type": "list",
+        "label": "Build Points",
+        "columns": [
+          "Investigative",
+          "Investigative Unspent",
+          "General",
+          "General Unspent"
+        ]
+      },
+      {
+        "type": "skills",
+        "label": "Investigative Abilities",
+        "model": "ranks",
+        "boxLabels": [
+          "Rating",
+          "Pool"
+        ],
+        "skills": [
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          }
+        ]
+      },
+      {
+        "type": "skills",
+        "label": "General Abilities",
+        "model": "ranks",
+        "boxLabels": [
+          "Rating",
+          "Pool"
+        ],
+        "skills": [
+          {
+            "name": "Health"
+          },
+          {
+            "name": "Composure / Stability"
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          },
+          {
+            "name": ""
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "label": "Health Thresholds",
+        "items": [
+          "Pool 0 to -5: hurt. No investigative spends; Difficulties and Hit Thresholds +1",
+          "Pool -6 to -11: seriously wounded. Make a Consciousness roll",
+          "Pool -12 or below: dead"
+        ],
+        "style": "plain"
+      },
+      {
+        "type": "inventory",
+        "label": "Gear",
+        "model": "abstract",
+        "lines": 4
+      },
+      {
+        "type": "notes",
+        "label": "Sources of Stability",
+        "lines": 2
+      },
+      {
+        "type": "notes",
+        "label": "Notes",
+        "lines": 3
+      }
+    ],
+    "tables": {
+      "names": {
+        "shared": "names",
+        "pickMethod": "random"
+      }
+    }
+  }
 }

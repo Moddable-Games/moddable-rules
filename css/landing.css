@@ -28,13 +28,11 @@
 
   --color-game: #ef4444;
   --color-mod: #3b82f6;
-  --color-platform: #a855f7;
   --color-classic: #f59e0b;
   --color-expansion: #10b981;
 
   --glow-game: rgba(239, 68, 68, 0.12);
   --glow-mod: rgba(59, 130, 246, 0.12);
-  --glow-platform: rgba(168, 85, 247, 0.12);
   --glow-classic: rgba(245, 158, 11, 0.12);
 }
 
@@ -228,10 +226,43 @@ body {
 .filter-pill--game.active { background: var(--color-game); }
 .filter-pill--mod.active { background: var(--color-mod); }
 .filter-pill--expansion.active { background: var(--color-expansion); }
-.filter-pill--platform.active { background: var(--color-platform); }
 .filter-pill--classic.active { background: var(--color-classic); }
 .filter-pill--component.active { background: #10b981; }
 .filter-pill--rpg.active { background: #6366f1; }
+
+.filter-count {
+  margin-left: 4px;
+  opacity: 0.6;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Playable: narrows whichever filter is chosen, so it sits apart from them */
+button.filter-toggle {
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 7px 18px;
+  margin-left: 10px;
+  border-radius: 24px;
+  border: 1px dashed var(--border-hover);
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  white-space: nowrap;
+}
+
+button.filter-toggle:hover {
+  background: var(--surface-hover);
+  color: var(--text);
+}
+
+button.filter-toggle[aria-pressed="true"] {
+  border-style: solid;
+  border-color: var(--text-secondary);
+  color: var(--text);
+  font-weight: 600;
+}
 
 /* Search Bar */
 .search-bar {
@@ -307,7 +338,6 @@ body {
 
 .game-card[data-type="game"]::before { background: var(--color-game); }
 .game-card[data-type="mod"]::before { background: var(--color-mod); }
-.game-card[data-type="platform"]::before { background: var(--color-platform); }
 .game-card[data-type="classic"]::before { background: var(--color-classic); }
 .game-card[data-type="expansion"]::before { background: var(--color-expansion); }
 
@@ -320,7 +350,6 @@ body {
 
 .game-card[data-type="game"]:hover { box-shadow: 0 16px 48px var(--glow-game); }
 .game-card[data-type="mod"]:hover { box-shadow: 0 16px 48px var(--glow-mod); }
-.game-card[data-type="platform"]:hover { box-shadow: 0 16px 48px var(--glow-platform); }
 .game-card[data-type="classic"]:hover { box-shadow: 0 16px 48px var(--glow-classic); }
 
 .game-card:focus-visible {
@@ -419,6 +448,14 @@ body {
 
 .card-meta span {
   white-space: nowrap;
+}
+
+/* How much the card holds: variants, games or rules pages */
+.card-count {
+  margin-top: 4px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--text);
 }
 
 .card-meta .sep {
@@ -642,7 +679,8 @@ body {
     padding-bottom: 4px;
   }
 
-  .filter-pill {
+  .filter-pill,
+  button.filter-toggle {
     font-size: 0.72rem;
     padding: 6px 14px;
   }

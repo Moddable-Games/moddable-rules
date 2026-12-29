@@ -2,7 +2,7 @@
 title: "System Reference Document 5.2.1"
 short_title: "SRD 5.2.1"
 display_title: "System Reference<br>Document 5.2.1"
-version: "0.1.0"
+version: "0.1.1"
 slug: "srd-52"
 players: "2–8"
 duration: "varies"
@@ -10,7 +10,7 @@ age: "13+"
 tagline: "The 2024 open fantasy rules, fifth edition compatible: twelve classes, species, backgrounds, feats, spells, magic items and monsters"
 type: "rpg"
 status: "live"
-updated: "2026-12-28"
+updated: "2026-12-29"
 published: true
 variants: false
 how_to_play: "Players build characters from a class, a background and a species, then play them through adventures the Game Master runs. To settle an uncertain action, roll a d20, add the ability modifier and proficiency bonus that apply, and compare the total with a Difficulty Class or an Armor Class; Advantage and Disadvantage roll two d20s and keep the higher or lower. Characters gain levels from 1 to 20, choose feats as they rise, and casters spend spell slots of levels 1 to 9."
@@ -66,6 +66,7 @@ This site is compatible with fifth edition and is not affiliated with or endorse
 ### Characters
 
 - [Character Creation](rules/character-creation/) — choosing a class and origin, generating and assigning ability scores, alignment, details, leveling up, starting at higher levels
+- [Character Sheet](rules/character-sheet/) — a blank printable sheet, with an interactive generator that rolls a new character
 - [Multiclassing and Trinkets](rules/multiclassing/) — prerequisites, Hit Points, proficiencies and spellcasting across classes, and the trinket table
 - [Character Backgrounds](origins/backgrounds/) — the parts of a background; the Acolyte, Criminal, Sage and Soldier
 - [Character Species](origins/species/) — creature type, size and speed; the Dragonborn, Dwarf, Elf, Gnome, Goliath, Halfling, Human, Orc and Tiefling

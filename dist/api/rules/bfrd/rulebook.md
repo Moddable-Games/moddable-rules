@@ -20,6 +20,7 @@ This site is not affiliated with or endorsed by Kobold Press.
 ### Characters
 
 - [Character Creation and Leveling](rules/character-creation/) — choosing a class, ability scores, lineage, heritage and background, starting equipment, leveling up and multiclassing
+- [Character Sheet](rules/character-sheet/) — a blank printable sheet, with an interactive generator that makes a new character
 - [Lineage and Heritage](rules/lineage-and-heritage/) — the beastkin, dwarf, elf, human, orc and smallfolk lineages and nine heritages
 - [Backgrounds and Talents](rules/backgrounds-and-talents/) — the criminal, scholar and soldier backgrounds; magic, martial and technical talents
 - [Gods and Pantheons](rules/gods-and-pantheons/) — the Egyptian, Greek and Norse pantheons
