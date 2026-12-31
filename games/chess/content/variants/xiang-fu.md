@@ -82,6 +82,10 @@ engine:
         1: t
   plugins:
     chess:
+      # "Each side has two Champions (royal pieces)": with two, a side is in
+      # check only when both are attacked (Duple Check), and one captured
+      # leaves the other to be mated.
+      royalType: champion
       demotionMap:
         champion: pupil
       pieces:
