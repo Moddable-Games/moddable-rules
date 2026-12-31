@@ -2,7 +2,7 @@
   "generated": "2026-12-31",
   "stats": {
     "totalGames": 62,
-    "totalVariants": 301,
+    "totalVariants": 302,
     "totalComponentGames": 52,
     "totalPages": 981,
     "totalOracleTables": 745,
@@ -2476,6 +2476,14 @@
           "board": "8×8 + 4 corner extensions (68 squares)",
           "win": "Checkmate",
           "special": "Swedish historical chess variant also known as Shakspel. Standard 8×8 chess with four extra squares added at the corners, each occupied by an Amazon (a piece combining Queen and Knight moves). Each side has 2 Amazons in addition to the standard FIDE army. Created by Gustav Johan Billberg, 1839. Jocly implementation available on chessvariants.com."
+        },
+        {
+          "slug": "gygax-four-player",
+          "title": "Gygax Chess for Four",
+          "players": "4",
+          "board": "Three cross-shaped levels, 18×18 (a 12×12 centre and four 3×12 arms)",
+          "win": "Checkmate every other King",
+          "special": "A Moddable design: Gygax Chess's three stacked boards, each shaped as a cross, with four armies of 42 pieces and every seat playing for itself. A checkmated army leaves the board."
         },
         {
           "slug": "half-chess",

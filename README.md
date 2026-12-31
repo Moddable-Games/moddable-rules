@@ -223,6 +223,8 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 ## Changelog
 
 #### 2026-12-31
+- Gygax Chess for Four, a Moddable design: Gygax Chess's three stacked boards as crosses, four armies of 42, every seat for itself; a checkmated army leaves the board
+- Gygax Chess and Raumschach diagrams show their top board's label
 - Shako declares its Elephant is drawn as an elephant, so piece sets with an elephant can draw it
 
 #### 2026-12-29

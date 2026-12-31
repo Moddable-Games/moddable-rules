@@ -1010,6 +1010,18 @@
   {
     "family": "chess",
     "familyTitle": "Chess",
+    "variant": "gygax-four-player",
+    "variantTitle": "Gygax Chess for Four",
+    "topology": "grid",
+    "svg": "games/chess/diagrams/svg/gygax-four-player-board.svg",
+    "rulesUrl": "chess/variants/gygax-four-player/index.html",
+    "playable": true,
+    "status": "rendered",
+    "players": "4"
+  },
+  {
+    "family": "chess",
+    "familyTitle": "Chess",
     "variant": "half-chess",
     "variantTitle": "Half Chess",
     "topology": "grid",
