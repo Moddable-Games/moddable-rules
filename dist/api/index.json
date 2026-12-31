@@ -7,12 +7,12 @@
     },
     {
       "path": "/api/data.json",
-      "description": "Global enriched data (62 families, 301 variants)",
+      "description": "Global enriched data (62 families, 302 variants)",
       "type": "json"
     },
     {
       "path": "/api/diagrams.json",
-      "description": "Board diagram manifest (374 rendered)",
+      "description": "Board diagram manifest (375 rendered)",
       "type": "json"
     },
     {
@@ -274,7 +274,7 @@
     },
     {
       "path": "/api/rules/chess/variants/",
-      "description": "Chess variant files (155 md + json)",
+      "description": "Chess variant files (156 md + json)",
       "type": "directory",
       "listing": "/api/rules/chess/variants/index.json"
     },
@@ -1590,10 +1590,10 @@
       "type": "json"
     }
   ],
-  "generated": "2026-12-29",
+  "generated": "2026-12-31",
   "stats": {
     "totalGames": 62,
-    "totalVariants": 301,
+    "totalVariants": 302,
     "totalComponentGames": 52,
     "totalPages": 981,
     "totalOracleTables": 745,

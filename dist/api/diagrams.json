@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29",
-  "total": 398,
-  "rendered": 374,
+  "generated": "2026-12-31",
+  "total": 399,
+  "rendered": 375,
   "missing": 24,
   "families": 63,
   "topologies": {
@@ -10,7 +10,7 @@
     "track": 14,
     "rpg": 42,
     "tableau": 49,
-    "grid": 241,
+    "grid": 242,
     "hexagonal-trisection": 2,
     "pit": 8,
     "triangular": 1
@@ -1023,6 +1023,18 @@
       "playable": true,
       "status": "rendered",
       "players": "2"
+    },
+    {
+      "family": "chess",
+      "familyTitle": "Chess",
+      "variant": "gygax-four-player",
+      "variantTitle": "Gygax Chess for Four",
+      "topology": "grid",
+      "svg": "games/chess/diagrams/svg/gygax-four-player-board.svg",
+      "rulesUrl": "chess/variants/gygax-four-player/index.html",
+      "playable": true,
+      "status": "rendered",
+      "players": "4"
     },
     {
       "family": "chess",

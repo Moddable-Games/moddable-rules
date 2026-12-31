@@ -253,6 +253,7 @@ Moddable Chess includes {{variant_count}} variants spanning classic rules, asymm
 
 - [Djambi](variants/djambi/) -- 9x9 four-player; corpses block movement; Maze centre grants power
 - [Four-Handed Chess (Chaturaji)](variants/four-handed-chess/) -- 8x8 four-player dice chess; points-based scoring, no checkmate
+- [Gygax Chess for Four](variants/gygax-four-player/) -- Moddable design: three stacked cross-shaped levels; four armies of 42, every seat for itself
 - [Los Alamos Vierschach](variants/los-alamos-vierschach/) -- 84-square cross board; 4-player Los Alamos format with allied teams
 - [San-kwo-k'i](variants/san-kwo-ki/) -- Three-player Chinese chess representing the Three Kingdoms (220-280 CE)
 - [Tandem Chess](variants/tandem-chess/) -- Two boards, 4 players; captured pieces passed to partner for drops
