@@ -222,6 +222,9 @@ The shared CSS uses semantic custom properties that each game's theme overrides:
 
 ## Changelog
 
+#### 2026-12-31
+- Shako declares its Elephant is drawn as an elephant, so piece sets with an elephant can draw it
+
 #### 2026-12-29
 - Character sheets for the System Reference Document 5.2.1, Black Flag Reference Document, Masks and GUMSHOE hubs, each a printable page linked from its hub's index, with an interactive generator. SRD 5.2.1 rolls ability scores by its Random Generation method and Black Flag assigns its standard array; the Masks sheet holds what every playbook shares, with the five Labels from -2 to +3; the GUMSHOE sheet leaves its ability rows to be filled in, since the SRD leaves the lists to each game
 - Character sheets with figures worked out from the ability scores (Armor Class, Initiative, Speed and the like) now print them under the scores; death saves print as a successes row and a failures row; a blank numbered track no longer comes with 0 circled. The Fifth Edition, Pathfinder, Ironsworn and Starforged sheets change with them

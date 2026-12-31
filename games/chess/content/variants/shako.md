@@ -27,6 +27,9 @@ engine:
       symbols:
         0: E
         1: e
+  pieces:
+    # The Shako Elephant is an elephant, whatever a set calls its own.
+    drawnAs: { shakoElephant: elephant }
   plugins:
     chess:
       pieces:
