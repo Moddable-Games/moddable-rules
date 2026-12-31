@@ -60,8 +60,13 @@ engine:
       symbols:
         0: Z
         1: z
+  # "Congo features no check or checkmate. You win by capturing the
+  # opponent's Lion."
+  rules:
+    - win.no-pieces: { piece: lion }
   plugins:
     chess:
+      noCheck: true
       # Rank 4 is the river (row 3 counting from the top); the castles are the
       # 3x3 at each end, c1-e3 for White and c5-e7 for Black. Named once here
       # and referred to by name wherever a piece needs one.

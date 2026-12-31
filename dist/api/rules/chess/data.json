@@ -6221,8 +6221,16 @@
             }
           }
         },
+        "rules": [
+          {
+            "win.no-pieces": {
+              "piece": "lion"
+            }
+          }
+        ],
         "plugins": {
           "chess": {
+            "noCheck": true,
             "regions": {
               "river": {
                 "rows": [
@@ -22397,6 +22405,7 @@
         },
         "plugins": {
           "chess": {
+            "royalType": "champion",
             "demotionMap": {
               "champion": "pupil"
             },
