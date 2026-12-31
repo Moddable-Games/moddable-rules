@@ -15,6 +15,21 @@ engine:
     cols: 8
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
+  plugins:
+    chess:
+      # Two dice before every move, each naming a piece type; a pair moves
+      # any piece. A throw no piece can use passes the turn.
+      throws:
+        dice: 2
+        faces: [1, 2, 3, 4, 5, 6]
+        doubles: any
+        moves:
+          1: [pawn]
+          2: [knight]
+          3: [bishop]
+          4: [rook]
+          5: [queen]
+          6: [king]
 ---
 
 ## Dice Chess
