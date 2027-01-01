@@ -10,8 +10,8 @@ special: "Fog-of-war chess. Each player sees only their own pieces. A referee ma
 approximations:
   - feature: "referee announcements"
     source: "The rulebook's own Rules section, following the standard description: a referee arbitrates on a master board and both players hear every announcement - that a move was illegal, that a capture happened and on which square, the direction of a check (rank, file, small diagonal, large diagonal), and whether a pawn try is available."
-    engine: "Visibility is modelled - each player sees only their own pieces and tries moves on their own board, and the engine answers a try the master board refuses with \"Illegal move\", which is the referee's ruling on it. Captures are announced: every seat's view carries the square of the last capture and how many pieces each side has lost, and the AI plays from them. The play page does not show them yet, the illegal ruling goes only to the player who tried, and checks and pawn tries are not announced, so deduction, which is the skill the variant is played for, has less to work with."
-    blocker: "Not built yet rather than not possible: capture announcements are kept in the game state (visibility announce: captures); the check direction and pawn tries could be kept the same way, and the play page could show them."
+    engine: "Visibility is modelled - each player sees only their own pieces and tries moves on their own board, and the engine answers a try the master board refuses with \"Illegal move\", which is the referee's ruling on it. Captures and checks are announced: every seat's view carries the square of the last capture, how many pieces each side has lost, and the line of any check, and the AI plays from them, narrowing down where the enemy King can stand move by move. The play page does not show them yet, the illegal ruling goes only to the player who tried, and pawn tries ("Any?") are not announced, so deduction, which is the skill the variant is played for, has less to work with."
+    blocker: "Not built yet rather than not possible: capture and check announcements are kept in the game state (visibility announce: captures-and-checks); pawn tries could be kept the same way, and the play page could show them."
 engine:
   topology:
     type: grid
@@ -23,9 +23,11 @@ engine:
   # referee arbitrates against the master board, so a move leaving one's own
   # King in check is refused, and the engine refusing it is that ruling.
   # "When a piece is captured, the referee announces the square where the
-  # capture occurred"; "All referee announcements are heard by both players."
+  # capture occurred"; "When a move gives check, the referee announces check
+  # and specifies the direction"; "All referee announcements are heard by
+  # both players."
   rules:
-    - visibility: { sees: own, announce: captures }
+    - visibility: { sees: own, announce: captures-and-checks }
 ---
 
 # Kriegspiel
