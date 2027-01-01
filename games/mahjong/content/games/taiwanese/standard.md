@@ -49,6 +49,9 @@ disputed:
     engine: "an agreed 2, 4, 6 tai for continued deals"
     because: "Mahjong Time gives the numbers. It is off unless the players choose it, as the source marks it optional."
 approximations:
+  - feature: "A table at which nobody goes out"
+    source: "Neither source says how long a dealer may keep the deal through drawn hands; the engine counts a drawn deal as a continued deal."
+    engine: "An engine approximation: no more than three hands in a row with the same dealer (the table limit Wikipedia gives for old Hong Kong rules), after which the deal passes on. Without it a table at which nobody went out replayed the same deal for ever."
   - feature: "Patterns that imply others"
     source: "Mahjong Time notes that some patterns 'imply' others (Fully concealed hand 'Implies Self-drawn last tile'; Exposed hand 'Implies One-chance hand and Out on a pair') and that one 'Does not imply scores for Self-drawn last tile'."
     engine: "An implied pattern is not counted as well; one that is not implied is. Graded patterns (two to five concealed triplets; the three and four winds; the chow hands; no honours and no flowers) score only their highest, and the chow hand with no honours or flowers implies the no-honours pattern."
@@ -95,6 +98,8 @@ engine:
       minimum: 0
       rounds: 4
       deadWall: 16
+      # Engine approximation (see approximations): the deal passes after three hands in a row.
+      keepLimit: 3
       readyOnOriginal: true
       limit: 0
       dealerBonus: 0

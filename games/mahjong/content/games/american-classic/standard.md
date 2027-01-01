@@ -9,6 +9,9 @@ win: Complete a hand of four sets and a pair and declare Mah-Jongg
 order: 5
 special: "American mahjong as Babcock's Red Book of Rules (1923) taught it, the book packed with the sets that started the American craze. 136 tiles, every hand scored, the losers settling among themselves, and East paying and receiving double."
 approximations:
+  - feature: "A table at which nobody goes Mah-Jongg"
+    source: "'If nobody has gone Mah-Jongg when only the dead fourteen tiles are left, the hand is a draw. No scores count, and East deals again.' The length of a game is agreed: 'it is usually decided to complete a certain number of Rounds or at an agreed time.'"
+    engine: "An engine approximation standing in for the agreed time: no more than three hands in a row with the same East (the table limit Wikipedia gives for old Hong Kong rules), after which the deal passes on. Without it a table at which nobody went Mah-Jongg replayed East's deal for ever."
   - feature: "The Lucky Thirteen"
     source: "Red Book, Standard Score Sheet: a player whose original thirteen tiles are ready 'may declare his intention to win on his original thirteen tiles', and winning without changing them scores one-third the Limit."
     engine: "Not offered. No declaration can be made, so the hand is never scored."
@@ -43,6 +46,8 @@ engine:
       rounds: 1
       startingPoints: 2000
       deadWall: 14
+      # Engine approximation (see approximations): the deal passes after three hands in a row.
+      keepLimit: 3
       limit: 300
       kongAfterClaim: false
       options:
