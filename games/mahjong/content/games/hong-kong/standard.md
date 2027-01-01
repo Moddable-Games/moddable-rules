@@ -16,8 +16,8 @@ approximations:
     source: "The page doubles what the dealer pays and receives. Wikipedia: 'the discarder pays the winner the full points', and on a self-pick 'all players pay ... 1.5 times the table amount'."
     engine: "As Wikipedia, on its full spicy table, 2 to the power of the faan, with no dealer doubling."
   - feature: "A drawn hand"
-    source: "Neither the page nor Wikipedia says what happens when the wall runs out."
-    engine: "Nobody scores and the dealer deals again."
+    source: "The page does not say what happens when the wall runs out. Wikipedia's Mahjong article (old Hong Kong rules, 'Hands, rounds, and matches') does: 'Whenever a player in the East position (dealer) wins a hand, or if there is no winner (a draw or \"goulash hand\"), an extra hand is played with the same seating positions and prevailing wind as in the previous hand. This means that a match may potentially have no limit to the number of hands played (though some players will set a limit of three consecutive hands allowed with the same seat positions and prevailing wind).'"
+    engine: "Nobody scores and the dealer deals again, as Wikipedia gives it, with its table limit: no more than three hands in a row with the same dealer, after which the deal passes on. Without the limit a table at which nobody completed a hand replayed the same deal for ever."
   - feature: "How long a game is"
     source: "'The game covers at least one East round; full games include all four rounds.'"
     engine: "One East round unless the players choose two or four; the highest total then wins. The first dealer is chosen by lot."
@@ -49,6 +49,9 @@ engine:
       scoring: hong-kong
       minimum: 3
       rounds: 1
+      # Wikipedia, old Hong Kong rules: "some players will set a limit of
+      # three consecutive hands allowed with the same seat positions".
+      keepLimit: 3
       options:
         rounds:
           label: Wind rounds
