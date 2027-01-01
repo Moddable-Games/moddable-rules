@@ -8,6 +8,9 @@ parent: standard-52
 win: "Move all 52 cards to the four foundations, sorted by suit from Ace to King"
 special: "Classic patience game. Seven tableau columns; cards dealt face-down with top card revealed. Draw 1 or Draw 3 from stock. Build tableau in descending rank, alternating colors."
 approximations:
+  - feature: "A game that can no longer be won"
+    source: "The page gives no point at which a game is lost: 'In classic Klondike, the stock may be recycled an unlimited number of times (infinite pass)'."
+    engine: "An engine approximation, not a rule of the game: 200 moves in a row without progress (a card home, a face-down card turned up, a sequence completed or a stock deal) lose. Without it a layout that could only go round in circles never ended."
   - feature: "Draw 1 or Draw 3"
     source: "The page gives both: 'Draw 1: Flip one card at a time' and 'Draw 3: Flip three cards at a time ... This is the traditional rule.'"
     engine: "The player chooses before the game; Draw 1 unless they pick Draw 3. With Draw 3 only the top card of the waste can be played."
@@ -40,6 +43,8 @@ engine:
   plugins:
     standard-52:
       game: patience
+      # Engine approximation (see approximations): no progress in 200 moves loses.
+      quietLimit: { moves: 200 }
       columns: [1, 2, 3, 4, 5, 6, 7]
       faceUp: top
       build: alternate-colour

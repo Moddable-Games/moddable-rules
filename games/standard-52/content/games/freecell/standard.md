@@ -8,6 +8,9 @@ parent: standard-52
 win: Move all 52 cards to the four foundation piles (Ace through King by suit)
 special: "Solitaire variant where all 52 cards are visible from the start — no hidden cards. Four free cells provide temporary storage. Nearly all deals are solvable with correct play, making FreeCell a game of planning and skill rather than luck."
 approximations:
+  - feature: "A game that can no longer be won"
+    source: "'The game is lost when no legal moves remain.' A card can always be moved to a free cell and back, so a layout that cannot be solved still has legal moves."
+    engine: "An engine approximation, not a rule of the game: 200 moves in a row without progress (a card home, a face-down card turned up, a sequence completed or a stock deal) lose. Without it a layout that could only go round in circles never ended."
   - feature: "Supermove into an empty column"
     source: "'Maximum cards movable as a unit = (free cells available + 1) × 2^(empty tableau columns).'"
     engine: "The same formula, except that an empty column a run is moving into does not count among the empty columns, since it cannot hold cards while it receives them."
@@ -42,6 +45,8 @@ engine:
   plugins:
     standard-52:
       game: patience
+      # Engine approximation (see approximations): no progress in 200 moves loses.
+      quietLimit: { moves: 200 }
       columns: [7, 7, 7, 7, 6, 6, 6, 6]
       faceUp: all
       build: alternate-colour

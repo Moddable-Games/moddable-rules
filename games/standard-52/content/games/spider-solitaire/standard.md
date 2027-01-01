@@ -8,6 +8,9 @@ parent: standard-52
 win: Complete all 8 sequences (King down to Ace in the same suit)
 special: "Two-deck solitaire with 10 tableau columns. Complete in-suit sequences of 13 cards (King to Ace) are automatically removed. Three difficulty levels: 1-suit (easy), 2-suit (medium), 4-suit (hard). The 4-suit version is highly challenging. One of the most popular computer solitaire games."
 approximations:
+  - feature: "A game that can no longer be won"
+    source: "The page gives no point at which a game is lost, and cards can always be moved between columns."
+    engine: "An engine approximation, not a rule of the game: 200 moves in a row without progress (a card home, a face-down card turned up, a sequence completed or a stock deal) lose. Without it a layout that could only go round in circles never ended."
   - feature: "The one- and two-suit games"
     source: "'1-suit (easy): only rank matters; suit is ignored for all rules. 2-suit (medium): two suits in play.' The page does not name the suits."
     engine: "The player chooses four, two or one suits before the game. Fewer suits keep all 104 cards: two suits are four copies of spades and hearts, one suit eight copies of spades, so every card of the one-suit game is the same suit and suit never stops a run."
@@ -36,6 +39,8 @@ engine:
   plugins:
     standard-52:
       game: patience
+      # Engine approximation (see approximations): no progress in 200 moves loses.
+      quietLimit: { moves: 200 }
       columns: [6, 6, 6, 6, 5, 5, 5, 5, 5, 5]
       faceUp: top
       build: any-suit
