@@ -21,6 +21,10 @@ engine:
     - win.line: { length: 5, overline: nothing }
   plugins:
     go:
+      # Searched by minimax with the row rule's reading of the board. The
+      # family's MCTS plays random games out, and on this board a random game
+      # almost never makes a row, so it learned nothing.
+      search: minimax
       komi: 0
       scoring: "none"
       captures: false
