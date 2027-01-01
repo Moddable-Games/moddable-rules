@@ -5,12 +5,12 @@ slug: president
 board: "none"
 players: "4–8"
 parent: standard-52
-win: "Finish first (across rounds)"
+win: "First to 11 points (2 for President, 1 for Vice President each round)"
 special: "Role-based climbing game with card trading between rounds. Positions persist. Tests multi-round state and asymmetric deals."
 approximations:
   - feature: "How many rounds, and who wins"
-    source: "'Game continues for a set number of rounds or until a player accumulates enough \"President\" wins.' Neither number is given."
-    engine: "The players choose the number of rounds before the game, or leave it open and play on. After the last round, whoever finished first most often wins, and a tie plays another round. Playing to a number of President wins is not offered, because the page gives no number."
+    source: "'Game continues for a set number of rounds or until a player accumulates enough \"President\" wins.' Neither number is given. Pagat's President (pagat.com/climbing/president.html) gives the scores and a target: 'If keeping score, the players get points depending on their position - for example 2 for the President, 1 for the Vice President and nothing for the others', and 'If scoring, set a target and the game ends when someone reaches (say) 11 points.'"
+    engine: "Played to Pagat's example: 2 points for the President and 1 for the Vice President each round, and the first to 11 wins at the end of a round; a tie for the most plays another round. The players may instead choose a number of rounds, after which whoever finished first most often wins. Left open with no target, the game had no end."
   - feature: "What the higher role gives back"
     source: "The roles table says the President 'receives 2 best cards from Scum' and the Vice President 'receives 1 best card from Vice Scum'; the page calls the trade a 'forced exchange based on roles' without saying what goes back."
     engine: "The lower role's best cards are taken automatically. The higher role then gives back as many cards of their own choosing, so each exchange is two-way and hand sizes stay even."
@@ -50,8 +50,10 @@ engine:
       roles:
         - place: 1
           title: President
+          points: 2
         - place: 2
           title: Vice President
+          points: 1
         - place: -2
           title: Vice Scum
         - place: -1
@@ -64,6 +66,9 @@ engine:
           to: 2
           count: 1
       laterLead: -1
+      # Pagat: "2 for the President, 1 for the Vice President and nothing
+      # for the others"; "the game ends when someone reaches (say) 11 points".
+      target: 11
       rounds: open
       options:
         rounds:
@@ -103,7 +108,7 @@ Middle positions (in 5+ player games) have no trading obligation.
 5. Round ends when all but one player has emptied their hand — that player is Scum
 6. Roles are assigned based on finishing order
 7. Card trading occurs before the next round begins
-8. Game continues for a set number of rounds or until a player accumulates enough "President" wins
+8. Each round the President scores 2 points and the Vice President 1. The first player to reach 11 points at the end of a round wins; a tie for the most plays another round. (Scores and target from Pagat's President; players may agree a number of rounds instead.)
 
 ### Card Ranking
 

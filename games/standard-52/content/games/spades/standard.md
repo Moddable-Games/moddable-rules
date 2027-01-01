@@ -14,6 +14,9 @@ approximations:
   - feature: "Tricks taken by a nil bidder"
     source: "The page scores a nil bid on its own and does not say what the nil bidder's tricks count for."
     engine: "They do not count towards the partner's bid and are counted as bags, as Pagat gives it."
+  - feature: "A score that only falls"
+    source: "The page ends the game only at 500 points. Pagat's Spades (pagat.com/auctionwhist/spades.html) records a variation: 'Some play that if a side's cumulative score is minus 500 or worse, that side loses the game'."
+    engine: "That variation is played: a partnership whose score falls to minus 500 or below loses, and the other wins. Without it, partnerships that kept going set drove their scores down for ever and the game never ended."
 engine:
   players: [north, east, south, west]
   components:
@@ -48,6 +51,9 @@ engine:
         bagPenalty: 100
         nil: 100
       target: 500
+      # Pagat's variation: "if a side's cumulative score is minus 500 or
+      # worse, that side loses the game".
+      floor: -500
 published: true
 ---
 
@@ -117,7 +123,7 @@ At the end of each hand (after all 13 tricks are played):
 
 ### End of Game
 
-Play continues until one or both partnerships reach 500 points. The partnership with 500+ points wins. If both reach 500 on the same hand, the one with the higher score wins. If tied, play additional hands until the tie breaks.
+Play continues until one or both partnerships reach 500 points. The partnership with 500+ points wins. If both reach 500 on the same hand, the one with the higher score wins. If tied, play additional hands until the tie breaks. A partnership whose score falls to −500 or below loses the game at once (a variation Pagat records, played here so that the game always ends).
 
 ### Joker Variant
 
