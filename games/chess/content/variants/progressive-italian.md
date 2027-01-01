@@ -16,8 +16,9 @@ engine:
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
   # Turns of 1, 2, 3, ... moves; a check may only be a turn's last move.
+  # A player left with no move partway through a turn is stalemated: a draw.
   rules:
-    - turn.continuation: { moves: grows, early: forbidden }
+    - turn.continuation: { moves: grows, early: forbidden, stuck: draw }
 ---
 
 ## Progressive Italian
@@ -41,4 +42,4 @@ All standard chess rules apply with these modifications:
 - White makes 1 move, Black makes 2, White makes 3, and so on.
 - You may NOT deliver check on any move except the final move of your turn.
 - Checkmate ends the game immediately.
-- Stalemate is a draw.
+- Stalemate is a draw, including a player left with no legal move partway through their turn: "If, during their turn, a player has no legal moves but is not in check, the game is a draw by progressive stalemate" ([Wikipedia](https://en.wikipedia.org/wiki/Progressive_chess)).

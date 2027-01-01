@@ -15,8 +15,9 @@ engine:
   players: [white, black]
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
   # Turns of 1, 2, 3, ... moves, one more each turn; a check ends a turn early.
+  # A player left with no move partway through a turn is stalemated: a draw.
   rules:
-    - turn.continuation: { moves: grows, early: ends }
+    - turn.continuation: { moves: grows, early: ends, stuck: draw }
 ---
 
 ## Progressive
@@ -42,6 +43,7 @@ Each turn, the number of moves you make escalates: 1, 2, 3, 4, 5... Delivering c
 - Captures are normal — you can capture multiple pieces in a single turn.
 - Castling counts as one of your moves for that turn.
 - En passant is available only if the double-step happened on the opponent's immediately preceding sequence of moves.
+- A player who has no legal move at any point in their turn, and is not in check, is stalemated, and the game is a draw. This holds partway through a series too: "If, during their turn, a player has no legal moves but is not in check, the game is a draw by progressive stalemate" ([Wikipedia](https://en.wikipedia.org/wiki/Progressive_chess), for both the Scottish and the Italian rules).
 
 ### Win Condition
 
