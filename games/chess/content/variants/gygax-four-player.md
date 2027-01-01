@@ -50,6 +50,9 @@ engine:
   # "The Warrior has nearly the same move as the chess Pawn ... On reaching the
   # opponent's baseline, the Warrior promotes to a Hero only."
   pawnType: warrior
+  # A game that stops: chess's fifty-move rule counted for each player, so
+  # 200 turns with no capture and no Warrior move draw the game.
+  quietLimit: { plies: 200 }
   promotionChoices: [hero]
   # "Though the Basilisk is restricted to the bottom board, it has the power to
   # freeze any opposing piece on the cell directly above it on the middle
@@ -343,8 +346,13 @@ A King may be checked by any other army. A player whose King is checkmated is ou
 
 The last player with a King on the board wins.
 
+### A Game That Stops
+
+If 200 turns pass, fifty for each player, with no capture and no Warrior move, the game is drawn. This is chess's fifty-move rule counted for each player.
+
 ### Design Notes
 
 - **Board:** three cross-shaped levels, chosen over an arm of three levels per seat meeting at a shared centre. The cross keeps Gygax's one stack of three boards.
 - **Seats:** every seat for itself, chosen over teams of two.
 - **A mated army:** removed, chosen over freezing it in place or handing it to the player who gave mate.
+- **A game that stops:** fifty moves each, chosen over fifty moves in all, so that each player has as long to make progress as in a game of two.
