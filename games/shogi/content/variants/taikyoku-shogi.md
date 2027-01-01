@@ -17,6 +17,7 @@ verified:
     - "Promotion must be made configurable. Wikipedia states plainly that complete rules have not been found and that sources vary: either a piece promotes on its first capture, or a player must promote on entering the far 11 ranks. There is no single correct answer available, and the choice has an engine cost - the first reading requires a per-piece has-captured flag persisting across turns and the second does not."
   unverified:
     - "The complete rules. The game was rediscovered after centuries of obscurity and Wikipedia warns it is difficult to say exactly what all the rules were."
+    - "Any rule for a game that stops making progress. The English article's full text (checked 2027-01-01) states no repetition rule, no draw and no move limit; its only ending is the capture of the last king or crown prince. Tai Shogi's article has a repetition section, but it is stated for Tai, so it is not carried over here. Without one, a game that repeats goes on until a royal falls."
 approximations:
   - feature: "Promotion"
     source: "There are no promotion zones. The vast majority of pieces cannot promote; those that can must promote at the end of their first capturing move."
