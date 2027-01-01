@@ -17,7 +17,9 @@ engine:
   setup: "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR"
   plugins:
     chess:
-      noCheck: true
+      # "A move is only legal if the piece crosses at least one grid line";
+      # "Check only exists if the checking piece's attack crosses a grid line."
+      mustCross: { size: 2 }
 ---
 
 ## Grid Chess
@@ -40,7 +42,7 @@ The board is overlaid with a grid dividing it into sixteen 2×2 sections. A move
 - Standard chess movement applies, with one restriction:
 - A move is only legal if the piece crosses at least one grid line (moves from one 2×2 section to a different one, or crosses a grid line within its path).
 - A piece cannot move to another square within the same 2×2 section unless its path crosses a grid line and returns.
-- This means some normally legal moves are illegal (e.g., a King on e1 cannot move to d1 since both are in the same 2×2 box).
+- This means some normally legal moves are illegal (e.g., a King on e1 cannot move to f1 since both are in the same 2×2 box).
 - Kings can stand adjacent without giving check if they share the same 2×2 section (since neither can cross a grid line to capture the other).
 - Check only exists if the checking piece's attack crosses a grid line.
 - Castling, en passant, and promotion follow standard rules (subject to grid-crossing).
