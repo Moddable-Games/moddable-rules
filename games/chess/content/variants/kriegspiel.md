@@ -22,8 +22,10 @@ engine:
   # Each player sees only their own pieces. Legality stays FIDE's: the
   # referee arbitrates against the master board, so a move leaving one's own
   # King in check is refused, and the engine refusing it is that ruling.
+  # "When a piece is captured, the referee announces the square where the
+  # capture occurred"; "All referee announcements are heard by both players."
   rules:
-    - visibility: { sees: own }
+    - visibility: { sees: own, announce: captures }
 ---
 
 # Kriegspiel
