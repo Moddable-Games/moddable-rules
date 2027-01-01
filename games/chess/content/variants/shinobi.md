@@ -16,6 +16,9 @@ engine:
   setup: "cmujumc1/2pppp2/8/8/8/8/PPPPPPPP/RNBQKBNR"
   notation: algebraic
   drops: true
+  # "The Jonin is the royal piece - check, checkmate, and stalemate rules
+  # apply to the Jonin as they would to a King."
+  royalType: [king, jonin]
   promotionZone: [0, 1, 2]
   vocabulary:
     chunin:
