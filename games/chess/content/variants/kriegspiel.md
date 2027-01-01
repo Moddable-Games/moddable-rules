@@ -10,8 +10,8 @@ special: "Fog-of-war chess. Each player sees only their own pieces. A referee ma
 approximations:
   - feature: "referee announcements"
     source: "The rulebook's own Rules section, following the standard description: a referee arbitrates on a master board and both players hear every announcement - that a move was illegal, that a capture happened and on which square, the direction of a check (rank, file, small diagonal, large diagonal), and whether a pawn try is available."
-    engine: "Visibility is modelled - each player sees only their own pieces and tries moves on their own board, and the engine answers a try the master board refuses with \"Illegal move\", which is the referee's ruling on it. The illegal ruling goes only to the player who tried, and none of the other announcements are made, so neither player learns anything from the opponent's attempts, captures or checks. Deduction, which is the skill the variant is played for, has less to work with."
-    blocker: "Not built yet rather than not possible: Phantom Go's referee announces captures from inside its plugin, keeping each announcement in the game state with the seats that hear it, and Kriegspiel's announcements could be made the same way."
+    engine: "Visibility is modelled - each player sees only their own pieces and tries moves on their own board, and the engine answers a try the master board refuses with \"Illegal move\", which is the referee's ruling on it. Captures are announced: every seat's view carries the square of the last capture and how many pieces each side has lost, and the AI plays from them. The play page does not show them yet, the illegal ruling goes only to the player who tried, and checks and pawn tries are not announced, so deduction, which is the skill the variant is played for, has less to work with."
+    blocker: "Not built yet rather than not possible: capture announcements are kept in the game state (visibility announce: captures); the check direction and pawn tries could be kept the same way, and the play page could show them."
 engine:
   topology:
     type: grid
