@@ -8,6 +8,10 @@ parent: halma
 order: 1
 win: "Move all your pieces into the opponent's corner camp"
 special: "Pieces may step or chain-hop in any direction. No capture. Once in the opponent's camp, pieces cannot leave."
+approximations:
+  - feature: "A player who never leaves their camp"
+    source: "The page says the game 'continues until the entire camp is filled by the winner's pieces', so a player who never moves out holds the other's goal for ever. Wikipedia's Halma article records a variation 'some sites implement': 'a player automatically loses if they still have a piece in their start region after a certain number of moves (typically 30 for the 8×8 game, 50 for the 10×10 game)'. It gives no number for this board."
+    engine: "An engine approximation, not a rule of the game: a player with a piece still in their starting camp after 100 of their own moves has lost. Wikipedia's figures come to about three moves per piece; 100 is about five for this game's 19 pieces: the engine's AI empties its camp in about 50."
 engine:
   topology:
     type: grid
@@ -17,6 +21,8 @@ engine:
   setup: "bbbbb11/bbbbb11/bbbbb11/bbb13/b15/16/16/16/16/16/16/15w/13www/11wwwww/11wwwww/11wwwww"
   plugins:
     halma:
+      # Engine approximation (see approximations): a piece still in the starting camp after 100 moves loses.
+      leaveCampBy: 100
       # White starts in the bottom-right camp, Black in the top-left, and each
       # races to the other's.
       start:

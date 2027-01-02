@@ -8,6 +8,10 @@ parent: stern-halma
 order: 5
 win: "Move all 10 pieces into the opposite arm"
 special: "Extended hop: pieces may jump multiple empty spaces in a line before and after clearing a hurdle."
+approximations:
+  - feature: "A player who never leaves their camp"
+    source: "The page wins by moving 'all 10 pieces into the opposite arm', so a player who never moves out holds the other's goal for ever. Wikipedia's Halma article records a variation 'some sites implement': 'a player automatically loses if they still have a piece in their start region after a certain number of moves (typically 30 for the 8×8 game, 50 for the 10×10 game)'. It gives no number for this board."
+    engine: "An engine approximation, not a rule of the game: a player with a piece still in their starting camp after 60 of their own moves has lost. Wikipedia's figures come to about three moves per piece; 60 is about six for this game's 10 pieces: the engine's AI empties its camp in about 15."
 published: true
 engine:
   topology:
@@ -22,6 +26,8 @@ engine:
   setup: "h1:red-circle,h2:red-circle,h3:red-circle,h4:red-circle,h5:red-circle,h6:red-circle,h7:red-circle,h8:red-circle,h9:red-circle,h10:red-circle,h112:black-circle,h113:black-circle,h114:black-circle,h115:black-circle,h116:black-circle,h117:black-circle,h118:black-circle,h119:black-circle,h120:black-circle,h121:black-circle"
   plugins:
     stern-halma:
+      # Engine approximation (see approximations): a piece still in the starting camp after 60 moves loses.
+      leaveCampBy: 60
       # A hop may clear any run of empty holes before the hurdle and lands as
       # far beyond it.
       hop: long
