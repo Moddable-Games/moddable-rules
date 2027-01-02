@@ -8,6 +8,9 @@ parent: standard-52
 win: "First partnership to win two games (a rubber)"
 special: "Partnership trick-taking with bidding, contract, and vulnerability. Scoring covers trick points, bonuses, and penalties."
 approximations:
+  - feature: "A rubber that is never won"
+    source: "The page scores a rubber until one side wins two games, and gives no limit: Pagat says 'the length of a rubber is indefinite'. Pagat also scores a rubber stopped part way: 'If play ends for any reason with a rubber unfinished, then a side with a game gets a bonus of 300 points' and 'a side with a part score ... gets a bonus of 100' (https://www.pagat.com/auctionwhist/bridge.html, checked 2027-01-02)."
+    engine: "An engine approximation, not a rule of the game: play stops after 30 deals if no side has won the rubber, scored as Pagat scores an unfinished rubber, and the higher total wins. Without it a side that overbid every deal kept the rubber going for ever."
   - feature: "Honours"
     source: "'Honours (Optional): If one player holds 4 of the 5 top honours ... scores 100 above the line.'"
     engine: "Not scored."
@@ -39,7 +42,8 @@ engine:
       auction: contract
       # North deals first (see the approximation above).
       firstDealer: north
-      scoring: { type: rubber }
+      # Engine approximation (see approximations): a rubber not won in 30 deals stops, scored as unfinished.
+      scoring: { type: rubber, stopAfter: 30, unfinished: { game: 300, partScore: 100 } }
 published: true
 ---
 

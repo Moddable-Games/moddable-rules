@@ -7,6 +7,10 @@ players: "4"
 parent: standard-52
 win: "First partnership to 21 or more points at the end of a hand in which it made its bid"
 special: "All Fours with bidding: six cards each, one round of bids, and the winning bidder's first lead sets trumps. Four points are played for each hand (High, Low, Jack and Game), and a team that fails its bid is set back by the amount bid. Players may trump even when they can follow suit."
+approximations:
+  - feature: "A score that falls for ever"
+    source: "Pagat gives no floor: 'A team's score can be negative' (https://www.pagat.com/allfours/pitch.html, checked 2026-12-17). A team that keeps bidding and going set can fall without end, and the target is never reached."
+    engine: "An engine approximation, not a rule of the game: a team at −21 or below (the target, below zero) loses, as Pagat records Spades ending at −500. Without it a game whose bidders kept going set never ended."
 engine:
   players: [north, east, south, west]
   components:
@@ -36,6 +40,8 @@ engine:
         smudge: 5
         gameValues: { 10: 10, A: 4, K: 3, Q: 2, J: 1 }
       target: 21
+      # Engine approximation (see approximations): a team at -21 or below loses.
+      floor: -21
 published: true
 disputed:
   - feature: "Minimum bid, and the dealer when everyone passes"
