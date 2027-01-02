@@ -64,7 +64,7 @@ At the end of each hand (after all 13 tricks are played):
 
 ### End of Game
 
-Play continues until one or both partnerships reach 500 points. The partnership with 500+ points wins. If both reach 500 on the same hand, the one with the higher score wins. If tied, play additional hands until the tie breaks.
+Play continues until one or both partnerships reach 500 points. The partnership with 500+ points wins. If both reach 500 on the same hand, the one with the higher score wins. If tied, play additional hands until the tie breaks. A partnership whose score falls to −500 or below loses the game at once (a variation Pagat records, played here so that the game always ends).
 
 ### Joker Variant
 

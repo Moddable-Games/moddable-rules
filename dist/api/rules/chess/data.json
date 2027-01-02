@@ -9065,7 +9065,9 @@
         "setup": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR",
         "plugins": {
           "chess": {
-            "noCheck": true
+            "mustCross": {
+              "size": 2
+            }
           }
         }
       },
@@ -9775,6 +9777,9 @@
         "enPassant": false,
         "doubleStep": false,
         "pawnType": "warrior",
+        "quietLimit": {
+          "plies": 200
+        },
         "promotionChoices": [
           "hero"
         ],
@@ -12693,7 +12698,8 @@
         "rules": [
           {
             "visibility": {
-              "sees": "own"
+              "sees": "own",
+              "announce": "captures-and-checks"
             }
           }
         ]
@@ -16101,7 +16107,8 @@
           {
             "turn.continuation": {
               "moves": "grows",
-              "early": "forbidden"
+              "early": "forbidden",
+              "stuck": "draw"
             }
           }
         ]
@@ -16144,7 +16151,8 @@
           {
             "turn.continuation": {
               "moves": "grows",
-              "early": "ends"
+              "early": "ends",
+              "stuck": "draw"
             }
           }
         ]
@@ -18406,6 +18414,10 @@
         "setup": "cmujumc1/2pppp2/8/8/8/8/PPPPPPPP/RNBQKBNR",
         "notation": "algebraic",
         "drops": true,
+        "royalType": [
+          "king",
+          "jonin"
+        ],
         "promotionZone": [
           0,
           1,

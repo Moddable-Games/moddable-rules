@@ -30,7 +30,7 @@ Middle positions (in 5+ player games) have no trading obligation.
 5. Round ends when all but one player has emptied their hand — that player is Scum
 6. Roles are assigned based on finishing order
 7. Card trading occurs before the next round begins
-8. Game continues for a set number of rounds or until a player accumulates enough "President" wins
+8. Each round the President scores 2 points and the Vice President 1. The first player to reach 11 points at the end of a round wins; a tie for the most plays another round. (Scores and target from Pagat's President; players may agree a number of rounds instead.)
 
 ### Card Ranking
 

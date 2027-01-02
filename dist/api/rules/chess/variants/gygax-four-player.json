@@ -366,6 +366,9 @@
     "enPassant": false,
     "doubleStep": false,
     "pawnType": "warrior",
+    "quietLimit": {
+      "plies": 200
+    },
     "promotionChoices": [
       "hero"
     ],

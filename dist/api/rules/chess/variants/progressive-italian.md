@@ -19,4 +19,4 @@ All standard chess rules apply with these modifications:
 - White makes 1 move, Black makes 2, White makes 3, and so on.
 - You may NOT deliver check on any move except the final move of your turn.
 - Checkmate ends the game immediately.
-- Stalemate is a draw.
+- Stalemate is a draw, including a player left with no legal move partway through their turn: "If, during their turn, a player has no legal moves but is not in check, the game is a draw by progressive stalemate" ([Wikipedia](https://en.wikipedia.org/wiki/Progressive_chess)).

@@ -357,6 +357,7 @@
         ],
         "plugins": {
           "go": {
+            "search": "minimax",
             "komi": 0,
             "scoring": "none",
             "captures": false,
@@ -416,6 +417,7 @@
         ],
         "plugins": {
           "go": {
+            "search": "minimax",
             "extends": "gomoku",
             "captures": "pairs"
           }
@@ -667,6 +669,7 @@
         ],
         "plugins": {
           "go": {
+            "search": "minimax",
             "komi": 0,
             "scoring": "none",
             "captures": false,

@@ -37,6 +37,7 @@
     ],
     "plugins": {
       "go": {
+        "search": "minimax",
         "extends": "gomoku",
         "captures": "pairs"
       }
