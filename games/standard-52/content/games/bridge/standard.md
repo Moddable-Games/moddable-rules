@@ -37,6 +37,8 @@ engine:
       rankOrder: [2, 3, 4, 5, 6, 7, 8, 9, 10, J, Q, K, A]
       partnerships: [[north, south], [east, west]]
       auction: contract
+      # North deals first (see the approximation above).
+      firstDealer: north
       scoring: { type: rubber }
 published: true
 ---
