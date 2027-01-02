@@ -12,7 +12,7 @@
     },
     {
       "path": "/api/diagrams.json",
-      "description": "Board diagram manifest (375 rendered)",
+      "description": "Board diagram manifest (376 rendered)",
       "type": "json"
     },
     {
@@ -1393,7 +1393,7 @@
     },
     {
       "path": "/api/rules/standard-52/games/",
-      "description": "Standard 52-Card Deck component games (23)",
+      "description": "Standard 52-Card Deck component games (24)",
       "type": "directory",
       "listing": "/api/rules/standard-52/games/index.json"
     },
@@ -1590,11 +1590,11 @@
       "type": "json"
     }
   ],
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "stats": {
     "totalGames": 62,
     "totalVariants": 302,
-    "totalComponentGames": 52,
+    "totalComponentGames": 53,
     "totalPages": 981,
     "totalOracleTables": 745,
     "totalDataFiles": 122,

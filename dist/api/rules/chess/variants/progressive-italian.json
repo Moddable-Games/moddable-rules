@@ -25,7 +25,8 @@
       {
         "turn.continuation": {
           "moves": "grows",
-          "early": "forbidden"
+          "early": "forbidden",
+          "stuck": "draw"
         }
       }
     ]

@@ -24,7 +24,8 @@
     "rules": [
       {
         "visibility": {
-          "sees": "own"
+          "sees": "own",
+          "announce": "captures-and-checks"
         }
       }
     ]

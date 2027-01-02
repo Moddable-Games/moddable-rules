@@ -41,8 +41,13 @@ A King may be checked by any other army. A player whose King is checkmated is ou
 
 The last player with a King on the board wins.
 
+### A Game That Stops
+
+If 200 turns pass, fifty for each player, with no capture and no Warrior move, the game is drawn. This is chess's fifty-move rule counted for each player.
+
 ### Design Notes
 
 - **Board:** three cross-shaped levels, chosen over an arm of three levels per seat meeting at a shared centre. The cross keeps Gygax's one stack of three boards.
 - **Seats:** every seat for itself, chosen over teams of two.
 - **A mated army:** removed, chosen over freezing it in place or handing it to the player who gave mate.
+- **A game that stops:** fifty moves each, chosen over fifty moves in all, so that each player has as long to make progress as in a game of two.

@@ -54,6 +54,11 @@
       "players": "4"
     },
     {
+      "slug": "chicago",
+      "title": "Chicago (Four-Deal Bridge)",
+      "players": "4"
+    },
+    {
       "slug": "canasta",
       "title": "Canasta (Classic)",
       "players": "4"
@@ -155,8 +160,8 @@
     }
   ],
   "diagrams": {
-    "total": 23,
-    "rendered": 23,
+    "total": 24,
+    "rendered": 24,
     "entries": [
       {
         "family": "standard-52",
@@ -194,6 +199,20 @@
         "topology": "tableau",
         "svg": "games/standard-52/diagrams/svg/bridge-board.svg",
         "rulesUrl": "standard-52/games/bridge/index.html",
+        "playable": false,
+        "status": "rendered",
+        "reason": "component-game",
+        "deckType": "standard-52",
+        "players": "4"
+      },
+      {
+        "family": "standard-52",
+        "familyTitle": "Standard 52-Card Deck",
+        "variant": "bridge-chicago",
+        "variantTitle": "Chicago (Four-Deal Bridge)",
+        "topology": "tableau",
+        "svg": "games/standard-52/diagrams/svg/bridge-chicago-board.svg",
+        "rulesUrl": "standard-52/games/chicago/index.html",
         "playable": false,
         "status": "rendered",
         "reason": "component-game",
@@ -485,7 +504,7 @@
   "stats": {
     "variantCount": 0,
     "playable": 0,
-    "withDiagram": 23,
+    "withDiagram": 24,
     "topologies": []
   }
 }

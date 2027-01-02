@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-31",
+  "generated": "2027-01-02",
   "stats": {
     "totalGames": 62,
     "totalVariants": 302,
-    "totalComponentGames": 52,
+    "totalComponentGames": 53,
     "totalPages": 981,
     "totalOracleTables": 745,
     "totalDataFiles": 122,
@@ -8966,6 +8966,11 @@
         {
           "slug": "bridge",
           "title": "Rubber Bridge",
+          "players": "4"
+        },
+        {
+          "slug": "chicago",
+          "title": "Chicago (Four-Deal Bridge)",
           "players": "4"
         },
         {
